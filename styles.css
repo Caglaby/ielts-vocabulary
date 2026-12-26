@@ -19,66 +19,66 @@
 
 /* Dark Theme (Default) */
 [data-theme="dark"] {
-  --bg: #14131b;
-  --surface-sidebar: #191820;
-  --surface-card: #1d1c26;
-  --surface-callout: #241e32;
-  --surface-subtle: #181722;
-  --surface-accent: #302745;
-  --surface-accent-hover: #3b3054;
-  --border: #333140;
-  --border-strong: #464259;
-  --track: #373140;
-  --text: #f3f0fa;
-  --text-secondary: #b8b3c7;
-  --text-muted: #9993ab;
-  --accent: #d2c3ff;
-  --accent-text: #20182f;
-  --accent-soft: rgba(210, 195, 255, 0.14);
+  --bg: #0f1c2e;
+  --surface-sidebar: #0b1728;
+  --surface-card: #15263d;
+  --surface-callout: #1a2f4a;
+  --surface-subtle: #112035;
+  --surface-accent: #1f3b5c;
+  --surface-accent-hover: #294a70;
+  --border: #263b55;
+  --border-strong: #385473;
+  --track: #223650;
+  --text: #f1f5fb;
+  --text-secondary: #b3c3d8;
+  --text-muted: #8296ae;
+  --accent: #a9c4ea;
+  --accent-text: #0f1c2e;
+  --accent-soft: rgba(169, 196, 234, 0.12);
 
-  --warn-bg: rgba(242, 190, 92, 0.09);
-  --warn-border: rgba(242, 190, 92, 0.30);
-  --warn-badge-bg: rgba(242, 190, 92, 0.18);
-  --warn-text: #f5d393;
+  --warn-bg: rgba(228, 187, 114, 0.10);
+  --warn-border: rgba(228, 187, 114, 0.30);
+  --warn-badge-bg: rgba(228, 187, 114, 0.18);
+  --warn-text: #e6c68a;
 
   --ok-bg: rgba(112, 214, 165, 0.14);
   --ok-border: rgba(112, 214, 165, 0.30);
   --ok-text: #95e8be;
 
-  --shadow-card: 0 18px 40px -24px rgba(0, 0, 0, 0.65);
-  --modal-bg: rgba(10, 9, 15, 0.78);
+  --shadow-card: 0 18px 40px -24px rgba(0, 0, 0, 0.55);
+  --modal-bg: rgba(5, 12, 22, 0.78);
 }
 
 /* Light Theme */
 [data-theme="light"] {
-  --bg: #f4f1f6;
-  --surface-sidebar: #fbf8fc;
-  --surface-card: #fefbff;
-  --surface-callout: #f2ecf9;
-  --surface-subtle: #f7f4fa;
-  --surface-accent: #ebe3f6;
-  --surface-accent-hover: #e0d4f0;
-  --border: #ddd5e3;
-  --border-strong: #c9bfd4;
-  --track: #e3dceb;
-  --text: #252031;
-  --text-secondary: #554e64;
-  --text-muted: #655c74;
-  --accent: #573c85;
+  --bg: #f1f4f9;
+  --surface-sidebar: #f8fafd;
+  --surface-card: #ffffff;
+  --surface-callout: #e9f0f8;
+  --surface-subtle: #f4f7fb;
+  --surface-accent: #e2ebf5;
+  --surface-accent-hover: #d5e2f0;
+  --border: #dbe3ed;
+  --border-strong: #c3d1e1;
+  --track: #dbe4ef;
+  --text: #14243b;
+  --text-secondary: #4b5f78;
+  --text-muted: #71839a;
+  --accent: #1c3658;
   --accent-text: #ffffff;
-  --accent-soft: rgba(87, 60, 133, 0.10);
+  --accent-soft: rgba(28, 54, 88, 0.08);
 
-  --warn-bg: #fdf6e7;
-  --warn-border: #ead099;
-  --warn-badge-bg: #f6e4bc;
-  --warn-text: #7e520f;
+  --warn-bg: #fbf4e5;
+  --warn-border: #ead4a6;
+  --warn-badge-bg: #f6e8c9;
+  --warn-text: #815a1d;
 
   --ok-bg: #e7f6ee;
   --ok-border: #b8e2ca;
   --ok-text: #1c6a43;
 
-  --shadow-card: 0 18px 40px -26px rgba(55, 36, 92, 0.18);
-  --modal-bg: rgba(29, 24, 42, 0.56);
+  --shadow-card: 0 18px 40px -28px rgba(20, 36, 59, 0.22);
+  --modal-bg: rgba(17, 32, 54, 0.46);
 }
 
 /* Reset */
@@ -162,10 +162,11 @@ img {
 }
 
 .brand-name {
-  font-size: 23px;
-  font-weight: 700;
+  font-family: var(--font-serif);
+  font-size: 25px;
+  font-weight: 600;
   line-height: 1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
   color: var(--text);
 }
 
@@ -345,7 +346,7 @@ img {
 }
 
 .topbar {
-  background: var(--surface-sidebar);
+  background: var(--bg);
   border-bottom: 1px solid var(--border);
   padding: 14px 36px;
   display: flex;
@@ -451,10 +452,10 @@ img {
 
 .page-title {
   margin: 0;
-  font-size: 38px;
-  font-weight: 700;
-  line-height: 1.18;
-  letter-spacing: -0.025em;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.035em;
   color: var(--text);
 }
 
@@ -646,9 +647,9 @@ img {
   margin: 0;
   font-family: var(--font-serif);
   font-size: clamp(36px, 5vw, 52px);
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.08;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
   color: var(--text);
   word-break: break-word;
 }
@@ -957,7 +958,7 @@ img {
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.08em;
-  color: var(--warn-text);
+  color: var(--text);
 }
 
 .usage-examples {
@@ -995,7 +996,7 @@ img {
   position: absolute;
   left: 0;
   top: 0;
-  color: var(--warn-text);
+  color: var(--accent);
   font-weight: 700;
 }
 
