@@ -1,0 +1,4356 @@
+{
+  "lesson": 1,
+  "id": "accommodation",
+  "title": "Accommodation",
+  "description": "Vocabulary about houses, building materials and design, and the way people live in them.",
+  "words": [
+    {
+      "id": "balcony",
+      "word": "Balcony",
+      "pos": "İSİM",
+      "trMeaning": "balkon, açık dış alan",
+      "trExplanation": "Bir binanın üst katının dış duvarına bitişik, etrafı duvar ya da korkulukla çevrili açık alandır.",
+      "enDefinition": "a raised outdoor area attached to the outside of an upper floor of a building",
+      "example": {
+        "en": "We drank our morning coffee on the sunny balcony overlooking the street.",
+        "tr": "Sabah kahvemizi sokağa bakan güneşli balkonda içtik.",
+        "highlight": "balcony"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Konut ve yaşam alanı anlatılırken mekân betimlemesini zenginleştirir ve konuşmada doğal bir akıcılık sağlar.",
+      "ieltsHow": "Speaking Part 1'de evinizi anlatırken ve Listening'de konut ilanlarını dinlerken geçer.",
+      "usageNote": "Genellikle üst katlardaki açık, korkuluklu dış alanları anlatırken kullanılır; «on the balcony» ve «a balcony overlooking...» gibi kalıplarla sık görülür.",
+      "usageExamples": [
+        "a balcony overlooking the garden",
+        "step onto the balcony",
+        "a narrow apartment balcony"
+      ],
+      "synonyms": [
+        {
+          "word": "terrace",
+          "tr": "teras, açık oturma alanı"
+        },
+        {
+          "word": "veranda",
+          "tr": "veranda, üstü kapalı sundurma"
+        },
+        {
+          "word": "gallery",
+          "tr": "dış galeri, cumbalı balkon"
+        },
+        {
+          "word": "porch",
+          "tr": "sundurma, giriş verandası"
+        }
+      ],
+      "caution": "«Balcony» binanın üst katından dışarı taşan, korkuluklu açık alandır; «terrace» genellikle daha geniş, çoğu kez zemindeki ya da çatıdaki terastır. «Veranda» ise büyük ölçüde evin zemin katına bitişik, üstü kapalı uzun sundurmadır; dar ve üst kattaki açık alandan söz ediyorsanız «balcony» en doğru seçimdir.",
+      "ieltsExample": "I love drinking tea on my balcony while watching the busy street below."
+    },
+    {
+      "id": "brick",
+      "word": "Brick",
+      "pos": "İSİM",
+      "trMeaning": "tuğla, yapı bloğu",
+      "trExplanation": "Ev ve duvar yapımında kullanılan, sert malzemeden yapılmış dikdörtgen bloktur.",
+      "enDefinition": "a hard rectangular block of baked clay used for constructing walls and buildings",
+      "example": {
+        "en": "The old school was built of red brick more than a century ago.",
+        "tr": "Eski okul yüz yıldan fazla bir süre önce kırmızı tuğladan inşa edilmişti.",
+        "highlight": "brick"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Bina ve yapı malzemelerini betimlerken kullanılan temel kelimelerden biridir; okuma ve dinlemede mekân tariflerini anlamayı kolaylaştırır.",
+      "ieltsHow": "Reading'de mimari temalı metinlerde, Listening'de bina ve inşaat konulu kayıtlarda, Speaking Part 2'de tarihi bir yer tarif ederken geçer.",
+      "usageNote": "Yapı malzemesi olarak sayılabilir ve çoğu zaman «a brick wall», «red brick» ya da «built of brick» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a red brick wall",
+        "built of brick",
+        "weathered brick facade"
+      ],
+      "synonyms": [
+        {
+          "word": "clay block",
+          "tr": "kil tuğla, pişirilmiş blok"
+        },
+        {
+          "word": "brickwork",
+          "tr": "tuğla örgü, tuğla duvar"
+        },
+        {
+          "word": "building block",
+          "tr": "yapı bloğu, duvar bloku"
+        },
+        {
+          "word": "masonry block",
+          "tr": "yığma duvar bloğu"
+        }
+      ],
+      "caution": "«Brick» pişirilmiş kilden yapılan tek tek dikdörtgen bloktur; «brickwork» ise bu bloklarla örülmüş duvarın bütününe denir, yani malzemeden çok yapıyı anlatır. «Stone» doğal kayadan çıkarılan taştır; tek bir tuğladan söz ederken «brick», taş duvardan söz ederken «stone» kullanın.",
+      "ieltsExample": "Many traditional houses in the region are built of brick and have tiled roofs."
+    },
+    {
+      "id": "ceiling",
+      "word": "ceiling",
+      "pos": "İSİM",
+      "trMeaning": "tavan, üst yüzey",
+      "trExplanation": "Bir odanın yukarı baktığında gördüğün üst iç yüzeyidir.",
+      "enDefinition": "the inside upper surface of a room, visible when you look up",
+      "example": {
+        "en": "The high ceiling and large windows make the living room feel bright.",
+        "tr": "Yüksek tavan ve büyük pencereler oturma odasının ferah görünmesini sağlıyor.",
+        "highlight": "ceiling"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Ev ve oda tariflerinde mekânın yüksekliği ile ferahlığını anlatmak için pratik bir kelimedir.",
+      "ieltsHow": "Speaking Part 1 ve Part 2'de evinizi ya da bir mekânı anlatırken, Listening'de konut tariflerinde geçer.",
+      "usageNote": "Bir odanın iç üst yüzeyini anlatır; «high ceiling», «low ceiling», «ceiling light» gibi ifadelerle mekân betimlemelerinde sık geçer.",
+      "usageExamples": [
+        "a high ceiling",
+        "a dropped ceiling",
+        "ceiling lights"
+      ],
+      "synonyms": [
+        {
+          "word": "overhead surface",
+          "tr": "üst yüzey, tavan düzlemi"
+        },
+        {
+          "word": "upper interior",
+          "tr": "iç mekânın üst kısmı"
+        },
+        {
+          "word": "plafond",
+          "tr": "süslü tavan, tavan süslemesi"
+        },
+        {
+          "word": "canopy",
+          "tr": "tavan örtüsü, tente"
+        }
+      ],
+      "caution": "«Ceiling» odanın iç üst yüzeyidir; «roof» binanın dışını örten çatıdır, içeriden görünen yüzey için «ceiling» tercih edilir. «Canopy» ise genellikle yukarıdan örten tente ya da saçak anlamına gelir ve kapalı bir odanın tepesini anlatmaz.",
+      "ieltsExample": "The low ceiling made the small room feel even more cramped than it actually was."
+    },
+    {
+      "id": "concrete",
+      "word": "concrete",
+      "pos": "İSİM",
+      "trMeaning": "beton, sert yapı malzemesi",
+      "trExplanation": "Çimento, kum, çakıl ve suyun karıştırılmasıyla elde edilen çok sert bir yapı malzemesidir.",
+      "enDefinition": "a strong building material made by mixing cement, sand, gravel, and water together",
+      "example": {
+        "en": "The bridge was built from reinforced concrete to withstand heavy traffic.",
+        "tr": "Köprü, yoğun trafiğe dayanması için donatılı betondan inşa edildi.",
+        "highlight": "concrete"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "İnşaat ve altyapı metinlerinde sık geçer; yapı malzemelerini anlatırken akademik kelime dağarcığını güçlendirir.",
+      "ieltsHow": "Reading'de mühendislik ve mimarlık pasajlarında, Listening'de inşaat derslerinde ve Writing Task 1'de süreç şemalarında geçebilir.",
+      "usageNote": "İnşaat bağlamında sayılamayan bir isimdir; «reinforced concrete», «poured concrete», «concrete walls» gibi öbeklerle karşımıza çıkar.",
+      "usageExamples": [
+        "reinforced concrete beams",
+        "poured concrete walls",
+        "a concrete foundation"
+      ],
+      "synonyms": [
+        {
+          "word": "cement",
+          "tr": "çimento, bağlayıcı toz"
+        },
+        {
+          "word": "mortar",
+          "tr": "harç, bağlayıcı karışım"
+        },
+        {
+          "word": "cement mix",
+          "tr": "çimento karışımı"
+        },
+        {
+          "word": "cementitious material",
+          "tr": "çimentolu yapı malzemesi"
+        }
+      ],
+      "caution": "«Concrete» çimento, kum, çakıl ve suyun karışımından oluşan nihai yapı malzemesidir; «cement» ise bu karışımı bir arada tutan bağlayıcı tozdur ve ikisi günlük dilde sıkça karıştırılır. «Mortar» tuğlaları birbirine yapıştıran harçtır; taşıyıcı yapı malzemesini anlatırken «concrete» kullanın.",
+      "ieltsExample": "The new apartments were constructed using reinforced concrete to resist earthquakes and strong winds."
+    },
+    {
+      "id": "cottage",
+      "word": "cottage",
+      "pos": "İSİM",
+      "trMeaning": "küçük kır evi, kulübe",
+      "trExplanation": "Genellikle kırsal kesimde bulunan küçük ve mütevazı bir evdir.",
+      "enDefinition": "a small, simple house, typically located in a village or the countryside",
+      "example": {
+        "en": "They spent the summer in a stone cottage near the lake.",
+        "tr": "Yazı göl kıyısındaki taş bir kır evinde geçirdiler.",
+        "highlight": "cottage"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Konaklama tercihlerini ve kırsal yaşamı anlatırken sık başvurulan betimleyici bir kelimedir.",
+      "ieltsHow": "Speaking Part 1'de tatil ve konaklama sorularında, Speaking Part 2'de bir yer tarif ederken ve Reading'de turizm metinlerinde geçer.",
+      "usageNote": "Kırsal kesimdeki küçük, genellikle eski ve mütevazı evleri anlatır; «a country cottage», «a stone cottage», «a holiday cottage» kalıplarıyla sık kullanılır.",
+      "usageExamples": [
+        "a stone cottage",
+        "a country cottage",
+        "a cosy holiday cottage"
+      ],
+      "synonyms": [
+        {
+          "word": "cabin",
+          "tr": "ahşap kulübe, dağ evi"
+        },
+        {
+          "word": "bungalow",
+          "tr": "tek katlı ev, bungalov"
+        },
+        {
+          "word": "lodge",
+          "tr": "av evi, kır evi"
+        },
+        {
+          "word": "hut",
+          "tr": "kulübe, basit baraka"
+        },
+        {
+          "word": "chalet",
+          "tr": "dağ evi, şale"
+        }
+      ],
+      "caution": "«Cottage» genellikle kırsalda, geleneksel ve sevimli bir küçük evi anlatır; «cabin» daha çok ahşap, kaba ve basit bir kulübeyi çağrıştırır. «Bungalow» ise tek katlı, çoğunlukla banliyödeki modern evler için kullanılır; taş duvarlı, kır ortamındaki eski evden söz ediyorsanız «cottage» en yerinde kelimedir.",
+      "ieltsExample": "Staying in a quiet cottage in the countryside is my ideal way to relax."
+    },
+    {
+      "id": "gadget",
+      "word": "gadget",
+      "pos": "İSİM",
+      "trMeaning": "küçük alet, pratik cihaz",
+      "trExplanation": "Belirli bir işi yapmak için tasarlanmış küçük, pratik bir aygıt ya da makinedir.",
+      "enDefinition": "a small, clever device designed to perform a particular useful task",
+      "example": {
+        "en": "My kitchen is full of clever gadgets that save me time.",
+        "tr": "Mutfağım bana zaman kazandıran pratik küçük aletlerle dolu.",
+        "highlight": "gadgets"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Teknoloji ve günlük yaşam sorularında hem konuşmada hem dinlemede sık karşılaşılan yaygın bir kelimedir.",
+      "ieltsHow": "Speaking Part 1'de teknoloji kullanımı hakkında konuşurken ve Listening'de günlük hayat diyaloglarında geçer.",
+      "usageNote": "Günlük dilde küçük, pratik ve çoğu kez yeni icat edilmiş elektronik aletler için kullanılır; «clever gadgets», «kitchen gadgets», «a neat little gadget» gibi ifadelerle sık görülür.",
+      "usageExamples": [
+        "kitchen gadgets",
+        "a clever little gadget",
+        "the latest gadgets"
+      ],
+      "synonyms": [
+        {
+          "word": "gizmo",
+          "tr": "küçük alet, zımbırtı"
+        },
+        {
+          "word": "device",
+          "tr": "aygıt, cihaz"
+        },
+        {
+          "word": "appliance",
+          "tr": "ev aleti, elektrikli cihaz"
+        },
+        {
+          "word": "widget",
+          "tr": "küçük aygıt, alet"
+        },
+        {
+          "word": "contrivance",
+          "tr": "düzenek, icat"
+        }
+      ],
+      "caution": "«Gadget» küçük, becerikli ve çoğu zaman yeni ya da eğlenceli bir aygıtı anlatır; «appliance» ise buzdolabı, çamaşır makinesi gibi büyük ev aletleri için kullanılır. «Device» daha nötr ve geniş kapsamlıdır; akıllı saat gibi şık ve pratik bir aleti vurgulamak istediğinizde «gadget» daha doğaldır.",
+      "ieltsExample": "People often buy the newest gadgets even when their old devices still work perfectly well."
+    },
+    {
+      "id": "housing",
+      "word": "housing",
+      "pos": "İSİM",
+      "trMeaning": "konut, barınma imkânı",
+      "trExplanation": "İnsanların içinde yaşaması için sağlanan binaların ve konutların bütünüdür.",
+      "enDefinition": "buildings and homes provided for people to live in",
+      "example": {
+        "en": "The city council promised to build more affordable housing for young families.",
+        "tr": "Belediye meclisi genç aileler için daha fazla uygun fiyatlı konut inşa edeceğine söz verdi.",
+        "highlight": "housing"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Kentsel sorunlar ve sosyal politika yazılarında kilit rol oynayan yüksek puanlı bir kelimedir.",
+      "ieltsHow": "Writing Task 2'de konut krizine çözüm önerirken, Speaking Part 3'te şehirleşmeyi tartışırken ve Reading'de toplumsal konularda geçer.",
+      "usageNote": "Sayılamayan bir isimdir; bireysel bir evden çok, bir toplum ya da kurum için sağlanan konutların bütününü anlatır ve «affordable housing», «housing shortage», «housing policy» gibi politika kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "affordable housing",
+        "a housing shortage",
+        "public housing policy"
+      ],
+      "synonyms": [
+        {
+          "word": "accommodation",
+          "tr": "barınma, kalacak yer"
+        },
+        {
+          "word": "dwellings",
+          "tr": "meskenler, konutlar"
+        },
+        {
+          "word": "shelter",
+          "tr": "barınak, barınma imkânı"
+        },
+        {
+          "word": "residence",
+          "tr": "konut, ikametgâh"
+        },
+        {
+          "word": "lodging",
+          "tr": "kalacak yer, yurt"
+        }
+      ],
+      "caution": "«Housing» tek tek evlerden çok, konut arzı ve politikası gibi bütünsel bir kavramı anlatır; «house» ise sayılabilir somut bir binadır. «Accommodation» daha çok geçici ya da sağlanan barınma yerleri için kullanılır; sosyal politika ve şehir planlaması bağlamında «housing» daha akademik ve yerinde bir seçimdir.",
+      "ieltsExample": "Governments should invest more in affordable housing to help young people who cannot buy homes."
+    },
+    {
+      "id": "landmark",
+      "word": "landmark",
+      "pos": "İSİM",
+      "trMeaning": "simge yapı, önemli yer",
+      "trExplanation": "Bir şehirde kolayca tanınan, o yerin simgesi hâline gelmiş bina veya yerdir.",
+      "enDefinition": "a famous building or place that is easy to recognize and identifies a location",
+      "example": {
+        "en": "The Eiffel Tower is the most famous landmark in Paris.",
+        "tr": "Eyfel Kulesi Paris'in en ünlü simgesidir.",
+        "highlight": "landmark"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Bir şehri ya da yeri tarif ederken verilen cevabı somutlaştırır ve sözcük çeşitliliğini artırır.",
+      "ieltsHow": "Speaking Part 2'de bir şehir ya da bina tarif ederken, Listening'de turistik konuşmalarda ve Reading'de gezi metinlerinde geçer.",
+      "usageNote": "Bir şehrin kolay tanınan simge yapılarını anlatırken kullanılır; ayrıca bir dönemin dönüm noktası olan olaylar için de «a landmark decision» gibi kalıplarla tercih edilir.",
+      "usageExamples": [
+        "a famous landmark",
+        "a historic landmark",
+        "a city landmark"
+      ],
+      "synonyms": [
+        {
+          "word": "monument",
+          "tr": "anıt, abide"
+        },
+        {
+          "word": "notable site",
+          "tr": "önemli yer, görülmeye değer yer"
+        },
+        {
+          "word": "historic site",
+          "tr": "tarihi yer, tarihi mekân"
+        },
+        {
+          "word": "benchmark",
+          "tr": "mihenk taşı, ölçüt"
+        },
+        {
+          "word": "milestone",
+          "tr": "dönüm noktası, kilometre taşı"
+        }
+      ],
+      "caution": "«Landmark» görsel olarak kolayca tanınan ve yere kimlik kazandıran yapı ya da yeri anlatır; «monument» ise genellikle bir kişiyi ya da olayı anmak için dikilen anıttır. Soyut bir dönüm noktası anlamında «milestone» tercih edilir; şehrin siluetindeki simge yapı için «landmark» daha isabetlidir.",
+      "ieltsExample": "The old clock tower remains the most recognisable landmark in our town centre."
+    },
+    {
+      "id": "lift-shaft",
+      "word": "lift shaft",
+      "pos": "İFADE",
+      "trMeaning": "asansör boşluğu, dikey kanal",
+      "trExplanation": "Bir binada asansörün katlar arasında hareket ettiği dikey boşluktur.",
+      "enDefinition": "a vertical passage inside a building in which an elevator travels between floors",
+      "example": {
+        "en": "Workers built a new lift shaft at the centre of the five-storey block.",
+        "tr": "İşçiler beş katlı blokun merkezine yeni bir asansör boşluğu yaptı.",
+        "highlight": "lift shaft"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Bina içi yön tariflerini ve mimari tarifleri anlamaya yardımcı olan özgün bir bileşik ifadedir.",
+      "ieltsHow": "Listening'de bina planı tariflerinde ve Reading'de mimarlık metinlerinde karşına çıkabilir.",
+      "usageNote": "Bina içindeki asansörün hareket ettiği dikey boşluğu anlatır; «a narrow lift shaft», «a glass lift shaft», «the central lift shaft» gibi ifadelerle konut ve mimarlık metinlerinde geçer.",
+      "usageExamples": [
+        "a narrow lift shaft",
+        "a glass lift shaft",
+        "the central lift shaft"
+      ],
+      "synonyms": [
+        {
+          "word": "elevator shaft",
+          "tr": "asansör boşluğu, asansör kuyusu"
+        },
+        {
+          "word": "hoistway",
+          "tr": "asansör yolu, kuyu"
+        },
+        {
+          "word": "vertical shaft",
+          "tr": "dikey boşluk, dikey kanal"
+        },
+        {
+          "word": "elevator well",
+          "tr": "asansör kuyusu"
+        }
+      ],
+      "caution": "«Lift shaft» içinde asansör kabininin inip çıktığı yapısal kanaldır; «air shaft» ise havalandırma için kullanılan boşluktur, ikisinin işlevi farklıdır. Amerikan İngilizcesinde «elevator shaft» tercih edilir; İngiliz IELTS metinlerinde «lift shaft» daha yaygındır.",
+      "ieltsExample": "The architects placed a glass lift shaft in the centre of the building to let in daylight."
+    },
+    {
+      "id": "occupant",
+      "word": "occupant",
+      "pos": "İSİM",
+      "trMeaning": "sakin, binada oturan kişi",
+      "trExplanation": "Bir odada, evde ya da binada yaşayan veya çalışan kişidir.",
+      "enDefinition": "someone who lives in or uses a particular room, house, or building",
+      "example": {
+        "en": "The previous occupant left some old furniture in the flat.",
+        "tr": "Önceki sakin dairede bazı eski mobilyalar bırakmış.",
+        "highlight": "occupant"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Konut ve bina metinlerinde kişileri tarif ederken tekrarı önler ve akademik bir üslup sağlar.",
+      "ieltsHow": "Reading'de konut araştırmalarında, Listening'de emlak konuşmalarında ve Speaking'de apartman yaşamını tartışırken kullanılabilir.",
+      "usageNote": "Resmî ve akademik bir üslupta, bir binada ya da odada yaşayan veya onu kullanan kişiyi anlatır; «the previous occupant», «current occupants», «the building's occupants» gibi kalıplarla kullanılır.",
+      "usageExamples": [
+        "the previous occupant",
+        "current occupants",
+        "the building's occupants"
+      ],
+      "synonyms": [
+        {
+          "word": "resident",
+          "tr": "sakin, oturan kimse"
+        },
+        {
+          "word": "inhabitant",
+          "tr": "yerleşik, sakin"
+        },
+        {
+          "word": "occupier",
+          "tr": "oturan kişi, kullanıcı"
+        },
+        {
+          "word": "dweller",
+          "tr": "sakin, ikamet eden"
+        },
+        {
+          "word": "tenant",
+          "tr": "kiracı"
+        }
+      ],
+      "caution": "«Occupant» bir mekânı kullanan kişiyi mülkiyet ya da kira ilişkisinden bağımsız olarak anlatır; «tenant» ise mutlaka kira ödeyen kişidir. «Inhabitant» daha çok bir şehir ya da ülkenin yerleşik nüfusu için kullanılır; belirli bir binadaki kişilerden söz ederken «occupant» daha nettir.",
+      "ieltsExample": "The new fire safety rules require every occupant of the building to attend a short training session."
+    },
+    {
+      "id": "platform",
+      "word": "platform",
+      "pos": "İSİM",
+      "trMeaning": "platform, yükseltilmiş düz zemin",
+      "trExplanation": "İnsanların ya da eşyaların üzerine çıkması için yapılmış düz ve yükseltilmiş alandır.",
+      "enDefinition": "a flat raised surface or structure used for standing, working, or loading",
+      "example": {
+        "en": "The engineer stood on a raised platform to inspect the roof.",
+        "tr": "Mühendis çatıyı incelemek için yükseltilmiş bir platformda durdu.",
+        "highlight": "platform"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Hem ulaşım hem de yapı bağlamında geçen çok yönlü bir kelime olarak anlama ve ifade gücünü artırır.",
+      "ieltsHow": "Listening'de tren istasyonu anonslarında, Reading'de mimari tariflerde ve Speaking'de mekân anlatırken geçer.",
+      "usageNote": "İnsanların üzerine çıktığı düz ve yükseltilmiş yapıların yanı sıra tren istasyonlarındaki yolcu alanları ve düşüncelerin ifade edildiği mecazî zemin için de kullanılır.",
+      "usageExamples": [
+        "a raised platform",
+        "a viewing platform",
+        "a wooden platform"
+      ],
+      "synonyms": [
+        {
+          "word": "podium",
+          "tr": "kürsü, yüksek platform"
+        },
+        {
+          "word": "stage",
+          "tr": "sahne, gösteri alanı"
+        },
+        {
+          "word": "dais",
+          "tr": "yüksek kürsü, sedir"
+        },
+        {
+          "word": "terrace",
+          "tr": "teras, yükseltilmiş alan"
+        },
+        {
+          "word": "staging",
+          "tr": "iskele platformu, çalışma iskelesi"
+        }
+      ],
+      "caution": "«Platform» yükseltilmiş düz zeminin genel adıdır; «podium» daha çok konuşma ya da ödül töreni için kullanılan dar ve resmî kürsüdür. «Stage» ise oyun ve gösteri sahnesidir; yükleme ya da inşaat amaçlı çalışma zemini için «platform» kullanın.",
+      "ieltsExample": "From the observation platform at the top of the tower, visitors can see the whole city."
+    },
+    {
+      "id": "quarry",
+      "word": "quarry",
+      "pos": "İSİM",
+      "trMeaning": "taş ocağı, kazı alanı",
+      "trExplanation": "Taş, kum gibi malzemelerin yapı işlerinde kullanılmak üzere kazıldığı büyük yapay çukurdur.",
+      "enDefinition": "a large open pit where stone, sand, and other building materials are dug out",
+      "example": {
+        "en": "The marble for the monument was taken from a nearby quarry.",
+        "tr": "Anıt için mermer yakındaki bir taş ocağından çıkarıldı.",
+        "highlight": "quarry"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Çevre ve inşaat konulu metinlerde nadir görülen ama ayırt edici bir kelime bilgisi gösterir.",
+      "ieltsHow": "Reading'de doğal kaynaklar ve madencilik pasajlarında, Listening'de inşaat derslerinde geçebilir.",
+      "usageNote": "Taş, kum ve mermer gibi malzemelerin açık havada kazıldığı ocakları anlatır; «a limestone quarry», «a nearby quarry» ve «quarrying» gibi türevleriyle inşaat ve çevre metinlerinde geçer.",
+      "usageExamples": [
+        "a limestone quarry",
+        "a disused quarry",
+        "stone from the quarry"
+      ],
+      "synonyms": [
+        {
+          "word": "stone pit",
+          "tr": "taş ocağı"
+        },
+        {
+          "word": "open pit",
+          "tr": "açık ocak, yüzey ocağı"
+        },
+        {
+          "word": "excavation site",
+          "tr": "kazı alanı, kazı sahası"
+        },
+        {
+          "word": "mine",
+          "tr": "maden ocağı"
+        },
+        {
+          "word": "gravel pit",
+          "tr": "çakıl ocağı"
+        }
+      ],
+      "caution": "«Quarry» yüzeyde açılan ve taş, kum gibi malzemelerin çıkarıldığı ocaktır; «mine» ise genellikle yer altındaki metal ya da kömür yatakları için kullanılır. «Quarry» aynı zamanda 'peşine düşülen şey, av' anlamına da gelir; bu farklı anlam bağlamdan açıkça ayrılır.",
+      "ieltsExample": "Limestone extracted from a local quarry was used to build the cathedral walls."
+    },
+    {
+      "id": "residence",
+      "word": "residence",
+      "pos": "İSİM",
+      "trMeaning": "konut, ikametgâh, yerleşim yeri",
+      "trExplanation": "Bir kişinin içinde yaşadığı ev ya da yaşam yeri anlamına gelir.",
+      "enDefinition": "the home or place where a person lives, especially a formal or official one",
+      "example": {
+        "en": "The president's official residence is surrounded by a beautiful garden.",
+        "tr": "Başkanın resmi konutu güzel bir bahçeyle çevrilidir.",
+        "highlight": "residence"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Konut kavramını daha resmi ve akademik bir dille ifade ederek kelime puanını yükseltir.",
+      "ieltsHow": "Reading'de tarihi yapı metinlerinde ve Listening'de üniversite kampüsü tanıtımlarında geçer.",
+      "usageNote": "Bir kişinin yaşadığı yeri anlatan resmî bir kelimedir; «official residence», «country residence», «hall of residence» gibi kalıplarda ve «in residence» ifadesinde sık görülür.",
+      "usageExamples": [
+        "the official residence",
+        "a country residence",
+        "a university residence"
+      ],
+      "synonyms": [
+        {
+          "word": "dwelling",
+          "tr": "mesken, konut"
+        },
+        {
+          "word": "abode",
+          "tr": "ikametgâh, ev"
+        },
+        {
+          "word": "domicile",
+          "tr": "yerleşim yeri, ikametgâh"
+        },
+        {
+          "word": "home",
+          "tr": "ev, yuva"
+        },
+        {
+          "word": "habitation",
+          "tr": "mesken, oturulan yer"
+        }
+      ],
+      "caution": "«Residence» resmî ve hukuki bir tondadır; devlet başkanının konutu ya da üniversite yurdu gibi kurumsal yerlerde tercih edilir. «Home» sıcak ve duygusal bir çağrışım taşır, «house» yalnızca fiziksel binayı anlatır; resmî bir bağlamda «residence» daha uygundur.",
+      "ieltsExample": "The ambassador invited local students to a reception at her official residence last Friday."
+    },
+    {
+      "id": "steel",
+      "word": "steel",
+      "pos": "İSİM",
+      "trMeaning": "çelik, dayanıklı metal",
+      "trExplanation": "Demir ile karbonun karıştırılmasıyla elde edilen güçlü ve dayanıklı bir metaldir.",
+      "enDefinition": "a strong metal made by combining iron with carbon, widely used in construction",
+      "example": {
+        "en": "The bridge is supported by a frame of heavy steel beams.",
+        "tr": "Köprü ağır çelik kirişlerden oluşan bir çerçeveyle destekleniyor.",
+        "highlight": "steel"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Malzeme ve mühendislik metinlerinde sık geçen temel bir terimdir; betimleme ve süreç yazılarında işe yarar.",
+      "ieltsHow": "Reading'de sanayi ve inşaat pasajlarında, Listening'de üretim konuşmalarında ve Writing Task 1'de süreç şemalarında geçer.",
+      "usageNote": "Yapı ve mühendislik bağlamında sayılamayan bir malzeme adıdır; «steel beams», «stainless steel», «a steel frame» gibi öbeklerle sık kullanılır.",
+      "usageExamples": [
+        "steel beams",
+        "a steel frame",
+        "stainless steel fittings"
+      ],
+      "synonyms": [
+        {
+          "word": "iron alloy",
+          "tr": "demir alaşımı"
+        },
+        {
+          "word": "hardened iron",
+          "tr": "sertleştirilmiş demir"
+        },
+        {
+          "word": "structural metal",
+          "tr": "yapı metali"
+        },
+        {
+          "word": "ferrous alloy",
+          "tr": "demir esaslı alaşım"
+        }
+      ],
+      "caution": "«Steel» demir ile karbonun alaşımıdır ve sağlamlığıyla bilinir; «iron» ise daha yumuşak, paslanmaya daha açık ham metaldir. Günlük dilde 'demir' ile eşanlamlı gibi kullanılsa da mühendislik ve mimarlık metinlerinde yapısal malzeme için «steel» doğru terimdir.",
+      "ieltsExample": "The stadium's roof is supported by massive steel beams that can withstand extreme weather."
+    },
+    {
+      "id": "timber",
+      "word": "timber",
+      "pos": "İSİM",
+      "trMeaning": "kereste, işlenmiş ahşap",
+      "trExplanation": "Yapı işlerinde ve marangozlukta kullanılmak üzere hazırlanmış işlenmiş ahşaptır.",
+      "enDefinition": "wood that has been cut and prepared for use in buildings and other structures",
+      "example": {
+        "en": "The roof of the barn was framed with locally sourced timber.",
+        "tr": "Ahırın çatısı yerel kaynaklardan sağlanan keresteyle kaplandı.",
+        "highlight": "timber"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Ahşap yapılar ve çevre dostu malzemeler tartışılırken kullanılan ayırt edici bir kelimedir.",
+      "ieltsHow": "Reading'de geleneksel mimarlık metinlerinde ve Listening'de yapı malzemeleri derslerinde geçer.",
+      "usageNote": "Yapı ve mobilya işlerinde kullanılmak üzere kesilip hazırlanmış ahşabı anlatır; İngiliz İngilizcesinde yaygındır ve «locally sourced timber», «timber frame», «timber-framed houses» kalıplarıyla geçer.",
+      "usageExamples": [
+        "locally sourced timber",
+        "a timber frame",
+        "timber-framed houses"
+      ],
+      "synonyms": [
+        {
+          "word": "lumber",
+          "tr": "biçilmiş kereste"
+        },
+        {
+          "word": "hardwood",
+          "tr": "sert ahşap, parke"
+        },
+        {
+          "word": "boards",
+          "tr": "kalas, tahta"
+        },
+        {
+          "word": "logs",
+          "tr": "kütükler, tomruklar"
+        },
+        {
+          "word": "construction wood",
+          "tr": "yapı ahşabı"
+        }
+      ],
+      "caution": "«Timber» işlenmiş, yapıya hazır ahşabı anlatır ve İngiliz İngilizcesinde tercih edilir; Amerikan İngilizcesinde aynı anlam için «lumber» kullanılır. «Wood» ise ağacın kendisi ya da genel malzeme anlamına gelir; yapı malzemesi olarak hazırlanmış keresteyi vurgulamak için «timber» daha isabetlidir.",
+      "ieltsExample": "Timber from sustainably managed forests is increasingly used as an environmentally friendly building material."
+    },
+    {
+      "id": "airy",
+      "word": "airy",
+      "pos": "SIFAT",
+      "trMeaning": "ferah, bol ışıklı",
+      "trExplanation": "Bol ışık alan ve geniş bir alana sahip olan oda ya da mekânı tarif eder.",
+      "enDefinition": "having plenty of natural light and open space",
+      "example": {
+        "en": "The apartment is light and airy thanks to its tall windows.",
+        "tr": "Daire, yüksek pencereleri sayesinde aydınlık ve ferah.",
+        "highlight": "airy"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Ev tariflerinde sıradan 'big' yerine kullanılabilecek güçlü bir sıfat olarak kelime çeşitliliğini artırır.",
+      "ieltsHow": "Speaking Part 1'de evinizi anlatırken ve Part 2'de bir mekânı tarif ederken kullanılır.",
+      "usageNote": "Odaları ve iç mekânları bol ışıklı ve ferah anlatan olumlu bir sıfattır; genellikle «light and airy», «bright and airy» ikilileriyle kullanılır.",
+      "usageExamples": [
+        "light and airy",
+        "a bright, airy room",
+        "spacious and airy"
+      ],
+      "synonyms": [
+        {
+          "word": "well-ventilated",
+          "tr": "iyi havalandırılan"
+        },
+        {
+          "word": "breezy",
+          "tr": "esintili, havadar"
+        },
+        {
+          "word": "roomy",
+          "tr": "geniş, ferah"
+        },
+        {
+          "word": "open",
+          "tr": "açık, ferah"
+        },
+        {
+          "word": "light-filled",
+          "tr": "ışık dolu, aydınlık"
+        }
+      ],
+      "caution": "«Airy» bir mekânın hem bol ışık aldığını hem de geniş ve ferah olduğunu birlikte anlatır; «breezy» daha çok esintinin hissedildiğini, hatta bazen fazla rüzgârlı olmayı ifade eder. «Roomy» yalnızca genişliği vurgular, aydınlık ve ferahlık hissini vermez; ışık ve alanı birlikte övmek istiyorsanız «airy» daha zengin bir seçimdir.",
+      "ieltsExample": "My favourite room is the living room because it is bright and airy throughout the day."
+    },
+    {
+      "id": "conventional",
+      "word": "conventional",
+      "pos": "SIFAT",
+      "trMeaning": "geleneksel, alışılmış, sıradan",
+      "trExplanation": "Yeni ya da sıra dışı olmayan, geleneksel ve yaygın kabul gören anlamındadır.",
+      "enDefinition": "following traditional and ordinary ways rather than new or unusual ones",
+      "example": {
+        "en": "Many buyers still prefer conventional houses with separate kitchens and gardens.",
+        "tr": "Birçok alıcı hâlâ ayrı mutfak ve bahçesi olan geleneksel evleri tercih ediyor.",
+        "highlight": "conventional"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Alternatifleri geleneksel olanlarla karşılaştırırken akademik bir üslup kazandırır.",
+      "ieltsHow": "Writing Task 2'de eski ve yeni yöntemleri kıyaslarken ve Reading'de tartışma metinlerinde geçer.",
+      "usageNote": "Yeni ya da sıra dışı olanın karşıtı olarak yerleşik, alışılmış yöntem ve tercihleri anlatır; «conventional houses», «conventional methods», «more conventional» gibi ifadelerle akademik ve günlük dilde yaygındır.",
+      "usageExamples": [
+        "conventional building methods",
+        "a conventional house",
+        "conventional energy sources"
+      ],
+      "synonyms": [
+        {
+          "word": "traditional",
+          "tr": "geleneksel, göreneksel"
+        },
+        {
+          "word": "customary",
+          "tr": "alışılagelmiş, teamülî"
+        },
+        {
+          "word": "standard",
+          "tr": "standart, olağan"
+        },
+        {
+          "word": "ordinary",
+          "tr": "sıradan, olağan"
+        },
+        {
+          "word": "mainstream",
+          "tr": "ana akım, yaygın"
+        }
+      ],
+      "caution": "«Conventional» yalnızca eskiden kalma demek değildir; bir toplumda hâlihazırda yaygın kabul gören seçenekleri de anlatır ve hafif bir 'sıkıcı, yaratıcılıktan uzak' tonu taşıyabilir. «Traditional» ise geçmişten gelen kültürel uygulamalara bağlılığı vurgular; alternatif tasarımla karşılaştırılan sıradan yapıyı anlatırken «conventional» daha uygundur.",
+      "ieltsExample": "Although conventional houses remain popular, many young buyers now prefer compact apartments near the city centre."
+    },
+    {
+      "id": "cosy",
+      "word": "cosy",
+      "pos": "SIFAT",
+      "trMeaning": "sıcak, samimi, rahat",
+      "trExplanation": "Küçük ve sıcak olduğu için insana huzur ve rahatlık veren bir yeri tarif eder.",
+      "enDefinition": "small, warm, and comfortable in a way that makes you feel relaxed",
+      "example": {
+        "en": "We spent the evening in a cosy little café near the station.",
+        "tr": "Akşamı istasyonun yakınındaki sıcak ve samimi küçük bir kafede geçirdik.",
+        "highlight": "cosy"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Duygusal ve betimleyici bir sıfat olarak konuşmada doğal ve ilgi çekici bir anlatım sağlar.",
+      "ieltsHow": "Speaking Part 2'de sevdiğiniz bir yer ya da kafe tarif ederken ve Listening'de konaklama tanıtımlarında geçer.",
+      "usageNote": "Küçük, sıcak ve insana huzur veren yerleri anlatan olumlu bir sıfattır; İngilizcede «cosy», Amerikan İngilizcesinde «cozy» biçiminde yazılır ve «a cosy room», «a cosy atmosphere» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a cosy little room",
+        "a cosy atmosphere",
+        "warm and cosy"
+      ],
+      "synonyms": [
+        {
+          "word": "snug",
+          "tr": "sıcacık, korunaklı"
+        },
+        {
+          "word": "comfortable",
+          "tr": "rahat, konforlu"
+        },
+        {
+          "word": "intimate",
+          "tr": "samimi, içten"
+        },
+        {
+          "word": "homely",
+          "tr": "ev sıcaklığında, sade"
+        },
+        {
+          "word": "restful",
+          "tr": "huzur verici, dinlendirici"
+        }
+      ],
+      "caution": "«Cosy» yalnızca rahat değil, aynı zamanda küçük, sıcak ve samimi bir atmosferi çağrıştırır; «comfortable» ise bu duyguyu vermeden yalnızca konforu anlatır. «Snug» daha çok dar ve sıkıca sarıp sarmalayan, korunaklı bir sıcaklığı vurgular; geniş ama sıcak bir mekân için «cosy», dar ve korunaklı bir mekân için «snug» daha uygundur.",
+      "ieltsExample": "On rainy evenings, I enjoy sitting in a cosy corner of my local bookshop with a cup of tea."
+    },
+    {
+      "id": "cramped",
+      "word": "cramped",
+      "pos": "SIFAT",
+      "trMeaning": "dar, sıkışık, yetersiz alanlı",
+      "trExplanation": "Yeterli alanı olmayan ya da insana kalabalık ve dar gelen bir yeri tarif eder.",
+      "enDefinition": "too small and crowded, with little room for people or things",
+      "example": {
+        "en": "The whole family lived in a cramped flat with only one bedroom.",
+        "tr": "Bütün aile tek yatak odalı, sıkışık bir dairede yaşıyordu.",
+        "highlight": "cramped"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Konut sorunlarını ve aşırı kalabalığı betimlerken kullanılan etkili bir olumsuz sıfattır.",
+      "ieltsHow": "Writing Task 2'de şehirleşme sorunlarını tartışırken ve Speaking'de yaşam koşullarını anlatırken geçer.",
+      "usageNote": "Yeterli alanı olmayan, dar ve kalabalık yerleri anlatan olumsuz bir sıfattır; «a cramped flat», «cramped conditions», «cramped living space» gibi ifadelerle konut sorunlarını tartışırken kullanılır.",
+      "usageExamples": [
+        "a cramped flat",
+        "cramped living conditions",
+        "a cramped little room"
+      ],
+      "synonyms": [
+        {
+          "word": "confined",
+          "tr": "dar, sınırlı, kapalı"
+        },
+        {
+          "word": "crowded",
+          "tr": "kalabalık, izdihamlı"
+        },
+        {
+          "word": "packed",
+          "tr": "tıka basa dolu"
+        },
+        {
+          "word": "restricted",
+          "tr": "kısıtlı, dar"
+        },
+        {
+          "word": "poky",
+          "tr": "küçücük, daracık"
+        }
+      ],
+      "caution": "«Cramped» yerin hem küçük hem de sıkışık olduğunu, insana bunaltıcı bir darlık hissi verdiğini anlatır; «small» ise yalnızca boyutu belirtir ve olumsuz bir duygu taşımaz. «Crowded» kalabalığı, kişi sayısını vurgular; alanın yetersizliğinden ve darlığından yakınırken «cramped» çok daha güçlü ve yerinde bir seçimdir.",
+      "ieltsExample": "Many low-income families are forced to raise children in cramped apartments with no outdoor space."
+    },
+    {
+      "id": "disposable",
+      "word": "disposable",
+      "pos": "SIFAT",
+      "trMeaning": "tek kullanımlık, atılabilir",
+      "trExplanation": "Bir kez kullanıldıktan sonra atılması düşünülen eşya ya da ürünü tarif eder.",
+      "enDefinition": "designed to be used once and then thrown away",
+      "example": {
+        "en": "The hotel has replaced disposable plastic bottles with refillable glass ones.",
+        "tr": "Otel, tek kullanımlık plastik şişeleri yeniden doldurulabilir cam şişelerle değiştirdi.",
+        "highlight": "disposable"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Çevre ve tüketim temalı yazılarda kilit bir kavram olarak doğal ve güncel bir dil sağlar.",
+      "ieltsHow": "Writing Task 2'de atık ve çevre sorunlarını tartışırken ve Reading'de sürdürülebilirlik metinlerinde geçer.",
+      "usageNote": "Bir kez kullanılıp atılmak üzere tasarlanmış ürünleri anlatır; «disposable plastics», «disposable nappies», «disposable income» gibi kalıplarla geçer, ancak sonuncusunda anlam tamamen farklıdır.",
+      "usageExamples": [
+        "disposable plastic cups",
+        "single-use disposable items",
+        "disposable coffee cups"
+      ],
+      "synonyms": [
+        {
+          "word": "single-use",
+          "tr": "tek kullanımlık"
+        },
+        {
+          "word": "throwaway",
+          "tr": "kullanıp atılan, tek seferlik"
+        },
+        {
+          "word": "expendable",
+          "tr": "gözden çıkarılabilir, harcanabilir"
+        },
+        {
+          "word": "one-off",
+          "tr": "tek seferlik"
+        },
+        {
+          "word": "non-reusable",
+          "tr": "yeniden kullanılamaz"
+        }
+      ],
+      "caution": "«Disposable» ürünün kullanımdan sonra atılmak üzere tasarlandığını anlatır; «expendable» ise bir amaç uğruna feda edilebilecek, gözden çıkarılabilir şeyler için kullanılır ve insanlar için de olumsuz bir ton taşır. Çevre tartışmalarında tek kullanımlık plastikleri kastederken «single-use» daha nötr ve teknik, «disposable» ise daha yerleşik bir seçimdir.",
+      "ieltsExample": "Banning disposable cups in cafés would significantly reduce the amount of plastic waste produced daily."
+    },
+    {
+      "id": "exterior",
+      "word": "exterior",
+      "pos": "SIFAT",
+      "trMeaning": "dış, harici, dış yüzeyle ilgili",
+      "trExplanation": "Bir yapının ya da nesnenin dış yüzüyle ilgili olan anlamındadır.",
+      "enDefinition": "relating to the outside of a building or object rather than its inside",
+      "example": {
+        "en": "The exterior walls of the house were repainted a warm yellow.",
+        "tr": "Evin dış duvarları sıcak bir sarıya boyandı.",
+        "highlight": "exterior"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bina ve mekân tariflerinde iç ve dış kısımları ayırt etmek için net bir sıfattır.",
+      "ieltsHow": "Speaking Part 2'de bir yapıyı tarif ederken ve Reading'de mimarlık metinlerinde geçer.",
+      "usageNote": "Bir binanın ya da nesnenin dış yüzeyini ve dış görünüşünü anlatan sıfat (ve bazen isim) olarak kullanılır; «exterior walls», «exterior design», «the exterior of the building» kalıplarıyla geçer.",
+      "usageExamples": [
+        "exterior walls",
+        "the exterior facade",
+        "exterior paintwork"
+      ],
+      "synonyms": [
+        {
+          "word": "external",
+          "tr": "dış, harici"
+        },
+        {
+          "word": "outer",
+          "tr": "dıştaki, dış"
+        },
+        {
+          "word": "outside",
+          "tr": "dışarıdaki, dış"
+        },
+        {
+          "word": "outward",
+          "tr": "dışa dönük, dış"
+        },
+        {
+          "word": "surface",
+          "tr": "yüzeysel, yüzey"
+        }
+      ],
+      "caution": "«Exterior» bir yapının dışına ait olan her şeyi, hem yüzeyi hem görünüşü anlatır ve mimarlıkta tercih edilir; «external» daha genel ve teknik bir sıfattır, dış etkenleri ya da dış kurumları da ifade eder. Binanın dış duvarından ya da dış görünüşünden söz ederken «exterior» daha isabetli ve doğal bir seçimdir.",
+      "ieltsExample": "The exterior of the old library was carefully restored to preserve its original nineteenth-century appearance."
+    },
+    {
+      "id": "futuristic",
+      "word": "futuristic",
+      "pos": "SIFAT",
+      "trMeaning": "geleceğe ait, fütüristik",
+      "trExplanation": "Geleceği andıran ya da çok modern ve ileri görünen tasarımları tarif eder.",
+      "enDefinition": "showing a very modern, advanced style that seems to belong to the future",
+      "example": {
+        "en": "The new museum has a futuristic design with curved glass walls.",
+        "tr": "Yeni müze, kavisli cam duvarlarla fütüristik bir tasarıma sahip.",
+        "highlight": "futuristic"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Modern mimariyi betimlerken kullanılan etkileyici bir sıfat olarak konuşma ve yazıda dikkat çeker.",
+      "ieltsHow": "Speaking Part 2'de bir bina ya da şehir tarif ederken ve Reading'de mimari yenilikleri anlatan metinlerde geçer.",
+      "usageNote": "Gelecekteki teknolojileri andıran, çok ileri ve yenilikçi tasarımları anlatır; genellikle «a futuristic design», «futuristic buildings», «a futuristic city» gibi ifadelerle konuşma ve okuma metinlerinde kullanılır.",
+      "usageExamples": [
+        "a futuristic design",
+        "futuristic skyscrapers",
+        "a futuristic cityscape"
+      ],
+      "synonyms": [
+        {
+          "word": "cutting-edge",
+          "tr": "en ileri düzey"
+        },
+        {
+          "word": "avant-garde",
+          "tr": "öncü, avangart"
+        },
+        {
+          "word": "visionary",
+          "tr": "ileri görüşlü, hayal gücüne dayalı"
+        },
+        {
+          "word": "science-fiction-like",
+          "tr": "bilim kurgu gibi"
+        },
+        {
+          "word": "ultramodern",
+          "tr": "ultra modern"
+        }
+      ],
+      "caution": "«Futuristic» bir binanın gerçekten yeni teknoloji kullanmasından çok, gelecekten fırlamış gibi görünmesini vurgular; «modern» ise yalnızca çağdaş ve güncel olanı anlatır. «Cutting-edge» teknolojik üstünlüğü öne çıkarır, görsel hayal gücünü değil; kavisli, deneysel bir tasarımı betimlerken «futuristic» daha çarpıcıdır.",
+      "ieltsExample": "The new airport terminal features a futuristic design of glass and steel that resembles a giant spaceship."
+    },
+    {
+      "id": "high-rise",
+      "word": "high-rise",
+      "pos": "İSİM",
+      "trMeaning": "yüksek katlı bina, gökdelen",
+      "trExplanation": "Çok sayıda katı olan, modern ve yüksek bir binayı ifade eder.",
+      "enDefinition": "a very tall modern building containing many floors",
+      "example": {
+        "en": "Several high-rises have been built around the new business district.",
+        "tr": "Yeni iş bölgesinin çevresine birkaç yüksek katlı bina inşa edildi.",
+        "highlight": "high-rises"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Şehir planlaması ve konut tartışmalarında kullanılan güncel ve yüksek seviye bir kelimedir.",
+      "ieltsHow": "Writing Task 2'de kentleşme sorunlarını yazarken ve Reading'de kentsel gelişim metinlerinde geçer.",
+      "usageNote": "Çok katlı modern binaları anlatan sayılabilir bir isimdir; «high-rise flats», «high-rise buildings», «a high-rise block» gibi ifadelerle şehir planlaması tartışmalarında sık geçer.",
+      "usageExamples": [
+        "high-rise apartments",
+        "a high-rise block",
+        "high-rise buildings"
+      ],
+      "synonyms": [
+        {
+          "word": "skyscraper",
+          "tr": "gökdelen"
+        },
+        {
+          "word": "tower block",
+          "tr": "kule blok, yüksek apartman"
+        },
+        {
+          "word": "tall building",
+          "tr": "yüksek bina"
+        },
+        {
+          "word": "multistorey building",
+          "tr": "çok katlı bina"
+        }
+      ],
+      "caution": "«High-rise» genellikle konut ya da ofis olarak kullanılan, çok katlı ama «skyscraper» kadar yüksek olmayan modern binaları anlatır. «Skyscraper» görkemli, son derece yüksek gökdelenler için kullanılır; «tower block» ise özellikle İngiliz İngilizcesinde sosyal konut amaçlı yüksek blokları ifade eder, kimi zaman olumsuz bir ton taşır.",
+      "ieltsExample": "Some people believe that high-rises provide an efficient solution to housing shortages in overcrowded cities."
+    },
+    {
+      "id": "mass-produced",
+      "word": "mass-produced",
+      "pos": "SIFAT",
+      "trMeaning": "seri üretilmiş, fabrika yapımı",
+      "trExplanation": "Fabrikalarda makineler kullanılarak çok sayıda üretilmiş ürünleri tarif eder.",
+      "enDefinition": "made in very large quantities by machines in a factory",
+      "example": {
+        "en": "Most furniture in that shop is mass-produced rather than handmade.",
+        "tr": "O dükkândaki mobilyaların çoğu el yapımı değil, seri üretilmiş.",
+        "highlight": "mass-produced"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Üretim yöntemlerini ve tüketimi karşılaştırırken kullanılan akademik bir sıfattır.",
+      "ieltsHow": "Writing Task 2'de el yapımı ve fabrika ürünlerini kıyaslarken ve Reading'de sanayi metinlerinde geçer.",
+      "usageNote": "Fabrikalarda makineyle seri biçimde üretilen ürünleri anlatır; genellikle el yapımı ürünlerle karşılaştırma yaparken «mass-produced goods», «mass-produced furniture» gibi tamlamalarla kullanılır.",
+      "usageExamples": [
+        "mass-produced furniture",
+        "mass-produced goods",
+        "cheap mass-produced housing"
+      ],
+      "synonyms": [
+        {
+          "word": "factory-made",
+          "tr": "fabrika yapımı"
+        },
+        {
+          "word": "machine-made",
+          "tr": "makine yapımı"
+        },
+        {
+          "word": "standardised",
+          "tr": "standartlaştırılmış"
+        },
+        {
+          "word": "batch-produced",
+          "tr": "parti hâlinde üretilmiş"
+        },
+        {
+          "word": "off-the-peg",
+          "tr": "hazır üretim, standart"
+        }
+      ],
+      "caution": "«Mass-produced» üretimin fabrikada, çok sayıda ve makineyle yapıldığını anlatır; kimi zaman 'özgünlükten yoksun, sıradan' gibi hafif olumsuz bir ton taşır. «Factory-made» yalnızca üretim yerini belirtir ve daha nötrdür; seri üretimin ölçeğini ve kitleselliğini vurgulamak istiyorsanız «mass-produced» daha güçlüdür.",
+      "ieltsExample": "Mass-produced furniture is far cheaper than handmade pieces, but it often wears out much more quickly."
+    },
+    {
+      "id": "multi-storey",
+      "word": "multi-storey",
+      "pos": "SIFAT",
+      "trMeaning": "çok katlı, birkaç katlı",
+      "trExplanation": "Birden fazla katı olan binaları ya da yapıları tarif eder.",
+      "enDefinition": "having several floors or levels above the ground",
+      "example": {
+        "en": "A large multi-storey car park was built next to the shopping centre.",
+        "tr": "Alışveriş merkezinin yanına büyük, çok katlı bir otopark yapıldı.",
+        "highlight": "multi-storey"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Binaların kat sayısını anlatırken kullanılan net ve ölçülü bir sıfattır.",
+      "ieltsHow": "Listening'de bölge tanıtımlarında ve Reading'de kentsel yapı metinlerinde geçer.",
+      "usageNote": "Birden fazla katı olan binaları ve yapıları anlatan bir sıfattır; «a multi-storey car park», «multi-storey buildings», «multi-storey housing» gibi kalıplarla kullanılır.",
+      "usageExamples": [
+        "a multi-storey car park",
+        "multi-storey office blocks",
+        "multi-storey buildings"
+      ],
+      "synonyms": [
+        {
+          "word": "multilevel",
+          "tr": "çok seviyeli, katlı"
+        },
+        {
+          "word": "multideck",
+          "tr": "çok katlı, katmanlı"
+        },
+        {
+          "word": "multistoried",
+          "tr": "çok katlı"
+        },
+        {
+          "word": "high-rise",
+          "tr": "yüksek katlı, çok katlı"
+        }
+      ],
+      "caution": "«Multi-storey» bir yapının kaç katlı olduğunu tarafsız biçimde, belirli bir yükseklik iddiası olmadan belirtir; «high-rise» ise yüksekliğiyle dikkat çeken, çok daha uzun binaları anlatır. «Multilevel» daha çok farklı seviyelerden oluşan iç mekânlar ya da yollar için kullanılır; bina katlarından söz ederken «multi-storey» standart ve nettir.",
+      "ieltsExample": "The council plans to replace the old multi-storey car park with affordable flats and a small public garden."
+    },
+    {
+      "id": "ornate",
+      "word": "ornate",
+      "pos": "SIFAT",
+      "trMeaning": "süslü, gösterişli, ayrıntılı",
+      "trExplanation": "Üzerinde çok fazla süsleme ve ayrıntılı desen bulunan şeyleri tarif eder.",
+      "enDefinition": "decorated with many complicated and detailed patterns, especially on a building or object",
+      "example": {
+        "en": "The palace is famous for its ornate ceiling covered in gold patterns.",
+        "tr": "Saray, altın desenlerle kaplı süslü tavanıyla ünlüdür.",
+        "highlight": "ornate"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Tarihi binaları betimlerken kullanılan zengin bir sıfat olarak yüksek seviye kelime bilgisi gösterir.",
+      "ieltsHow": "Reading'de tarihi mimarlık metinlerinde ve Speaking Part 2'de bir yapıyı tarif ederken geçer.",
+      "usageNote": "Özellikle tarihi binaları, tavanları, kapıları ve süs eşyalarını betimlerken kullanılan, ayrıntılı süslemeleri vurgulayan olumlu bir sıfattır; «ornate carvings», «an ornate ceiling», «ornate architecture» kalıplarıyla geçer.",
+      "usageExamples": [
+        "an ornate ceiling",
+        "ornate wooden carvings",
+        "ornate Victorian architecture"
+      ],
+      "synonyms": [
+        {
+          "word": "elaborate",
+          "tr": "özenli, ayrıntılı"
+        },
+        {
+          "word": "decorative",
+          "tr": "süslemeli, dekoratif"
+        },
+        {
+          "word": "fancy",
+          "tr": "gösterişli, süslü"
+        },
+        {
+          "word": "baroque",
+          "tr": "barok, aşırı süslü"
+        },
+        {
+          "word": "lavish",
+          "tr": "bol süslemeli, gösterişli"
+        }
+      ],
+      "caution": "«Ornate» bir şeyin çok sayıda ince ve karmaşık süsleme içerdiğini anlatır ve genellikle hayranlık tonu taşır; «decorative» ise süs amacı taşıyan her şeyi ifade eder, karmaşıklık şartı koymaz. «Gaudy» ise süsün abartılı ve zevksiz olduğunu ima eder; süslü ama zarif bir tarihi yapıyı övmek için «ornate» daha güvenli bir seçimdir.",
+      "ieltsExample": "Tourists are often amazed by the ornate wooden carvings above the entrance of the ancient temple."
+    },
+    {
+      "id": "prefabricated",
+      "word": "prefabricated",
+      "pos": "SIFAT",
+      "trMeaning": "prefabrik, fabrikada üretilmiş parçalı",
+      "trExplanation": "Parçaları fabrikada üretilip yapılacak yerde hızla birleştirilen yapıları tarif eder.",
+      "enDefinition": "built from factory-made parts that can be assembled quickly on site",
+      "example": {
+        "en": "After the earthquake, many prefabricated houses were set up within weeks.",
+        "tr": "Depremden sonra birçok prefabrik ev haftalar içinde kuruldu.",
+        "highlight": "prefabricated"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "İnşaat çözümleri ve acil konut konularında teknik kelime bilgisini gösterir.",
+      "ieltsHow": "Reading'de inşaat ve afet sonrası yeniden yapılanma metinlerinde ve Listening'de mimarlık derslerinde geçer.",
+      "usageNote": "Parçaları fabrikada üretilip inşaat alanında hızla monte edilen yapıları anlatır; «prefabricated houses», «prefabricated parts», «prefabricated modules» kalıplarıyla teknik metinlerde geçer.",
+      "usageExamples": [
+        "prefabricated houses",
+        "prefabricated building components",
+        "prefabricated wooden modules"
+      ],
+      "synonyms": [
+        {
+          "word": "factory-built",
+          "tr": "fabrikada yapılmış"
+        },
+        {
+          "word": "modular",
+          "tr": "modüler, parçalı"
+        },
+        {
+          "word": "prefab",
+          "tr": "prefabrik ev, hazır yapı"
+        },
+        {
+          "word": "kit-built",
+          "tr": "montaj kitiyle yapılmış"
+        },
+        {
+          "word": "pre-assembled",
+          "tr": "ön monte edilmiş"
+        }
+      ],
+      "caution": "«Prefabricated» yapının parçalarının fabrikada üretildiğini ve sahada birleştirildiğini anlatır; «modular» ise parçaların değiştirilebilir, standart modüllerden oluştuğunu vurgular, bu yüzden her modüler yapı prefabrik değildir. «Prefab» günlük ve kısaltılmış bir terimdir; akademik yazıda «prefabricated» tercih edilir.",
+      "ieltsExample": "Prefabricated housing can be built in a few weeks, which makes it useful after natural disasters."
+    },
+    {
+      "id": "spacious",
+      "word": "spacious",
+      "pos": "SIFAT",
+      "trMeaning": "geniş, ferah, bol alanlı",
+      "trExplanation": "Bol miktarda alanı olan, geniş ve ferah bir yeri tarif eder.",
+      "enDefinition": "large and comfortable, with plenty of space inside",
+      "example": {
+        "en": "The family moved to a spacious house with a large garden.",
+        "tr": "Aile, büyük bir bahçesi olan geniş bir eve taşındı.",
+        "highlight": "spacious"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Ev ve mekân betimlemelerinde 'big' yerine kullanılabilecek yüksek puanlı bir sıfattır.",
+      "ieltsHow": "Speaking Part 1'de evinizi anlatırken ve Part 2'de bir odayı ya da binayı tarif ederken kullanılır.",
+      "usageNote": "Bol alanlı, geniş ve ferah odaları ya da konutları anlatan olumlu bir sıfattır; «a spacious living room», «spacious accommodation», «spacious and modern» gibi ifadelerle konut ve otel betimlemelerinde geçer.",
+      "usageExamples": [
+        "a spacious living room",
+        "spacious accommodation",
+        "bright and spacious"
+      ],
+      "synonyms": [
+        {
+          "word": "roomy",
+          "tr": "geniş, ferah"
+        },
+        {
+          "word": "ample",
+          "tr": "bol, geniş"
+        },
+        {
+          "word": "large",
+          "tr": "büyük"
+        },
+        {
+          "word": "expansive",
+          "tr": "geniş, uçsuz bucaksız"
+        },
+        {
+          "word": "capacious",
+          "tr": "çok geniş, hacimli"
+        }
+      ],
+      "caution": "«Spacious» bir mekânın genişliğini rahatlıkla ve ferahlıkla birlikte anlatır, olumlu bir değerlendirme içerir; «large» yalnızca büyüklüğü belirtir ve itici ya da hantal bir mekânı da betimleyebilir. «Ample» daha çok yeterli ve bol miktardaki yer, zaman ya da kaynak için kullanılır; konut ve oda tarifinde «spacious» en doğal seçimdir.",
+      "ieltsExample": "The hotel rooms are spacious and offer stunning views of the mountains and the lake."
+    },
+    {
+      "id": "state-of-the-art",
+      "word": "state-of-the-art",
+      "pos": "SIFAT",
+      "trMeaning": "en son teknoloji, son model",
+      "trExplanation": "En yeni fikir ve yöntemleri kullanan, günümüzün en gelişmiş teknolojisine sahip olan anlamındadır.",
+      "enDefinition": "using the newest ideas, equipment, and methods available at the present time",
+      "example": {
+        "en": "The hospital is equipped with state-of-the-art medical technology.",
+        "tr": "Hastane, en son teknoloji ürünü tıbbi cihazlarla donatılmıştır.",
+        "highlight": "state-of-the-art"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Modern teknolojileri ve tesisleri anlatırken kullanılan güçlü bir sıfat olarak dil seviyesini yükseltir.",
+      "ieltsHow": "Writing Task 2'de teknoloji ve sağlık yatırımlarını tartışırken ve Speaking Part 3'te modern yaşamı anlatırken geçer.",
+      "usageNote": "Günümüzün en yeni ve en gelişmiş teknolojisini kullanan cihaz, tesis ya da sistemleri anlatan güçlü bir sıfattır; genellikle «state-of-the-art equipment», «state-of-the-art facilities», «state-of-the-art technology» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "state-of-the-art facilities",
+        "state-of-the-art equipment",
+        "state-of-the-art technology"
+      ],
+      "synonyms": [
+        {
+          "word": "cutting-edge",
+          "tr": "en ileri düzey"
+        },
+        {
+          "word": "leading-edge",
+          "tr": "öncü, en gelişmiş"
+        },
+        {
+          "word": "up-to-date",
+          "tr": "güncel, son sistem"
+        },
+        {
+          "word": "advanced",
+          "tr": "ileri düzey"
+        },
+        {
+          "word": "ultramodern",
+          "tr": "ultra modern"
+        }
+      ],
+      "caution": "«State-of-the-art» yalnızca modern değil, o alanda şu anda ulaşılabilen en üst teknolojik seviye olduğunu vurgular; «modern» ise güncel ve yeni moda olan her şeyi anlatır. «Up-to-date» sadece güncelliği koruyan şeyler için kullanılır; en son teknolojiyle donatılmış bir hastaneyi veya laboratuvarı anlatırken «state-of-the-art» en güçlü seçimdir.",
+      "ieltsExample": "Equipping rural hospitals with state-of-the-art diagnostic equipment would greatly improve healthcare in remote areas."
+    },
+    {
+      "id": "ultra-modern",
+      "word": "ultra-modern",
+      "pos": "SIFAT",
+      "trMeaning": "son derece modern, çağdaş",
+      "trExplanation": "Son derece çağdaş, yenilikçi ve güncel görünen şeyleri tarif eder.",
+      "enDefinition": "extremely modern in style, design, or technology, using the very latest ideas",
+      "example": {
+        "en": "They live in an ultra-modern apartment with voice-controlled lights.",
+        "tr": "Sesle kontrol edilen ışıklara sahip ultra modern bir dairede yaşıyorlar.",
+        "highlight": "ultra-modern"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Mimari tarzları anlatırken vurgu gücünü artıran abartma işlevli bir sıfattır.",
+      "ieltsHow": "Speaking Part 2'de bir bina tarif ederken ve Reading'de tasarım metinlerinde geçer.",
+      "usageNote": "Son derece çağdaş, yenilikçi tasarım ve teknolojileriyle dikkat çeken yapıları ya da ürünleri anlatır; genellikle «an ultra-modern apartment», «ultra-modern architecture», «ultra-modern facilities» gibi ifadelerle kullanılır.",
+      "usageExamples": [
+        "an ultra-modern apartment",
+        "ultra-modern architecture",
+        "a sleek, ultra-modern kitchen"
+      ],
+      "synonyms": [
+        {
+          "word": "cutting-edge",
+          "tr": "en ileri düzey"
+        },
+        {
+          "word": "futuristic",
+          "tr": "fütüristik, geleceği andıran"
+        },
+        {
+          "word": "contemporary",
+          "tr": "çağdaş, güncel"
+        },
+        {
+          "word": "avant-garde",
+          "tr": "avangart, öncü"
+        },
+        {
+          "word": "up-to-the-minute",
+          "tr": "en güncel, son moda"
+        }
+      ],
+      "caution": "«Ultra-modern» bir şeyin son derece yeni ve çağdaş olduğunu abartılı bir vurguyla anlatır, teknolojik üstünlük iddiası taşımaz; «state-of-the-art» ise doğrudan en ileri teknolojiyi ifade eder. «Contemporary» daha nötr ve ölçülüdür; şaşırtıcı derecede cesur ve yeni bir tasarımı öne çıkarmak istiyorsanız «ultra-modern» daha etkileyicidir.",
+      "ieltsExample": "They moved into an ultra-modern apartment block where heating and lighting are controlled by a smartphone app."
+    },
+    {
+      "id": "automate",
+      "word": "automate",
+      "pos": "FİİL",
+      "trMeaning": "otomatikleştirmek, makineye devretmek",
+      "trExplanation": "Bir fabrikada ya da iş sürecinde insan gücü yerine makinelerin çalışmasını sağlamaktır.",
+      "enDefinition": "to make a process or workplace operate using machines instead of people",
+      "example": {
+        "en": "Many factories now automate tasks that used to be done by hand.",
+        "tr": "Birçok fabrika artık eskiden elle yapılan işleri otomatikleştiriyor.",
+        "highlight": "automate"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Teknoloji ve istihdam tartışmalarında kilit fiil olarak akademik anlatımı güçlendirir.",
+      "ieltsHow": "Writing Task 2'de otomasyonun iş gücüne etkisini yazarken ve Reading'de ekonomi ve teknoloji metinlerinde geçer.",
+      "usageNote": "İnsan emeği yerine makinelerin ya da yazılımların çalıştırıldığı süreçleri anlatır; «automate production», «automate tasks», «fully automated» gibi kalıplarla teknoloji ve iş dünyası metinlerinde geçer.",
+      "usageExamples": [
+        "automate routine tasks",
+        "fully automate production",
+        "automated customer service"
+      ],
+      "synonyms": [
+        {
+          "word": "mechanise",
+          "tr": "makineleştirmek"
+        },
+        {
+          "word": "computerise",
+          "tr": "bilgisayarlaştırmak"
+        },
+        {
+          "word": "digitise",
+          "tr": "dijitalleştirmek"
+        },
+        {
+          "word": "robotise",
+          "tr": "robotlaştırmak"
+        },
+        {
+          "word": "streamline",
+          "tr": "sadeleştirip hızlandırmak"
+        }
+      ],
+      "caution": "«Automate» bir işin makineler ya da yazılımla, insan müdahalesi olmadan yapılmasını sağlamaktır; «mechanise» daha çok fiziksel emeğin makinelere devrini anlatır, dijital süreçleri kapsamaz. «Streamline» ise süreci sadeleştirip hızlandırmayı anlatır, illa otomasyon gerektirmez; işin makinelere devredilmesini vurgulamak istiyorsanız «automate» doğrudur.",
+      "ieltsExample": "Companies that automate routine tasks can reduce costs, but they may also eliminate many entry-level jobs."
+    },
+    {
+      "id": "condemn",
+      "word": "condemn",
+      "pos": "FİİL",
+      "trMeaning": "kınamak, sertçe eleştirmek",
+      "trExplanation": "Bir şeyi ya da kişiyi genellikle ahlaki nedenlerle sert biçimde eleştirmektir.",
+      "enDefinition": "to say very strongly that something or someone is wrong or unacceptable",
+      "example": {
+        "en": "World leaders condemned the attack on the historic building.",
+        "tr": "Dünya liderleri tarihi binaya yapılan saldırıyı kınadı.",
+        "highlight": "condemned"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Güçlü bir görüş bildirme fiili olarak fikirleri daha kesin ve etkili biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de toplumsal sorunlara karşı tutum belirtirken ve Speaking Part 3'te görüş açıklarken kullanılır.",
+      "usageNote": "Bir kişiyi ya da eylemi ahlaki ve resmî bir dille sertçe kınarken kullanılan güçlü bir fiildir; genellikle «condemn an attack», «strongly condemn», «condemn violence» kalıplarıyla geçer.",
+      "usageExamples": [
+        "strongly condemn the attack",
+        "condemn the decision",
+        "publicly condemn violence"
+      ],
+      "synonyms": [
+        {
+          "word": "denounce",
+          "tr": "kınamak, ihbar etmek"
+        },
+        {
+          "word": "censure",
+          "tr": "resmen kınamak"
+        },
+        {
+          "word": "criticise",
+          "tr": "eleştirmek, tenkit etmek"
+        },
+        {
+          "word": "decry",
+          "tr": "yermek, kınmak"
+        },
+        {
+          "word": "deplore",
+          "tr": "üzüntüyle kınamak"
+        }
+      ],
+      "caution": "«Condemn» bir eylemi ya da kişiyi güçlü ve kesin bir dille, çoğu zaman ahlaki gerekçelerle reddetmektir; «criticise» ise daha yumuşak ve genel bir eleştiri anlamına gelir. «Denounce» genellikle bir suçlamayı ya da ihaneti kamu önünde açıklamayı içerir; uluslararası toplumun bir saldırıya verdiği resmî tepkiyi anlatırken «condemn» en yerleşik terimdir.",
+      "ieltsExample": "Human rights organisations strongly condemned the decision to demolish the historic neighbourhood without consulting residents."
+    },
+    {
+      "id": "demolish",
+      "word": "demolish",
+      "pos": "FİİL",
+      "trMeaning": "yıkmak, yerle bir etmek",
+      "trExplanation": "Bir binayı ya da yapıyı tamamen yıkıp ortadan kaldırmaktır.",
+      "enDefinition": "to destroy a building completely, usually by knocking it down",
+      "example": {
+        "en": "The old factory was demolished to make room for a new park.",
+        "tr": "Eski fabrika, yeni bir parka yer açmak için yıkıldı.",
+        "highlight": "demolished"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kentsel dönüşüm ve tarihi yapıların korunması konularında sık kullanılan güçlü bir fiildir.",
+      "ieltsHow": "Writing Task 2'de eski binaların yıkılmasını tartışırken ve Reading'de şehirleşme metinlerinde geçer.",
+      "usageNote": "Bir binayı ya da yapıyı tamamen yıkıp ortadan kaldırmayı anlatır; «demolish an old building», «be demolished to make way for», «demolition» gibi kalıplarla kentsel dönüşüm metinlerinde sık geçer.",
+      "usageExamples": [
+        "demolish an old factory",
+        "demolish unsafe buildings",
+        "be demolished to make way"
+      ],
+      "synonyms": [
+        {
+          "word": "tear down",
+          "tr": "yıkıp kaldırmak"
+        },
+        {
+          "word": "knock down",
+          "tr": "yıkmak, devirmek"
+        },
+        {
+          "word": "raze",
+          "tr": "yerle bir etmek"
+        },
+        {
+          "word": "bulldoze",
+          "tr": "buldozerle yıkmak"
+        },
+        {
+          "word": "flatten",
+          "tr": "düzleştirmek, yerle bir etmek"
+        }
+      ],
+      "caution": "«Demolish» bir yapıyı bilinçli ve genellikle planlı bir biçimde tamamen yıkmaktır; «destroy» ise yangın, deprem, savaş gibi olaylarla yıkıma uğratmayı da kapsar, daha geneldir. «Raze» yapıyı temelinden yerle bir etmeyi vurgulayan daha edebî ve güçlü bir fiildir; inşaat ve şehir planlaması bağlamında «demolish» en yalın ve doğru seçimdir.",
+      "ieltsExample": "The council decided to demolish the abandoned factory and replace it with a public sports centre."
+    },
+    {
+      "id": "devise",
+      "word": "devise",
+      "pos": "FİİL",
+      "trMeaning": "tasarlamak, akıl etmek, bulmak",
+      "trExplanation": "Zekâ ve yaratıcılık kullanarak yeni bir şey ya da yöntem ortaya çıkarmaktır.",
+      "enDefinition": "to invent or create a plan, system, or idea using careful thought",
+      "example": {
+        "en": "Engineers devised a simple method to cool the building without electricity.",
+        "tr": "Mühendisler binayı elektriksiz soğutmanın basit bir yolunu tasarladı.",
+        "highlight": "devised"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Çözüm ve yöntem anlatırken 'make' gibi basit fiillerin yerine geçen akademik bir kelimedir.",
+      "ieltsHow": "Writing Task 2'de çözüm önerileri sunarken ve Reading'de buluş metinlerinde geçer.",
+      "usageNote": "Dikkatli düşünerek yeni bir plan, yöntem ya da sistem geliştirmeyi anlatır; «devise a strategy», «devise a method», «devise a solution» gibi kalıplarla akademik yazıda sık kullanılır.",
+      "usageExamples": [
+        "devise a strategy",
+        "devise an effective method",
+        "devise a new system"
+      ],
+      "synonyms": [
+        {
+          "word": "formulate",
+          "tr": "formüle etmek, oluşturmak"
+        },
+        {
+          "word": "design",
+          "tr": "tasarlamak, kurgulamak"
+        },
+        {
+          "word": "invent",
+          "tr": "icat etmek, uydurmak"
+        },
+        {
+          "word": "conceive",
+          "tr": "tasarlamak, akıl etmek"
+        },
+        {
+          "word": "come up with",
+          "tr": "bulup çıkarmak, akıl etmek"
+        }
+      ],
+      "caution": "«Devise» bir şeyi icat etmekten çok, belli bir amaç için plan ya da yöntem tasarlamayı anlatır; «invent» ise daha önce var olmayan bir nesne ya da aygıt yaratmayı vurgular. «Come up with» günlük ve konuşma diline yakındır; Writing Task 2'de çözüm ya da strateji önerirken «devise» çok daha akademik ve isabetli bir fiildir.",
+      "ieltsExample": "Policymakers must devise practical strategies to make city centres more affordable for low-income residents."
+    },
+    {
+      "id": "haul",
+      "word": "haul",
+      "pos": "FİİL",
+      "trMeaning": "sürüklemek, güçlükle çekmek",
+      "trExplanation": "Ağır bir şeyi yavaşça ve güçlükle bir yerden başka yere çekmektir.",
+      "enDefinition": "to pull something heavy slowly, with a lot of effort and difficulty",
+      "example": {
+        "en": "Workers had to haul the stone blocks up the hill by hand.",
+        "tr": "İşçiler taş blokları tepeye elle çekmek zorunda kaldı.",
+        "highlight": "haul"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Fiziksel hareketi anlatan güçlü bir fiil olarak okuma ve dinlemedeki tarifleri canlandırır.",
+      "ieltsHow": "Reading'de tarihi yapıların inşası anlatılırken ve Listening'de hikâye anlatımlarında geçer.",
+      "usageNote": "Ağır bir şeyi büyük bir çabayla, yavaşça çekerek ya da taşıyarak bir yerden başka yere götürmeyi anlatır; «haul heavy loads», «haul stone blocks», «haul something up a hill» gibi kalıplarla geçer.",
+      "usageExamples": [
+        "haul heavy loads",
+        "haul stone blocks",
+        "haul timber up the slope"
+      ],
+      "synonyms": [
+        {
+          "word": "drag",
+          "tr": "sürüklemek, yerde çekmek"
+        },
+        {
+          "word": "lug",
+          "tr": "güçlükle taşımak"
+        },
+        {
+          "word": "tow",
+          "tr": "çekmek, yedeğe almak"
+        },
+        {
+          "word": "heave",
+          "tr": "güçlükle çekmek, kaldırıp atmak"
+        },
+        {
+          "word": "carry",
+          "tr": "taşımak"
+        }
+      ],
+      "caution": "«Haul» yükün ağırlığı ve gösterilen fiziksel çabayı öne çıkarır, çoğu zaman yatay ya da yokuş yukarı zahmetli bir çekmeyi anlatır; «carry» ise yük ne olursa olsun taşımayı ifade eden nötr sözcüktür. «Drag» nesnenin yerde sürünerek çekilmesini vurgular; «tow» ise bir araç ya da halatla çekmeyi anlatır. İnşaat metinlerinde ağır malzemeyi elle zorlukla taşımak için «haul» idealdir.",
+      "ieltsExample": "Before the invention of cranes, workers had to haul enormous stone blocks up wooden ramps by hand."
+    },
+    {
+      "id": "hoist",
+      "word": "hoist",
+      "pos": "FİİL",
+      "trMeaning": "kaldırmak, vinçle yukarı çekmek",
+      "trExplanation": "Ağır bir nesneyi genellikle özel bir araç ya da vinç yardımıyla yukarı kaldırmaktır.",
+      "enDefinition": "to lift something heavy upward, usually using ropes or special equipment",
+      "example": {
+        "en": "A crane hoisted the steel beams onto the top floor of the tower.",
+        "tr": "Bir vinç çelik kirişleri kulenin en üst katına kaldırdı.",
+        "highlight": "hoisted"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Yükleme ve inşaat eylemlerini anlatan özgün bir fiil olarak kelime çeşitliliğini artırır.",
+      "ieltsHow": "Reading'de inşaat süreçlerinde ve Listening'de iş kazası ya da ekipman konuşmalarında geçer.",
+      "usageNote": "Ağır bir şeyi halat, makara ya da vinç gibi bir araçla yukarı doğru kaldırmayı anlatır; «hoist a flag», «hoist steel beams», «hoist something into place» kalıplarıyla geçer.",
+      "usageExamples": [
+        "hoist steel beams",
+        "hoist a flag",
+        "hoist the load upward"
+      ],
+      "synonyms": [
+        {
+          "word": "lift",
+          "tr": "kaldırmak, yukarı çıkarmak"
+        },
+        {
+          "word": "raise",
+          "tr": "yükseltmek, kaldırmak"
+        },
+        {
+          "word": "elevate",
+          "tr": "yükseltmek, yukarı kaldırmak"
+        },
+        {
+          "word": "winch up",
+          "tr": "vinçle yukarı çekmek"
+        },
+        {
+          "word": "heave up",
+          "tr": "güçlükle yukarı kaldırmak"
+        }
+      ],
+      "caution": "«Hoist» yukarı doğru, genellikle halat, makara ya da vinç gibi bir düzenekle yapılan ağır kaldırma işidir; «lift» ise yön belirtmeden her türlü kaldırmayı anlatır. «Raise» daha genel ve resmî bir fiildir (ücret ya da bir sorun için de kullanılır); inşaat alanında çelik kirişlerin vinçle yukarı çekilmesini anlatırken «hoist» en can alıcı kelimedir.",
+      "ieltsExample": "A crane hoisted the prefabricated roof panels into position before the workers fixed them in place."
+    },
+    {
+      "id": "renovate",
+      "word": "renovate",
+      "pos": "FİİL",
+      "trMeaning": "yenilemek, onarıp güzelleştirmek",
+      "trExplanation": "Özellikle eski bir binayı onarıp daha iyi ve güzel bir duruma getirmektir.",
+      "enDefinition": "to repair and improve an old building so that it looks new again",
+      "example": {
+        "en": "The couple plan to renovate the old townhouse before moving in.",
+        "tr": "Çift, taşınmadan önce eski şehir evini yenilemeyi planlıyor.",
+        "highlight": "renovate"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Konut ve mimarlık konularında sık geçen bu fiil, konuşmada doğal bir anlatım sağlar.",
+      "ieltsHow": "Speaking'de ev tadilatı hakkında konuşurken, Listening'de konut diyaloglarında ve Reading'de şehir yenileme metinlerinde geçer.",
+      "usageNote": "Eski ve yıpranmış bir binayı onarıp modernleştirerek daha iyi duruma getirmeyi anlatır; «renovate an old house», «fully renovated», «renovation work» gibi kalıplarla konut ve mimarlık metinlerinde geçer.",
+      "usageExamples": [
+        "renovate an old house",
+        "fully renovated apartment",
+        "renovate the kitchen"
+      ],
+      "synonyms": [
+        {
+          "word": "refurbish",
+          "tr": "yenileyip düzenlemek"
+        },
+        {
+          "word": "remodel",
+          "tr": "yeniden biçimlendirmek"
+        },
+        {
+          "word": "restore",
+          "tr": "aslına uygun onarmak"
+        },
+        {
+          "word": "revamp",
+          "tr": "elden geçirip yenilemek"
+        },
+        {
+          "word": "modernise",
+          "tr": "modernleştirmek, çağdaşlaştırmak"
+        }
+      ],
+      "caution": "«Renovate» eski bir yapıyı onarıp iyileştirmeyi ve çoğunlukla modern bir görünüme kavuşturmayı anlatır; «restore» ise tarihi bir yapıyı özgün hâline sadık kalarak yeniden eski durumuna getirmeyi vurgular. «Refurbish» daha çok dekorasyon ve yüzey yenilemeyi kapsar, yapısal onarımı şart koşmaz; hem onarım hem modernleştirme içeren kapsamlı ev yenilemesi için «renovate» en uygun kelimedir.",
+      "ieltsExample": "Instead of demolishing the old warehouse, the developers decided to renovate it into affordable apartments."
+    },
+    {
+      "id": "skyward",
+      "word": "skyward",
+      "pos": "ZARF",
+      "trMeaning": "gökyüzüne doğru, yukarı",
+      "trExplanation": "Yukarıya, gökyüzü yönüne doğru hareketi ifade eden bir zarftır.",
+      "enDefinition": "moving or pointing toward the sky, in an upward direction",
+      "example": {
+        "en": "Modern skyscrapers stretch skyward in the centre of the city.",
+        "tr": "Modern gökdelenler şehrin merkezinde gökyüzüne doğru uzanıyor.",
+        "highlight": "skyward"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Şehir siluetini betimlerken kullanılan çarpıcı bir zarf olarak anlatıma akıcılık ve görsellik katar.",
+      "ieltsHow": "Speaking Part 2'de şehir manzarasını tarif ederken ve Reading'de kentsel büyüme metinlerinde geçer.",
+      "usageNote": "Yukarıya, gökyüzüne doğru yönelen hareketi anlatan edebî bir zarftır; özellikle «stretch skyward», «rise skyward», «reach skyward» gibi fiillerle kent siluetini betimlerken kullanılır.",
+      "usageExamples": [
+        "stretch skyward",
+        "rise skyward",
+        "tower skyward"
+      ],
+      "synonyms": [
+        {
+          "word": "upward",
+          "tr": "yukarı doğru"
+        },
+        {
+          "word": "up",
+          "tr": "yukarı, yukarıya"
+        },
+        {
+          "word": "aloft",
+          "tr": "yukarıda, havada"
+        },
+        {
+          "word": "heavenward",
+          "tr": "göğe doğru"
+        },
+        {
+          "word": "high",
+          "tr": "yükseğe, yüksekte"
+        }
+      ],
+      "caution": "«Skyward» yalnızca yukarı yönelmekle kalmaz, gökyüzüne doğru uzanan görsel ve edebî bir imge yaratır; «upward» ise her türlü yukarı hareket ve artış için kullanılan nötr ve genel zarftır. «Aloft» yukarıda bulunma durumunu anlatır, hareketi değil; gökdelenlerin gökyüzüne uzanışını betimlerken «skyward» çok daha çarpıcıdır.",
+      "ieltsExample": "Driven by rapid urbanisation, glass towers now rise skyward where small family houses once stood."
+    },
+    {
+      "id": "warehouse",
+      "word": "warehouse",
+      "pos": "İSİM",
+      "trMeaning": "depo, büyük antrepo",
+      "trExplanation": "Satılmadan ya da kullanılmadan önce eşyaların saklandığı büyük binadır.",
+      "enDefinition": "a large building where goods are kept before being sold, used, or sent out",
+      "example": {
+        "en": "The company stores all its online orders in a huge warehouse outside the city.",
+        "tr": "Şirket tüm online siparişlerini şehir dışındaki dev bir depoda saklıyor.",
+        "highlight": "warehouse"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Lojistik, ticaret ve kentsel alan kullanımıyla ilgili metinlerde sık karşılaşılan temel bir kelimedir.",
+      "ieltsHow": "Listening'de iş yeri ve harita sorularında ve Reading'de ekonomi metinlerinde geçer.",
+      "usageNote": "Satılmadan ya da dağıtılmadan önce malların büyük miktarlarda saklandığı geniş depoları anlatır; «a storage warehouse», «a distribution warehouse», «warehouse space» gibi ifadelerle lojistik ve ticaret metinlerinde geçer.",
+      "usageExamples": [
+        "a storage warehouse",
+        "a distribution warehouse",
+        "warehouse space"
+      ],
+      "synonyms": [
+        {
+          "word": "storehouse",
+          "tr": "depo, ambar"
+        },
+        {
+          "word": "depot",
+          "tr": "dağıtım deposu, depo"
+        },
+        {
+          "word": "distribution centre",
+          "tr": "dağıtım merkezi"
+        },
+        {
+          "word": "storage facility",
+          "tr": "depolama tesisi"
+        },
+        {
+          "word": "stockroom",
+          "tr": "stok deposu, ambar"
+        }
+      ],
+      "caution": "«Warehouse» büyük miktarda ticari malın saklandığı büyük binadır; «store» ya da «shop» ise müşterilere satış yapılan yerdir, ikisini karıştırmayın. «Depot» daha çok otobüs gibi araçların ya da askerî malzemelerin toplandığı yerdir; «storehouse» ise kulağa daha eski ve edebî gelir. Modern lojistik anlatımlarında «warehouse» en yaygın terimdir.",
+      "ieltsExample": "Online shopping has increased the demand for large warehouses near major roads and motorways."
+    },
+    {
+      "id": "tough",
+      "word": "tough",
+      "pos": "SIFAT",
+      "trMeaning": "sağlam, dayanıklı, güçlü",
+      "trExplanation": "Kolayca kırılmayan, zayıflamayan ya da yenilmeyen güçlü bir şeyi tarif eder.",
+      "enDefinition": "strong and able to resist damage, pressure, or difficult conditions",
+      "example": {
+        "en": "The builders used tough glass that can survive strong winds.",
+        "tr": "İnşaatçılar güçlü rüzgârlara dayanabilen sağlam cam kullandı.",
+        "highlight": "tough"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Malzemelerin dayanıklılığını ya da zor durumları anlatırken tercih edilen yaygın bir sıfattır.",
+      "ieltsHow": "Reading'de malzeme ve dayanıklılık metinlerinde ve Speaking'de zorluklar hakkında konuşurken geçer.",
+      "usageNote": "Malzemelerin fiziksel dayanıklılığını anlatırken olduğu kadar zorlu koşulları, zorlu işleri ve dirençli kişileri betimlerken de kullanılan çok yönlü bir sıfattır; «tough glass», «tough conditions», «a tough decision» gibi kalıplarla geçer.",
+      "usageExamples": [
+        "tough, durable glass",
+        "tough building materials",
+        "tough weather conditions"
+      ],
+      "synonyms": [
+        {
+          "word": "durable",
+          "tr": "dayanıklı, uzun ömürlü"
+        },
+        {
+          "word": "sturdy",
+          "tr": "sağlam, berk"
+        },
+        {
+          "word": "resilient",
+          "tr": "esnek, dirençli"
+        },
+        {
+          "word": "robust",
+          "tr": "gürbüz, dayanıklı"
+        },
+        {
+          "word": "hard-wearing",
+          "tr": "aşınmaya dayanıklı"
+        }
+      ],
+      "caution": "«Tough» hem fiziksel sağlamlığı hem de zorluklara göğüs germe gücünü anlatır; «hard» ise yüzeyin sertliğini vurgular ve kırılganlıkla ilgili olumlu bir izlenim vermez. «Sturdy» daha çok yapı ve mobilya gibi nesnelerin sağlamlığı için kullanılır; darbeye ve kötü koşullara dayanma gücünü övmek istediğinizde «tough» ya da «durable» daha doğaldır.",
+      "ieltsExample": "Buildings in coastal areas need tough materials that can resist salt, wind and heavy rain."
+    },
+    {
+      "id": "spring-system",
+      "word": "spring system",
+      "pos": "İFADE",
+      "trMeaning": "yay sistemi, esnek düzenek",
+      "trExplanation": "Mekanik enerjiyi depolamak için kullanılan esnek yaylardan oluşan düzeneğe denir.",
+      "enDefinition": "a set of elastic springs designed to store mechanical energy and absorb movement",
+      "example": {
+        "en": "The mattress uses a spring system to support the weight of the sleeper.",
+        "tr": "Yatak, uyuyan kişinin ağırlığını desteklemek için bir yay sistemi kullanıyor.",
+        "highlight": "spring system"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Teknik bir bileşik ifade olarak bilimsel ve mühendislik içerikli metinlerde anlamayı kolaylaştırır.",
+      "ieltsHow": "Listening'de üniversite derslerinde ve Reading'de mühendislik açıklamalarında geçebilir.",
+      "usageNote": "Yayların esneklik özelliğinden yararlanılarak hareketi ya da darbeyi emen düzenekleri anlatır; «a mattress spring system», «a suspension spring system», «an elastic spring system» tamlamalarıyla teknik ve tanıtım metinlerinde geçer.",
+      "usageExamples": [
+        "a mattress spring system",
+        "a suspension spring system",
+        "an elastic spring system"
+      ],
+      "synonyms": [
+        {
+          "word": "spring mechanism",
+          "tr": "yay düzeneği, yay mekanizması"
+        },
+        {
+          "word": "suspension system",
+          "tr": "süspansiyon sistemi"
+        },
+        {
+          "word": "coil-spring assembly",
+          "tr": "helezon yay düzeneği"
+        },
+        {
+          "word": "elastic suspension",
+          "tr": "esnek askı düzeneği"
+        }
+      ],
+      "caution": "«Spring system» yaylardan oluşan düzeneğin bütününe denir; «spring» ise bu düzeneği oluşturan tek bir parçadır. «Suspension system» bir aracın tekerleklerini taşıyan süspansiyon bütününü anlatır ve yaylar dışında amortisör gibi parçaları da içerir; yalnızca yaylardan söz ediyorsanız «spring system» daha nettir.",
+      "ieltsExample": "The lecture explained how the spring system in the mattress absorbs pressure and supports the spine."
+    },
+    {
+      "id": "mesh",
+      "word": "mesh",
+      "pos": "FİİL",
+      "trMeaning": "birbirine geçmek, uyum sağlamak",
+      "trExplanation": "Parçaların doğru konumda birbirine geçmesi ya da uyumlu biçimde birleşmesidir.",
+      "enDefinition": "to fit or join together closely and correctly, like the parts of a machine",
+      "example": {
+        "en": "The wooden parts mesh perfectly without any nails or glue.",
+        "tr": "Ahşap parçalar çivi ya da yapıştırıcı olmadan mükemmel biçimde birbirine geçiyor.",
+        "highlight": "mesh"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Mekanik uyumu anlatan kısa ve etkili bir fiil olarak teknik metinlerde karşına çıkar.",
+      "ieltsHow": "Listening'de makine ya da mobilya tariflerinde ve Reading'de tasarım metinlerinde geçer.",
+      "usageNote": "Fiil olarak parçaların dişli gibi birbirine geçmesi ve mecazî olarak ekiplerin ya da planların uyumlu biçimde örtüşmesi anlamında kullanılır; «mesh perfectly», «mesh together», «mesh with» kalıplarıyla geçer.",
+      "usageExamples": [
+        "mesh perfectly together",
+        "mesh with the design",
+        "the gears mesh smoothly"
+      ],
+      "synonyms": [
+        {
+          "word": "interlock",
+          "tr": "birbirine geçmek, kilitlenmek"
+        },
+        {
+          "word": "dovetail",
+          "tr": "tam olarak uyuşmak, oturmak"
+        },
+        {
+          "word": "fit together",
+          "tr": "birbirine uymak, geçmek"
+        },
+        {
+          "word": "coincide",
+          "tr": "örtüşmek, çakışmak"
+        },
+        {
+          "word": "harmonise",
+          "tr": "uyum sağlamak, bağdaşmak"
+        }
+      ],
+      "caution": "«Mesh» parçaların birbirine fiziksel olarak geçmesini anlatırken «interlock» ile neredeyse eş anlamlıdır, ancak «interlock» daha teknik ve yalındır. Mecazî anlamda planların ya da fikirlerin uyumunu anlatırken «mesh» güzel bir seçimdir, «dovetail» ise bu uyumun kusursuz ve sıkı olduğunu vurgular. Dişlilerin sorunsuz dönmesini anlatırken «mesh» en doğal fiildir.",
+      "ieltsExample": "The architect's bold ideas mesh perfectly with the local council's vision for a greener city."
+    },
+    {
+      "id": "ratchet",
+      "word": "ratchet",
+      "pos": "İSİM",
+      "trMeaning": "cırcır, tek yönlü dişli",
+      "trExplanation": "Bir makinede hareketin yalnızca tek yönde olmasına izin veren dişli parçadır.",
+      "enDefinition": "a toothed machine part that allows movement in only one direction",
+      "example": {
+        "en": "He turned the ratchet to tighten the rope around the load.",
+        "tr": "Yükün etrafındaki halatı sıkmak için cırcırı çevirdi.",
+        "highlight": "ratchet"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Mekanik parça adlarını bilmek teknik dinleme ve okuma sorularında ayrıntıları yakalamayı sağlar.",
+      "ieltsHow": "Listening'de alet ve makine tariflerinde ve Reading'de mühendislik metinlerinde geçebilir.",
+      "usageNote": "Tek yönde hareket edip geri dönmeyi engelleyen dişli mekanizmayı anlatır; «a ratchet mechanism», «turn the ratchet», «ratchet strap» gibi kalıplarla teknik metinlerde ve alet tariflerinde geçer.",
+      "usageExamples": [
+        "a ratchet mechanism",
+        "turn the ratchet",
+        "tighten the ratchet strap"
+      ],
+      "synonyms": [
+        {
+          "word": "ratchet wheel",
+          "tr": "cırcır çarkı"
+        },
+        {
+          "word": "pawl mechanism",
+          "tr": "mandal düzeneği"
+        },
+        {
+          "word": "one-way gear",
+          "tr": "tek yönlü dişli"
+        },
+        {
+          "word": "ratchet drive",
+          "tr": "cırcır tahriki"
+        }
+      ],
+      "caution": "«Ratchet» hareketi tek yönde serbest bırakıp ters yönde kilitleyen dişli çarkın adıdır; «gear» ise güç aktaran her türlü dişliyi anlatır, tek yönlü kilit özelliği taşımaz. «Pawl» bu çarka kilitlenen küçük mandal parçasıdır, yani «ratchet» ile birlikte çalışır ama aynı şey değildir; mekanizmanın bütününü anlatmak istiyorsanız «ratchet mechanism» demek daha açıktır.",
+      "ieltsExample": "In the workshop, students learned how a ratchet allows a wheel to turn in only one direction."
+    },
+    {
+      "id": "unveil",
+      "word": "unveil",
+      "pos": "FİİL",
+      "trMeaning": "tanıtmak, ilk kez göstermek",
+      "trExplanation": "Bir şeyi ilk kez halka göstermek ya da duyurmaktır.",
+      "enDefinition": "to present or reveal something new to the public for the very first time",
+      "example": {
+        "en": "The city unveiled its new library during a ceremony last week.",
+        "tr": "Şehir, yeni kütüphanesini geçen hafta düzenlenen bir törenle tanıttı.",
+        "highlight": "unveiled"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Yeni proje ve açılışları anlatan güncel ve resmi bir fiil olarak haber dilinde sık geçer.",
+      "ieltsHow": "Reading'de yeni yapı ve proje haberlerinde ve Listening'de etkinlik duyurularında geçer.",
+      "usageNote": "Yeni bir ürünü, projeyi ya da yapıyı halka ilk kez resmî bir törenle tanıtmayı anlatır; «unveil a plan», «unveil a new library», «unveil its design» gibi kalıplarla haber ve tanıtım dilinde geçer.",
+      "usageExamples": [
+        "unveil a new plan",
+        "unveil the final design",
+        "unveil the monument"
+      ],
+      "synonyms": [
+        {
+          "word": "launch",
+          "tr": "piyasaya sürmek, başlatmak"
+        },
+        {
+          "word": "present",
+          "tr": "sunmak, takdim etmek"
+        },
+        {
+          "word": "disclose",
+          "tr": "açıklamak, ifşa etmek"
+        },
+        {
+          "word": "showcase",
+          "tr": "sergilemek, öne çıkarmak"
+        },
+        {
+          "word": "bring to light",
+          "tr": "gün ışığına çıkarmak"
+        }
+      ],
+      "caution": "«Unveil» yeni bir şeyi ilk kez, çoğu zaman bir tören ya da etkinlikle görücüye çıkarmayı anlatır ve haber diline yakışan resmî bir ton taşır; «show» ise her türlü gösterme eylemi için kullanılan nötr fiildir. «Disclose» daha çok gizli kalmış bir bilgiyi açıklamayı vurgular; yeni bir binanın ya da tasarımın tanıtımından söz ederken «unveil» en isabetli seçimdir.",
+      "ieltsExample": "The mayor will unveil detailed plans for the new riverside park at a public meeting next month."
+    },
+    {
+      "id": "slack",
+      "word": "slack",
+      "pos": "SIFAT",
+      "trMeaning": "gevşek, gergin olmayan",
+      "trExplanation": "Sıkı ya da gergin olmayan, bol bırakılmış bir şeyi tarif eder.",
+      "enDefinition": "not tight or stretched; loose and allowing movement",
+      "example": {
+        "en": "Check that the rope is not slack before lifting the heavy box.",
+        "tr": "Ağır kutuyu kaldırmadan önce halatın gevşek olmadığından emin ol.",
+        "highlight": "slack"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Gerginlik ve fiziksel durumları anlatan az bilinen bir sıfat olarak kelime bilgisini öne çıkarır.",
+      "ieltsHow": "Listening'de güvenlik talimatlarında ve Reading'de teknik açıklamalarda geçebilir.",
+      "usageNote": "Halat, ip ya da kumaş gibi şeylerin gergin olmadığını, bol ve gevşek bırakıldığını anlatır; «go slack», «slack rope», «remain slack» gibi kalıplarla teknik ve güvenlik metinlerinde geçer.",
+      "usageExamples": [
+        "a slack rope",
+        "the cable went slack",
+        "leave some slack cable"
+      ],
+      "synonyms": [
+        {
+          "word": "loose",
+          "tr": "gevşek, bol"
+        },
+        {
+          "word": "limp",
+          "tr": "gevşek, sarkık"
+        },
+        {
+          "word": "lax",
+          "tr": "gevşek, ihmalkâr"
+        },
+        {
+          "word": "slackened",
+          "tr": "gevşetilmiş, bol bırakılmış"
+        }
+      ],
+      "caution": "«Slack» gerginliğin kalmadığını, bir şeyin bol ve serbest bırakıldığını anlatır; «loose» ise daha genel bir gevşeklik için kullanılır ve giysi, vida gibi çok farklı bağlamlara uyar. «Lax» çoğu zaman bir kural ya da denetimin gevşekliğini, ihmalini ifade eder; fiziksel bir ip ya da halatın gerginliğini kaybetmesini anlatırken «slack» en net kelimedir.",
+      "ieltsExample": "Before the workers lifted the load, they noticed that the rope on the left side had gone slack."
+    },
+    {
+      "id": "contraption",
+      "word": "contraption",
+      "pos": "İSİM",
+      "trMeaning": "garip alet, tuhaf düzenek",
+      "trExplanation": "Alışılmadık ya da tuhaf görünen, genellikle el yapımı küçük bir makine ya da aygıttır.",
+      "enDefinition": "a strange-looking machine or device, often one that seems oddly put together",
+      "example": {
+        "en": "The inventor showed us a strange contraption made from old bicycle parts.",
+        "tr": "Mucit bize eski bisiklet parçalarından yapılmış tuhaf bir düzenek gösterdi.",
+        "highlight": "contraption"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "İlginç icatları betimlerken kullanılan renkli bir kelime olarak konuşmayı daha ilgi çekici kılar.",
+      "ieltsHow": "Listening'de hikâye ve icat anlatımlarında ve Speaking Part 2'de ilginç bir eşyayı tarif ederken kullanılabilir.",
+      "usageNote": "Alışılmadık, tuhaf görünen ve çoğu kez parçaları doğaçlama birleştirilmiş alet ya da makineleri anlatır; «a strange contraption», «a weird-looking contraption», «a homemade contraption» gibi ifadelerle konuşma ve okuma metinlerinde eğlenceli bir ton taşır.",
+      "usageExamples": [
+        "a strange contraption",
+        "a weird homemade contraption",
+        "a mechanical contraption"
+      ],
+      "synonyms": [
+        {
+          "word": "contrivance",
+          "tr": "düzenek, icat"
+        },
+        {
+          "word": "gizmo",
+          "tr": "küçük alet, zımbırtı"
+        },
+        {
+          "word": "rig",
+          "tr": "derme çatma düzenek"
+        },
+        {
+          "word": "apparatus",
+          "tr": "aygıt, düzenek"
+        },
+        {
+          "word": "gadget",
+          "tr": "küçük alet, pratik cihaz"
+        }
+      ],
+      "caution": "«Contraption» bir aygıtın garip, tuhaf ya da derme çatma göründüğünü vurgular ve çoğu zaman şaşkınlık ya da hafif alay tonu taşır; «device» ise tamamen nötr ve genel bir terimdir. «Gadget» küçük, pratik ve şık cihazları anlatır; «rig» ise daha çok ekipman ya da araç düzeneği için kullanılır. Bir mucidin tuhaf görünümlü icadını anlatırken «contraption» en renkli seçimdir.",
+      "ieltsExample": "In the science museum, children can try a strange contraption that uses bicycle pedals to generate electricity."
+    },
+    {
+      "id": "tenant",
+      "word": "tenant",
+      "pos": "İSİM",
+      "trMeaning": "kiracı, kiralayan kişi",
+      "trExplanation": "Bir oda, bina ya da araziyi kira ödeyerek kullanan kişidir.",
+      "enDefinition": "a person who pays rent to live in or use someone else's property",
+      "example": {
+        "en": "The landlord must give tenants at least one month's notice before raising the rent.",
+        "tr": "Ev sahibi kirayı artırmadan önce kiracılara en az bir ay önceden haber vermelidir.",
+        "highlight": "tenants"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Konut ve kiralama konularında doğru terimi kullanmak hem konuşma hem yazmada netlik sağlar.",
+      "ieltsHow": "Speaking Part 1'de barınma sorularında ve Listening'de kiralık ev konuşmalarında geçer.",
+      "usageNote": "Bir mülkü kira ödeyerek kullanan kişiyi anlatır; «tenants' rights», «evict a tenant», «a long-term tenant» gibi kalıplarla hukuk, konut ve emlak bağlamlarında sık geçer.",
+      "usageExamples": [
+        "tenants' rights",
+        "evict a tenant",
+        "a long-term tenant"
+      ],
+      "synonyms": [
+        {
+          "word": "renter",
+          "tr": "kiracı, kiralayan"
+        },
+        {
+          "word": "lessee",
+          "tr": "kira sözleşmesi yapan kiracı"
+        },
+        {
+          "word": "leaseholder",
+          "tr": "kira sözleşmesi sahibi"
+        },
+        {
+          "word": "lodger",
+          "tr": "ev sahibinin yanında kalan kiracı"
+        },
+        {
+          "word": "occupant",
+          "tr": "sakin, binada oturan kişi"
+        }
+      ],
+      "caution": "«Tenant» bir mülkte kira karşılığında oturan ve bunu bir sözleşmeyle güvenceye alan kişidir; «occupant» ise orada yaşayan herkesi, kira ödeyip ödemediğine bakmaksızın anlatır. «Lodger» genellikle ev sahibinin yanında tek bir oda kiralayan kişidir; bütün bir daireyi ya da evi kiralayan kişi için «tenant» doğru terimdir.",
+      "ieltsExample": "The new law protects tenants from sudden rent increases and requires landlords to keep flats in good condition."
+    },
+    {
+      "id": "screw",
+      "word": "screw",
+      "pos": "İSİM",
+      "trMeaning": "vida, yivli bağlantı elemanı",
+      "trExplanation": "Üzerinde sarmal yiv bulunan, sivri uçlu ince metal bir bağlantı elemanıdır.",
+      "enDefinition": "a thin, pointed metal fastener with a spiral ridge that holds materials together",
+      "example": {
+        "en": "One screw was missing from the shelf, so it wobbled slightly.",
+        "tr": "Rafta bir vida eksikti, bu yüzden hafifçe sallanıyordu.",
+        "highlight": "screw"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Günlük nesneleri ve yapım işlerini anlatırken kullanılan somut bir kelime olarak dinlemeyi kolaylaştırır.",
+      "ieltsHow": "Listening'de tamir ve eşya tariflerinde ve Reading'de ürün açıklamalarında geçer.",
+      "usageNote": "Sarmal yivli, sivri uçlu metal bağlantı elemanını anlatır; «tighten a screw», «a loose screw», «screw holes» gibi kalıplarla tamir, mobilya ve yapım işlerinde geçer.",
+      "usageExamples": [
+        "tighten the loose screw",
+        "screw holes",
+        "a rusted steel screw"
+      ],
+      "synonyms": [
+        {
+          "word": "bolt",
+          "tr": "cıvata, kalın bağlantı elemanı"
+        },
+        {
+          "word": "fastener",
+          "tr": "bağlantı elemanı, tutturucu"
+        },
+        {
+          "word": "nail",
+          "tr": "çivi"
+        },
+        {
+          "word": "rivet",
+          "tr": "perçin"
+        },
+        {
+          "word": "wood screw",
+          "tr": "ahşap vidası"
+        }
+      ],
+      "caution": "«Screw» sarmal yivi sayesinde döndürülerek vidalanan, çoğunlukla ahşap ya da plastiğe tutunan bağlantı elemanıdır; «nail» ise çekiçle çakılan, yivsiz çividir ve sökülmesi zordur. «Bolt» vidadan daha kalın olup somunla birlikte kullanılır; mobilya ve ahşap işlerinde döndürerek sıkılan bağlantıdan söz ederken «screw» kullanın.",
+      "ieltsExample": "The carpenter discovered that a single loose screw was causing the whole shelf to shake."
+    },
+    {
+      "id": "heading",
+      "word": "heading",
+      "pos": "İSİM",
+      "trMeaning": "başlık, metin başlığı",
+      "trExplanation": "Bir metnin ya da bölümün en üstünde yazılan başlık sözcükleridir.",
+      "enDefinition": "a short title placed above a section or page of text",
+      "example": {
+        "en": "Read the heading carefully before you match it to the correct paragraph.",
+        "tr": "Doğru paragrafla eşleştirmeden önce başlığı dikkatlice okuyun.",
+        "highlight": "heading"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Okuma sorularında paragraf eşleştirmeyi hızlandıran temel bir akademik kelimedir.",
+      "ieltsHow": "Reading'de 'matching headings' sorularında ve Writing'de paragraf başlıklarından bahsederken geçer.",
+      "usageNote": "Bir metnin, bölümün ya da sayfanın üstündeki kısa başlığı anlatır; özellikle IELTS Reading'deki «matching headings» sorularında ve akademik yazıda paragraf başlıklarından söz ederken sık kullanılır.",
+      "usageExamples": [
+        "matching headings",
+        "a bold heading",
+        "section headings"
+      ],
+      "synonyms": [
+        {
+          "word": "title",
+          "tr": "başlık, eser adı"
+        },
+        {
+          "word": "headline",
+          "tr": "manşet, haber başlığı"
+        },
+        {
+          "word": "caption",
+          "tr": "başlık, altyazı"
+        },
+        {
+          "word": "subheading",
+          "tr": "alt başlık"
+        },
+        {
+          "word": "label",
+          "tr": "etiket, tanımlayıcı ad"
+        }
+      ],
+      "caution": "«Heading» bir metin bölümünün ya da paragrafın üstündeki kısa başlıktır; «title» ise bütün eserin, kitabın ya da makalenin adıdır. «Headline» gazete ve haber başlıkları için kullanılır; bir paragrafın konusunu belirten başlıktan söz ederken «heading» doğru terimdir.",
+      "ieltsExample": "In matching headings tasks, you need to find the main idea of each paragraph rather than a single detail."
+    },
+    {
+      "id": "obsession",
+      "word": "obsession",
+      "pos": "İSİM",
+      "trMeaning": "takıntı, saplantı, aşırı ilgi",
+      "trExplanation": "Bir kişi ya da şey hakkında sürekli düşünmekten kendini alamama durumudur.",
+      "enDefinition": "a strong, uncontrollable interest in someone or something that you think about constantly",
+      "example": {
+        "en": "Her obsession with buying new gadgets fills every room of her house.",
+        "tr": "Yeni cihazlar almaya olan takıntısı evinin her odasını dolduruyor.",
+        "highlight": "obsession"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Tüketim alışkanlıkları ve insan davranışlarını tartışırken derinlikli bir kelime kullanımı sağlar.",
+      "ieltsHow": "Speaking Part 3'te alışveriş alışkanlıklarını tartışırken ve Writing Task 2'de tüketim toplumunu yazarken geçer.",
+      "usageNote": "Bir kişi ya da şeye karşı sürekli ve kontrol edilemeyen yoğun bir ilgiyi anlatır; «an obsession with», «a national obsession», «borderline obsession» gibi kalıplarla davranış ve tüketim tartışmalarında geçer.",
+      "usageExamples": [
+        "an obsession with shopping",
+        "a national obsession",
+        "become an obsession"
+      ],
+      "synonyms": [
+        {
+          "word": "fixation",
+          "tr": "saplantı, takıntı"
+        },
+        {
+          "word": "preoccupation",
+          "tr": "zihni sürekli meşgul eden şey"
+        },
+        {
+          "word": "mania",
+          "tr": "mani, aşırı düşkünlük"
+        },
+        {
+          "word": "passion",
+          "tr": "tutku, güçlü ilgi"
+        },
+        {
+          "word": "compulsion",
+          "tr": "zorlantı, karşı konulmaz dürtü"
+        }
+      ],
+      "caution": "«Obsession» bir şeyi sürekli düşünmekten kendini alamama durumudur ve çoğu zaman olumsuz ya da aşırılık içeren bir ton taşır; «passion» ise yoğun ama genellikle olumlu ve sağlıklı bir tutkudur. «Preoccupation» bir konunun zihni sürekli meşgul etmesini anlatır ama takıntı derecesinde patolojik bir çağrışım taşımaz; aşırı tüketim alışkanlığını eleştirirken «obsession» daha vurucudur.",
+      "ieltsExample": "Social media has intensified young people's obsession with owning the latest phones and fashion brands."
+    },
+    {
+      "id": "consolidate",
+      "word": "consolidate",
+      "pos": "FİİL",
+      "trMeaning": "birleştirmek, tek çatıda toplamak",
+      "trExplanation": "Ayrı parçaları ya da unsurları tek bir bütün içinde toplamaktır.",
+      "enDefinition": "to combine several things into one single unit or group",
+      "example": {
+        "en": "The firm consolidated its three offices into one large building.",
+        "tr": "Şirket üç ofisini tek bir büyük binada birleştirdi.",
+        "highlight": "consolidated"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kaynakları ya da fikirleri bir araya getirmeyi anlatan güçlü bir akademik fiildir.",
+      "ieltsHow": "Writing Task 2'de çözümleri tek çatı altında toplamayı anlatırken ve Reading'de iş dünyası metinlerinde geçer.",
+      "usageNote": "Ayrı parçaları, ofisleri ya da kaynakları tek bir bütün içinde birleştirmeyi anlatır; aynı zamanda bir konumu güçlendirmek anlamında da kullanılır ve «consolidate resources», «consolidate into one», «consolidate power» kalıplarıyla geçer.",
+      "usageExamples": [
+        "consolidate resources",
+        "consolidate three branches",
+        "consolidate into one building"
+      ],
+      "synonyms": [
+        {
+          "word": "merge",
+          "tr": "birleştirmek, kaynaştırmak"
+        },
+        {
+          "word": "amalgamate",
+          "tr": "kaynaştırmak, tek çatıda birleştirmek"
+        },
+        {
+          "word": "unify",
+          "tr": "tek vücut yapmak, birleştirmek"
+        },
+        {
+          "word": "combine",
+          "tr": "bir araya getirmek"
+        },
+        {
+          "word": "centralise",
+          "tr": "merkezileştirmek"
+        }
+      ],
+      "caution": "«Consolidate» ayrı parçaları tek bir bütün altında toplamakla kalmaz, bu yeni yapıyı daha güçlü ve verimli hâle getirme fikrini de taşır; «combine» ise yalnızca bir araya getirmeyi anlatır ve bu bütünleşme vurgusundan yoksundur. «Merge» özellikle şirketlerin birleşmesi için kullanılır; kaynakları tek çatı altında toplayıp düzenlemekten söz ederken «consolidate» daha kapsamlıdır.",
+      "ieltsExample": "To cut costs, the university consolidated its four small libraries into a single modern learning centre."
+    },
+    {
+      "id": "indebted",
+      "word": "indebted",
+      "pos": "SIFAT",
+      "trMeaning": "minnettar, vefa borçlu",
+      "trExplanation": "Kendisine yardım edildiği için birine karşı teşekkür ve minnet duyan anlamındadır.",
+      "enDefinition": "feeling grateful to someone because they have helped you",
+      "example": {
+        "en": "I am deeply indebted to my neighbours for helping me repair the roof.",
+        "tr": "Çatıyı onarmama yardım eden komşularıma derinden minnettarım.",
+        "highlight": "indebted"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Minnettarlığı ifade ederken 'thankful' yerine kullanılabilecek ileri seviye bir sıfattır.",
+      "ieltsHow": "Speaking Part 2'de yardım eden bir kişiyi anlatırken ve Reading'de teşekkür metinlerinde geçer.",
+      "usageNote": "Birinden gördüğü yardım ya da iyilik karşısında derin minnet duyan kişiyi anlatır; genellikle «be indebted to someone», «deeply indebted», «forever indebted» kalıplarıyla resmî ve içten bir dille kullanılır.",
+      "usageExamples": [
+        "deeply indebted to you",
+        "be indebted to neighbours",
+        "forever indebted"
+      ],
+      "synonyms": [
+        {
+          "word": "grateful",
+          "tr": "minnettar, şükran dolu"
+        },
+        {
+          "word": "thankful",
+          "tr": "müteşekkir, minnettar"
+        },
+        {
+          "word": "obliged",
+          "tr": "minnet borçlu, mecbur"
+        },
+        {
+          "word": "beholden",
+          "tr": "borçlu, minnettar"
+        },
+        {
+          "word": "appreciative",
+          "tr": "kıymet bilen, takdir eden"
+        }
+      ],
+      "caution": "«Indebted» birine karşı duyulan minnettarlığın yanında bir tür vefa borcu hissini de içerir ve daha resmî, edebî bir tondadır; «grateful» günlük hayatta en sık kullanılan nötr karşılıktır. «Obliged» daha çok nezaket kalıplarında («much obliged») geçer; birinden çok büyük bir iyilik gördüğünüzü içtenlikle ve güçlü biçimde ifade etmek istiyorsanız «indebted» çok daha etkileyicidir.",
+      "ieltsExample": "After my neighbours helped me move house, I felt deeply indebted to them for their kindness."
+    },
+    {
+      "id": "depict",
+      "word": "depict",
+      "pos": "FİİL",
+      "trMeaning": "betimlemek, tasvir etmek",
+      "trExplanation": "Bir şeyi resimde, yazıda ya da filmde göstererek anlatmaktır.",
+      "enDefinition": "to show or describe something in a picture, story, or film",
+      "example": {
+        "en": "The painting depicts a quiet village street in the early morning.",
+        "tr": "Tablo, sabahın erken saatlerinde sessiz bir köy sokağını betimliyor.",
+        "highlight": "depicts"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Görsel ve yazılı betimlemelerde 'show' yerine kullanılan akademik bir fiildir.",
+      "ieltsHow": "Writing Task 1'de grafik ve resimleri anlatırken ve Reading'de sanat metinlerinde geçer.",
+      "usageNote": "Bir şeyi resim, fotoğraf, yazı ya da filmde göstererek ya da anlatarak betimlemeyi anlatır; «depict someone as», «be depicted in», «depict a scene» kalıplarıyla özellikle Writing Task 1 ve sanat metinlerinde geçer.",
+      "usageExamples": [
+        "depict a rural scene",
+        "be depicted as",
+        "vividly depict the past"
+      ],
+      "synonyms": [
+        {
+          "word": "portray",
+          "tr": "tasvir etmek, canlandırmak"
+        },
+        {
+          "word": "represent",
+          "tr": "temsil etmek, göstermek"
+        },
+        {
+          "word": "illustrate",
+          "tr": "örneklendirmek, resimlemek"
+        },
+        {
+          "word": "show",
+          "tr": "göstermek"
+        },
+        {
+          "word": "delineate",
+          "tr": "ana çizgileriyle betimlemek"
+        }
+      ],
+      "caution": "«Depict» bir şeyi görsel ya da sanatsal bir biçimde sunmayı anlatır ve çoğu zaman resim, film ya da edebiyat bağlamında kullanılır; «show» ise en genel ve nötr gösterme fiilidir. «Illustrate» örneklerle açıklamayı ya da metne eşlik eden görselleri vurgular; bir tablonun neyi resmettiğini anlatırken «depict» çok daha isabetli ve akademiktir.",
+      "ieltsExample": "The diagram depicts the process by which rainwater is collected, filtered and stored for household use."
+    },
+    {
+      "id": "mixed-success",
+      "word": "mixed success",
+      "pos": "İFADE",
+      "trMeaning": "kısmi başarı, yarım başarı",
+      "trExplanation": "Bir girişimin bazı yönlerden başarılı olup diğer yönlerden yeterince başarılı olamamasıdır.",
+      "enDefinition": "a result in which some parts succeed while others fail to achieve their goal",
+      "example": {
+        "en": "The new recycling scheme has met with mixed success across the city.",
+        "tr": "Yeni geri dönüşüm programı şehir genelinde kısmi bir başarı elde etti.",
+        "highlight": "mixed success"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir durumu dengeli ve tarafsız biçimde değerlendirirken kullanılan doğal bir ifadedir.",
+      "ieltsHow": "Writing Task 2'de politikaların sonuçlarını değerlendirirken ve Reading'de değerlendirme metinlerinde geçer.",
+      "usageNote": "Bir girişimin, politikanın ya da projenin kısmen başarılı olup kısmen başarısız kaldığını anlatan bir ifadedir; genellikle «meet with mixed success», «achieve mixed success», «report mixed success» kalıplarıyla değerlendirme yazılarında kullanılır.",
+      "usageExamples": [
+        "meet with mixed success",
+        "achieve mixed success",
+        "report mixed success"
+      ],
+      "synonyms": [
+        {
+          "word": "partial success",
+          "tr": "kısmi başarı"
+        },
+        {
+          "word": "limited success",
+          "tr": "sınırlı başarı"
+        },
+        {
+          "word": "qualified success",
+          "tr": "koşullu başarı"
+        },
+        {
+          "word": "uneven results",
+          "tr": "değişken sonuçlar"
+        },
+        {
+          "word": "moderate success",
+          "tr": "orta düzey başarı"
+        }
+      ],
+      "caution": "«Mixed success» bir sonucun hem olumlu hem olumsuz yanlarının bulunduğunu, dengeli bir değerlendirmeyle anlatır; «failure» ise başarısızlığı kesin bir biçimde ifade eder, dolayısıyla anlamca çok daha olumsuzdur. «Partial success» başarının büyük ölçüde elde edildiğini ama tamamlanmadığını ima eder; bazı yönleri iyi, bazı yönleri kötü giden bir politikayı tarafsızca değerlendirirken «mixed success» en dengeli ifadedir.",
+      "ieltsExample": "Although the rent control policy has met with mixed success, it has protected many low-income tenants from eviction."
+    },
+    {
+      "id": "appliance",
+      "word": "appliance",
+      "pos": "İSİM",
+      "trMeaning": "ev aleti, elektrikli cihaz",
+      "trExplanation": "Özellikle evde kullanılan elektrikli aygıt, makine ya da ekipmanı ifade eder.",
+      "enDefinition": "a powered household machine or device, such as a fridge or washing machine",
+      "example": {
+        "en": "Modern kitchens are fitted with energy-saving appliances such as dishwashers and fridges.",
+        "tr": "Modern mutfaklar bulaşık makinesi ve buzdolabı gibi enerji tasarruflu ev aletleriyle donatılır.",
+        "highlight": "appliances"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Ev ve teknoloji konularında günlük hayatta sık kullanılan temel bir kelimedir.",
+      "ieltsHow": "Speaking Part 1'de evinizdeki aletlerden bahsederken ve Listening'de konut ve ürün diyaloglarında geçer.",
+      "usageNote": "Buzdolabı, fırın, çamaşır makinesi gibi genellikle elektrikle ya da gazla çalışan büyük ev aletlerini anlatır; «household appliances», «kitchen appliances», «energy-efficient appliances» kalıplarıyla sık geçer.",
+      "usageExamples": [
+        "household appliances",
+        "energy-efficient appliances",
+        "kitchen appliances"
+      ],
+      "synonyms": [
+        {
+          "word": "household device",
+          "tr": "ev cihazı, ev aygıtı"
+        },
+        {
+          "word": "domestic machine",
+          "tr": "ev makinesi"
+        },
+        {
+          "word": "electrical goods",
+          "tr": "elektrikli eşyalar"
+        },
+        {
+          "word": "white goods",
+          "tr": "beyaz eşya"
+        },
+        {
+          "word": "equipment",
+          "tr": "ekipman, donanım"
+        }
+      ],
+      "caution": "«Appliance» genellikle evde kullanılan, elektrikle çalışan ve belirli bir işi gören büyük aletleri anlatır; «gadget» ise küçük, pratik, çoğu kez yeni icat edilmiş cihazlar içindir. «Device» telefon ve tablet gibi elektronik aygıtları da kapsayan daha geniş bir terimdir; buzdolabı ya da fırından söz ederken «appliance» doğru seçimdir.",
+      "ieltsExample": "Choosing energy-efficient appliances can reduce a household's electricity bills and carbon emissions at the same time."
+    },
+    {
+      "id": "team-up",
+      "word": "team up",
+      "pos": "İFADE",
+      "trMeaning": "güçlerini birleştirmek, ekip olmak",
+      "trExplanation": "Bir işi birlikte yapmak için başka bir kişi ya da grupla iş birliği yapmaktır.",
+      "enDefinition": "to join with another person or group to work on something together",
+      "example": {
+        "en": "The university teamed up with local builders to design affordable student flats.",
+        "tr": "Üniversite, uygun fiyatlı öğrenci daireleri tasarlamak için yerel inşaatçılarla güçlerini birleştirdi.",
+        "highlight": "teamed up"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "İş birliğini anlatan doğal bir phrasal verb olarak konuşmada akıcılık ve doğallık kazandırır.",
+      "ieltsHow": "Speaking Part 3'te ortak projeleri tartışırken ve Listening'de iş birliği konuşmalarında geçer.",
+      "usageNote": "Bir işi ya da projeyi birlikte yürütmek için başka bir kişi, kurum ya da grupla iş birliği yapmayı anlatır; «team up with», «team up to do something» kalıplarıyla kullanılır ve «teamed up» biçimi geçmiş zaman hikâyelerinde sık geçer.",
+      "usageExamples": [
+        "team up with local builders",
+        "team up to build",
+        "team up with a charity"
+      ],
+      "synonyms": [
+        {
+          "word": "join forces",
+          "tr": "güçlerini birleştirmek"
+        },
+        {
+          "word": "collaborate",
+          "tr": "iş birliği yapmak, birlikte çalışmak"
+        },
+        {
+          "word": "cooperate",
+          "tr": "iş birliği yapmak, el birliği etmek"
+        },
+        {
+          "word": "partner up",
+          "tr": "partner olmak, eşleşmek"
+        },
+        {
+          "word": "unite",
+          "tr": "birleşmek, güç birliği yapmak"
+        }
+      ],
+      "caution": "«Team up» bir proje ya da amaç için geçici ve gönüllü bir iş birliğini anlatır, konuşma diline yakındır; «collaborate» daha resmî ve akademik bir tondadır. «Cooperate» ise genellikle uyum içinde çalışmayı, bazen bir otoriteyle iş birliği yapmayı ifade eder; iki tarafın ortak bir girişim için bir araya gelmesini vurgularken «team up» daha canlı ve doğaldır.",
+      "ieltsExample": "The city teamed up with a local charity to turn an empty warehouse into a community kitchen."
+    },
+    {
+      "id": "surround",
+      "word": "surround",
+      "pos": "FİİL",
+      "trMeaning": "çevrelemek, etrafını sarmak",
+      "trExplanation": "Bir şeyin her tarafında bulunmak ya da onun etrafını sarmak anlamındadır.",
+      "enDefinition": "to be present on every side of something, or to enclose it completely",
+      "example": {
+        "en": "Tall trees surround the cottage, keeping it cool in summer.",
+        "tr": "Uzun ağaçlar kır evini sararak yazın serin kalmasını sağlıyor.",
+        "highlight": "surround"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Mekân ve çevre betimlemelerinde sık kullanılan temel bir fiil olarak anlatımı güçlendirir.",
+      "ieltsHow": "Speaking Part 2'de bir yeri tarif ederken ve Reading'de coğrafya ve mimarlık metinlerinde geçer.",
+      "usageNote": "Bir şeyin dört bir yanında bulunmayı ya da onu tamamen kuşatmayı anlatır; «be surrounded by», «surrounding area», «surrounding countryside» kalıplarıyla mekân ve çevre betimlemelerinde sık kullanılır.",
+      "usageExamples": [
+        "surrounded by tall trees",
+        "be surrounded by nature",
+        "trees surround the house"
+      ],
+      "synonyms": [
+        {
+          "word": "encircle",
+          "tr": "çember içine almak, kuşatmak"
+        },
+        {
+          "word": "enclose",
+          "tr": "çevrelemek, içine almak"
+        },
+        {
+          "word": "ring",
+          "tr": "halka gibi sarmak, çevirmek"
+        },
+        {
+          "word": "envelop",
+          "tr": "sarıp sarmalamak, örtmek"
+        },
+        {
+          "word": "encompass",
+          "tr": "kuşatmak, kapsamak"
+        }
+      ],
+      "caution": "«Surround» bir şeyin her yanında yer almayı ya da onu kuşatmayı anlatır; «enclose» ise genellikle bir duvar, çit ya da kap ile içine alıp dışarıdan ayırmayı vurgular. «Encircle» daha çok belirgin bir çember ya da halka biçiminde çevrelemeyi ifade eder; ağaçların, bahçelerin ya da dağların bir yeri kuşatmasını anlatırken «surround» en yalın ve doğal fiildir.",
+      "ieltsExample": "The cottage is surrounded by thick woodland, which keeps it cool even during the hottest summer months."
+    },
+    {
+      "id": "combustion",
+      "word": "combustion",
+      "pos": "İSİM",
+      "trMeaning": "yanma, tutuşma süreci",
+      "trExplanation": "Bir maddenin oksijenle tepkimeye girerek yanması sürecidir.",
+      "enDefinition": "the chemical process of burning, which produces heat and often light",
+      "example": {
+        "en": "The new engine produces less pollution by improving the combustion of fuel.",
+        "tr": "Yeni motor, yakıtın yanmasını iyileştirerek daha az kirlilik üretiyor.",
+        "highlight": "combustion"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Enerji ve çevre konulu akademik metinlerde geçen teknik bir terim olarak okuma ve dinlemede avantaj sağlar.",
+      "ieltsHow": "Reading'de enerji ve iklim pasajlarında, Listening'de fen derslerinde ve Writing Task 2'de fosil yakıtları tartışırken geçer.",
+      "usageNote": "Yakıtın oksijenle tepkimeye girerek ısı ve genellikle ışık açığa çıkardığı kimyasal yanma sürecini anlatır; «combustion of fuel», «internal combustion engine», «incomplete combustion» gibi teknik tamlamalarla geçer.",
+      "usageExamples": [
+        "the combustion of fuel",
+        "an internal combustion engine",
+        "incomplete combustion"
+      ],
+      "synonyms": [
+        {
+          "word": "burning",
+          "tr": "yanma, yakma"
+        },
+        {
+          "word": "ignition",
+          "tr": "tutuşma, ateşleme"
+        },
+        {
+          "word": "oxidation",
+          "tr": "oksitlenme, yükseltgenme"
+        },
+        {
+          "word": "incineration",
+          "tr": "yakma, yakıp imha etme"
+        }
+      ],
+      "caution": "«Combustion» yakıtın kontrollü ya da kimyasal olarak incelenen yanma sürecini anlatır ve bilimsel-mühendislik metinlerine aittir; «burning» günlük dilde daha genel ve somut bir yangın ya da alev imgesi yaratır. «Ignition» ise yanmanın başlaması, tutuşma anıdır, sürecin bütünü değildir; motorlar ve enerji verimliliğinden söz ederken «combustion» doğru teknik terimdir.",
+      "ieltsExample": "Electric vehicles produce no exhaust fumes because they do not rely on the combustion of fossil fuels."
+    },
+    {
+      "id": "self-propelled",
+      "word": "self-propelled",
+      "pos": "SIFAT",
+      "trMeaning": "kendi kendine hareket eden",
+      "trExplanation": "Dışarıdan bir güç gerektirmeden kendi enerjisiyle hareket edebilen araç ya da makineyi tarif eder.",
+      "enDefinition": "able to move on its own power without being pushed or pulled",
+      "example": {
+        "en": "The factory uses self-propelled robots to carry heavy boxes between floors.",
+        "tr": "Fabrika, katlar arasında ağır kutular taşımak için kendi kendine hareket eden robotlar kullanıyor.",
+        "highlight": "self-propelled"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Makine ve taşıtları betimleyen bileşik bir sıfat olarak teknik metinlerde anlamayı kolaylaştırır.",
+      "ieltsHow": "Reading'de ulaşım ve teknoloji metinlerinde ve Listening'de mühendislik derslerinde geçer.",
+      "usageNote": "İtme ya da çekme gücüne ihtiyaç duymadan kendi motoruyla ya da gücüyle hareket eden araç, makine ya da ekipmanı anlatır; «self-propelled machinery», «self-propelled robots», «self-propelled artillery» gibi teknik tamlamalarla kullanılır.",
+      "usageExamples": [
+        "self-propelled robots",
+        "self-propelled machinery",
+        "a self-propelled vehicle"
+      ],
+      "synonyms": [
+        {
+          "word": "self-driven",
+          "tr": "kendi kendine hareket eden"
+        },
+        {
+          "word": "autonomous",
+          "tr": "özerk, kendi kendine hareket eden"
+        },
+        {
+          "word": "motorised",
+          "tr": "motorlu, motor donanımlı"
+        },
+        {
+          "word": "self-moving",
+          "tr": "kendi kendine hareket eden"
+        },
+        {
+          "word": "powered",
+          "tr": "güç tahrikli, motorlu"
+        }
+      ],
+      "caution": "«Self-propelled» bir aracın ya da makinenin hareket için kendi gücünü kullandığını, dışarıdan çekilmediğini anlatır; «autonomous» ise aracın aynı zamanda kendi kararlarını verdiğini, insan yönlendirmesine gerek duymadığını vurgular. «Motorised» yalnızca motorla donatıldığını belirtir; hareketin dışarıdan yardım almadan gerçekleştiğini vurgulamak istiyorsanız «self-propelled» en net terimdir.",
+      "ieltsExample": "In modern warehouses, self-propelled robots move shelves directly to workers, greatly speeding up order collection."
+    },
+    {
+      "id": "stack",
+      "word": "stack",
+      "pos": "FİİL",
+      "trMeaning": "üst üste yığmak, istiflemek",
+      "trExplanation": "Nesneleri düzenli biçimde üst üste koyarak bir yığın oluşturmaktır.",
+      "enDefinition": "to put things one on top of another in a neat pile",
+      "example": {
+        "en": "The workers stacked the timber neatly against the back wall.",
+        "tr": "İşçiler keresteleri arka duvara karşı düzgünce üst üste yığdı.",
+        "highlight": "stacked"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Günlük düzen ve depolama eylemlerini anlatan kısa ve kullanışlı bir fiildir.",
+      "ieltsHow": "Speaking Part 1'de düzen alışkanlıklarını anlatırken ve Listening'de depo ve inşaat tariflerinde geçer.",
+      "usageNote": "Nesneleri düzenli bir biçimde üst üste dizmeyi ya da yığmayı anlatır; «stack shelves», «stack boxes», «neatly stacked» gibi kalıplarla depolama, inşaat ve günlük iş tanımlarında geçer.",
+      "usageExamples": [
+        "stack timber neatly",
+        "stack boxes against the wall",
+        "neatly stacked crates"
+      ],
+      "synonyms": [
+        {
+          "word": "pile",
+          "tr": "yığmak, üst üste koymak"
+        },
+        {
+          "word": "heap",
+          "tr": "üst üste atmak, yığmak"
+        },
+        {
+          "word": "stockpile",
+          "tr": "stoklamak, biriktirmek"
+        },
+        {
+          "word": "pile up",
+          "tr": "üst üste biriktirmek"
+        },
+        {
+          "word": "arrange in layers",
+          "tr": "katmanlar hâlinde dizmek"
+        }
+      ],
+      "caution": "«Stack» nesnelerin düzenli ve genellikle tek tek üst üste dizilmesini anlatır; «pile» ise daha gelişigüzel, dağınık bir yığma eylemidir. «Heap» daha çok çok fazla şeyi düzensizce üst üste koymayı, «stockpile» ise ileride kullanmak üzere büyük miktarda biriktirmeyi vurgular; sandalye ya da kereste gibi şeylerin düzgünce üst üste dizilmesinden söz ederken «stack» en doğru fiildir.",
+      "ieltsExample": "In the narrow storeroom, staff have to stack boxes almost up to the ceiling to save space."
+    },
+    {
+      "id": "marvel",
+      "word": "marvel",
+      "pos": "İSİM",
+      "trMeaning": "harika şey, mucize, hayret verici",
+      "trExplanation": "İnsanı hayrete düşüren, şaşırtıcı derecede güzel ya da etkileyici kişi veya şeydir.",
+      "enDefinition": "something or someone so impressive or surprising that it causes wonder",
+      "example": {
+        "en": "The ancient bridge is a marvel of engineering that still carries traffic today.",
+        "tr": "Antik köprü, bugün hâlâ trafik taşıyan bir mühendislik harikasıdır.",
+        "highlight": "marvel"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Hayranlık uyandıran yapıları betimlerken kullanılan etkili bir isim olarak konuşmayı güçlendirir.",
+      "ieltsHow": "Speaking Part 2'de etkileyici bir yapıyı anlatırken ve Reading'de mimarlık metinlerinde geçer.",
+      "usageNote": "Hayranlık ve şaşkınlık uyandıran olağanüstü bir şeyi ya da kişiyi anlatır; sıklıkla «a marvel of engineering», «a marvel of modern technology», «a natural marvel» gibi tamlamalarla kullanılır.",
+      "usageExamples": [
+        "a marvel of engineering",
+        "a marvel of modern design",
+        "an architectural marvel"
+      ],
+      "synonyms": [
+        {
+          "word": "wonder",
+          "tr": "harika, hayret verici şey"
+        },
+        {
+          "word": "phenomenon",
+          "tr": "olağanüstü olay, görüngü"
+        },
+        {
+          "word": "miracle",
+          "tr": "mucize, doğaüstü başarı"
+        },
+        {
+          "word": "sensation",
+          "tr": "hayret uyandıran şey, olay"
+        },
+        {
+          "word": "masterpiece",
+          "tr": "başyapıt, şaheser"
+        }
+      ],
+      "caution": "«Marvel» bir şeyin insanda hayranlık ve şaşkınlık uyandıran olağanüstülüğünü vurgular ve çoğu zaman insan eliyle başarılmış mühendislik harikaları için kullanılır; «miracle» ise daha çok doğaüstü ya da dinsel bir mucizeye işaret eder. «Masterpiece» bir sanatçının ustalık eserini anlatır, teknik başarıyı değil; bir köprü ya da yapıyı överken «a marvel of engineering» en yerinde ifadedir.",
+      "ieltsExample": "The ancient aqueduct is regarded as a marvel of engineering because it supplied water to the city for centuries."
+    },
+    {
+      "id": "apparent",
+      "word": "apparent",
+      "pos": "SIFAT",
+      "trMeaning": "belirgin, açık, görünen",
+      "trExplanation": "Kolayca görülebilen, anlaşılan ya da fark edilen bir şeyi tarif eder.",
+      "enDefinition": "easy to see, notice, or understand without needing much explanation",
+      "example": {
+        "en": "It was apparent from the cracks in the wall that the building needed urgent repairs.",
+        "tr": "Duvardaki çatlaklardan binanın acil onarıma ihtiyacı olduğu açıkça görülüyordu.",
+        "highlight": "apparent"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Akademik yazıda 'clear' yerine kullanılabilecek önemli bir sıfat olarak üslubu güçlendirir.",
+      "ieltsHow": "Writing Task 2'de nedenleri açıklarken ve Reading'de çıkarım sorularında karşına çıkar.",
+      "usageNote": "Kolayca görülen, açıkça anlaşılan bir durumu anlatır; sıklıkla «it is apparent that...», «become apparent», «for no apparent reason» kalıplarıyla akademik ve resmî dilde kullanılır. Aynı kelime 'gerçekte öyle olmayan, görünen' anlamına da gelebilir.",
+      "usageExamples": [
+        "it became apparent",
+        "readily apparent",
+        "for no apparent reason"
+      ],
+      "synonyms": [
+        {
+          "word": "evident",
+          "tr": "apaçık, aşikâr"
+        },
+        {
+          "word": "obvious",
+          "tr": "besbelli, açık"
+        },
+        {
+          "word": "clear",
+          "tr": "net, anlaşılır"
+        },
+        {
+          "word": "noticeable",
+          "tr": "gözle görülür, belirgin"
+        },
+        {
+          "word": "manifest",
+          "tr": "aşikâr, açıkça görünen"
+        }
+      ],
+      "caution": "«Apparent» çoğu zaman «it is apparent that...» kalıbında 'apaçık, anlaşılır' anlamına gelir; ancak «apparent reason» ya da «apparent success» gibi kullanımlarda 'gerçekte öyle olmayabilecek, görünen' anlamını da taşır. «Obvious» daha güçlü ve günlük bir kesinlik ifade eder; akademik bir tonda kanıtlardan çıkarılan açıklığı anlatırken «apparent» ya da «evident» daha ölçülüdür.",
+      "ieltsExample": "It soon became apparent that the new housing policy had failed to help the poorest families."
+    },
+    {
+      "id": "hose",
+      "word": "hose",
+      "pos": "İSİM",
+      "trMeaning": "hortum, esnek su borusu",
+      "trExplanation": "Su ya da benzeri sıvıları istenen yere yönlendirmek için kullanılan esnek uzun borudur.",
+      "enDefinition": "a long bendable tube that carries water for watering plants or putting out fires",
+      "example": {
+        "en": "The gardener pulled the hose across the lawn to water the flowers.",
+        "tr": "Bahçıvan çiçekleri sulamak için hortumu çim boyunca çekti.",
+        "highlight": "hose"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Günlük hayattaki nesneleri tanımlayan somut bir kelime olarak dinleme sorularında ayrıntıyı yakalatır.",
+      "ieltsHow": "Listening'de ev işleri ve bahçe konuşmalarında ve Reading'de itfaiye metinlerinde geçer.",
+      "usageNote": "Bahçe sulamak ya da yangın söndürmek için kullanılan, esnek ve uzun su borusunu anlatır; «a garden hose», «a fire hose», «attach the hose to the tap» gibi kalıplarla günlük ve teknik bağlamlarda geçer.",
+      "usageExamples": [
+        "a garden hose",
+        "a fire hose",
+        "attach the hose to the tap"
+      ],
+      "synonyms": [
+        {
+          "word": "garden tube",
+          "tr": "bahçe borusu, sulama hortumu"
+        },
+        {
+          "word": "flexible pipe",
+          "tr": "esnek boru"
+        },
+        {
+          "word": "tubing",
+          "tr": "hortum, boru"
+        },
+        {
+          "word": "water pipe",
+          "tr": "su borusu"
+        }
+      ],
+      "caution": "«Hose» genellikle su taşımak için kullanılan esnek ve taşınabilir borudur; «pipe» ise sabit, sert ve çoğu zaman duvar ya da zemin içine döşenmiş borudur. «Tube» daha genel bir terimdir ve diş macunu tüpü gibi esnek kapları da ifade eder; bahçede su taşıyan lastik borudan söz ederken «hose» en doğru kelimedir.",
+      "ieltsExample": "Residents were asked to use a bucket instead of a garden hose to reduce water consumption during the drought."
+    },
+    {
+      "id": "drapery",
+      "word": "drapery",
+      "pos": "İSİM",
+      "trMeaning": "perde, kıvrımlı kumaş süsleme",
+      "trExplanation": "Kıvrımlar hâlinde düzenlenmiş, genellikle perde olarak kullanılan kumaştır.",
+      "enDefinition": "cloth hung in decorative folds, especially curtains or window coverings",
+      "example": {
+        "en": "Heavy drapery around the stage gave the old theatre a grand appearance.",
+        "tr": "Sahnenin etrafındaki ağır kumaş süslemeler eski tiyatroya görkemli bir görünüm kazandırdı.",
+        "highlight": "drapery"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "İç mekân ve dekorasyon betimlemelerinde kullanılan özgün bir kelime olarak kelime çeşitliliğini artırır.",
+      "ieltsHow": "Reading'de tarihi yapıların iç mekân tariflerinde ve Speaking Part 2'de bir odayı anlatırken geçebilir.",
+      "usageNote": "Özellikle pencere ya da sahne çevresine kıvrımlı ve dekoratif biçimde asılan kumaşları anlatır; «heavy drapery», «rich drapery», «drapery folds» gibi ifadelerle iç mimarlık ve tiyatro metinlerinde geçer.",
+      "usageExamples": [
+        "heavy velvet drapery",
+        "rich red drapery",
+        "drapery around the stage"
+      ],
+      "synonyms": [
+        {
+          "word": "curtains",
+          "tr": "perdeler, pencere örtüleri"
+        },
+        {
+          "word": "hangings",
+          "tr": "askılı kumaşlar, duvar örtüleri"
+        },
+        {
+          "word": "drapes",
+          "tr": "kumaş perdeler, ağır perdeler"
+        },
+        {
+          "word": "window furnishings",
+          "tr": "pencere kumaşları, döşemelik"
+        },
+        {
+          "word": "fabric hangings",
+          "tr": "kumaş örtüler, sarkıtlar"
+        }
+      ],
+      "caution": "«Drapery» genellikle kumaşın süs amacıyla kıvrımlar hâlinde asıldığı durumları ve bu kumaşın bütününü anlatır; «curtain» ise pencereleri örtmek için kullanılan tek tek perde kanatları için tercih edilir. Tiyatro sahnesi çevresindeki görkemli kumaştan söz ederken «drapery», evdeki sıradan perdelerden söz ederken «curtains» daha doğaldır.",
+      "ieltsExample": "The restored theatre features heavy drapery around the stage that recreates its original eighteenth-century elegance."
+    },
+    {
+      "id": "blast",
+      "word": "blast",
+      "pos": "İSİM",
+      "trMeaning": "ani hava akımı, patlama",
+      "trExplanation": "Aniden esen güçlü bir hava akımı ya da bir patlamanın yarattığı şiddetli etkidir.",
+      "enDefinition": "a sudden, powerful rush of air or an explosion of force",
+      "example": {
+        "en": "A blast of cold air rushed into the room when the door opened.",
+        "tr": "Kapı açıldığında içeriye ani bir soğuk hava akımı doldu.",
+        "highlight": "blast"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Hava ve patlama gibi ani olayları anlatan güçlü bir isim olarak metinlerdeki betimlemeleri netleştirir.",
+      "ieltsHow": "Reading'de doğa olayları ve haber metinlerinde ve Listening'de hava durumu ve olay anlatımlarında geçer.",
+      "usageNote": "Ani, güçlü bir hava akımını, patlamayı ya da yüksek bir sesi anlatır; «a blast of cold air», «a bomb blast», «a blast of heat» gibi kalıplarla farklı bağlamlarda karşımıza çıkar.",
+      "usageExamples": [
+        "a blast of cold air",
+        "a blast of heat",
+        "a powerful blast"
+      ],
+      "synonyms": [
+        {
+          "word": "gust",
+          "tr": "ani esinti, rüzgâr"
+        },
+        {
+          "word": "gale",
+          "tr": "şiddetli rüzgâr, fırtına"
+        },
+        {
+          "word": "draft",
+          "tr": "hava akımı, esinti"
+        },
+        {
+          "word": "burst",
+          "tr": "ani patlama, fışkırma"
+        },
+        {
+          "word": "explosion",
+          "tr": "patlama, infilak"
+        }
+      ],
+      "caution": "«Blast» ani, güçlü ve çoğu zaman insanı şaşırtan bir hava akımını ya da patlamayı anlatır; «gust» ise tek bir ani rüzgâr esintisidir ve daha çok dış ortamda kullanılır. «Draft» (İngiliz İngilizcesinde «draught») kapı ya da pencereden sızan soğuk hava akımıdır; kapının açılmasıyla odaya dolan şiddetli havayı betimlerken «blast» çok daha güçlü bir seçimdir.",
+      "ieltsExample": "A sudden blast of hot air escaped from the open oven door and filled the kitchen."
+    },
+    {
+      "id": "overriding",
+      "word": "overriding",
+      "pos": "SIFAT",
+      "trMeaning": "her şeyden önemli, baskın",
+      "trExplanation": "Diğer tüm faktörlerden daha önemli olan ya da onların önüne geçen anlamındadır.",
+      "enDefinition": "more important than all other things and therefore controlling the final decision",
+      "example": {
+        "en": "Safety is the overriding concern when designing a new high-rise building.",
+        "tr": "Yeni bir yüksek bina tasarlarken güvenlik her şeyden önemli olan konudur.",
+        "highlight": "overriding"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Öncelikleri vurgulayan güçlü bir sıfat olarak akademik yazıda fikirleri belirginleştirir.",
+      "ieltsHow": "Writing Task 2'de en önemli nedeni vurgularken ve Reading'de kamu politikası metinlerinde geçer.",
+      "usageNote": "Tüm diğer etkenlerden daha önemli ve belirleyici olan bir şeyi anlatır; sıklıkla «an overriding concern», «the overriding factor», «an overriding priority» gibi resmî tamlamalarla yazılı ve konuşma dilinde geçer.",
+      "usageExamples": [
+        "an overriding priority",
+        "the overriding concern",
+        "an overriding factor"
+      ],
+      "synonyms": [
+        {
+          "word": "paramount",
+          "tr": "her şeyden üstün, en yüce"
+        },
+        {
+          "word": "predominant",
+          "tr": "baskın, ağır basan"
+        },
+        {
+          "word": "prevailing",
+          "tr": "hâkim, yaygın"
+        },
+        {
+          "word": "dominant",
+          "tr": "egemen, baskın"
+        },
+        {
+          "word": "prime",
+          "tr": "başlıca, asıl"
+        }
+      ],
+      "caution": "«Overriding» diğer bütün etkenleri bastıran ve son kararı belirleyen önceliği anlatır; «important» ise çok daha genel ve zayıf bir önem derecesi ifade eder. «Prevailing» bir ortamdaki yaygın ya da hâkim görüşü, «predominant» bir gruptaki en büyük payı anlatır; diğer tüm kaygıları geçersiz kılan asıl faktörden söz ederken «overriding» en kesin sözcüktür.",
+      "ieltsExample": "For most governments, economic growth remains the overriding priority, even when environmental costs are high."
+    },
+    {
+      "id": "acquisition",
+      "word": "acquisition",
+      "pos": "İSİM",
+      "trMeaning": "edinme, satın alma",
+      "trExplanation": "Bir şeyi elde etme ya da bir mülk veya şirketi satın alma sürecidir.",
+      "enDefinition": "the process of getting or buying something, such as property or knowledge",
+      "example": {
+        "en": "The acquisition of the old factory allowed the company to expand quickly.",
+        "tr": "Eski fabrikanın satın alınması şirketin hızla büyümesini sağladı.",
+        "highlight": "acquisition"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Mülk edinme ve kaynak kazanma süreçlerini anlatan resmi bir isim olarak akademik dil seviyesini yükseltir.",
+      "ieltsHow": "Reading'de ekonomi ve gayrimenkul metinlerinde ve Writing Task 2'de mülkiyet konularında geçer.",
+      "usageNote": "Bir mülkün, şirketin ya da bilginin edinilmesi, satın alınması sürecini anlatır; «the acquisition of property», «a merger or acquisition», «language acquisition» gibi tamlamalarla iş, hukuk ve eğitim metinlerinde geçer.",
+      "usageExamples": [
+        "the acquisition of property",
+        "a major acquisition",
+        "property acquisition costs"
+      ],
+      "synonyms": [
+        {
+          "word": "purchase",
+          "tr": "satın alma, alım"
+        },
+        {
+          "word": "procurement",
+          "tr": "tedarik, resmi alım"
+        },
+        {
+          "word": "attainment",
+          "tr": "elde etme, kazanma"
+        },
+        {
+          "word": "buyout",
+          "tr": "satın alma, devralma"
+        },
+        {
+          "word": "obtaining",
+          "tr": "edinme, temin etme"
+        }
+      ],
+      "caution": "«Acquisition» bir şeyin edinilmesi sürecini ya da bir şirketin başka bir şirketi satın almasını anlatır ve resmî, kurumsal bir ton taşır; «purchase» ise tek bir alışverişi, yapılan satın almayı ifade eder. «Procurement» daha çok kurumların mal ve hizmet tedarik süreci için kullanılır; bir mülkün ya da şirketin edinilmesinden söz ederken «acquisition» daha kapsamlı ve akademiktir.",
+      "ieltsExample": "The acquisition of the abandoned factory enabled the company to expand its production without building new premises."
+    },
+    {
+      "id": "incorporation",
+      "word": "incorporation",
+      "pos": "İSİM",
+      "trMeaning": "dâhil etme, birleştirme",
+      "trExplanation": "Bir şeyin başka bir şeyin ya da bütünün içine katılması eylemidir.",
+      "enDefinition": "the act of including or combining something as part of a larger whole",
+      "example": {
+        "en": "The incorporation of solar panels into the roof design reduced energy costs.",
+        "tr": "Güneş panellerinin çatı tasarımına dâhil edilmesi enerji maliyetlerini düşürdü.",
+        "highlight": "incorporation"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yeni unsurların bir sisteme katılmasını anlatan soyut bir isim olarak akademik üslubu güçlendirir.",
+      "ieltsHow": "Writing Task 2'de teknolojinin eğitime katılmasını tartışırken ve Reading'de tasarım metinlerinde geçer.",
+      "usageNote": "Bir şeyin daha büyük bir bütünün parçası olarak içine katılması, dâhil edilmesi sürecini anlatır; «the incorporation of something into something», «the incorporation of new features» gibi kalıplarla teknik ve akademik metinlerde geçer.",
+      "usageExamples": [
+        "the incorporation of solar panels",
+        "the incorporation of new ideas",
+        "gradual incorporation into the design"
+      ],
+      "synonyms": [
+        {
+          "word": "inclusion",
+          "tr": "dâhil etme, içerme"
+        },
+        {
+          "word": "integration",
+          "tr": "bütünleştirme, entegrasyon"
+        },
+        {
+          "word": "embodiment",
+          "tr": "somutlaştırma, içerme"
+        },
+        {
+          "word": "assimilation",
+          "tr": "özümseme, kendine katma"
+        },
+        {
+          "word": "amalgamation",
+          "tr": "kaynaştırma, birleştirme"
+        }
+      ],
+      "caution": "«Incorporation» bir unsurun daha büyük bir yapının içine katılmasını ve onun ayrılmaz bir parçası hâline gelmesini anlatır; «inclusion» ise bir şeyin bir gruba ya da listeye eklenmesiyle sınırlı kalabilir, uyum ve bütünleşme şartı koymaz. «Integration» de benzer bir bütünleşmeyi vurgular ama daha çok sistemler ve topluluklar için kullanılır; tasarımın içine yerleştirilen bir özellikten söz ederken «incorporation» çok uygun ve akademiktir.",
+      "ieltsExample": "The incorporation of solar panels into new school buildings could cut energy bills and teach pupils about sustainability."
+    },
+    {
+      "id": "turmoil",
+      "word": "turmoil",
+      "pos": "İSİM",
+      "trMeaning": "kargaşa, çalkantı, büyük kaygı",
+      "trExplanation": "Zihinsel ya da toplumsal düzeyde yaşanan yoğun kafa karışıklığı, heyecan ya da kaygı durumudur.",
+      "enDefinition": "a state of great confusion, disorder, or emotional anxiety",
+      "example": {
+        "en": "The sudden rent increase caused turmoil among the tenants of the building.",
+        "tr": "Ani kira artışı binanın kiracıları arasında kargaşaya yol açtı.",
+        "highlight": "turmoil"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Belirsizlik ve kaos durumlarını anlatan güçlü bir isim olarak akademik metinlerde fark yaratır.",
+      "ieltsHow": "Reading'de siyasi ve ekonomik çalkantıları anlatan metinlerde ve Writing Task 2'de krizleri yazarken geçer.",
+      "usageNote": "Büyük bir kargaşa, düzensizlik ya da yoğun zihinsel sıkıntı hâlini anlatır; «political turmoil», «economic turmoil», «in turmoil», «emotional turmoil» gibi kalıplarla haber ve akademik metinlerde geçer.",
+      "usageExamples": [
+        "political turmoil",
+        "economic turmoil",
+        "in emotional turmoil"
+      ],
+      "synonyms": [
+        {
+          "word": "upheaval",
+          "tr": "büyük karışıklık, altüst oluş"
+        },
+        {
+          "word": "chaos",
+          "tr": "kaos, tam kargaşa"
+        },
+        {
+          "word": "unrest",
+          "tr": "huzursuzluk, toplumsal kargaşa"
+        },
+        {
+          "word": "turbulence",
+          "tr": "çalkantı, dalgalanma"
+        },
+        {
+          "word": "distress",
+          "tr": "sıkıntı, elem"
+        }
+      ],
+      "caution": "«Turmoil» hem dış dünyadaki büyük kargaşayı hem de kişinin iç dünyasındaki yoğun sıkıntıyı anlatabilen geniş bir kelimedir; «chaos» daha çok tam bir düzensizlik ve kontrol kaybı anlamına gelir. «Unrest» genellikle toplumsal huzursuzluk ve protestolar için kullanılır; kişisel ya da duygusal boyutu olan bir sarsıntıyı anlatırken «turmoil» daha uygundur.",
+      "ieltsExample": "The sudden increase in rents left many families in financial turmoil and forced them to move away."
+    },
+    {
+      "id": "masculine",
+      "word": "masculine",
+      "pos": "SIFAT",
+      "trMeaning": "erkeksi, eril, maskülen",
+      "trExplanation": "Erkeklere özgü görünen ya da erkeksilikle ilişkilendirilen özellikleri tarif eder.",
+      "enDefinition": "having qualities or an appearance traditionally associated with men or boys",
+      "example": {
+        "en": "The dark wood and leather chairs gave the office a masculine feel.",
+        "tr": "Koyu ahşap ve deri sandalyeler ofise erkeksi bir hava kattı.",
+        "highlight": "masculine"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Toplumsal cinsiyet ve tasarım konularını incelikle tartışmayı sağlayan bir sıfattır.",
+      "ieltsHow": "Speaking Part 3'te toplumsal cinsiyet kalıplarını tartışırken ve Reading'de kültür metinlerinde geçer.",
+      "usageNote": "Erkeklere özgü geleneksel nitelikleri ya da eril bir görünümü anlatır; «a masculine style», «masculine features», «traditionally masculine» gibi ifadelerle tasarım, moda ve toplumsal cinsiyet tartışmalarında geçer.",
+      "usageExamples": [
+        "a masculine design style",
+        "traditionally masculine colours",
+        "masculine features"
+      ],
+      "synonyms": [
+        {
+          "word": "manly",
+          "tr": "erkeksi, mert"
+        },
+        {
+          "word": "virile",
+          "tr": "erkek gücüyle dolu, dinç"
+        },
+        {
+          "word": "male",
+          "tr": "erkek, eril"
+        },
+        {
+          "word": "macho",
+          "tr": "maço, kabadayı"
+        },
+        {
+          "word": "robust",
+          "tr": "gürbüz, güçlü"
+        }
+      ],
+      "caution": "«Masculine» erkeksi nitelikleri tarafsız ya da akademik bir dille tanımlar; «manly» ise bu nitelikleri öven, olumlu bir ton taşır ve genellikle bir erkeğin karakterini anlatır. «Macho» ise abartılı erkeklik ve kabadayılığı ima eden olumsuz bir sözcüktür; bir tasarımın ya da görünüşün eril çağrışımını tartışırken «masculine» en nötr ve uygun terimdir.",
+      "ieltsExample": "Some critics argue that dark colours and heavy furniture give modern offices an unnecessarily masculine and unwelcoming atmosphere."
+    },
+    {
+      "id": "rough-and-ready",
+      "word": "rough and ready",
+      "pos": "İFADE",
+      "trMeaning": "aceleyle yapılmış, kaba taslak",
+      "trExplanation": "Çok az hazırlıkla hızlıca üretilmiş, kusursuz olmasa da iş gören bir şeyi anlatır.",
+      "enDefinition": "made or built quickly with little preparation, but still useful or effective",
+      "example": {
+        "en": "They built a rough and ready shelter from old boards before the storm arrived.",
+        "tr": "Fırtına gelmeden önce eski tahtalardan aceleyle kaba taslak bir barınak yaptılar.",
+        "highlight": "rough and ready"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Bir şeyin kusurlu ama yeterli olduğunu anlatan deyimsel bir ifade olarak konuşmaya doğallık katar.",
+      "ieltsHow": "Speaking Part 2'de el yapımı bir eşyayı anlatırken ve Listening'de günlük konuşmalarda geçer.",
+      "usageNote": "Hızlıca ve özensizce yapılmış, çok hazırlık gerektirmeyen ama yine de iş gören şeyleri anlatır; sıklıkla «a rough and ready shelter», «rough and ready methods», «rough and ready accommodation» gibi ifadelerle kullanılır.",
+      "usageExamples": [
+        "a rough and ready shelter",
+        "rough and ready accommodation",
+        "a rough and ready solution"
+      ],
+      "synonyms": [
+        {
+          "word": "makeshift",
+          "tr": "derme çatma, geçici"
+        },
+        {
+          "word": "crude",
+          "tr": "kaba, ilkel"
+        },
+        {
+          "word": "improvised",
+          "tr": "doğaçlama, hazırlıksız"
+        },
+        {
+          "word": "basic",
+          "tr": "temel, basit"
+        },
+        {
+          "word": "jerry-built",
+          "tr": "çürük, özensiz yapılmış"
+        }
+      ],
+      "caution": "«Rough and ready» bir şeyin kaba ve özensiz yapıldığını kabul eder ama yine de işe yaradığını, yeterli olduğunu ima eder; «makeshift» ise geçici bir çözüm olduğunu ve asıl amacın yerini tam tutmadığını vurgular. «Crude» daha olumsuzdur ve ham, ilkel bir niteliği eleştirir; aceleyle yapılmış ama iş gören bir barınağı anlatırken «rough and ready» daha dengeli ve olumlu bir tondadır.",
+      "ieltsExample": "Volunteers built a rough and ready shelter from old boards to protect the rescued animals from the rain."
+    },
+    {
+      "id": "stark",
+      "word": "stark",
+      "pos": "SIFAT",
+      "trMeaning": "çarpıcı, keskin, sert",
+      "trExplanation": "Genellikle bir zıtlığı ya da farkı çok belirgin ve çıplak biçimde ortaya koyan anlamındadır.",
+      "enDefinition": "very clear and impossible to ignore, often describing a sharp contrast",
+      "example": {
+        "en": "There is a stark contrast between the luxury flats and the crowded homes nearby.",
+        "tr": "Lüks dairelerle yakındaki kalabalık evler arasında çarpıcı bir zıtlık var.",
+        "highlight": "stark"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Farklılıkları güçlü biçimde vurgulayan bu sıfat, karşılaştırma yazılarında üslubu güçlendirir.",
+      "ieltsHow": "Writing Task 2'de gelir ve konut farklarını tartışırken ve Reading'de sosyal analiz metinlerinde geçer.",
+      "usageNote": "Genellikle «a stark contrast», «a stark difference», «a stark reminder» gibi kalıplarla kullanılır; bir şeyin sert, çıplak ve göz ardı edilemeyecek kadar açık olduğunu ya da iki şey arasındaki keskin zıtlığı vurgular.",
+      "usageExamples": [
+        "a stark contrast",
+        "a stark difference",
+        "a stark reminder"
+      ],
+      "synonyms": [
+        {
+          "word": "sharp",
+          "tr": "keskin, belirgin"
+        },
+        {
+          "word": "pronounced",
+          "tr": "belirgin, göze çarpan"
+        },
+        {
+          "word": "vivid",
+          "tr": "canlı, çarpıcı"
+        },
+        {
+          "word": "unmistakable",
+          "tr": "açık, tartışmasız"
+        },
+        {
+          "word": "glaring",
+          "tr": "göze batan, apaçık"
+        }
+      ],
+      "caution": "«Stark» iki şey arasındaki zıtlığın ya da gerçeğin çarpıcı ve sert biçimde ortaya çıktığını anlatır; «clear» ise bir şeyin kolayca anlaşıldığını ifade eden daha zayıf ve nötr bir kelimedir. «Sharp» bir artış ya da düşüş için de kullanılabilirken «stark» gözle görülür bir karşıtlığı ya da çıplak gerçeği vurgular; lüks konutlarla gecekondular arasındaki uçurumu anlatırken «stark contrast» en güçlü kalıptır.",
+      "ieltsExample": "The report reveals a stark gap between the quality of schools in wealthy suburbs and those in deprived areas."
+    },
+    {
+      "id": "pejorative",
+      "word": "pejorative",
+      "pos": "SIFAT",
+      "trMeaning": "aşağılayıcı, küçümseyici, onur kırıcı",
+      "trExplanation": "Bir kişiyi ya da şeyi küçümseyen, kaba veya hakaret içeren bir sözü tarif eder.",
+      "enDefinition": "expressing criticism or disapproval in a way that is insulting",
+      "example": {
+        "en": "The word 'slum' is a pejorative term that many residents find offensive.",
+        "tr": "'Gecekondu mahallesi' birçok sakinin rencide edici bulduğu aşağılayıcı bir terimdir.",
+        "highlight": "pejorative"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Dilin nasıl kullanıldığını incelikle değerlendirmeyi sağlayan ileri seviye bir sıfattır.",
+      "ieltsHow": "Reading'de dil ve toplum metinlerinde ve Speaking Part 3'te kullanılan ifadelerin tonunu tartışırken geçer.",
+      "usageNote": "Bir kelimenin ya da ifadenin aşağılayıcı, küçümseyici veya onur kırıcı bir anlam taşıdığını belirtmek için kullanılır; «a pejorative term», «a pejorative label», «pejorative language» gibi tamlamalarla dil ve toplum tartışmalarında geçer.",
+      "usageExamples": [
+        "a pejorative term",
+        "a pejorative label",
+        "pejorative language"
+      ],
+      "synonyms": [
+        {
+          "word": "derogatory",
+          "tr": "küçümseyici, aşağılayıcı"
+        },
+        {
+          "word": "disparaging",
+          "tr": "küçük düşürücü, hor gören"
+        },
+        {
+          "word": "belittling",
+          "tr": "küçümseyen, değersizleştiren"
+        },
+        {
+          "word": "insulting",
+          "tr": "onur kırıcı, hakaret içeren"
+        },
+        {
+          "word": "dismissive",
+          "tr": "önemsemeyen, küçümseyici"
+        }
+      ],
+      "caution": "«Pejorative» bir sıfat olarak daha çok kelimeler, terimler ve etiketler için kullanılır ve onların aşağılayıcı bir anlam yüklendiğini belirtir; «insulting» ise doğrudan kişiye yönelen hakaret içerikli sözler için daha geneldir. «Dismissive» bir fikri ya da kişiyi değersiz görüp ciddiye almamayı anlatır, dilsel aşağılama anlamı taşımaz; «pejorative term» kalıbı akademik ve dilbilimsel bir tonda en isabetli kullanımdır.",
+      "ieltsExample": "The word 'shanty town' is often considered pejorative because it reduces complex communities to a single negative image."
+    },
+    {
+      "id": "cherished",
+      "word": "cherished",
+      "pos": "SIFAT",
+      "trMeaning": "çok değerli, sevilen",
+      "trExplanation": "Bir kişi için derin sevgi ve özenle korunan, kıymet verilen şeyleri tarif eder.",
+      "enDefinition": "loved and deeply valued, often because of special memories or care",
+      "example": {
+        "en": "The family home holds cherished memories for everyone who grew up there.",
+        "tr": "Aile evi, orada büyüyen herkes için çok değerli anılar barındırır.",
+        "highlight": "cherished"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Duygusal değeri olan şeyleri anlatırken kullanılan sıcak bir sıfat olarak konuşmaya derinlik katar.",
+      "ieltsHow": "Speaking Part 2'de önemli bir eşyayı ya da yeri anlatırken ve Reading'de anı metinlerinde geçer.",
+      "usageNote": "Sevgiyle, özenle ve derin bir değer verilerek korunan anıları, gelenekleri ya da eşyaları anlatır; «cherished memories», «a cherished possession», «cherished family traditions» gibi ifadelerle duygusal anlatımlarda geçer.",
+      "usageExamples": [
+        "cherished memories",
+        "cherished family traditions",
+        "a cherished possession"
+      ],
+      "synonyms": [
+        {
+          "word": "treasured",
+          "tr": "çok değerli, özenle saklanan"
+        },
+        {
+          "word": "prized",
+          "tr": "kıymetli, değer verilen"
+        },
+        {
+          "word": "beloved",
+          "tr": "sevilen, aziz"
+        },
+        {
+          "word": "precious",
+          "tr": "değerli, kıymetli"
+        },
+        {
+          "word": "esteemed",
+          "tr": "saygı duyulan, itibarlı"
+        }
+      ],
+      "caution": "«Cherished» bir şeyin yalnızca değerli değil, aynı zamanda sevgiyle ve özenle korunduğunu, çoğu kez duygusal bir anlam taşıdığını vurgular; «valuable» ise maddi değer ya da yararlılık anlamına gelir. «Prized» bir şeyin nadir ya da başarıyla elde edilmiş olduğu için çok değerli sayıldığını ima eder; anılardan ya da aile geleneklerinden söz ederken «cherished» en içten ve duygusal sözcüktür.",
+      "ieltsExample": "Many older residents still hold cherished memories of the close-knit neighbourhood that once stood here."
+    },
+    {
+      "id": "utopian",
+      "word": "utopian",
+      "pos": "SIFAT",
+      "trMeaning": "ütopyacı, hayal ürünü ideal",
+      "trExplanation": "Gerçekte ulaşılması zor olan, kusursuz ve ideal bir düzen ya da fikri tarif eder.",
+      "enDefinition": "imagining a perfect society or situation that is unrealistic in practice",
+      "example": {
+        "en": "The plan for a city with no cars at all seems utopian to many planners.",
+        "tr": "Hiç arabası olmayan bir şehir planı birçok plancıya ütopyacı geliyor.",
+        "highlight": "utopian"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Gerçekçi olmayan çözümleri eleştirirken kullanılan akademik bir sıfat olarak argümanı güçlendirir.",
+      "ieltsHow": "Writing Task 2'de aşırı iyimser önerileri eleştirirken ve Reading'de toplum kuramı metinlerinde geçer.",
+      "usageNote": "Kusursuz ama gerçekleşmesi güç, hayal ürünü toplum ya da tasarıları anlatır; «a utopian vision», «a utopian ideal», «utopian thinking» gibi ifadelerle eleştirel ve fütüristik metinlerde geçer.",
+      "usageExamples": [
+        "a utopian vision",
+        "a utopian ideal",
+        "utopian thinking"
+      ],
+      "synonyms": [
+        {
+          "word": "idealistic",
+          "tr": "idealist, ülkücü"
+        },
+        {
+          "word": "visionary",
+          "tr": "hayal gücüne dayalı, ileri görüşlü"
+        },
+        {
+          "word": "fanciful",
+          "tr": "hayal ürünü, kurmaca"
+        },
+        {
+          "word": "unrealistic",
+          "tr": "gerçekçi olmayan"
+        },
+        {
+          "word": "impractical",
+          "tr": "uygulanamaz, kullanışsız"
+        }
+      ],
+      "caution": "«Utopian» kusursuzluk arayışını gerçekdışılık suçlamasıyla birlikte anlatır, bu yüzden çoğu zaman hafif eleştirel bir ton taşır; «idealistic» ise yüksek idealleri olan kişiler ya da görüşler için daha olumlu ve nötrdür. «Unrealistic» yalnızca gerçekleşme olasılığının düşük olduğunu söyler; 'her sorunu kökten çözen kusursuz bir şehir' tasarısını eleştirel bir dille nitelemek için «utopian» daha edebî ve etkilidir.",
+      "ieltsExample": "Critics dismissed the proposal for a car-free city centre as a utopian vision that ignored the needs of commuters."
+    },
+    {
+      "id": "blur",
+      "word": "blur",
+      "pos": "FİİL",
+      "trMeaning": "bulanıklaştırmak, belirsizleştirmek",
+      "trExplanation": "Bir şeyi görülmesi ya da anlaşılması zor, bulanık hâle getirmektir.",
+      "enDefinition": "to make something difficult to see or understand clearly, or less distinct",
+      "example": {
+        "en": "Thick steam from the shower began to blur the mirror.",
+        "tr": "Duştan gelen yoğun buhar aynayı bulanıklaştırmaya başladı.",
+        "highlight": "blur"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Görme duyusuyla ilgili betimlemelerde kullanılan canlı bir fiil olarak anlatıma derinlik katar.",
+      "ieltsHow": "Speaking Part 2'de bir manzarayı tarif ederken ve Reading'de betimleyici metinlerde geçer.",
+      "usageNote": "Bir şeyi bulanık ve belirsiz hâle getiren ya da mecazî olarak sınırları, farkları belirsizleştiren anlamında kullanılan bir fiildir; «blur the line between...», «blur the distinction», «blur the boundary» kalıplarıyla sık geçer.",
+      "usageExamples": [
+        "blur the distinction",
+        "blur the line between",
+        "blur the boundary"
+      ],
+      "synonyms": [
+        {
+          "word": "obscure",
+          "tr": "gizlemek, belirsizleştirmek"
+        },
+        {
+          "word": "cloud",
+          "tr": "bulandırmak, gölgelemek"
+        },
+        {
+          "word": "dim",
+          "tr": "gölgelemek, zayıflatmak"
+        },
+        {
+          "word": "muddy",
+          "tr": "bulandırmak, karıştırmak"
+        },
+        {
+          "word": "soften",
+          "tr": "yumuşatmak, belirsiz kılmak"
+        }
+      ],
+      "caution": "«Blur» hem fiziksel görüntünün hem de soyut sınırların ve kavramların belirsizleşmesini anlatır; «obscure» ise bir şeyi bilinçli olarak gizlemek ya da anlaşılmasını zorlaştırmak tonunu taşır. «Cloud» daha çok yargıyı ya da düşünceyi olumsuz yönde bulanıklaştırmak için kullanılır; iki kavram arasındaki sınırın giderek belirsizleştiğini anlatırken «blur the line between» en doğal kalıptır.",
+      "ieltsExample": "Working from home has tended to blur the line between professional and private life for many employees."
+    },
+    {
+      "id": "deployment",
+      "word": "deployment",
+      "pos": "İSİM",
+      "trMeaning": "kullanıma sunma, konuşlandırma",
+      "trExplanation": "Bir kaynağın ya da kişinin etkili olacak biçimde bir işte kullanılmasıdır.",
+      "enDefinition": "the effective use or placement of resources, equipment, or people for a purpose",
+      "example": {
+        "en": "The deployment of new insulation cut the building's heating costs considerably.",
+        "tr": "Yeni yalıtımın kullanıma sunulması binanın ısınma maliyetlerini önemli ölçüde düşürdü.",
+        "highlight": "deployment"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kaynakların verimli kullanımını anlatan resmi bir isim olarak akademik metinlerde öne çıkar.",
+      "ieltsHow": "Writing Task 2'de teknoloji ve enerji yatırımlarını tartışırken ve Reading'de savunma ve ekonomi metinlerinde geçer.",
+      "usageNote": "Kaynakların, ekipmanın ya da personelin belirli bir amaç doğrultusunda etkili biçimde kullanılması veya yerleştirilmesi sürecini anlatır; «the deployment of resources», «the deployment of technology», «troop deployment» gibi tamlamalarla resmî ve teknik metinlerde geçer.",
+      "usageExamples": [
+        "the deployment of resources",
+        "the deployment of technology",
+        "strategic deployment"
+      ],
+      "synonyms": [
+        {
+          "word": "utilisation",
+          "tr": "kullanıma sunma, yararlanma"
+        },
+        {
+          "word": "implementation",
+          "tr": "uygulamaya koyma, hayata geçirme"
+        },
+        {
+          "word": "positioning",
+          "tr": "konumlandırma, yerleştirme"
+        },
+        {
+          "word": "distribution",
+          "tr": "dağıtım, yerleştirme"
+        },
+        {
+          "word": "stationing",
+          "tr": "konuşlandırma, mevzilendirme"
+        }
+      ],
+      "caution": "«Deployment» özellikle teknoloji, ekipman ve personelin etkin biçimde kullanıma sokulmasını anlatır ve askerî, kurumsal ya da teknolojik bir ton taşır; «use» ise her türlü kullanım için geçerli olan nötr ve genel kelimedir. «Implementation» bir planın ya da politikanın uygulamaya geçirilmesini vurgular; yeni teknolojinin ya da kaynakların sahaya yerleştirilmesinden söz ederken «deployment» daha isabetli ve ileri seviye bir terimdir.",
+      "ieltsExample": "The rapid deployment of solar panels on public buildings has substantially reduced the city's dependence on fossil fuels."
+    },
+    {
+      "id": "rosy",
+      "word": "rosy",
+      "pos": "SIFAT",
+      "trMeaning": "iyimser, pembe, umut verici",
+      "trExplanation": "Bir durumun geleceğini olduğundan daha olumlu ve parlak gösteren anlamındadır.",
+      "enDefinition": "seeming more hopeful, bright, and positive than the real situation",
+      "example": {
+        "en": "The report paints a rosy picture of the housing market, but prices remain very high.",
+        "tr": "Rapor konut piyasasının pembe bir tablosunu çiziyor, ancak fiyatlar hâlâ çok yüksek.",
+        "highlight": "rosy"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Aşırı iyimser bakış açılarını eleştirirken kullanılan doğal bir deyimsel sıfattır.",
+      "ieltsHow": "Writing Task 2'de iyimser tahminleri değerlendirirken ve Reading'de ekonomi metinlerinde geçer.",
+      "usageNote": "Bir durumu olduğundan daha olumlu ve umut verici gösteren anlamında, genellikle «paint a rosy picture», «a rosy future», «rosy prospects» gibi kalıplarla kullanılır ve çoğu zaman gerçekle örtüşmeyen bir iyimserliği eleştirir.",
+      "usageExamples": [
+        "paint a rosy picture",
+        "a rosy future",
+        "rosy prospects"
+      ],
+      "synonyms": [
+        {
+          "word": "optimistic",
+          "tr": "iyimser, umutlu"
+        },
+        {
+          "word": "promising",
+          "tr": "umut verici, gelecek vadeden"
+        },
+        {
+          "word": "favourable",
+          "tr": "elverişli, olumlu"
+        },
+        {
+          "word": "hopeful",
+          "tr": "umut dolu, umut veren"
+        },
+        {
+          "word": "bright",
+          "tr": "parlak, aydınlık"
+        }
+      ],
+      "caution": "«Rosy» gerçekçi olmayan ya da abartılı bir iyimserliği ima eder ve çoğu zaman eleştirel bir ton taşır; «optimistic» ise nötr ya da olumlu bir iyimserliği ifade eder. «Promising» gerçekten umut vaat eden bir durumu anlatır; bir raporun ya da vaadin gerçeği gizleyen aşırı pembe bir tablo çizdiğini vurgulamak istiyorsanız «rosy» en yerinde sözcüktür.",
+      "ieltsExample": "Official reports often paint a rosy picture of urban renewal, while local residents complain about rising rents."
+    },
+    {
+      "id": "exhort",
+      "word": "exhort",
+      "pos": "FİİL",
+      "trMeaning": "teşvik etmek, güçlü ikna",
+      "trExplanation": "Birini bir şey yapmaya güçlü biçimde ikna etmeye ya da cesaretlendirmeye çalışmaktır.",
+      "enDefinition": "to try hard to persuade or strongly encourage someone to do something",
+      "example": {
+        "en": "Campaigners exhorted residents to use less water during the long drought.",
+        "tr": "Kampanyacılar uzun kuraklık döneminde sakinleri daha az su kullanmaya teşvik etti.",
+        "highlight": "exhorted"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Güçlü ikna eylemlerini anlatan nadir bir fiil olarak kelime bilgisini üst seviyeye taşır.",
+      "ieltsHow": "Reading'de kampanya ve konuşma metinlerinde ve Writing Task 2'de kamuoyu çağrılarını anlatırken geçer.",
+      "usageNote": "Birini bir şeyi yapmaya güçlü ve ısrarlı biçimde ikna etmeye çalışmayı anlatır; genellikle «exhort somebody to do something» yapısıyla ve resmî ya da edebî bir tonda kullanılır.",
+      "usageExamples": [
+        "exhort citizens to save water",
+        "exhort someone to act",
+        "publicly exhort voters"
+      ],
+      "synonyms": [
+        {
+          "word": "urge",
+          "tr": "şiddetle tavsiye etmek, sıkıştırmak"
+        },
+        {
+          "word": "encourage",
+          "tr": "teşvik etmek, yüreklendirmek"
+        },
+        {
+          "word": "beseech",
+          "tr": "yalvarmak, çok rica etmek"
+        },
+        {
+          "word": "call on",
+          "tr": "çağrıda bulunmak"
+        },
+        {
+          "word": "press",
+          "tr": "baskı yapmak, zorlamak"
+        }
+      ],
+      "caution": "«Exhort» birine yapması gereken şeyi güçlü, ciddi ve çoğu zaman ahlaki bir dille telkin etmeyi anlatır ve resmî, vaaz tonlu bir kayıt taşır; «encourage» ise daha yumuşak ve olumlu bir destek anlamına gelir. «Urge» daha yaygın ve nötrdür ama ısrarın şiddetini daha az hissettirir; kampanya çağrılarında ya da konuşmalarda kalabalığı harekete geçirmeye çalışırken «exhort» çok güçlü bir seçimdir.",
+      "ieltsExample": "At the end of the speech, the mayor exhorted residents to adopt stricter water-saving habits in their homes."
+    },
+    {
+      "id": "self-indulgent",
+      "word": "self-indulgent",
+      "pos": "SIFAT",
+      "trMeaning": "kendine düşkün, keyfine düşkün",
+      "trExplanation": "Sadece hoşuna giden şeyleri yapmaktan kaçınmayan, kendini şımartan anlamındadır.",
+      "enDefinition": "allowing yourself to enjoy whatever you like, often without limits or restraint",
+      "example": {
+        "en": "Staying in a five-star hotel for one weekend felt wonderfully self-indulgent.",
+        "tr": "Bir hafta sonu için beş yıldızlı otelde kalmak harika bir keyfine düşkünlük gibi geldi.",
+        "highlight": "self-indulgent"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Tüketim ve lüks alışkanlıklarını nüanslı biçimde betimleyen ileri seviye bir sıfattır.",
+      "ieltsHow": "Speaking Part 2'de unutulmaz bir tatili anlatırken ve Reading'de yaşam tarzı metinlerinde geçer.",
+      "usageNote": "Kendi rahatını ve zevkini sınır tanımadan öne alan tavırları ya da keyif amaçlı aşırı harcamaları anlatır; «self-indulgent lifestyle», «self-indulgent treat», «a little self-indulgent» gibi ifadelerle eleştirel ya da şakacı bir tonda kullanılır.",
+      "usageExamples": [
+        "a self-indulgent lifestyle",
+        "self-indulgent spending",
+        "a self-indulgent treat"
+      ],
+      "synonyms": [
+        {
+          "word": "hedonistic",
+          "tr": "hazcı, zevk düşkünü"
+        },
+        {
+          "word": "sybaritic",
+          "tr": "lüks ve zevk düşkünü"
+        },
+        {
+          "word": "decadent",
+          "tr": "aşırı zevke dalmış, çökmüş"
+        },
+        {
+          "word": "excessive",
+          "tr": "aşırı, ölçüsüz"
+        },
+        {
+          "word": "extravagant",
+          "tr": "savurgan, aşırı harcayan"
+        }
+      ],
+      "caution": "«Self-indulgent» kişinin kendi zevkine aşırı düşkünlüğünü ve bu uğurda ölçüyü kaçırmasını eleştirir; «luxurious» ise lüksü ve konforu olumlu bir nitelik olarak anlatır. «Hedonistic» daha felsefi ve güçlü bir hazcılık tanımıdır; pahalı bir otel tatilinin aşırı, keyfi bir kaçamak olduğunu hafif bir suçlamayla söylemek için «self-indulgent» çok doğaldır.",
+      "ieltsExample": "Spending a whole week in a luxury spa hotel might seem self-indulgent, yet many people view it as necessary rest."
+    },
+    {
+      "id": "free-rein",
+      "word": "free rein",
+      "pos": "İFADE",
+      "trMeaning": "tam özgürlük, serbest bırakma",
+      "trExplanation": "Bir kişinin istediği gibi davranması, söylemesi ya da hissetmesi için tanınan sınırsız özgürlüktür.",
+      "enDefinition": "the freedom to act, speak, or make decisions as you wish without limits",
+      "example": {
+        "en": "The young architect was given free rein to redesign the entire building.",
+        "tr": "Genç mimara tüm binayı yeniden tasarlaması için tam özgürlük verildi.",
+        "highlight": "free rein"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Özgürlük ve yetki kavramlarını anlatan deyimsel bir ifade olarak konuşma ve yazıda akıcılık sağlar.",
+      "ieltsHow": "Writing Task 2'de ebeveynlik ve özgürlük konularında ve Reading'de yönetim metinlerinde geçer.",
+      "usageNote": "Birine istediği gibi davranması, karar vermesi ya da bir işi kendi yöntemiyle yürütmesi için tanınan sınırsız özgürlüğü anlatır; genellikle «give someone free rein», «have free rein», «free rein to do something» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "give architects free rein",
+        "have free rein",
+        "free rein to redesign"
+      ],
+      "synonyms": [
+        {
+          "word": "free hand",
+          "tr": "serbest el, geniş takdir yetkisi"
+        },
+        {
+          "word": "carte blanche",
+          "tr": "sınırsız yetki, koşulsuz onay"
+        },
+        {
+          "word": "unlimited freedom",
+          "tr": "sınırsız özgürlük"
+        },
+        {
+          "word": "licence",
+          "tr": "serbestlik, izin"
+        },
+        {
+          "word": "leeway",
+          "tr": "hareket serbestisi, tolerans"
+        }
+      ],
+      "caution": "«Free rein» birine bir işi istediği gibi yönetmesi için verilen geniş takdir yetkisini vurgular ve sıklıkla olumlu bir yaratıcılık tonu taşır; «carte blanche» ise daha güçlü bir sınırsız yetki ve koşulsuz onay anlamına gelir, bazen olumsuz bir çağrışım yaratır. «Free hand» ile yakın anlamlı olmakla birlikte «free rein» yaratıcı özgürlük bağlamında daha canlı ve edebîdir.",
+      "ieltsExample": "When the young designer was given free rein, she transformed the old factory into a bright open-plan studio."
+    },
+    {
+      "id": "spa",
+      "word": "spa",
+      "pos": "İSİM",
+      "trMeaning": "kaplıca, termal dinlenme tesisi",
+      "trExplanation": "İnsanların şifalı sularla yıkanıp dinlendiği sağlık ve dinlenme yeridir.",
+      "enDefinition": "a place with pools or hot spring water where people relax and improve their health",
+      "example": {
+        "en": "The hotel's spa offers warm pools, massages, and herbal teas.",
+        "tr": "Otelin kaplıcası sıcak havuzlar, masajlar ve bitki çayları sunuyor.",
+        "highlight": "spa"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Turizm ve dinlenme konularında sık geçen bu kelime, konaklama sorularında doğal bir cevap sağlar.",
+      "ieltsHow": "Listening'de otel ve tatil planlarında ve Speaking Part 1'de tatil alışkanlıklarını anlatırken geçer.",
+      "usageNote": "İnsanların termal su, masaj ve bakım hizmetleriyle dinlenip sağlığına kavuştuğu tesisleri anlatır; «a hotel spa», «a health spa», «a spa town» gibi ifadelerle turizm ve konaklama metinlerinde geçer.",
+      "usageExamples": [
+        "a luxury hotel spa",
+        "a health spa",
+        "a thermal spa town"
+      ],
+      "synonyms": [
+        {
+          "word": "wellness centre",
+          "tr": "sağlıklı yaşam merkezi"
+        },
+        {
+          "word": "health resort",
+          "tr": "sağlık tesisi, kaplıca"
+        },
+        {
+          "word": "thermal baths",
+          "tr": "termal banyolar, kaplıca"
+        },
+        {
+          "word": "sanatorium",
+          "tr": "sanatoryum, sağlık yurdu"
+        },
+        {
+          "word": "hydrotherapy centre",
+          "tr": "hidroterapi merkezi"
+        }
+      ],
+      "caution": "«Spa» günümüzde çoğunlukla otellerin içindeki lüks dinlenme ve bakım tesisleri için kullanılır; «thermal baths» ise doğal sıcak su kaynaklarından yararlanılan tarihi kaplıcaları anlatır. «Health resort» daha resmî ve geniş kapsamlı bir sağlık turizmi terimidir; masaj, havuz ve bakım hizmetlerinin birlikte sunulduğu otel olanaklarından söz ederken «spa» en doğal kelimedir.",
+      "ieltsExample": "After a tiring week of sightseeing, many tourists visit the hotel spa to relax their muscles."
+    },
+    {
+      "id": "discotheque",
+      "word": "discotheque",
+      "pos": "İSİM",
+      "trMeaning": "gece kulübü, diskotek",
+      "trExplanation": "İnsanların müzik eşliğinde dans ettiği eğlence yeridir.",
+      "enDefinition": "a club or place where people dance to recorded music",
+      "example": {
+        "en": "The seaside town has a popular discotheque that stays open until dawn.",
+        "tr": "Sahil kasabasında sabaha kadar açık kalan popüler bir diskotek var.",
+        "highlight": "discotheque"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Eğlence ve serbest zaman konularında bilinen 'club' kelimesinin resmî karşılığını kullanmak kelime çeşitliliği sağlar.",
+      "ieltsHow": "Speaking'de boş zaman etkinliklerinden bahsederken ve Listening'de kasaba tanıtımlarında geçer.",
+      "usageNote": "Genellikle kayıtlı müzik eşliğinde dans edilen gece kulübünü anlatır; «a popular discotheque», «go to a discotheque», «discotheque music» gibi ifadelerle turizm, eğlence ve kültür metinlerinde geçer, günlük dilde kısaca «disco» denir.",
+      "usageExamples": [
+        "a popular discotheque",
+        "a crowded discotheque",
+        "go to a discotheque"
+      ],
+      "synonyms": [
+        {
+          "word": "nightclub",
+          "tr": "gece kulübü"
+        },
+        {
+          "word": "disco",
+          "tr": "disko, gece kulübü"
+        },
+        {
+          "word": "dance club",
+          "tr": "dans kulübü"
+        },
+        {
+          "word": "nightspot",
+          "tr": "gece eğlence yeri"
+        },
+        {
+          "word": "cabaret",
+          "tr": "kabare, eğlence kulübü"
+        }
+      ],
+      "caution": "«Discotheque» özellikle kayıtlı müziğe göre dans edilen kulüpleri anlatır ve kulağa 1970'lerden kalma, biraz eski moda bir ton verir; «nightclub» ise canlı sahne gösterileri, içki ve dans içeren daha genel ve güncel bir mekândır. Modern konuşma ve turizm metinlerinde genellikle kısa biçimi «disco» ya da «club» tercih edilir; tarihî ya da resmî bir anlatımda «discotheque» uygun düşer.",
+      "ieltsExample": "The seaside town offers a wide range of evening entertainment, from family restaurants to a popular discotheque."
+    },
+    {
+      "id": "ebb",
+      "word": "ebb",
+      "pos": "FİİL",
+      "trMeaning": "zayıflamak, azalmak, dinmek",
+      "trExplanation": "Bir duygunun, gücün ya da etkinin giderek azalması ve zayıflamasıdır.",
+      "enDefinition": "to gradually become weaker or less intense until it fades away",
+      "example": {
+        "en": "Public interest in the old building project began to ebb after the election.",
+        "tr": "Eski bina projesine olan kamu ilgisi seçimden sonra azalmaya başladı.",
+        "highlight": "ebb"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Azalma eğilimini anlatan edebî bir fiil olarak okuma ve yazıda üslubu güçlendirir.",
+      "ieltsHow": "Reading'de toplumsal değişim metinlerinde ve Writing Task 2'de ilgi ve destek azalışını anlatırken geçer.",
+      "usageNote": "Bir duygunun, ilginin ya da gücün giderek zayıflayıp azalmasını anlatır; «begin to ebb», «ebb away», «enthusiasm ebbed» kalıplarıyla kullanılır; isim olarak «at a low ebb» ifadesi de yaygındır.",
+      "usageExamples": [
+        "begin to ebb",
+        "enthusiasm ebbed away",
+        "at a low ebb"
+      ],
+      "synonyms": [
+        {
+          "word": "fade",
+          "tr": "solmak, zayıflamak"
+        },
+        {
+          "word": "subside",
+          "tr": "yatışmak, dinmek"
+        },
+        {
+          "word": "dwindle",
+          "tr": "azalmak, küçülmek"
+        },
+        {
+          "word": "recede",
+          "tr": "geri çekilmek, uzaklaşmak"
+        },
+        {
+          "word": "wane",
+          "tr": "zayıflamak, azalmak"
+        }
+      ],
+      "caution": "«Ebb» bir duygunun, ilginin ya da enerjinin yavaş yavaş, dalga gibi çekilerek zayıflamasını anlatır ve edebî bir güzellik taşır; «decrease» ise sayısal ve ölçülebilir azalışlar için kullanılan nötr ve genel bir fiildir. «Dwindle» miktarın giderek tükenmesini vurgular, «wane» ise genellikle güç, etki ya da ışık için kullanılır; kamu ilgisinin zamanla sönümlenmesini anlatırken «ebb away» çok etkileyicidir.",
+      "ieltsExample": "Public enthusiasm for the new museum ebbed quickly once visitors had to pay higher entry fees."
+    },
+    {
+      "id": "hectic",
+      "word": "hectic",
+      "pos": "SIFAT",
+      "trMeaning": "yoğun, telaşlı, hareketli",
+      "trExplanation": "Çok fazla hareketlilik ve işle dolu, telaşlı bir yaşamı ya da dönemi tarif eder.",
+      "enDefinition": "very busy and full of fast, exciting, or tiring activity",
+      "example": {
+        "en": "After a hectic week at work, she escaped to her quiet cottage in the hills.",
+        "tr": "İşteki yoğun bir haftanın ardından tepelerdeki sessiz kır evine kaçtı.",
+        "highlight": "hectic"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Yoğun yaşam temposunu anlatan yaygın bir sıfat olarak konuşmada akıcı ve doğal bir cevap sağlar.",
+      "ieltsHow": "Speaking Part 1'de günlük rutininizi anlatırken ve Listening'de iş ve okul hayatı konuşmalarında geçer.",
+      "usageNote": "Çok yoğun, telaşlı ve yorucu bir tempoyu anlatır; genellikle «a hectic schedule», «a hectic week», «a hectic lifestyle» gibi kalıplarla konuşma ve günlük yaşam anlatımlarında kullanılır.",
+      "usageExamples": [
+        "a hectic schedule",
+        "a hectic week",
+        "an increasingly hectic lifestyle"
+      ],
+      "synonyms": [
+        {
+          "word": "frantic",
+          "tr": "telaşlı, çılgınca"
+        },
+        {
+          "word": "frenetic",
+          "tr": "aşırı hareketli, hummalı"
+        },
+        {
+          "word": "chaotic",
+          "tr": "kargaşalı, düzensiz"
+        },
+        {
+          "word": "busy",
+          "tr": "yoğun, işi başından aşkın"
+        },
+        {
+          "word": "turbulent",
+          "tr": "çalkantılı, karışık"
+        }
+      ],
+      "caution": "«Hectic» bir dönemin yoğun, hızlı ve yorucu olduğunu anlatır ama kaos ya da panik tonu taşımaz; «frantic» ise telaş ve paniğin eşlik ettiği çılgınca bir aceleyi vurgular. «Chaotic» düzensizlik ve kontrolsüzlük ima eder; programı dolu ama bir biçimde yürüyen yoğun bir haftayı anlatırken «hectic» en doğal ve ölçülü sözcüktür.",
+      "ieltsExample": "After a hectic week of meetings and deadlines, I always spend Sunday morning resting at home."
+    },
+    {
+      "id": "imperative",
+      "word": "imperative",
+      "pos": "SIFAT",
+      "trMeaning": "zorunlu, hayati önem taşıyan",
+      "trExplanation": "Bir şeyin son derece önemli ya da acil olduğunu belirten sıfattır.",
+      "enDefinition": "extremely important and urgent, needing immediate attention or action",
+      "example": {
+        "en": "It is imperative that city planners build more affordable homes this decade.",
+        "tr": "Şehir plancılarının bu on yılda daha fazla uygun fiyatlı konut inşa etmesi zorunludur.",
+        "highlight": "imperative"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Acil öncelikleri vurgulayan güçlü bir sıfat olarak yazıda ikna ediciliği artırır.",
+      "ieltsHow": "Writing Task 2'de çözüm önerilerini vurgularken ve Reading'de politika metinlerinde geçer.",
+      "usageNote": "Bir şeyin hayati önem taşıdığını ve acil eylem gerektirdiğini anlatır; sıklıkla «it is imperative that...» (ardından yalın fiil ya da should gelir) ve «an imperative need» gibi yapılarla resmî ve akademik bir tonda kullanılır.",
+      "usageExamples": [
+        "it is imperative that",
+        "an imperative need",
+        "imperative to act now"
+      ],
+      "synonyms": [
+        {
+          "word": "essential",
+          "tr": "zorunlu, temel, esas"
+        },
+        {
+          "word": "crucial",
+          "tr": "çok önemli, kritik"
+        },
+        {
+          "word": "vital",
+          "tr": "hayati, yaşamsal"
+        },
+        {
+          "word": "urgent",
+          "tr": "acil, ivedi"
+        },
+        {
+          "word": "indispensable",
+          "tr": "vazgeçilmez, zaruri"
+        }
+      ],
+      "caution": "«Imperative» bir şeyin yalnızca önemli değil, acilen ve kaçınılmaz biçimde yapılması gerektiğini vurgular ve resmî bir kayıt taşır; «important» çok daha genel ve zayıftır. «Urgent» aciliyeti öne çıkarır ama her zaman hayati zorunluluk anlamı taşımaz; «it is imperative that governments act» gibi politika çağrılarında en güçlü ve otoriter ifade «imperative» ile kurulur.",
+      "ieltsExample": "It is imperative that governments invest in public transport before traffic congestion becomes completely unmanageable."
+    },
+    {
+      "id": "envisage",
+      "word": "envisage",
+      "pos": "FİİL",
+      "trMeaning": "öngörmek, tasavvur etmek",
+      "trExplanation": "Bir şeyi zihinde canlandırmak ya da gelecekte nasıl olacağını hayal etmektir.",
+      "enDefinition": "to imagine or picture something as a future possibility or plan",
+      "example": {
+        "en": "The architects envisage a neighbourhood where every home has a rooftop garden.",
+        "tr": "Mimarlar her evin çatı bahçesi olduğu bir mahalle öngörüyor.",
+        "highlight": "envisage"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Geleceğe dair plan ve hayalleri anlatan akademik bir fiil olarak yazıya derinlik katar.",
+      "ieltsHow": "Writing Task 2'de gelecekteki şehirleri anlatırken ve Reading'de planlama metinlerinde geçer.",
+      "usageNote": "Gelecekteki bir olasılığı ya da planı zihninde canlandırıp öngörmeyi anlatır; İngiliz İngilizcesinde yaygındır (Amerikan İngilizcesinde «envision»), «envisage a future», «envisage that...», «be envisaged as» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "envisage a future",
+        "envisage a greener city",
+        "envisage a car-free centre"
+      ],
+      "synonyms": [
+        {
+          "word": "envision",
+          "tr": "öngörmek, zihninde canlandırmak"
+        },
+        {
+          "word": "foresee",
+          "tr": "öngörmek, tahmin etmek"
+        },
+        {
+          "word": "imagine",
+          "tr": "hayal etmek, tasavvur etmek"
+        },
+        {
+          "word": "picture",
+          "tr": "gözünde canlandırmak"
+        },
+        {
+          "word": "anticipate",
+          "tr": "beklemek, öngörmek"
+        }
+      ],
+      "caution": "«Envisage» bir planı ya da gelecekteki durumu zihinde tasarlayıp öngörmeyi anlatır ve İngiliz İngilizcesine özgü resmî bir tondadır; Amerikan İngilizcesinde aynı anlam için «envision» tercih edilir. «Predict» daha çok verilere dayalı tahmin anlamına gelir, hayal gücü ve planlama boyutu taşımaz; mimarların ya da politikacıların gelecekteki bir şehri nasıl tasarladığını anlatırken «envisage» en isabetli fiildir.",
+      "ieltsExample": "Planners envisage a future in which most residents can reach shops and schools on foot or by bicycle."
+    },
+    {
+      "id": "consumerism",
+      "word": "consumerism",
+      "pos": "İSİM",
+      "trMeaning": "tüketimcilik, aşırı tüketim",
+      "trExplanation": "İnsanların sürekli daha fazla mal ve hizmet satın almaya yöneldiği toplumsal düzen ya da anlayıştır.",
+      "enDefinition": "a social and economic system in which buying and owning goods is a central value",
+      "example": {
+        "en": "Critics argue that consumerism encourages people to replace things long before they are worn out.",
+        "tr": "Eleştirmenler, tüketimciliğin insanları eşyaları daha eskimeden değiştirmeye teşvik ettiğini savunuyor.",
+        "highlight": "consumerism"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Tüketim toplumu ve çevre temalı yazılarda yüksek puan getiren güçlü bir kavram kelimesidir.",
+      "ieltsHow": "Writing Task 2'de aşırı tüketim ve reklam konularını tartışırken ve Reading'de ekonomi metinlerinde geçer.",
+      "usageNote": "İnsanların sürekli daha fazla mal ve hizmet satın almasını teşvik eden ekonomik ve toplumsal düzeni ya da bu alışkanlığı anlatır; genellikle eleştirel bir bağlamda «rampant consumerism», «modern consumerism», «a culture of consumerism» gibi ifadelerle kullanılır.",
+      "usageExamples": [
+        "rampant consumerism",
+        "a culture of consumerism",
+        "modern consumerism"
+      ],
+      "synonyms": [
+        {
+          "word": "materialism",
+          "tr": "materyalizm, maddecilik"
+        },
+        {
+          "word": "commercialism",
+          "tr": "ticarileşme, ticari zihniyet"
+        },
+        {
+          "word": "excessive consumption",
+          "tr": "aşırı tüketim"
+        },
+        {
+          "word": "commodification",
+          "tr": "metalaştırma"
+        },
+        {
+          "word": "acquisitiveness",
+          "tr": "mülk edinme hırsı"
+        }
+      ],
+      "caution": "«Consumerism» bir toplumun sürekli tüketimi merkeze alan ekonomik ve kültürel düzenini anlatır; «materialism» ise daha çok maddi değerlere aşırı bağlılığı, maneviyatın karşıtı olarak bireysel bir tutumu vurgular. «Commercialism» ticari çıkarın her alana yayılmasını anlatır, tüketim alışkanlığından farklıdır; reklamların ve modanın insanları aşırı alışverişe yöneltmesini eleştirirken «consumerism» en yerinde kavramdır.",
+      "ieltsExample": "Advertising is often accused of fuelling consumerism by convincing people to replace products that are still in good condition."
+    }
+  ]
+}

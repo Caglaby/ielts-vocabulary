@@ -1,0 +1,2208 @@
+{
+  "lesson": 11,
+  "id": "mental-and-physical-development",
+  "title": "Mental & Physical Development",
+  "description": "Vocabulary about human growth, childhood development, learning and the mental abilities that shape us.",
+  "words": [
+    {
+      "id": "adolescent",
+      "word": "adolescent",
+      "pos": "SIFAT",
+      "trMeaning": "ergen, ergenlik dönemindeki",
+      "trExplanation": "Çocukluktan yetişkinliğe geçiş döneminde olan, henüz tam olgunlaşmamış genç kişiyi ya da bu döneme özgü özelliği anlatır.",
+      "enDefinition": "relating to a young person between childhood and adulthood who is not yet fully mature",
+      "example": {
+        "en": "Many adolescent students experience rapid changes in both body and mood.",
+        "tr": "Birçok ergen öğrenci hem bedeninde hem de ruh halinde hızlı değişimler yaşar.",
+        "highlight": "adolescent"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Eğitim ve gençlik temalı metinlerde yaş gruplarını tanımlarken kullanılan temel akademik kelimelerden biridir.",
+      "ieltsHow": "Reading'de gençlik araştırmalarıyla ilgili pasajlarda ve Writing Task 2'de eğitim politikalarını tartışırken geçer.",
+      "usageNote": "Eğitim, sağlık ve gençlik araştırmaları gibi resmi metinlerde yaş grubunu tanımlamak için sıfat olarak kullanılır; genellikle «adolescent development», «adolescent students» gibi isimlerden önce gelir. İsim olarak da kullanılabilir ama bu derste sıfat anlamı öne çıkar.",
+      "usageExamples": [
+        "adolescent development",
+        "adolescent students",
+        "adolescent behaviour"
+      ],
+      "synonyms": [
+        {
+          "word": "teenage",
+          "tr": "ergen, genç"
+        },
+        {
+          "word": "juvenile",
+          "tr": "ergen, çocuksu"
+        },
+        {
+          "word": "youthful",
+          "tr": "genç, genç görünümlü"
+        },
+        {
+          "word": "pubescent",
+          "tr": "ergenlik dönemindeki"
+        },
+        {
+          "word": "immature",
+          "tr": "olgunlaşmamış"
+        }
+      ],
+      "caution": "«Adolescent» ergenlik dönemindeki kişiyi nesnel ve akademik bir dille tanımlar; «immature» ise 'olgunlaşmamış' diye açık bir olumsuz yargı taşır. «Youthful» daha çok genç görünen ya da gençlere yakışan anlamındadır; yaş ve gelişim dönemini tarafsız biçimde belirtmek istediğinde «adolescent» en isabetli seçimdir.",
+      "ieltsExample": "Adolescent brains are still developing, which partly explains impulsive decisions among teenagers."
+    },
+    {
+      "id": "concept",
+      "word": "concept",
+      "pos": "İSİM",
+      "trMeaning": "kavram, fikir",
+      "trExplanation": "Bir konu ya da olgu hakkında zihinde oluşturulan genel düşünce veya ilkeyi ifade eder.",
+      "enDefinition": "a general idea or principle that helps explain how something works or exists",
+      "example": {
+        "en": "Young children gradually learn the concept of time through daily routines.",
+        "tr": "Küçük çocuklar günlük rutinler sayesinde zaman kavramını yavaş yavaş öğrenir.",
+        "highlight": "concept"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Akademik yazıda soyut fikirleri sunmak için gerekli olan temel isimlerden biridir.",
+      "ieltsHow": "Writing Task 2'de bir fikri tanımlarken ve Reading'de bilimsel metinlerde sıkça karşına çıkar.",
+      "usageNote": "Akademik yazıda soyut fikirleri tanımlamak için sık kullanılan bir isimdir; genellikle «the concept of ...», «a complex/abstract concept» kalıplarıyla geçer. «Grasp», «understand» ve «introduce» gibi fiillerle eşdizimlidir.",
+      "usageExamples": [
+        "the concept of time",
+        "grasp a concept",
+        "an abstract concept"
+      ],
+      "synonyms": [
+        {
+          "word": "notion",
+          "tr": "kavram, düşünce"
+        },
+        {
+          "word": "idea",
+          "tr": "fikir, düşünce"
+        },
+        {
+          "word": "conception",
+          "tr": "kavrayış, tasarım"
+        },
+        {
+          "word": "abstraction",
+          "tr": "soyut kavram"
+        },
+        {
+          "word": "principle",
+          "tr": "ilke, temel kural"
+        }
+      ],
+      "caution": "«Concept» bir olguyu açıklayan genel ve sistematik bir fikirdir; «idea» ise her türlü gündelik düşünceyi kapsayacak kadar geniştir. «Notion» çoğu zaman biraz belirsiz ya da kişisel bir kanıyı ima eder; bilimsel veya öğretimsel çerçevedeki temel fikri vurgulamak için «concept» daha güçlüdür.",
+      "ieltsExample": "Teachers often use real-life examples to help students understand abstract economic concepts."
+    },
+    {
+      "id": "consequence",
+      "word": "consequence",
+      "pos": "İSİM",
+      "trMeaning": "sonuç, akıbet",
+      "trExplanation": "Belirli bir davranışın veya durumun doğrudan ortaya çıkardığı sonucu anlatır.",
+      "enDefinition": "an outcome that follows naturally or directly from a particular action or situation",
+      "example": {
+        "en": "Lack of sleep in childhood can have serious consequences for learning.",
+        "tr": "Çocuklukta uyku eksikliği öğrenme üzerinde ciddi sonuçlar doğurabilir.",
+        "highlight": "consequences"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Neden-sonuç ilişkisi kurmada kullanılan bu kelime, yazıda fikirlerin bağlantısını güçlendirir.",
+      "ieltsHow": "Writing Task 2'de bir sorunun olası etkilerini tartışırken ve Speaking Part 3'te fikirlerini gerekçelendirirken kullanılır.",
+      "usageNote": "Neden-sonuç ilişkisi kuran resmi ve akademik metinlerde kullanılır; en sık «as a consequence», «have consequences for» ve «serious consequences» kalıplarıyla görülür. Sayılabilir bir isimdir ve çoğul «consequences» biçimi de çok yaygındır.",
+      "usageExamples": [
+        "serious consequences",
+        "as a consequence",
+        "have consequences for"
+      ],
+      "synonyms": [
+        {
+          "word": "outcome",
+          "tr": "sonuç, netice"
+        },
+        {
+          "word": "result",
+          "tr": "sonuç"
+        },
+        {
+          "word": "repercussion",
+          "tr": "dolaylı olumsuz sonuç"
+        },
+        {
+          "word": "aftermath",
+          "tr": "olay sonrası sonuçlar"
+        },
+        {
+          "word": "effect",
+          "tr": "etki, sonuç"
+        }
+      ],
+      "caution": "«Consequence» genellikle bir davranışın ya da kararın doğurduğu, çoğunlukla olumsuz sonucu vurgular; «result» tamamen nötrdür. «Repercussion» olaydan sonra dolaylı olarak ortaya çıkan sarsıcı etkileri anlatır; bir eylemin ciddi ve kaçınılmaz sonucunu belirtmek istediğinde «consequence» daha uygundur.",
+      "ieltsExample": "Ignoring mental health problems in schools can have serious consequences for academic performance."
+    },
+    {
+      "id": "imagination",
+      "word": "imagination",
+      "pos": "İSİM",
+      "trMeaning": "hayal gücü",
+      "trExplanation": "Zihinde yeni resimler, fikirler veya senaryolar yaratma yeteneğini ifade eder.",
+      "enDefinition": "the mental ability to form new images, ideas, or stories that are not actually present",
+      "example": {
+        "en": "Reading stories aloud to toddlers helps stimulate their imagination.",
+        "tr": "Yürümeye başlayan çocuklara yüksek sesle hikâye okumak hayal güçlerini geliştirmelerine yardımcı olur.",
+        "highlight": "imagination"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Yaratıcılık ve çocuk gelişimi konularında duygu ve düşünceleri anlatırken ifadeyi zenginleştirir.",
+      "ieltsHow": "Speaking Part 2'de çocukluk anılarını anlatırken ve eğitimde sanatın önemini savunan yazılarda kullanılabilir.",
+      "usageNote": "Eğitim, sanat ve çocuk gelişimi bağlamlarında olumlu bir tonla kullanılan isimdir; «stimulate the imagination», «develop one's imagination» ve «a vivid imagination» kalıplarıyla sık geçer. Genellikle sayılamaz isim olarak tekil kullanılır.",
+      "usageExamples": [
+        "a vivid imagination",
+        "stimulate the imagination",
+        "use your imagination"
+      ],
+      "synonyms": [
+        {
+          "word": "creativity",
+          "tr": "yaratıcılık"
+        },
+        {
+          "word": "inventiveness",
+          "tr": "buluşçuluk, yaratıcılık"
+        },
+        {
+          "word": "fancy",
+          "tr": "hayal gücü (edebi)"
+        },
+        {
+          "word": "ingenuity",
+          "tr": "zekâ, yaratıcılık"
+        },
+        {
+          "word": "inspiration",
+          "tr": "ilham"
+        }
+      ],
+      "caution": "«Imagination» zihinde olmayan şeyleri canlandırma yeteneğini anlatır; «creativity» ise bu yeteneğin özgün bir esere ya da çözüme dönüşmesini vurgular. «Fancy» edebi ve biraz eski bir tondadır; çocukların zihinsel hayal kurma becerisinden doğal ve nötr bir dille söz ederken «imagination» tercih edilir.",
+      "ieltsExample": "Children who read fiction regularly tend to develop a richer imagination than those who do not."
+    },
+    {
+      "id": "infancy",
+      "word": "infancy",
+      "pos": "İSİM",
+      "trMeaning": "bebeklik dönemi, emekleme çağı",
+      "trExplanation": "Bir kişinin bebek olduğu ya da çok küçük bir çocuk olduğu erken dönemi ifade eder.",
+      "enDefinition": "the stage of life when a person is a baby or a very young child",
+      "example": {
+        "en": "During infancy, babies rely completely on their parents for food and comfort.",
+        "tr": "Bebeklik döneminde bebekler yiyecek ve rahatlık için tamamen ebeveynlerine güvenir.",
+        "highlight": "infancy"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Gelişim aşamalarını kronolojik olarak anlatmayı sağlayan nitelikli bir zaman ifadesidir.",
+      "ieltsHow": "Reading'de psikoloji ve gelişim metinlerinde, Speaking Part 2'de kişisel geçmişini anlatırken geçer.",
+      "usageNote": "Gelişim psikolojisi, pediatri ve tarih metinlerinde dönem adı olarak kullanılır; genellikle «during infancy», «from infancy» ve «in its infancy» kalıplarıyla geçer. Mecazen «in its infancy» bir şeyin henüz başlangıç aşamasında olduğunu belirtir.",
+      "usageExamples": [
+        "during infancy",
+        "from infancy onwards",
+        "in its infancy"
+      ],
+      "synonyms": [
+        {
+          "word": "babyhood",
+          "tr": "bebeklik"
+        },
+        {
+          "word": "early childhood",
+          "tr": "erken çocukluk"
+        },
+        {
+          "word": "beginning",
+          "tr": "başlangıç"
+        },
+        {
+          "word": "inception",
+          "tr": "başlangıç, doğuş"
+        },
+        {
+          "word": "outset",
+          "tr": "başlangıç"
+        }
+      ],
+      "caution": "«Infancy» yaşamın ilk iki yılı gibi çok erken dönemi belirtir; «early childhood» ise okul öncesi yılları da kapsayacak biçimde daha geniştir. Mecaz anlamda «beginning» ve «inception» bir kurumun ya da fikrin başlangıcını anlatır; bir olgunun henüz gelişimini tamamlamamış olduğunu söylemek istediğinde «in its infancy» en doğal kalıptır.",
+      "ieltsExample": "During infancy, the brain forms millions of neural connections that shape later learning."
+    },
+    {
+      "id": "milestone",
+      "word": "milestone",
+      "pos": "İSİM",
+      "trMeaning": "dönüm noktası, önemli aşama",
+      "trExplanation": "Bir kişinin hayatında ya da bir şeyin gelişiminde önemli sayılan olayı veya aşamayı anlatır.",
+      "enDefinition": "a significant event or stage that marks important progress in someone's life or development",
+      "example": {
+        "en": "Learning to walk is a major milestone in every child's development.",
+        "tr": "Yürümeyi öğrenmek her çocuğun gelişiminde önemli bir dönüm noktasıdır.",
+        "highlight": "milestone"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Gelişim ve başarıları anlatırken sıradan kelimeler yerine güçlü ve akademik bir terim sunar.",
+      "ieltsHow": "Speaking Part 2'de hayatındaki önemli anları anlatırken ve Writing Task 2'de eğitim tartışmalarında kullanılır.",
+      "usageNote": "Kişisel gelişim, eğitim ve proje yönetimi metinlerinde önemli bir aşamayı anlatmak için kullanılır; «reach a milestone», «achieve a milestone» ve «mark a milestone» fiilleriyle eşdizimlidir. Hem somut bir olayı hem de mecazen dönüm noktasını belirtir.",
+      "usageExamples": [
+        "reach a milestone",
+        "a major milestone",
+        "mark a milestone"
+      ],
+      "synonyms": [
+        {
+          "word": "landmark",
+          "tr": "dönüm noktası"
+        },
+        {
+          "word": "turning point",
+          "tr": "dönüm noktası"
+        },
+        {
+          "word": "breakthrough",
+          "tr": "büyük atılım"
+        },
+        {
+          "word": "milepost",
+          "tr": "önemli aşama, kilometre taşı"
+        },
+        {
+          "word": "watershed",
+          "tr": "dönüm noktası, kırılma"
+        }
+      ],
+      "caution": "«Milestone» gelişim sürecindeki ilerlemeyi işaretleyen olumlu ve beklenen bir aşamadır; «turning point» ise gidişatı tamamen değiştiren, olumlu ya da olumsuz bir kırılmayı anlatır. «Breakthrough» ani ve çoğunlukla bilimsel bir atılımdır; bir çocuğun yürümesi gibi beklenen gelişim basamaklarını anlatırken «milestone» daha isabetlidir.",
+      "ieltsExample": "Starting school is widely regarded as one of the most important milestones in a child's life."
+    },
+    {
+      "id": "peer",
+      "word": "peer",
+      "pos": "İSİM",
+      "trMeaning": "akran, yaşıt",
+      "trExplanation": "Belirli bir kişiyle aynı yaşta, konumda veya yetenek düzeyinde olan başka bir kişiyi ifade eder.",
+      "enDefinition": "a person who shares the same age group, status, or level of ability as someone else",
+      "example": {
+        "en": "Teenagers are often strongly influenced by peer opinions at school.",
+        "tr": "Gençler okulda sıklıkla akran görüşlerinden güçlü biçimde etkilenir.",
+        "highlight": "peer"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Eğitim ve sosyal psikoloji tartışmalarında uzmanlık düzeyinde bir kelime kullanımı sağlar.",
+      "ieltsHow": "Writing Task 2'de arkadaş çevresinin etkisini tartışırken ve Reading'de ergenlik konulu metinlerde geçer.",
+      "usageNote": "Eğitim, sosyoloji ve psikoloji metinlerinde akademik bir terim olarak kullanılır; genellikle «peer pressure», «peer influence» ve «peer group» tamlamalarında sıfat görevinde geçer. «A peer of» yapısıyla iki kişinin aynı yaşta ya da konumda olduğunu belirtir.",
+      "usageExamples": [
+        "peer pressure",
+        "peer group",
+        "influence of peers"
+      ],
+      "synonyms": [
+        {
+          "word": "equal",
+          "tr": "akran, eş"
+        },
+        {
+          "word": "contemporary",
+          "tr": "aynı dönemden kişi"
+        },
+        {
+          "word": "cohort",
+          "tr": "aynı grup, kuşak"
+        },
+        {
+          "word": "colleague",
+          "tr": "iş arkadaşı"
+        },
+        {
+          "word": "classmate",
+          "tr": "sınıf arkadaşı"
+        }
+      ],
+      "caution": "«Peer» aynı yaşta, konumda ya da yetenek düzeyinde olan kişiyi nötr ve akademik bir dille belirtir; «classmate» yalnızca aynı sınıftaki öğrenciyi, «colleague» ise iş arkadaşını anlatır. «Peer» tek başına bir arkadaş ya da rakip değildir; bir kişinin davranışını kendi grubuyla kıyaslarken «peer influence» gibi kalıplarda kullanılır.",
+      "ieltsExample": "Adolescents often adopt risky habits because peer influence is stronger than parental advice at that age."
+    },
+    {
+      "id": "social-skills",
+      "word": "social skills",
+      "pos": "İFADE",
+      "trMeaning": "sosyal beceriler, iletişim becerileri",
+      "trExplanation": "İnsanlarla sağlıklı ilişki kurmak ve sürdürmek için gerekli olan iletişim ve davranış becerileridir.",
+      "enDefinition": "the abilities needed to communicate and interact successfully with other people in everyday situations",
+      "example": {
+        "en": "Group projects help children develop social skills such as cooperation and listening.",
+        "tr": "Grup projeleri çocukların iş birliği ve dinleme gibi sosyal beceriler geliştirmesine yardımcı olur.",
+        "highlight": "social skills"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Eğitim ve çocuk gelişimi konularında fikirlerini daha belirgin ve akademik bir ifadeyle desteklemeni sağlar.",
+      "ieltsHow": "Speaking Part 3'te okulun yalnızca akademik değil sosyal gelişimi de desteklemesi gerektiğini savunurken kullanılır.",
+      "usageNote": "Eğitim, çocuk gelişimi ve iş hayatıyla ilgili metinlerde beceri kazandırmayı anlatırken kullanılan çoğul bir ifadedir; «develop social skills», «improve social skills» ve «lack social skills» kalıplarıyla geçer. Genellikle «social skills such as ...» biçiminde örneklenir.",
+      "usageExamples": [
+        "develop social skills",
+        "social skills training",
+        "lack social skills"
+      ],
+      "synonyms": [
+        {
+          "word": "interpersonal skills",
+          "tr": "kişilerarası beceriler"
+        },
+        {
+          "word": "communication skills",
+          "tr": "iletişim becerileri"
+        },
+        {
+          "word": "people skills",
+          "tr": "insan ilişkileri becerisi"
+        },
+        {
+          "word": "soft skills",
+          "tr": "sosyal ve duygusal beceriler"
+        },
+        {
+          "word": "teamwork skills",
+          "tr": "takım çalışması becerileri"
+        }
+      ],
+      "caution": "«Social skills» insanlarla uyumlu ilişki kurmayı sağlayan dinleme, paylaşma ve empati gibi becerileri kapsar; «communication skills» daha çok bilgi aktarma ve dil kullanımına odaklanır. «Soft skills» iş dünyasında kişisel becerilerin tümünü kapsayan daha geniş ve kurumsal bir terimdir; çocukların grup içinde uyum kazanmasını anlatırken «social skills» daha nettir.",
+      "ieltsExample": "Group activities at school help children develop social skills such as cooperation, patience and empathy."
+    },
+    {
+      "id": "toddler",
+      "word": "toddler",
+      "pos": "İSİM",
+      "trMeaning": "yeni yürümeye başlamış çocuk",
+      "trExplanation": "Henüz yürümeyi öğrenmiş, yaklaşık bir ile üç yaş arasındaki küçük çocuğu ifade eder.",
+      "enDefinition": "a very young child who has recently learned how to walk",
+      "example": {
+        "en": "A toddler needs constant supervision because he explores everything around him.",
+        "tr": "Yeni yürümeye başlayan bir çocuk etrafındaki her şeyi keşfettiği için sürekli gözetim altında tutulmalıdır.",
+        "highlight": "toddler"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Çocuk gelişimiyle ilgili metinlerde yaş aralığını tek kelimeyle ve doğru biçimde belirtir.",
+      "ieltsHow": "Reading'de anne-babalık ve gelişim pasajlarında, Listening'de aile temalı konuşmalarda geçer.",
+      "usageNote": "Gelişim ve ebeveynlik metinlerinde 1-3 yaş arası çocukları belirtmek için kullanılan günlük ama nötr bir isimdir; «toddler development», «a curious toddler» ve «toddlers and preschoolers» gibi kalıplarla geçer. Sözcük, yürümeye yeni başlamış olma anlamını da taşır.",
+      "usageExamples": [
+        "a curious toddler",
+        "toddler development",
+        "toddlers and preschoolers"
+      ],
+      "synonyms": [
+        {
+          "word": "infant",
+          "tr": "bebek"
+        },
+        {
+          "word": "preschooler",
+          "tr": "okul öncesi çocuk"
+        },
+        {
+          "word": "tot",
+          "tr": "küçük çocuk"
+        },
+        {
+          "word": "youngster",
+          "tr": "genç, çocuk"
+        },
+        {
+          "word": "little one",
+          "tr": "küçük yavru"
+        }
+      ],
+      "caution": "«Toddler» yürümeye başlamış 1-3 yaş çocuğunu anlatır; «infant» henüz yürüyemeyen bebeği, «preschooler» ise 3-5 yaşındaki okul öncesi çocuğu belirtir. «Tot» ve «little one» daha samimi ve konuşma diline yakındır; gelişim basamağını doğru biçimde aktarmak istediğinde «toddler» tercih edilir.",
+      "ieltsExample": "Toddlers learn about the world mainly by touching, climbing and testing the limits around them."
+    },
+    {
+      "id": "cognitive",
+      "word": "cognitive",
+      "pos": "SIFAT",
+      "trMeaning": "bilişsel, zihinsel",
+      "trExplanation": "Öğrenme, anlama, hatırlama ve problem çözme gibi zihinsel süreçlerle ilgili ya da bunlara bağlı olan anlamına gelir.",
+      "enDefinition": "concerned with mental processes such as thinking, remembering, learning, and understanding",
+      "example": {
+        "en": "Puzzles and memory games support cognitive development in young children.",
+        "tr": "Yapbozlar ve hafıza oyunları küçük çocuklarda bilişsel gelişimi destekler.",
+        "highlight": "cognitive"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Eğitim ve psikoloji temalı konularda üst düzey bir kelime kullanarak puanını yükseltir.",
+      "ieltsHow": "Writing Task 2'de eğitim yöntemlerini tartışırken ve Reading'de beyin gelişimiyle ilgili metinlerde karşına çıkar.",
+      "usageNote": "Eğitim, psikoloji ve nörobilim metinlerinde zihinsel süreçlerle ilgili sıfat olarak kullanılır; «cognitive development», «cognitive abilities» ve «cognitive decline» gibi kalıplarla sık geçer. Resmi ve teknik bir tondadır; gündelik konuşmada yerini çoğunlukla «mental» alır.",
+      "usageExamples": [
+        "cognitive development",
+        "cognitive abilities",
+        "cognitive decline"
+      ],
+      "synonyms": [
+        {
+          "word": "mental",
+          "tr": "zihinsel"
+        },
+        {
+          "word": "intellectual",
+          "tr": "entelektüel, zihinsel"
+        },
+        {
+          "word": "cerebral",
+          "tr": "beyinsel, zihinsel"
+        },
+        {
+          "word": "analytical",
+          "tr": "analitik, çözümleyici"
+        },
+        {
+          "word": "rational",
+          "tr": "akılcı, mantıklı"
+        }
+      ],
+      "caution": "«Cognitive» öğrenme, bellek, dikkat ve problem çözme gibi zihinsel işleyişleri bilimsel bir çerçevede anlatır; «mental» zihin sağlığı da dâhil çok daha geniş bir kullanıma sahiptir. «Intellectual» daha çok üst düzey düşünme ve kültürel derinliği çağrıştırır; beyin temelli süreçleri nesnel bir dille ifade etmek istediğinde «cognitive» en doğru terimdir.",
+      "ieltsExample": "Researchers believe that learning a musical instrument strengthens cognitive abilities such as memory and attention."
+    },
+    {
+      "id": "clumsy",
+      "word": "clumsy",
+      "pos": "SIFAT",
+      "trMeaning": "sakar, hantal",
+      "trExplanation": "Hareketlerinde beceriksiz, hantal veya dengesiz olan kişiyi ya da şeyi anlatır.",
+      "enDefinition": "moving or behaving in an awkward way that often causes accidents or small mistakes",
+      "example": {
+        "en": "Young children are often clumsy because their coordination is still developing.",
+        "tr": "Küçük çocuklar koordinasyonları hâlâ geliştiği için sıklıkla sakardır.",
+        "highlight": "clumsy"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Günlük hayattan örnek verirken betimleyici sıfatlar kullanmak konuşmada kelime puanını artırır.",
+      "ieltsHow": "Speaking Part 1'de kişisel özelliklerinden bahsederken ve Part 2'de bir kişiyi betimlerken kullanılabilir.",
+      "usageNote": "Günlük konuşmada ve betimleyici metinlerde hareketleri beceriksiz olan kişiyi ya da şeyi anlatır; «a clumsy child», «clumsy movements» ve «feel clumsy» kalıplarıyla geçer. Resmi olmayan, samimi ama hafif olumsuz bir tondadır.",
+      "usageExamples": [
+        "a clumsy child",
+        "clumsy movements",
+        "feel clumsy"
+      ],
+      "synonyms": [
+        {
+          "word": "awkward",
+          "tr": "beceriksiz, hantal"
+        },
+        {
+          "word": "ungainly",
+          "tr": "hantal, kaba hareketli"
+        },
+        {
+          "word": "blundering",
+          "tr": "beceriksizce hata yapan"
+        },
+        {
+          "word": "heavy-handed",
+          "tr": "eli ağır, kaba"
+        },
+        {
+          "word": "inept",
+          "tr": "beceriksiz, yeteneksiz"
+        }
+      ],
+      "caution": "«Clumsy» fiziksel hareketlerdeki sakarlığı anlatır ve çoğu zaman geçici ya da sevimli bir özellik olarak görülür; «inept» ise bir işte tümüyle yetersizliği belirten sert bir olumsuzlamadır. «Awkward» hem fiziksel hantallığı hem sosyal beceriksizliği kapsayabilir; çocukların koordinasyon eksikliğinden kaynaklanan sakarlığını vurgulamak istediğinde «clumsy» daha doğaldır.",
+      "ieltsExample": "Young children may seem clumsy simply because their muscles and nervous systems are still developing."
+    },
+    {
+      "id": "fond",
+      "word": "fond",
+      "pos": "SIFAT",
+      "trMeaning": "düşkün, çok seven",
+      "trExplanation": "Birine veya bir şeye karşı sıcak ve olumlu duygular beslemek, ondan çok hoşlanmak anlamına gelir.",
+      "enDefinition": "feeling affection or great liking for someone or something, usually over a long time",
+      "example": {
+        "en": "As a child, she was very fond of drawing animals and imaginary creatures.",
+        "tr": "Çocukken hayvanları ve hayali yaratıkları çizmeye çok düşkündü.",
+        "highlight": "fond"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "'Like' fiili yerine 'be fond of' yapısını kullanmak konuşmada doğal bir çeşitlilik kazandırır.",
+      "ieltsHow": "Speaking Part 1'de hobilerinden bahsederken ve Part 2'de çocukluk anılarını anlatırken kullanılır.",
+      "usageNote": "«Be fond of» kalıbıyla birine ya da bir şeye duyulan sıcak ilgiyi anlatan sıfattır; özellikle konuşma dilinde ve anı anlatımında yaygındır. Bir isimden önce kullanıldığında «a fond memory» ve «a fond farewell» gibi sıcak duygusal çağrışımlı tamlamalar oluşturur.",
+      "usageExamples": [
+        "be fond of",
+        "a fond memory",
+        "grow fond of"
+      ],
+      "synonyms": [
+        {
+          "word": "affectionate",
+          "tr": "şefkatli, sevgi dolu"
+        },
+        {
+          "word": "keen on",
+          "tr": "çok düşkün, hevesli"
+        },
+        {
+          "word": "attached to",
+          "tr": "bağlı, düşkün"
+        },
+        {
+          "word": "devoted",
+          "tr": "bağlı, sadık"
+        },
+        {
+          "word": "partial to",
+          "tr": "düşkün, hoşlanan"
+        }
+      ],
+      "caution": "«Fond» sevgiyi ve alışkanlığa dönüşmüş sıcak bir beğeniyi anlatır; «keen on» daha çok bir etkinliğe duyulan hevesi vurgular. «Devoted» ise çok daha güçlü bir bağlılık ve sadakat taşır; bir kişiye duyulan yumuşak sevgiyi ya da çocuklukta bir şeye duyulan düşkünlüğü anlatırken «be fond of» en doğal kalıptır.",
+      "ieltsExample": "I have always been fond of old black-and-white films because they remind me of my grandparents."
+    },
+    {
+      "id": "full-grown",
+      "word": "full-grown",
+      "pos": "SIFAT",
+      "trMeaning": "tam olgunluğa ulaşmış, yetişkin",
+      "trExplanation": "Bir canlının gelişimini tamamlamış, son boyutuna ulaşmış olduğunu ifade eder.",
+      "enDefinition": "having reached complete adult size and physical maturity, no longer growing",
+      "example": {
+        "en": "Although he is only fifteen, he is already taller than many full-grown adults.",
+        "tr": "Sadece on beş yaşında olmasına rağmen şimdiden birçok yetişkinden daha uzun.",
+        "highlight": "full-grown"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Büyüme ve gelişim sürecini anlatırken yaş ve fiziksel olgunluk arasındaki farkı netleştirir.",
+      "ieltsHow": "Reading'de sağlık ve büyüme metinlerinde, Speaking Part 2'de bir kişiyi betimlerken geçer.",
+      "usageNote": "Canlıların fiziksel olarak gelişimini tamamladığını anlatan sıfattır; genellikle «a full-grown adult» ve «full-grown animals» tamlamalarıyla geçer. Yaş ile bedensel olgunluk arasındaki farkı vurgulamak gerektiğinde tercih edilir.",
+      "usageExamples": [
+        "a full-grown adult",
+        "full-grown male tiger",
+        "full-grown size"
+      ],
+      "synonyms": [
+        {
+          "word": "mature",
+          "tr": "olgun"
+        },
+        {
+          "word": "fully developed",
+          "tr": "tam gelişmiş"
+        },
+        {
+          "word": "adult-size",
+          "tr": "yetişkin boyutunda"
+        },
+        {
+          "word": "ripe",
+          "tr": "olgun, kemale ermiş"
+        },
+        {
+          "word": "fully grown",
+          "tr": "tam büyümüş"
+        }
+      ],
+      "caution": "«Full-grown» en çok fiziksel boyut ve bedensel olgunluğa ulaşmayı belirtir; «mature» ise zihinsel ve duygusal olgunluğu da kapsadığı için daha geniş bir anlam taşır. «Fully developed» hem fiziksel hem zihinsel gelişimi anlatabilir; bir canlının artık büyümeyi durdurduğunu, yetişkin boyutuna ulaştığını söylemek istediğinde «full-grown» daha net bir görüntü verir.",
+      "ieltsExample": "Although the puppy is only a few months old, it is almost full-grown in size."
+    },
+    {
+      "id": "rebellious",
+      "word": "rebellious",
+      "pos": "SIFAT",
+      "trMeaning": "isyankâr, asi",
+      "trExplanation": "Kurallara uymayı reddeden, otoriteye karşı gelmeye eğilimli olan kişiyi anlatır.",
+      "enDefinition": "refusing to obey rules or authority and often behaving in a defiant way",
+      "example": {
+        "en": "Many teenagers go through a rebellious phase when they question family rules.",
+        "tr": "Birçok ergen aile kurallarını sorguladığı bir isyankâr dönemden geçer.",
+        "highlight": "rebellious"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Kişilik ve davranış betimlemelerinde basit sıfatların yerine güçlü bir seçenek sunar.",
+      "ieltsHow": "Speaking Part 2'de zor bir dönemini ya da bir kişiyi anlatırken ve Reading'de ergenlik metinlerinde kullanılır.",
+      "usageNote": "Kişilik ve davranış betimlemelerinde otoriteye karşı gelme eğilimini anlatan sıfattır; «a rebellious teenager», «a rebellious phase» ve «rebellious behaviour» kalıplarıyla geçer. Genellikle gelişim dönemine bağlı, dönemsel bir davranışı betimler.",
+      "usageExamples": [
+        "a rebellious teenager",
+        "a rebellious phase",
+        "rebellious behaviour"
+      ],
+      "synonyms": [
+        {
+          "word": "defiant",
+          "tr": "meydan okuyan"
+        },
+        {
+          "word": "unruly",
+          "tr": "söz dinlemeyen, taşkın"
+        },
+        {
+          "word": "disobedient",
+          "tr": "itaatsiz"
+        },
+        {
+          "word": "insubordinate",
+          "tr": "üstlere karşı gelen"
+        },
+        {
+          "word": "mutinous",
+          "tr": "isyankâr, başkaldıran"
+        }
+      ],
+      "caution": "«Rebellious» kurallara ve otoriteye bilinçli olarak karşı çıkan bir tutumu anlatır; «unruly» ise daha çok kontrol edilemeyen, taşkın davranışları belirtir. «Defiant» açık bir meydan okumayı vurgular; özellikle ergenlik dönemindeki kimlik arayışını ya da dönemsel başkaldırıyı anlatırken «rebellious» daha yerinde ve nötrdür.",
+      "ieltsExample": "Some experts view a rebellious attitude in teenagers as a natural step towards independence."
+    },
+    {
+      "id": "acquire",
+      "word": "acquire",
+      "pos": "FİİL",
+      "trMeaning": "edinmek, kazanmak",
+      "trExplanation": "Bir şeyi çaba sonucunda elde etmek veya bir yetenek ya da bilgiye sahip olmaya başlamak demektir.",
+      "enDefinition": "to gain something or come to have a new skill, habit, or piece of knowledge",
+      "example": {
+        "en": "Children acquire language skills remarkably quickly during their first few years.",
+        "tr": "Çocuklar ilk birkaç yıllarında dil becerilerini şaşırtıcı derecede hızlı edinir.",
+        "highlight": "acquire"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "'Get' veya 'learn' gibi basit fiillerin yerine akademik bir fiil kullanarak yazıyı güçlendirir.",
+      "ieltsHow": "Writing Task 2'de eğitim ve dil öğrenimi konularında ve Reading'de bilimsel pasajlarda sık geçer.",
+      "usageNote": "Bilgi, beceri, alışkanlık ya da dil edinimini anlatan resmi ve akademik fiildir; «acquire knowledge», «acquire a skill» ve «acquire a language» kalıplarıyla geçer. Ticari metinlerde bir şirket ya da mülk satın almak anlamına da gelir.",
+      "usageExamples": [
+        "acquire a skill",
+        "acquire knowledge",
+        "acquire a language"
+      ],
+      "synonyms": [
+        {
+          "word": "gain",
+          "tr": "kazanmak"
+        },
+        {
+          "word": "obtain",
+          "tr": "elde etmek"
+        },
+        {
+          "word": "attain",
+          "tr": "ulaşmak, kazanmak"
+        },
+        {
+          "word": "pick up",
+          "tr": "kendiliğinden öğrenmek"
+        },
+        {
+          "word": "develop",
+          "tr": "geliştirmek"
+        }
+      ],
+      "caution": "«Acquire» çaba ve süreç sonucunda bir bilgi ya da beceriye sahip olmayı anlatır ve resmi bir ton taşır; «pick up» ise farkında olmadan, doğal ortamda öğrenmeyi belirtir. «Obtain» daha çok somut bir şeyi elde etmek için kullanılır; dil, beceri veya alışkanlık gibi soyut kazanımlar söz konusu olduğunda «acquire» en isabetli fiildir.",
+      "ieltsExample": "Children who are exposed to two languages from birth acquire both with remarkable ease."
+    },
+    {
+      "id": "imitate",
+      "word": "imitate",
+      "pos": "FİİL",
+      "trMeaning": "taklit etmek, örnek almak",
+      "trExplanation": "Birinin konuşmasını, davranışını veya bir şeyin görünüşünü kopyalayarak ona benzemeye çalışmak demektir.",
+      "enDefinition": "to copy the way someone speaks, behaves, or does something, often without intending to",
+      "example": {
+        "en": "Babies learn many sounds and gestures by watching and imitating their parents.",
+        "tr": "Bebekler birçok ses ve jesti ebeveynlerini izleyip taklit ederek öğrenir.",
+        "highlight": "imitating"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Çocukların öğrenme biçimlerini anlatırken doğru ve etkili bir fiil olarak öne çıkar.",
+      "ieltsHow": "Reading'de gelişim psikolojisi metinlerinde ve Writing Task 2'de model alarak öğrenmeyi tartışırken kullanılır.",
+      "usageNote": "Öğrenme, davranış ve taklit bağlamlarında kullanılan nötr fiildir; «imitate their parents», «imitate behaviour» ve «closely imitate» kalıplarıyla geçer. Genellikle bir modeli örnek alarak ona benzemeye çalışmayı anlatır ve olumsuz bir niyet gerektirmez.",
+      "usageExamples": [
+        "imitate their parents",
+        "imitate behaviour",
+        "closely imitate"
+      ],
+      "synonyms": [
+        {
+          "word": "copy",
+          "tr": "kopyalamak, taklit etmek"
+        },
+        {
+          "word": "mimic",
+          "tr": "taklit etmek, öykünmek"
+        },
+        {
+          "word": "emulate",
+          "tr": "örnek alıp geçmeye çalışmak"
+        },
+        {
+          "word": "mirror",
+          "tr": "yansıtmak, benzemek"
+        },
+        {
+          "word": "replicate",
+          "tr": "aynısını yapmak"
+        }
+      ],
+      "caution": "«Imitate» bir davranışı ya da üslubu örnek alarak benzemeye çalışmayı anlatır ve nötrdür; «mimic» çoğu zaman eğlence ya da alay amacı taşır, «emulate» ise hayran olunan birini aşıp geçme hedefini içerir. Küçük çocukların ebeveynlerinden öğrenmesini bilimsel bir dille anlatırken «imitate» en doğal seçenektir.",
+      "ieltsExample": "Research shows that babies imitate the facial expressions of adults within hours of birth."
+    },
+    {
+      "id": "look-back-on",
+      "word": "look back (on)",
+      "pos": "İFADE",
+      "trMeaning": "geçmişe dönüp bakmak, hatırlamak",
+      "trExplanation": "Geçmişte yaşanan olayları veya dönemleri düşünüp üzerine değerlendirme yapmak anlamına gelir.",
+      "enDefinition": "to think or reflect about events and experiences that happened in the past",
+      "example": {
+        "en": "When I look back on my school days, I realise how much I have changed.",
+        "tr": "Okul günlerime dönüp baktığımda ne kadar çok değiştiğimi fark ediyorum.",
+        "highlight": "look back on"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Geçmiş deneyimlerini anlatırken akıcı ve doğal bir geçiş ifadesi sağlar.",
+      "ieltsHow": "Speaking Part 2'de bir anıyı anlatırken ve Writing Task 2'de toplumsal değişimi değerlendirirken kullanılabilir.",
+      "usageNote": "Geçmişteki olayları değerlendirmek için kullanılan deyimsel fiildir; «look back on something» biçiminde nesneyle ya da nesnesiz «look back» olarak kullanılır. Speaking'de anı anlatırken ve resmi yazıda deneyimleri değerlendirirken doğal bir geçiş sağlar.",
+      "usageExamples": [
+        "look back on childhood",
+        "when I look back",
+        "look back fondly"
+      ],
+      "synonyms": [
+        {
+          "word": "reflect on",
+          "tr": "üzerine düşünmek"
+        },
+        {
+          "word": "reminisce about",
+          "tr": "yâd etmek"
+        },
+        {
+          "word": "recall",
+          "tr": "hatırlamak"
+        },
+        {
+          "word": "review",
+          "tr": "gözden geçirmek"
+        },
+        {
+          "word": "retrospect",
+          "tr": "geçmişe bakmak"
+        }
+      ],
+      "caution": "«Look back on» geçmişe dönüp değerlendirme yapmayı anlatır ve genellikle «when I look back on ...» kalıbıyla bir dönemi özetler; «reminisce» yalnızca hoş anıları keyifle hatırlamayı belirtir. «Recall» bir bilgiyi ya da olayı basitçe hatırlamaktır; bir dönemi bugünkü bakış açısıyla değerlendirmek istediğinde «look back on» daha anlamlıdır.",
+      "ieltsExample": "Looking back on my school years, I realise how much my teachers shaped my confidence."
+    },
+    {
+      "id": "master",
+      "word": "master",
+      "pos": "FİİL",
+      "trMeaning": "ustalaşmak, tamamen öğrenmek",
+      "trExplanation": "Bir konuyu veya beceriyi tam olarak öğrenip onu kolayca ve ustaca yapabilir hale gelmek demektir.",
+      "enDefinition": "to learn or become highly skilled at something until you can do it with ease",
+      "example": {
+        "en": "It takes years of regular practice to master a musical instrument.",
+        "tr": "Bir müzik aletinde ustalaşmak yıllarca düzenli pratik gerektirir.",
+        "highlight": "master"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Beceri ve öğrenme sürecini anlatırken ileri düzey bir fiil kullanımı sergiler.",
+      "ieltsHow": "Speaking Part 1'de öğrenmek istediğin bir beceriden bahsederken ve Writing Task 2'de eğitimde pratiğin önemini tartışırken kullanılır.",
+      "usageNote": "Bir beceri ya da konuda ustalık kazanmayı anlatan fiildir; «master a skill», «master a language» ve «master the basics» kalıplarıyla geçer. İsim olarak da kullanılır («a master of ...») ama bu derste fiil anlamı öne çıkar.",
+      "usageExamples": [
+        "master a skill",
+        "master a language",
+        "master the basics"
+      ],
+      "synonyms": [
+        {
+          "word": "perfect",
+          "tr": "kusursuzlaştırmak"
+        },
+        {
+          "word": "become proficient in",
+          "tr": "yetkinleşmek"
+        },
+        {
+          "word": "excel at",
+          "tr": "alanında üstün olmak"
+        },
+        {
+          "word": "conquer",
+          "tr": "zahmetle öğrenmek"
+        },
+        {
+          "word": "get to grips with",
+          "tr": "hâkim olmak, kavramak"
+        }
+      ],
+      "caution": "«Master» bir beceriyi yalnızca öğrenmeyi değil, onu kolaylıkla ve ustalıkla uygulayacak düzeye gelmeyi vurgular; «learn» ise başlangıç aşamasını da kapsar. «Perfect» tekrarlarla kusursuzlaştırmayı belirtir; bir konuyu tamamen kavrayıp akıcı biçimde uygulamaktan söz ederken «master» en güçlü fiildir.",
+      "ieltsExample": "A few people manage to master a foreign language in adulthood, but most need years of practice."
+    },
+    {
+      "id": "reminisce",
+      "word": "reminisce",
+      "pos": "FİİL",
+      "trMeaning": "eski günleri yâd etmek",
+      "trExplanation": "Geçmişteki hoş anıları keyifle hatırlamak ve genellikle bunları başkalarına anlatmak demektir.",
+      "enDefinition": "to talk or think fondly about pleasant experiences from the past",
+      "example": {
+        "en": "At family dinners, my grandparents often reminisce about their childhood in the village.",
+        "tr": "Aile yemeklerinde büyükanne ve büyükbabam sıklıkla köydeki çocukluklarını yâd eder.",
+        "highlight": "reminisce"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Anıları anlatırken sıradan 'remember' kelimesi yerine etkileyici ve ileri düzey bir fiil sunar.",
+      "ieltsHow": "Speaking Part 2'de nostaljik bir anıyı anlatırken ve Part 3'te geçmişe duyulan özlemi tartışırken kullanılır.",
+      "usageNote": "Geçmişteki hoş anıları keyifle anlatmayı belirten, biraz edebi ve resmi tonda bir fiildir; genellikle «reminisce about childhood» ve «reminisce fondly» kalıplarıyla geçer. Çoğunlukla birden fazla kişinin birlikte anı anlatmasını ima eder.",
+      "usageExamples": [
+        "reminisce about childhood",
+        "reminisce fondly",
+        "reminisce about the past"
+      ],
+      "synonyms": [
+        {
+          "word": "look back",
+          "tr": "geçmişe dönmek"
+        },
+        {
+          "word": "recall",
+          "tr": "hatırlamak"
+        },
+        {
+          "word": "recollect",
+          "tr": "anımsamak"
+        },
+        {
+          "word": "hark back",
+          "tr": "eski günlere dönmek"
+        },
+        {
+          "word": "remember",
+          "tr": "hatırlamak"
+        }
+      ],
+      "caution": "«Reminisce» yalnızca hoş ve duygusal değer taşıyan anıları keyifle hatırlamayı anlatır; «recall» nötr bir hatırlama fiilidir ve hoş olmayan şeyler için de kullanılır. «Hark back» daha edebi ve eskimiş bir tondadır; nostaljik ama samimi bir anı paylaşımını anlatırken «reminisce» en uygun kelimedir.",
+      "ieltsExample": "At family gatherings, my grandparents love to reminisce about the long summers they spent by the sea."
+    },
+    {
+      "id": "throw-a-fit-tantrum",
+      "word": "throw a fit/tantrum",
+      "pos": "İFADE",
+      "trMeaning": "öfke nöbeti geçirmek, kriz çıkarmak",
+      "trExplanation": "Özellikle ani ve kontrolsüz biçimde çok güçlü bir öfke göstererek bağırıp çağırmak anlamına gelir.",
+      "enDefinition": "to suddenly become extremely angry and show it through loud, uncontrolled behaviour",
+      "example": {
+        "en": "Some children throw a tantrum in the supermarket when their parents refuse to buy sweets.",
+        "tr": "Bazı çocuklar ebeveynleri şeker almayı reddettiğinde markette öfke nöbeti geçirir.",
+        "highlight": "throw a tantrum"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Duygusal tepkileri betimlerken deyimsel bir ifade kullanmak konuşmayı daha doğal ve renkli kılar.",
+      "ieltsHow": "Speaking Part 2'de çocuklarla ilgili bir deneyimini anlatırken ve Reading'de ebeveynlik metinlerinde geçer.",
+      "usageNote": "Özellikle çocukların ani ve kontrolsüz öfke patlamalarını anlatan deyimsel bir ifadedir; «throw a tantrum» ya da «throw a fit» biçiminde geçer. Konuşma diline yakındır; resmi yazıda daha çok «have a tantrum» tercih edilir.",
+      "usageExamples": [
+        "throw a tantrum",
+        "throw a fit",
+        "throw a tantrum in public"
+      ],
+      "synonyms": [
+        {
+          "word": "lose one's temper",
+          "tr": "öfkeden köpürmek"
+        },
+        {
+          "word": "have an outburst",
+          "tr": "öfke patlaması yaşamak"
+        },
+        {
+          "word": "go into a rage",
+          "tr": "öfkeye kapılmak"
+        },
+        {
+          "word": "erupt in anger",
+          "tr": "öfkeyle patlamak"
+        },
+        {
+          "word": "storm off",
+          "tr": "öfkeyle çekip gitmek"
+        }
+      ],
+      "caution": "«Throw a fit/tantrum» çoğunlukla çocukların bağırma, tepinme ve ağlama biçimindeki gösterişli öfke nöbetini anlatır; «lose one's temper» her yaştan insanın öfkesini kaybetmesini belirtir. «Have an outburst» daha resmi ve nötrdür; çocukların bu tür gösterişli davranışını anlatırken «throw a tantrum» en doğal ifadedir.",
+      "ieltsExample": "Toddlers often throw a tantrum simply because they lack the language to express their frustration."
+    },
+    {
+      "id": "visualise",
+      "word": "visualise",
+      "pos": "FİİL",
+      "trMeaning": "zihninde canlandırmak, gözünde canlandırmak",
+      "trExplanation": "Bir kişiyi ya da şeyi zihninde resim oluşturarak hayal etmek veya hatırlamak demektir.",
+      "enDefinition": "to form a clear picture of someone or something in your mind, either imagined or remembered",
+      "example": {
+        "en": "Athletes often visualise success before an important competition to boost their confidence.",
+        "tr": "Sporcular önemli bir yarışmadan önce özgüvenlerini artırmak için başarıyı sıklıkla zihinlerinde canlandırır.",
+        "highlight": "visualise"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Zihinsel süreçleri anlatırken kullanılan bu fiil, konuşma ve yazıda kelime çeşitliliğini artırır.",
+      "ieltsHow": "Speaking Part 3'te hedef belirleme konusunu tartışırken ve Writing Task 2'de spor ve motivasyon temalı yazılarda kullanılır.",
+      "usageNote": "Zihinde bir görüntü canlandırmayı anlatan, psikoloji ve spor metinlerinde sık geçen fiildir; «visualise success» ve «visualise the scene» kalıplarıyla kullanılır. İngiliz İngilizcesinde «visualise», Amerikan İngilizcesinde «visualize» biçimindedir.",
+      "usageExamples": [
+        "visualise success",
+        "visualise the scene",
+        "clearly visualise"
+      ],
+      "synonyms": [
+        {
+          "word": "imagine",
+          "tr": "hayal etmek"
+        },
+        {
+          "word": "envisage",
+          "tr": "öngörmek, göz önüne getirmek"
+        },
+        {
+          "word": "picture",
+          "tr": "gözünde canlandırmak"
+        },
+        {
+          "word": "envision",
+          "tr": "tasavvur etmek"
+        },
+        {
+          "word": "conjure up",
+          "tr": "zihinde canlandırmak"
+        }
+      ],
+      "caution": "«Visualise» zihinde net ve görsel bir resim oluşturmayı vurgular; «imagine» daha genel bir hayal kurmayı anlatır ve görsel olmayan durumlar için de kullanılır. «Envisage» çoğunlukla gelecekte olması beklenen bir durumu öngörmeyi belirtir; sporcuların ya da konuşmacıların başarıyı zihninde resmetmesini anlatırken «visualise» en isabetli fiildir.",
+      "ieltsExample": "Speakers who visualise a successful presentation tend to feel calmer and more confident beforehand."
+    },
+    {
+      "id": "bear-in-mind",
+      "word": "bear in mind",
+      "pos": "İFADE",
+      "trMeaning": "akılda tutmak, unutmamak",
+      "trExplanation": "Önemli bir bilgiyi veya düşünceyi hatırda tutmak, karar verirken onu göz önünde bulundurmak demektir.",
+      "enDefinition": "to keep an important fact or piece of advice in your thoughts when making decisions",
+      "example": {
+        "en": "Parents should bear in mind that every child develops at a different pace.",
+        "tr": "Ebeveynler her çocuğun farklı bir hızda geliştiğini akılda tutmalıdır.",
+        "highlight": "bear in mind"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Akademik yazıda dikkat çekmek ve önemli bir noktayı vurgulamak için etkili bir ifadedir.",
+      "ieltsHow": "Writing Task 2'de bir uyarıda bulunurken ve Listening'de ders anlatımlarında hoca öğrencilere bu ifadeyi sıkça kullanır.",
+      "usageNote": "Karar verirken göz önünde tutulması gereken önemli bir noktayı hatırlatmak için kullanılan resmi ifadedir; genellikle «bear in mind that + cümle» ya da «bear something in mind» kalıbıyla geçer. Akademik yazıda ve sunumlarda uyarı niteliğinde işlev görür.",
+      "usageExamples": [
+        "bear in mind that",
+        "bear in mind the cost",
+        "always bear in mind"
+      ],
+      "synonyms": [
+        {
+          "word": "keep in mind",
+          "tr": "akılda tutmak"
+        },
+        {
+          "word": "take into account",
+          "tr": "hesaba katmak"
+        },
+        {
+          "word": "remember",
+          "tr": "hatırlamak"
+        },
+        {
+          "word": "be mindful of",
+          "tr": "bilincinde olmak"
+        },
+        {
+          "word": "consider",
+          "tr": "göz önünde bulundurmak"
+        }
+      ],
+      "caution": "«Bear in mind» bir sonraki cümlede gelen önemli noktayı okuyucuya ya da dinleyiciye hatırlatır ve resmi bir ton taşır; «remember» ise geçmiş bir bilgiyi anımsamayı ya da bir görevi unutmamayı anlatır. «Take into account» daha çok çoklu etkenlerin hesaba katılmasını belirtir; bir uyarıyı ya da dikkat edilmesi gereken ilkeyi vurgulamak istediğinde «bear in mind» daha uygundur.",
+      "ieltsExample": "Parents should bear in mind that comparing their children with others can damage their self-confidence."
+    },
+    {
+      "id": "broaden-the-mind",
+      "word": "broaden the mind",
+      "pos": "İFADE",
+      "trMeaning": "ufkunu genişletmek, bakış açısını geliştirmek",
+      "trExplanation": "Bir kişinin bilgisini, deneyimini veya ilgi alanlarını artırarak dünyaya daha geniş bakmasını sağlamak demektir.",
+      "enDefinition": "to expand a person's knowledge, experience, or interests by exposing them to new things",
+      "example": {
+        "en": "Travelling to different countries can broaden the mind and challenge prejudices.",
+        "tr": "Farklı ülkelere seyahat etmek ufku genişletebilir ve ön yargıları sorgulatabilir.",
+        "highlight": "broaden the mind"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Eğitim, seyahat ve kişisel gelişim gibi sık işlenen konularda deyimsel ve etkileyici bir ifade sunar.",
+      "ieltsHow": "Writing Task 2'de seyahat veya eğitimin faydalarını savunurken ve Speaking Part 3'te deneyimin önemini tartışırken kullanılır.",
+      "usageNote": "Eğitim, seyahat ve kişisel gelişim temalı yazılarda bir deneyimin bakış açısını geliştirdiğini anlatan deyimsel ifadedir; «travel broadens the mind» ve «books broaden the mind» gibi kalıplarla geçer. Genellikle olumlu ve ikna edici bir bağlamda kullanılır.",
+      "usageExamples": [
+        "travel broadens the mind",
+        "broaden the mind",
+        "books broaden the mind"
+      ],
+      "synonyms": [
+        {
+          "word": "widen one's horizons",
+          "tr": "ufkunu genişletmek"
+        },
+        {
+          "word": "expand one's outlook",
+          "tr": "bakış açısını genişletmek"
+        },
+        {
+          "word": "open one's eyes",
+          "tr": "gözlerini açmak"
+        },
+        {
+          "word": "enrich one's perspective",
+          "tr": "bakış açısını zenginleştirmek"
+        },
+        {
+          "word": "broaden one's horizons",
+          "tr": "ufkunu genişletmek"
+        }
+      ],
+      "caution": "«Broaden the mind» bir deneyimin bilgi ve anlayışı geliştirdiğini genel ve edebi bir dille söyler; «open one's eyes» ise genellikle kişinin daha önce fark etmediği, çoğu zaman olumsuz ya da şaşırtıcı bir gerçeği görmesini anlatır. «Expand one's outlook» daha resmi ve soyut kalır; seyahat ya da okumanın kişiyi olgunlaştırdığını vurgulayan deyimsel bir ifade arandığında «broaden the mind» doğal seçimdir.",
+      "ieltsExample": "Living in another country can broaden the mind in ways that no textbook ever could."
+    },
+    {
+      "id": "have-something-on-your-mind",
+      "word": "have something on your mind",
+      "pos": "İFADE",
+      "trMeaning": "aklında bir şey olmak, endişeli olmak",
+      "trExplanation": "Bir konuyu düşünüp endişelenmek, zihnini meşgul eden bir sorun veya tasa taşımak demektir.",
+      "enDefinition": "to be troubled or preoccupied by a problem or worry that you keep thinking about",
+      "example": {
+        "en": "You look distracted today; do you have something on your mind?",
+        "tr": "Bugün dalgın görünüyorsun; aklında bir şey mi var?",
+        "highlight": "have something on your mind"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Günlük konuşmada duygu ve endişeleri paylaşırken ana dili konuşanlar gibi doğal bir ifade kullanmayı sağlar.",
+      "ieltsHow": "Speaking Part 1'de stres ve sorunlar hakkında konuşurken ve Listening'de arkadaşlar arası diyaloglarda geçer.",
+      "usageNote": "Bir kişinin zihnini meşgul eden bir endişeyi soran ve anlatan günlük, samimi bir ifadedir; «You look worried; do you have something on your mind?» gibi kalıplarla geçer. Çoğunlukla soru ya da gözlem cümlelerinde kullanılır.",
+      "usageExamples": [
+        "have something on your mind",
+        "what's on your mind",
+        "something on his mind"
+      ],
+      "synonyms": [
+        {
+          "word": "be worried about something",
+          "tr": "bir şeyi dert etmek"
+        },
+        {
+          "word": "be preoccupied",
+          "tr": "zihni meşgul olmak"
+        },
+        {
+          "word": "be troubled by",
+          "tr": "bir şeyden rahatsız olmak"
+        },
+        {
+          "word": "brood over",
+          "tr": "kafaya takmak"
+        },
+        {
+          "word": "be concerned",
+          "tr": "endişeli olmak"
+        }
+      ],
+      "caution": "«Have something on your mind» kişinin aklını kurcalayan, çoğu zaman dile getirmediği bir kaygıyı nazikçe yoklamak için kullanılır; «be worried» endişeyi doğrudan ve genel biçimde belirtir. «Brood over» aynı düşünceyi takıntılı biçimde tekrar tekrar kurmayı ima eder; dalgın görünen bir arkadaşa ilgiyle yaklaşmak istediğinde «have something on your mind» en doğal ifadedir.",
+      "ieltsExample": "If a student seems unusually quiet, a teacher might gently ask whether they have something on their mind."
+    },
+    {
+      "id": "it-slipped-my-mind",
+      "word": "it slipped my mind",
+      "pos": "İFADE",
+      "trMeaning": "aklımdan çıkmış, unutmuşum",
+      "trExplanation": "Yapılması gereken bir şeyi istemeden veya dikkatsizlik sonucu hatırlamadığını söylemek için kullanılır.",
+      "enDefinition": "an informal way of saying that you forgot something you were supposed to do",
+      "example": {
+        "en": "I'm sorry I missed your birthday; it completely slipped my mind.",
+        "tr": "Doğum gününü kaçırdığım için üzgünüm; tamamen aklımdan çıkmış.",
+        "highlight": "slipped my mind"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir hatayı veya unutkanlığı kibarca açıklarken akıcı, deyimsel bir ifade sunar.",
+      "ieltsHow": "Speaking Part 1'de hafıza ve unutkanlıkla ilgili sorulara cevap verirken ve günlük diyaloglarda kullanılır.",
+      "usageNote": "Bir görevi ya da randevuyu istemeden unuttuğunu açıklamak için kullanılan samimi ve özür dilemeye uygun bir ifadedir; «it completely slipped my mind» biçiminde pekiştirilir. Resmi yazışmalarda tercih edilmez; konuşma ve kişisel mesajlarda doğaldır.",
+      "usageExamples": [
+        "it slipped my mind",
+        "it completely slipped my mind",
+        "sorry, it slipped my mind"
+      ],
+      "synonyms": [
+        {
+          "word": "forget",
+          "tr": "unutmak"
+        },
+        {
+          "word": "fail to remember",
+          "tr": "hatırlayamamak"
+        },
+        {
+          "word": "overlook",
+          "tr": "gözden kaçırmak"
+        },
+        {
+          "word": "lose track of",
+          "tr": "takibini kaybetmek"
+        },
+        {
+          "word": "draw a blank",
+          "tr": "hiçbir şey hatırlayamamak"
+        }
+      ],
+      "caution": "«It slipped my mind» dikkatsizlikten kaynaklanan istemsiz bir unutmayı kibarca açıklar ve suçlayıcı değildir; «forget» nötr ve genel bir fiildir. «Overlook» bir ayrıntıyı gözden kaçırmayı belirtir, bir randevuyu unutmayı değil; kişisel bir hatayı yumuşak biçimde açıklamak istediğinde «it slipped my mind» en doğal seçenektir.",
+      "ieltsExample": "I had planned to return the book on Friday, but it completely slipped my mind."
+    },
+    {
+      "id": "keep-an-open-mind",
+      "word": "keep an open mind",
+      "pos": "İFADE",
+      "trMeaning": "önyargısız yaklaşmak, açık fikirli olmak",
+      "trExplanation": "Bir yargıya varmadan önce bütün gerçekleri öğrenmeyi beklemek ve farklı fikirlere açık olmak demektir.",
+      "enDefinition": "to avoid judging too quickly and stay willing to consider new or different ideas",
+      "example": {
+        "en": "Students should keep an open mind when they encounter unfamiliar cultures in class.",
+        "tr": "Öğrenciler sınıfta yabancı kültürlerle karşılaştıklarında önyargısız bir tutum sergilemelidir.",
+        "highlight": "keep an open mind"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Tartışma ve fikir belirtme sorularında olgun ve dengeli bir tutum sergilemeyi sağlar.",
+      "ieltsHow": "Speaking Part 3'te tartışmalı bir konuyu değerlendirirken ve Writing Task 2'de çözüm önerileri sunarken kullanılır.",
+      "usageNote": "Yargıya varmadan önce farklı görüşlere açık olmayı öğütleyen ifadedir; «keep an open mind», «approach with an open mind» ve «listen with an open mind» kalıplarıyla geçer. Tartışma, eğitim ve iş görüşmeleri gibi yarı resmi bağlamlarda olumlu bir tutum sergiler.",
+      "usageExamples": [
+        "keep an open mind",
+        "approach with an open mind",
+        "listen with an open mind"
+      ],
+      "synonyms": [
+        {
+          "word": "be open-minded",
+          "tr": "açık fikirli olmak"
+        },
+        {
+          "word": "stay impartial",
+          "tr": "tarafsız kalmak"
+        },
+        {
+          "word": "be willing to listen",
+          "tr": "dinlemeye açık olmak"
+        },
+        {
+          "word": "avoid prejudice",
+          "tr": "önyargıdan kaçınmak"
+        },
+        {
+          "word": "consider all sides",
+          "tr": "tüm tarafları düşünmek"
+        }
+      ],
+      "caution": "«Keep an open mind» kişinin kendi yargısını askıya alıp yeni fikirlere hazır olmasını anlatır; «stay impartial» bir çatışmada taraf tutmamayı, hakem konumunda olmayı vurgular. «Be open-minded» daha çok kalıcı bir kişilik özelliğini belirtir; bir konuya yaklaşırken takınılacak geçici ve bilinçli tutumu ifade etmek için «keep an open mind» daha uygundur.",
+      "ieltsExample": "Young people should keep an open mind when they meet opinions that differ from their own."
+    },
+    {
+      "id": "my-mind-went-blank",
+      "word": "my mind went blank",
+      "pos": "İFADE",
+      "trMeaning": "aklım durdu, hiçbir şey hatırlayamadım",
+      "trExplanation": "Özellikle sınav veya sunum gibi stresli bir anda hiçbir şeyi hatırlayamaz hale gelmek demektir.",
+      "enDefinition": "to become suddenly unable to remember or think of anything, usually in a stressful situation",
+      "example": {
+        "en": "When the teacher asked me to speak, my mind went blank and I forgot my words.",
+        "tr": "Öğretmen benden konuşmamı istediğinde aklım durdu ve kelimelerimi unuttum.",
+        "highlight": "my mind went blank"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Stresli yaşantıları anlatırken kullanılan bu deyim, konuşmayı sıradanlıktan kurtarır ve akıcılığı artırır.",
+      "ieltsHow": "Speaking Part 2'de unutulmaz bir anını anlatırken ve Part 1'de sınav kaygısı hakkında konuşurken kullanılabilir.",
+      "usageNote": "Sınav, mülakat ya da sunum gibi stresli bir anda hiçbir şey hatırlayamamayı anlatan samimi bir deyimdir; genellikle «my mind went completely blank» biçiminde geçer. Konuşma dilinde bir anıyı anlatırken kullanılır, resmi yazıda yer almaz.",
+      "usageExamples": [
+        "my mind went blank",
+        "my mind went completely blank",
+        "suddenly my mind went blank"
+      ],
+      "synonyms": [
+        {
+          "word": "draw a blank",
+          "tr": "boş çekmek, hatırlayamamak"
+        },
+        {
+          "word": "lose one's train of thought",
+          "tr": "düşünce zincirini kaybetmek"
+        },
+        {
+          "word": "freeze up",
+          "tr": "donakalmak"
+        },
+        {
+          "word": "forget everything",
+          "tr": "her şeyi unutmak"
+        },
+        {
+          "word": "go speechless",
+          "tr": "dili tutulmak"
+        }
+      ],
+      "caution": "«My mind went blank» stres anında belleğin tamamen boşalmasını ve kişinin ne söyleyeceğini bilememesini anlatır; «freeze up» daha çok bedensel donakalma ve korkudan hareket edememeyi vurgular. «Draw a blank» araştırma ya da hatırlama sırasında sonuç alamamayı belirtir; sınavdaki o ani boşluğu canlı biçimde anlatmak için «my mind went blank» en doğal deyimdir.",
+      "ieltsExample": "I had prepared thoroughly, yet my mind went blank the moment the examiner asked the first question."
+    },
+    {
+      "id": "make-a-choice-2",
+      "word": "make a choice",
+      "pos": "İFADE",
+      "trMeaning": "seçim yapmak, tercihte bulunmak",
+      "trExplanation": "Birden fazla seçenek arasından birini seçmek veya bilinçli bir tercih yapmak anlamına gelir.",
+      "enDefinition": "to decide between two or more possibilities and select the one you prefer",
+      "example": {
+        "en": "Many secondary school students find it difficult to make a choice about their future career.",
+        "tr": "Birçok ortaokul öğrencisi gelecekteki kariyeri konusunda seçim yapmakta zorlanır.",
+        "highlight": "make a choice"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Karar verme ve tercihlerden bahsederken 'choose' fiiline doğal bir isim-fiil alternatifi sunar.",
+      "ieltsHow": "Speaking Part 1'de önemli kararlar hakkında konuşurken ve Writing Task 2'de gençlerin kariyer seçimlerini tartışırken kullanılır.",
+      "usageNote": "Seçenekler arasından bilinçli bir tercih yapmayı anlatan nötr ve yaygın bir isim-fiil kalıbıdır; «make a choice», «make an informed choice» ve «make a difficult choice» biçiminde geçer. «Choose» fiiline göre karar sürecini daha vurgulu kılar.",
+      "usageExamples": [
+        "make a choice",
+        "make an informed choice",
+        "make a difficult choice"
+      ],
+      "synonyms": [
+        {
+          "word": "choose",
+          "tr": "seçmek"
+        },
+        {
+          "word": "decide",
+          "tr": "karar vermek"
+        },
+        {
+          "word": "opt for",
+          "tr": "tercih etmek"
+        },
+        {
+          "word": "select",
+          "tr": "seçmek, ayırmak"
+        },
+        {
+          "word": "settle on",
+          "tr": "üzerinde karar kılmak"
+        }
+      ],
+      "caution": "«Make a choice» bir seçeneği bilinçli olarak tercih etmeyi ve seçenekler arasında bir karara varmayı vurgular; «choose» daha kısa ve gündelik bir fiildir. «Select» daha resmi ve özenli bir seçimi ima eder; karar verme sürecinin ağırlığını ve sorumluluğunu isimle vurgulamak istediğinde «make a choice» daha etkilidir.",
+      "ieltsExample": "School leavers should be given reliable information before they make a choice about their future career."
+    },
+    {
+      "id": "shoelace",
+      "word": "shoelace",
+      "pos": "İSİM",
+      "trMeaning": "ayakkabı bağcığı",
+      "trExplanation": "Ayakkabıları sıkıca bağlamak için kullanılan ince ip veya deri şerit anlamına gelir.",
+      "enDefinition": "a thin cord or strip of leather used to tie shoes tightly",
+      "example": {
+        "en": "Learning to tie a shoelace is a proud moment for most young children.",
+        "tr": "Ayakkabı bağcığı bağlamayı öğrenmek çoğu küçük çocuk için gurur verici bir andır.",
+        "highlight": "shoelace"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Çocukluk becerileri ve günlük eşyalar betimlenirken kullanılan somut bir isim bilgisini gösterir.",
+      "ieltsHow": "Reading'de çocuk gelişimi pasajlarında ve Speaking Part 2'de çocukluk anılarını anlatırken geçer.",
+      "usageNote": "Günlük hayatta ayakkabı bağcığını belirten somut ve sayılabilir bir isimdir; «tie a shoelace», «a loose shoelace» ve «tie your shoelaces» kalıplarıyla geçer. Çocuk gelişimi metinlerinde ince motor becerilerin bir örneği olarak sık kullanılır.",
+      "usageExamples": [
+        "tie a shoelace",
+        "a loose shoelace",
+        "tie your shoelaces"
+      ],
+      "synonyms": [
+        {
+          "word": "lace",
+          "tr": "bağcık, ince bağ"
+        },
+        {
+          "word": "shoestring",
+          "tr": "ayakkabı bağı"
+        },
+        {
+          "word": "cord",
+          "tr": "ince ip, kordon"
+        },
+        {
+          "word": "tie",
+          "tr": "bağ"
+        },
+        {
+          "word": "string",
+          "tr": "ip, sicim"
+        }
+      ],
+      "caution": "«Shoelace» yalnızca ayakkabı bağcığını belirtir; «lace» dantel ya da süs ipi anlamına da gelebildiği için tek başına daha belirsizdir. «Shoestring» daha çok Amerikan İngilizcesinde ve «on a shoestring» gibi deyimlerde karşımıza çıkar; ayakkabının bağcığından doğrudan söz ederken «shoelace» en açık terimdir.",
+      "ieltsExample": "Learning to tie a shoelace is often seen as a small but significant step towards independence."
+    },
+    {
+      "id": "mimic",
+      "word": "mimic",
+      "pos": "FİİL",
+      "trMeaning": "taklit etmek, benzemeye çalışmak",
+      "trExplanation": "Birinin sesini, tavrını veya hareketlerini genellikle eğlence ya da alay amacıyla taklit etmek demektir.",
+      "enDefinition": "to copy someone's voice, movements, or behaviour, often in an amusing or mocking way",
+      "example": {
+        "en": "Parrots can mimic human speech surprisingly accurately.",
+        "tr": "Papağanlar insan konuşmasını şaşırtıcı derecede doğru taklit edebilir.",
+        "highlight": "mimic"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "'Copy' kelimesinin yerine daha isabetli ve güçlü bir fiil kullanarak ifadeyi netleştirir.",
+      "ieltsHow": "Reading'de hayvanlar ve insan davranışı üzerine metinlerde ve Speaking Part 2'de bir yetenekten bahsederken geçer.",
+      "usageNote": "Birinin sesini, hareketini ya da davranışını çoğunlukla eğlence veya alay amacıyla taklit etmeyi anlatan fiildir; «mimic human speech», «mimic someone's accent» ve «mimic the behaviour» kalıplarıyla geçer. Hayvanların ses ve davranış taklidi için de sık kullanılır.",
+      "usageExamples": [
+        "mimic human speech",
+        "mimic someone's accent",
+        "mimic the behaviour"
+      ],
+      "synonyms": [
+        {
+          "word": "imitate",
+          "tr": "taklit etmek"
+        },
+        {
+          "word": "impersonate",
+          "tr": "canlandırmak, taklidini yapmak"
+        },
+        {
+          "word": "copy",
+          "tr": "kopyalamak"
+        },
+        {
+          "word": "ape",
+          "tr": "maymun gibi taklit etmek"
+        },
+        {
+          "word": "parrot",
+          "tr": "papağan gibi tekrarlamak"
+        }
+      ],
+      "caution": "«Mimic» genellikle ses, jest ya da tuhaf davranışların sergilendiği gösterişli ve bazen alaycı bir taklidi anlatır; «imitate» nötr ve genel bir benzemeye çalışmayı belirtir. «Impersonate» bir ünlünün ya da başkasının kimliğine bürünmeyi, «ape» ise düşünmeden kopyalamayı ima eder; bir hayvanın insan sesini ya da bir mizahçının tavırları canlandırmasını anlatırken «mimic» en isabetli fiildir.",
+      "ieltsExample": "Some birds, such as parrots, can mimic human speech with surprising accuracy."
+    },
+    {
+      "id": "overly",
+      "word": "overly",
+      "pos": "ZARF",
+      "trMeaning": "aşırı derecede, gereğinden fazla",
+      "trExplanation": "Bir niteliğin veya davranışın istenenden ya da uygun olandan daha fazla olduğunu belirtir.",
+      "enDefinition": "to an excessive degree; more than is reasonable, suitable, or necessary",
+      "example": {
+        "en": "Parents who are overly protective may prevent their children from becoming independent.",
+        "tr": "Aşırı korumacı ebeveynler çocuklarının bağımsızlaşmasını engelleyebilir.",
+        "highlight": "overly"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir durumun aşırıya kaçtığını belirtirken 'too' yerine daha resmi ve akademik bir zarf sunar.",
+      "ieltsHow": "Writing Task 2'de bir uygulamanın olumsuz yönlerini eleştirirken ve Speaking Part 3'te görüşlerini dengelerken kullanılır.",
+      "usageNote": "Bir sıfat ya da zarftan önce gelerek aşırılığı belirten resmi bir zarftır; «overly protective», «overly sensitive» ve «overly dependent» gibi olumsuz çağrışımlı tamlamalarda sık geçer. Gündelik «too» sözcüğünün daha akademik ve yazılı karşılığıdır.",
+      "usageExamples": [
+        "overly protective",
+        "overly sensitive",
+        "overly dependent"
+      ],
+      "synonyms": [
+        {
+          "word": "excessively",
+          "tr": "aşırı derecede"
+        },
+        {
+          "word": "unduly",
+          "tr": "gereğinden fazla"
+        },
+        {
+          "word": "too",
+          "tr": "çok fazla, aşırı"
+        },
+        {
+          "word": "inordinately",
+          "tr": "ölçüsüz biçimde"
+        },
+        {
+          "word": "immoderately",
+          "tr": "aşırı ölçüde"
+        }
+      ],
+      "caution": "«Overly» yalnızca olumsuz bir niteliğin aşırıya kaçtığını belirtir ve resmi bir ton taşır; «too» gündelik dilde hem olumlu hem olumsuz bağlamlarda kullanılır. «Unduly» daha çok haksız ya da gereksiz bir etkiyi vurgular; resmi bir eleştiride bir özelliğin aşırılığını akademik bir dille belirtmek istediğinde «overly» tercih edilir.",
+      "ieltsExample": "Parents who are overly protective may unintentionally delay their children's emotional independence."
+    },
+    {
+      "id": "unparalleled",
+      "word": "unparalleled",
+      "pos": "SIFAT",
+      "trMeaning": "eşsiz, benzersiz, emsalsiz",
+      "trExplanation": "Başka hiçbir şeyle kıyaslanamayacak kadar üstün veya farklı, eşi benzeri olmayan anlamına gelir.",
+      "enDefinition": "having no equal; better, greater, or more impressive than anything else of its kind",
+      "example": {
+        "en": "The ancient city offers an unparalleled opportunity to study early human civilisation.",
+        "tr": "Antik kent, erken insan uygarlığını incelemek için eşsiz bir fırsat sunar.",
+        "highlight": "unparalleled"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Üstünlük ve benzersizlik vurgusu yaparken kullanılan bu sıfat, yazıda etkileyici ve ileri düzey bir izlenim bırakır.",
+      "ieltsHow": "Writing Task 2'de bir olgunun önemini vurgularken ve Speaking Part 2'de unutulmaz bir yer ya da deneyimi anlatırken kullanılır.",
+      "usageNote": "Bir şeyin eşi benzeri olmadığını vurgulayan üst düzey ve resmi sıfattır; «unparalleled opportunity», «unparalleled success» ve «unparalleled scale» gibi tamlamalarla geçer. Genellikle olumlu ve etkileyici bir üstünlük anlamı taşır.",
+      "usageExamples": [
+        "unparalleled opportunity",
+        "unparalleled success",
+        "unparalleled scale"
+      ],
+      "synonyms": [
+        {
+          "word": "unmatched",
+          "tr": "eşsiz, rakipsiz"
+        },
+        {
+          "word": "unrivalled",
+          "tr": "rakipsiz, eşsiz"
+        },
+        {
+          "word": "incomparable",
+          "tr": "kıyaslanamaz"
+        },
+        {
+          "word": "unprecedented",
+          "tr": "eşi görülmemiş"
+        },
+        {
+          "word": "exceptional",
+          "tr": "olağanüstü, istisnai"
+        }
+      ],
+      "caution": "«Unparalleled» bir şeyin kendi türünde eşi olmadığını, yani üstünlüğünü vurgular; «unprecedented» ise daha önce hiç yaşanmamış ya da görülmemiş bir olayı anlatır ve olumsuz bağlamlarda da kullanılır. «Exceptional» yalnızca ortalamanın üzerinde bir niteliği belirtir; bir fırsatın ya da başarının gerçekten benzersiz ve en üst düzey olduğunu söylemek istediğinde «unparalleled» daha güçlüdür.",
+      "ieltsExample": "The internet provides students with unparalleled access to information from every corner of the world."
+    },
+    {
+      "id": "spurt",
+      "word": "spurt",
+      "pos": "FİİL",
+      "trMeaning": "fışkırmak, birden fırlamak",
+      "trExplanation": "Bir sıvının aniden ve güçlü bir şekilde dar bir yerden dışarı çıkması anlamına gelir.",
+      "enDefinition": "to flow out suddenly and forcefully in a quick stream or jet",
+      "example": {
+        "en": "Water spurted from the damaged pipe and flooded the school corridor.",
+        "tr": "Hasar görmüş borudan su fışkırdı ve okul koridorunu su bastı.",
+        "highlight": "spurted"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Bir olayı canlı ve görsel biçimde betimlemeye yardımcı olan hareket fiillerinden biridir.",
+      "ieltsHow": "Reading'de anlatı türü metinlerde ve Listening'de bir kaza ya da olay anlatılırken geçebilir.",
+      "usageNote": "Bir sıvının dar bir yerden aniden ve güçlü biçimde fışkırmasını anlatan fiildir; «spurt from» ve «spurt out» edatlarıyla kullanılır, geçmiş zamanı «spurted» biçimindedir. Ayrıca «a growth spurt» gibi isim tamlamalarında ani büyüme artışını da belirtir.",
+      "usageExamples": [
+        "spurted from the pipe",
+        "spurt into the air",
+        "spurt out suddenly"
+      ],
+      "synonyms": [
+        {
+          "word": "gush",
+          "tr": "fışkırmak, coşarak akmak"
+        },
+        {
+          "word": "squirt",
+          "tr": "fışkırtmak, püskürmek"
+        },
+        {
+          "word": "jet",
+          "tr": "fışkırarak çıkmak"
+        },
+        {
+          "word": "spout",
+          "tr": "püskürtmek, fışkırtmak"
+        },
+        {
+          "word": "shoot out",
+          "tr": "fırlayarak çıkmak"
+        }
+      ],
+      "caution": "«Spurt» sıvının ani, kısa süreli ve güçlü bir basınçla dışarı çıkmasını anlatır; «gush» daha bol miktarda ve sürekli bir akışı belirtir. «Squirt» genellikle dar bir delikten küçük miktarda sıvının püskürmesidir; borudan aniden fışkıran suyu ya da ani bir büyüme atağını anlatırken «spurt» en canlı seçenektir.",
+      "ieltsExample": "When the old pipe cracked, water spurted into the corridor and damaged several classrooms."
+    },
+    {
+      "id": "infinity",
+      "word": "infinity",
+      "pos": "İSİM",
+      "trMeaning": "sonsuzluk, bitimsizlik",
+      "trExplanation": "Zamanın veya uzayın sonu olmayan, sınırsız ve bitimsiz oluşunu ifade eder.",
+      "enDefinition": "time, space, or a quantity that has no end or limit",
+      "example": {
+        "en": "A child's curiosity can sometimes seem to stretch into infinity.",
+        "tr": "Bir çocuğun merakı bazen sonsuzluğa uzanıyormuş gibi görünebilir.",
+        "highlight": "infinity"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Soyut ve felsefi konularda konuşurken kullanılan bu isim, ifadeye derinlik ve çeşitlilik katar.",
+      "ieltsHow": "Reading'de bilim ve felsefe metinlerinde ve Speaking Part 3'te gelecek ya da hayal gücü üzerine tartışırken geçer.",
+      "usageNote": "Matematik, felsefe ve bilim metinlerinde sınırsızlığı ya da sonu olmayan uzayı ve zamanı anlatan soyut bir isimdir; genellikle «to infinity» ve «stretch into infinity» kalıplarıyla geçer. Gündelik dilde mecazen sonsuz gibi görünen bir süreyi vurgulamak için de kullanılır.",
+      "usageExamples": [
+        "stretch into infinity",
+        "to infinity",
+        "the infinity of space"
+      ],
+      "synonyms": [
+        {
+          "word": "eternity",
+          "tr": "sonsuzluk, ebediyet"
+        },
+        {
+          "word": "boundlessness",
+          "tr": "sınırsızlık"
+        },
+        {
+          "word": "limitlessness",
+          "tr": "sonu olmama, sınırsızlık"
+        },
+        {
+          "word": "perpetuity",
+          "tr": "süreklilik, sonsuzluk"
+        },
+        {
+          "word": "endlessness",
+          "tr": "bitimsizlik"
+        }
+      ],
+      "caution": "«Infinity» zaman, uzay ya da nicelik olarak matematiksel ve felsefi bir sonsuzluğu belirtir; «eternity» daha çok zaman boyutunda dini ya da duygusal bir sonsuzluğu çağrıştırır. «Boundlessness» sınırların olmamasına odaklanır; bir çocuğun merakının ya da evrenin sonu olmayan genişliğinin vurgulandığı soyut bağlamda «infinity» daha isabetlidir.",
+      "ieltsExample": "For many artists, the night sky symbolises infinity and the mysteries that lie beyond human knowledge."
+    },
+    {
+      "id": "grasp",
+      "word": "grasp",
+      "pos": "FİİL",
+      "trMeaning": "kavramak, anlamak",
+      "trExplanation": "Özellikle karmaşık veya zor bir konuyu zihinsel olarak tam anlamak demektir.",
+      "enDefinition": "to understand something difficult completely, especially a complicated idea or concept",
+      "example": {
+        "en": "Some abstract concepts are hard for young learners to grasp fully.",
+        "tr": "Bazı soyut kavramları küçük öğrencilerin tam olarak kavraması zordur.",
+        "highlight": "grasp"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "'Understand' fiilinin yerine daha akademik ve güçlü bir fiil kullanarak kelime puanını artırır.",
+      "ieltsHow": "Writing Task 2'de eğitim ve öğretim yöntemlerini tartışırken ve Reading'de akademik metinlerde geçer.",
+      "usageNote": "Karmaşık bir konuyu tam olarak anlamayı anlatan akademik fiildir; «grasp the concept», «grasp the meaning» ve «fully grasp» kalıplarıyla geçer. Elle kavramak anlamında somut kullanımı da vardır ama sınavlarda çoğunlukla zihinsel anlamı sorulur.",
+      "usageExamples": [
+        "grasp the concept",
+        "grasp the meaning",
+        "fully grasp"
+      ],
+      "synonyms": [
+        {
+          "word": "comprehend",
+          "tr": "kavramak, anlamak"
+        },
+        {
+          "word": "understand",
+          "tr": "anlamak"
+        },
+        {
+          "word": "fathom",
+          "tr": "akıl erdirmek"
+        },
+        {
+          "word": "master",
+          "tr": "iyice öğrenmek"
+        },
+        {
+          "word": "follow",
+          "tr": "takip edip anlamak"
+        }
+      ],
+      "caution": "«Grasp» bir fikrin özünü ve bütünlüğünü zihinsel olarak yakalamayı vurgular ve «understand»dan daha çok zor kavramlar için kullanılır; «follow» bir açıklamayı adım adım takip etmeyi belirtir. «Comprehend» daha resmi ve nötrdür; soyut bir konunun tam olarak kavranmasından söz ederken «grasp» güçlü ve doğal bir seçimdir.",
+      "ieltsExample": "Young learners often find it difficult to grasp abstract ideas such as justice or responsibility."
+    },
+    {
+      "id": "overindulge",
+      "word": "overindulge",
+      "pos": "FİİL",
+      "trMeaning": "aşırıya kaçmak, şımartmak",
+      "trExplanation": "Kendisinin veya bir başkasının özellikle yemek, içecek gibi keyif veren şeylerden aşırı miktarda almasına izin vermek demektir.",
+      "enDefinition": "to let yourself or another person have too much of something enjoyable, especially food or drink",
+      "example": {
+        "en": "Grandparents often overindulge their grandchildren with sweets and expensive gifts.",
+        "tr": "Büyükanne ve büyükbabalar torunlarını sıklıkla şekerleme ve pahalı hediyelerle şımartır.",
+        "highlight": "overindulge"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Sağlık, beslenme ve aile temalı konularda aşırılığı anlatan isabetli bir fiil sunar.",
+      "ieltsHow": "Writing Task 2'de çocukluk obezitesi veya ebeveyn tutumları üzerine yazarken ve Reading'de sağlık metinlerinde kullanılır.",
+      "usageNote": "Bir kişinin ya da kendisinin hoşuna giden şeylerden, özellikle yemek, tatlı ya da harcamalardan aşırı ölçüde yararlanmasına izin vermeyi anlatan fiildir; «overindulge in something» ya da «overindulge their children» biçiminde kullanılır. Genellikle ebeveynlik ve sağlık bağlamında eleştirel bir tonda geçer.",
+      "usageExamples": [
+        "overindulge in sweets",
+        "overindulge their children",
+        "overindulge in fast food"
+      ],
+      "synonyms": [
+        {
+          "word": "spoil",
+          "tr": "şımartmak, yüz vermek"
+        },
+        {
+          "word": "pamper",
+          "tr": "şımartmak, nazlandırmak"
+        },
+        {
+          "word": "indulge",
+          "tr": "yüz vermek, şımartmak"
+        },
+        {
+          "word": "coddle",
+          "tr": "pamuklara sarmak"
+        },
+        {
+          "word": "mollycoddle",
+          "tr": "aşırı kollamak"
+        }
+      ],
+      "caution": "«Overindulge» aşırılığı, yani ölçünün kaçırılmasını vurgular; «indulge» bir isteği karşılamak ya da keyifli bir şeyin tadını çıkarmak anlamında nötr de kullanılabilir. «Spoil» çocuğun karakterini bozacak biçimde şımartmayı ima eder; şımartmaktan çok aşırıya kaçıldığını özellikle belirtmek istediğinde «overindulge» daha nettir.",
+      "ieltsExample": "Grandparents sometimes overindulge children with sweets because they associate food with affection."
+    },
+    {
+      "id": "displeased",
+      "word": "displeased",
+      "pos": "SIFAT",
+      "trMeaning": "memnun olmayan, hoşnutsuz",
+      "trExplanation": "Bir durumdan veya davranıştan rahatsız olan, hoşnut olmayan ya da mutsuz olan anlamına gelir.",
+      "enDefinition": "feeling unhappy, annoyed, or dissatisfied with something that has happened",
+      "example": {
+        "en": "The teacher was clearly displeased with the noisy behaviour of the class.",
+        "tr": "Öğretmen sınıfın gürültülü davranışından açıkça hoşnut değildi.",
+        "highlight": "displeased"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "'Unhappy' veya 'angry' kelimelerine göre daha resmi ve incelikli bir duygu ifadesi sunar.",
+      "ieltsHow": "Reading'de öykü ve karakter betimlemelerinde ve Listening'de iş yeri diyaloglarında geçebilir.",
+      "usageNote": "Bir durumdan ya da davranıştan duyulan hoşnutsuzluğu anlatan resmi bir sıfattır; genellikle «be displeased with something», «visibly displeased» ve «be displeased by» kalıplarıyla geçer. Özellikle otorite konumundaki kişilerin tepkilerini betimlerken kullanılır.",
+      "usageExamples": [
+        "displeased with the result",
+        "visibly displeased",
+        "be displeased by"
+      ],
+      "synonyms": [
+        {
+          "word": "dissatisfied",
+          "tr": "memnun olmayan"
+        },
+        {
+          "word": "unhappy",
+          "tr": "mutsuz, hoşnutsuz"
+        },
+        {
+          "word": "annoyed",
+          "tr": "rahatsız olmuş, sinirlenmiş"
+        },
+        {
+          "word": "disgruntled",
+          "tr": "hoşnutsuz, küskün"
+        },
+        {
+          "word": "discontented",
+          "tr": "tatminsiz, hoşnutsuz"
+        }
+      ],
+      "caution": "«Displeased» bir davranıştan ya da sonuçtan duyulan ölçülü ve resmi hoşnutsuzluğu belirtir; «angry» çok daha yoğun bir öfkeyi anlatır. «Disgruntled» genellikle çalışanların ya da müşterilerin süregelen memnuniyetsizliğini çağrıştırır; bir öğretmenin ya da yöneticinin belirli bir olay karşısındaki soğuk ve resmi tepkisini betimlerken «displeased» daha uygundur.",
+      "ieltsExample": "The principal was visibly displeased with the way the event had been organised."
+    },
+    {
+      "id": "overdue",
+      "word": "overdue",
+      "pos": "SIFAT",
+      "trMeaning": "gecikmiş, vadesi geçmiş",
+      "trExplanation": "Yapılması veya gerçekleşmesi beklenen zamandan daha sonra olan, gecikmiş anlamına gelir.",
+      "enDefinition": "not done or happening by the expected time; later than it should be",
+      "example": {
+        "en": "Her assignment is two days overdue, so she will lose some marks.",
+        "tr": "Ödevi iki gün gecikmiş durumda, bu yüzden bazı puanlarını kaybedecek.",
+        "highlight": "overdue"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Okul ve iş hayatındaki gecikmeleri ifade ederken kullanılabilecek günlük ama önemli bir sıfattır.",
+      "ieltsHow": "Listening'de kütüphane veya ödev diyaloglarında ve Speaking Part 1'de zaman yönetimi hakkında konuşurken geçer.",
+      "usageNote": "Beklenen zamandan sonra hâlâ yapılmamış ya da gerçekleşmemiş şeyleri anlatan sıfattır; «an overdue assignment», «long overdue» ve «two days overdue» kalıplarıyla geçer. Kütüphane, ödev, fatura ve yapılması gereken değişimler için yaygındır.",
+      "usageExamples": [
+        "an overdue assignment",
+        "long overdue",
+        "two days overdue"
+      ],
+      "synonyms": [
+        {
+          "word": "late",
+          "tr": "geç"
+        },
+        {
+          "word": "belated",
+          "tr": "gecikmiş"
+        },
+        {
+          "word": "delayed",
+          "tr": "ertelenmiş, gecikmiş"
+        },
+        {
+          "word": "behind schedule",
+          "tr": "programın gerisinde"
+        },
+        {
+          "word": "past due",
+          "tr": "vadesi geçmiş"
+        }
+      ],
+      "caution": "«Overdue» özellikle bir tarihe ya da süreye bağlı olarak gecikmiş teslimleri, ödemeleri ya da ödevleri belirtir; «long overdue» kalıbıyla çoktan yapılması gereken değişiklikleri de anlatır. «Late» daha genel ve nötrdür, kişilerin geç kalması için de kullanılır; resmi bir gecikme yükümlülüğünü vurgulamak istediğinde «overdue» tercih edilir.",
+      "ieltsExample": "Libraries charge small fines for books that are returned several weeks overdue."
+    },
+    {
+      "id": "enquire",
+      "word": "enquire",
+      "pos": "FİİL",
+      "trMeaning": "sormak, bilgi edinmek",
+      "trExplanation": "Bir konu hakkında resmi veya nazik bir şekilde bilgi istemek demektir.",
+      "enDefinition": "to ask someone politely or formally for information about something",
+      "example": {
+        "en": "Parents may enquire about the school's policy on homework and exams.",
+        "tr": "Ebeveynler okulun ödev ve sınav politikası hakkında bilgi almak isteyebilir.",
+        "highlight": "enquire"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Resmi iletişimde 'ask' fiilinin yerine kullanılan bu kelime, üslubun uygun olmasını sağlar.",
+      "ieltsHow": "Listening'de telefonla bilgi alma diyaloglarında ve Writing Task 1'de bir mektup yazarken kullanılabilir.",
+      "usageNote": "Resmi ya da nazik biçimde bilgi sormayı anlatan fiildir; «enquire about something», «enquire politely» ve «telephone to enquire» kalıplarıyla geçer. İngiliz İngilizcesinde «enquire», Amerikan İngilizcesinde yaygın olarak «inquire» biçimi kullanılır.",
+      "usageExamples": [
+        "enquire about courses",
+        "enquire politely",
+        "telephone to enquire"
+      ],
+      "synonyms": [
+        {
+          "word": "ask",
+          "tr": "sormak"
+        },
+        {
+          "word": "inquire",
+          "tr": "sormak, bilgi istemek"
+        },
+        {
+          "word": "query",
+          "tr": "sorgulamak, itiraz etmek"
+        },
+        {
+          "word": "question",
+          "tr": "sorguya çekmek"
+        },
+        {
+          "word": "request information",
+          "tr": "bilgi talep etmek"
+        }
+      ],
+      "caution": "«Enquire» kibar ve resmi bir bilgi talebini belirtir; «ask» gündelik dilin en genel sorma fiilidir. «Question» bir kişiyi sorgulamak ya da bir görüşe itiraz etmek anlamına gelir; bir kurumdan ya da görevliden nazikçe bilgi istemek söz konusu olduğunda «enquire» üslup olarak daha uygundur.",
+      "ieltsExample": "Prospective students can enquire about scholarship deadlines by contacting the admissions office directly."
+    },
+    {
+      "id": "unassisted",
+      "word": "unassisted",
+      "pos": "SIFAT",
+      "trMeaning": "yardımsız, desteksiz",
+      "trExplanation": "Başka bir kişiden destek ya da yardım almadan tek başına yapılan anlamına gelir.",
+      "enDefinition": "done alone or without any help or support from other people",
+      "example": {
+        "en": "Most children can dress themselves unassisted by the age of five.",
+        "tr": "Çoğu çocuk beş yaşına geldiğinde kendi başına yardımsız giyinebilir.",
+        "highlight": "unassisted"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Özellikle eğitim ve bağımsızlık tartışmalarında fikri kısa ve net biçimde ifade eder.",
+      "ieltsHow": "Writing Task 2'de öğrencilerin bağımsız öğrenmesini tartışırken ve Reading'de gelişim metinlerinde geçer.",
+      "usageNote": "Yardım almadan tek başına yapılan işleri anlatan resmi sıfattır; genellikle «read unassisted», «work unassisted» ve «unassisted by adults» biçiminde geçer. Özellikle çocuk gelişimi, eğitim ve bağımsızlık metinlerinde tercih edilir.",
+      "usageExamples": [
+        "read unassisted",
+        "work unassisted",
+        "unassisted by adults"
+      ],
+      "synonyms": [
+        {
+          "word": "unaided",
+          "tr": "yardımsız"
+        },
+        {
+          "word": "single-handed",
+          "tr": "tek başına"
+        },
+        {
+          "word": "on one's own",
+          "tr": "kendi başına"
+        },
+        {
+          "word": "solo",
+          "tr": "yalnız, tek başına"
+        },
+        {
+          "word": "independent",
+          "tr": "bağımsız"
+        }
+      ],
+      "caution": "«Unassisted» bir işin başka bir kişinin desteği olmadan yapıldığını vurgular ve resmi bir tondadır; «alone» yalnızca tek başına olmayı belirtir, yardım almamayı değil. «Independent» daha geniş bir özerklik anlamı taşır; bir becerinin hiçbir yardım olmadan sergilendiğini nesnel biçimde belirtmek istediğinde «unassisted» daha nettir.",
+      "ieltsExample": "By the age of six, most children can read simple stories unassisted and write short sentences."
+    },
+    {
+      "id": "momentarily",
+      "word": "momentarily",
+      "pos": "ZARF",
+      "trMeaning": "kısa bir süreliğine, anlık olarak",
+      "trExplanation": "Çok kısa bir zaman aralığı boyunca veya bir an için gerçekleşen anlamına gelir.",
+      "enDefinition": "for a very short period of time; briefly",
+      "example": {
+        "en": "The speaker paused momentarily to check her notes before continuing.",
+        "tr": "Konuşmacı devam etmeden önce notlarını kontrol etmek için kısa bir süre durdu.",
+        "highlight": "momentarily"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Bir olayın ne kadar kısa sürdüğünü belirtirken zaman zarflarında çeşitlilik sağlar.",
+      "ieltsHow": "Listening'de konuşma ve yönlendirmelerde ve Reading'de anlatı metinlerinde sıkça geçer.",
+      "usageNote": "Çok kısa bir süre için gerçekleşen eylemleri anlatan resmi ve edebi bir zarftır; genellikle «paused momentarily» ve «hesitated momentarily» gibi fiillerden önce gelir. İngiliz İngilizcesinde 'kısa bir an için', Amerikan İngilizcesinde bazen 'birazdan, çok yakında' anlamına da gelir.",
+      "usageExamples": [
+        "paused momentarily",
+        "hesitated momentarily",
+        "fall momentarily silent"
+      ],
+      "synonyms": [
+        {
+          "word": "briefly",
+          "tr": "kısaca, kısa süreliğine"
+        },
+        {
+          "word": "for a moment",
+          "tr": "bir an için"
+        },
+        {
+          "word": "temporarily",
+          "tr": "geçici olarak"
+        },
+        {
+          "word": "fleetingly",
+          "tr": "gelip geçici biçimde"
+        },
+        {
+          "word": "for an instant",
+          "tr": "bir anlığına"
+        }
+      ],
+      "caution": "«Momentarily» bir eylemin süresinin çok kısa olduğunu vurgular; «temporarily» ise geçici bir durumu, belirsiz ama daha uzun bir süreyi anlatır. «Fleetingly» daha edebi bir tondadır ve çoğunlukla duyguların ya da görüntülerin gelip geçiciliğini belirtir; bir konuşmacının ya da olayın anlık duraksamasını anlatırken «momentarily» doğal ve ölçülüdür.",
+      "ieltsExample": "The audience fell momentarily silent before breaking into enthusiastic applause."
+    },
+    {
+      "id": "tantrum",
+      "word": "tantrum",
+      "pos": "İSİM",
+      "trMeaning": "öfke nöbeti, sinir krizi",
+      "trExplanation": "Özellikle çocuklarda görülen ani ve şiddetli öfke patlamasını ifade eder.",
+      "enDefinition": "a sudden, uncontrolled outburst of extreme anger, typically seen in young children",
+      "example": {
+        "en": "The little boy threw a tantrum when he was told it was time to leave the park.",
+        "tr": "Küçük çocuk parktan ayrılma vakti geldiği söylendiğinde öfke nöbeti geçirdi.",
+        "highlight": "tantrum"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Duygusal patlamaları anlatırken kullanılan bu isim, betimlemeyi daha canlı ve isabetli kılar.",
+      "ieltsHow": "Reading'de çocuk gelişimiyle ilgili pasajlarda ve Speaking Part 2'de zor bir çocukluk anısını anlatırken geçer.",
+      "usageNote": "Çoğunlukla çocukların ani ve şiddetli öfke nöbetini anlatan sayılabilir bir isimdir; en sık «throw a tantrum», «have a tantrum» ve «a temper tantrum» kalıplarıyla geçer. Resmi metinlerde de kullanılabilir ama genellikle konuşma ve betimleyici metinlerde doğaldır.",
+      "usageExamples": [
+        "throw a tantrum",
+        "have a tantrum",
+        "a temper tantrum"
+      ],
+      "synonyms": [
+        {
+          "word": "outburst",
+          "tr": "ani öfke patlaması"
+        },
+        {
+          "word": "flare-up",
+          "tr": "ani alevlenme, parlama"
+        },
+        {
+          "word": "temper fit",
+          "tr": "öfke nöbeti"
+        },
+        {
+          "word": "fit",
+          "tr": "nöbet, kriz"
+        },
+        {
+          "word": "angry scene",
+          "tr": "öfkeli sahne, kavga"
+        }
+      ],
+      "caution": "«Tantrum» çoğunlukla küçük çocukların bağırma, ağlama ve tepinme biçimindeki gösterişli öfke nöbetini anlatır; «outburst» her yaştan insanın ani duygusal patlaması için kullanılan daha genel ve resmi bir sözcüktür. «Fit» tek başına nöbet ya da kriz anlamında tıbbi bir çağrışım da taşıyabilir; çocukların bu özel davranışını adlandırırken «tantrum» en belirgin terimdir.",
+      "ieltsExample": "A young child's tantrum in a supermarket is often a sign of tiredness rather than deliberate misbehaviour."
+    },
+    {
+      "id": "spontaneous",
+      "word": "spontaneous",
+      "pos": "SIFAT",
+      "trMeaning": "kendiliğinden gelişen, doğaçlama",
+      "trExplanation": "Planlanmadan veya dışarıdan bir zorlama olmadan doğal biçimde ortaya çıkan demektir.",
+      "enDefinition": "happening naturally and without planning, preparation, or outside encouragement",
+      "example": {
+        "en": "Young children are often spontaneous in their play and express ideas freely.",
+        "tr": "Küçük çocuklar oyunlarında çoğunlukla kendiliğinden hareket eder ve fikirlerini özgürce ifade eder.",
+        "highlight": "spontaneous"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Doğallık ve yaratıcılık temalarında kullanılan bu sıfat, ifadeyi daha sofistike hale getirir.",
+      "ieltsHow": "Speaking Part 3'te çocukların yaratıcılığını tartışırken ve Writing Task 2'de eğitimde serbestlik konusunda yazarken kullanılır.",
+      "usageNote": "Planlanmadan, dışarıdan bir zorlama olmadan doğal biçimde ortaya çıkan durumları ve davranışları anlatan sıfattır; «spontaneous reaction», «spontaneous decision» ve «spontaneous play» kalıplarıyla geçer. Genellikle olumlu ya da nötr bir tona sahiptir.",
+      "usageExamples": [
+        "spontaneous reaction",
+        "spontaneous decision",
+        "spontaneous play"
+      ],
+      "synonyms": [
+        {
+          "word": "unplanned",
+          "tr": "planlanmamış"
+        },
+        {
+          "word": "impromptu",
+          "tr": "doğaçlama, hazırlıksız"
+        },
+        {
+          "word": "instinctive",
+          "tr": "içgüdüsel"
+        },
+        {
+          "word": "voluntary",
+          "tr": "gönüllü, isteyerek"
+        },
+        {
+          "word": "unprompted",
+          "tr": "kendiliğinden, dürtülmeden"
+        }
+      ],
+      "caution": "«Spontaneous» bir şeyin dışarıdan bir uyarı olmaksızın, doğal bir dürtüyle ortaya çıkmasını vurgular; «unplanned» yalnızca önceden planlanmamış olmayı belirtir ve olumsuz bir çağrışım da taşıyabilir. «Impromptu» daha çok hazırlıksız yapılan konuşma ya da gösteri gibi eylemler içindir; çocukların doğal ve serbest davranışlarını ya da kendiliğinden gelişen bir tepkiyi anlatırken «spontaneous» daha geniştir.",
+      "ieltsExample": "Allowing children to engage in spontaneous play helps them develop both creativity and social confidence."
+    },
+    {
+      "id": "obstacle",
+      "word": "obstacle",
+      "pos": "İSİM",
+      "trMeaning": "engel, zorluk",
+      "trExplanation": "Bir hedefe ulaşmayı zorlaştıran veya engelleyen bir şey ya da durum anlamına gelir.",
+      "enDefinition": "something that blocks progress or makes it difficult to achieve a goal",
+      "example": {
+        "en": "Lack of confidence can be a major obstacle to a child's academic progress.",
+        "tr": "Özgüven eksikliği bir çocuğun akademik gelişiminin önünde büyük bir engel olabilir.",
+        "highlight": "obstacle"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Sorunlar ve zorluklardan bahsederken kullanılan bu kelime, akademik yazıda fikri güçlü kılar.",
+      "ieltsHow": "Writing Task 2'de eğitimde karşılaşılan güçlükleri tartışırken ve Speaking Part 3'te hedeflere ulaşmayı anlatırken kullanılır.",
+      "usageNote": "Bir hedefe ulaşmayı zorlaştıran engelleri anlatan akademik ve resmi bir isimdir; «a major obstacle», «overcome an obstacle» ve «an obstacle to progress» kalıplarıyla geçer. «Obstacle to» edatıyla kullanılmasına dikkat edilmelidir.",
+      "usageExamples": [
+        "a major obstacle",
+        "overcome an obstacle",
+        "an obstacle to progress"
+      ],
+      "synonyms": [
+        {
+          "word": "barrier",
+          "tr": "engel, bariyer"
+        },
+        {
+          "word": "hurdle",
+          "tr": "aşılması gereken zorluk"
+        },
+        {
+          "word": "impediment",
+          "tr": "engel, sekte"
+        },
+        {
+          "word": "hindrance",
+          "tr": "engel, ket"
+        },
+        {
+          "word": "stumbling block",
+          "tr": "engel, çıkmaz"
+        }
+      ],
+      "caution": "«Obstacle» bir hedefin ya da gelişimin önünde duran somut ya da soyut güçlüğü belirtir; «hurdle» ise aşılması gereken, çoğunlukla aşamalı ve geçici bir zorluktur. «Hindrance» bir süreci yavaşlatan ya da geciktiren bir etkeni vurgular; bir hedefe ulaşmayı doğrudan engelleyen temel güçlüğü anlatırken «obstacle» daha güçlü bir terimdir.",
+      "ieltsExample": "Financial difficulties remain a major obstacle to higher education for many talented students."
+    }
+  ]
+}

@@ -1,0 +1,1304 @@
+{
+  "lesson": 10,
+  "id": "information-technology",
+  "title": "Information Technology",
+  "description": "Vocabulary about technology, innovation and the digital tools that shape modern life.",
+  "words": [
+    {
+      "id": "the-latest",
+      "word": "the latest",
+      "pos": "İFADE",
+      "trMeaning": "en son haberler, en yeni gelişmeler",
+      "trExplanation": "Bir konuda en yakın zamanda ortaya çıkan haber ya da teknolojik gelişmeyi ifade eder.",
+      "enDefinition": "the newest information or most recent progress in a particular area",
+      "example": {
+        "en": "Have you heard the latest about the company's new artificial intelligence assistant?",
+        "tr": "Şirketin yeni yapay zekâ asistanıyla ilgili en son gelişmeleri duydun mu?",
+        "highlight": "the latest"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Konuşma sırasında güncel gelişmeler hakkında doğal ve akıcı bir giriş yapmayı sağlar.",
+      "ieltsHow": "Speaking bölümünde teknoloji veya haber temalı sorulara cevap verirken ve Listening'de güncel konuşmaları takip ederken kullanılır.",
+      "usageNote": "Güncel haberlerden ve teknolojik gelişmelerden bahsederken konuşma dilinde ve haber metinlerinde sık kullanılan bir ifadedir. Genellikle «the latest news/technology» gibi isim tamlamalarında ya da «heard the latest» gibi tek başına, belirli tanımlıkla gelir.",
+      "usageExamples": [
+        "the latest technology",
+        "the latest developments in AI",
+        "hear the latest news"
+      ],
+      "synonyms": [
+        {
+          "word": "recent news",
+          "tr": "son haberler"
+        },
+        {
+          "word": "the newest developments",
+          "tr": "en yeni gelişmeler"
+        },
+        {
+          "word": "up-to-date information",
+          "tr": "güncel bilgiler"
+        },
+        {
+          "word": "the most recent updates",
+          "tr": "en son güncellemeler"
+        },
+        {
+          "word": "breaking news",
+          "tr": "son dakika haberleri"
+        }
+      ],
+      "caution": "«The latest» belirli tanımlıkla ve genellikle bir isim tamlamasında («the latest news») ya da 'duyduğun en son haber' anlamında tek başına kullanılır. «Breaking news» daha acil ve sansasyonel bir ton taşırken «recent news» zamansal yakınlığı belirtir ama 'en yeni' vurgusunu zayıf bırakır; güncel bir gelişmeyi tek ve kesin biçimde işaret etmek istediğinde «the latest» daha isabetlidir.",
+      "ieltsExample": "Many consumers eagerly follow the latest developments in smartphone technology."
+    },
+    {
+      "id": "patent",
+      "word": "patent",
+      "pos": "İSİM",
+      "trMeaning": "patent, buluş hakkı",
+      "trExplanation": "Bir buluşun belirli yıllar boyunca izinsiz üretilip satılmasını engelleyen resmi yasal haktır.",
+      "enDefinition": "an official legal right letting an inventor control the making and selling of a new product",
+      "example": {
+        "en": "The company applied for a patent on its new battery technology.",
+        "tr": "Şirket, yeni batarya teknolojisi için patent başvurusunda bulundu.",
+        "highlight": "patent"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Teknoloji ve buluş temalı metinlerde fikri mülkiyet tartışmalarını anlamayı ve akademik kelime çeşitliliğini artırmayı sağlar.",
+      "ieltsHow": "Reading'de teknoloji şirketleriyle ilgili makalelerde ve Writing Task 2'de buluşların korunması üzerine yazarken kullanılabilir.",
+      "usageNote": "Buluşların korunması, fikri mülkiyet ve teknoloji şirketleri bağlamında resmi, hukuki ve akademik metinlerde kullanılır. Genellikle «apply for», «grant» ya da «hold a patent» kalıplarıyla isim olarak geçer.",
+      "usageExamples": [
+        "apply for a patent",
+        "patent application",
+        "hold a patent"
+      ],
+      "synonyms": [
+        {
+          "word": "invention right",
+          "tr": "buluş hakkı"
+        },
+        {
+          "word": "exclusive right",
+          "tr": "özel kullanım hakkı"
+        },
+        {
+          "word": "intellectual property right",
+          "tr": "fikri mülkiyet hakkı"
+        },
+        {
+          "word": "copyright",
+          "tr": "telif hakkı"
+        },
+        {
+          "word": "licence",
+          "tr": "lisans, kullanım izni"
+        }
+      ],
+      "caution": "«Patent», buluşu koruyan resmi ve yasal hakkı adlandırır; «copyright» ise yazılı, sanatsal veya dijital eserleri korur, bir makinenin işleyişini değil. «Licence» yalnızca kullanım izni verir, mülkiyet hakkı tanımaz; bir buluş üzerinde tekel hakkından söz ediyorsan «patent» olmazsa olmaz terimdir.",
+      "ieltsExample": "Companies often rely on patents to protect their inventions from being copied."
+    },
+    {
+      "id": "prototype",
+      "word": "prototype",
+      "pos": "İSİM",
+      "trMeaning": "prototip, ilk örnek",
+      "trExplanation": "Bir makine veya sistemin seri üretimden önce yapılan ilk örneğidir.",
+      "enDefinition": "the original model of a machine or system, built before it is produced in large numbers",
+      "example": {
+        "en": "Engineers tested a prototype of the electric car before mass production.",
+        "tr": "Mühendisler, seri üretimden önce elektrikli otomobilin bir prototipini test etti.",
+        "highlight": "prototype"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Ürün geliştirme ve teknoloji süreçlerini anlatan metinlerde sık geçen bu kelime, okuma ve dinleme sorularını hızlandırır.",
+      "ieltsHow": "Reading'de icat ve üretim temalı pasajlarda, Listening'de ise üniversite derslerinde karşına çıkabilir.",
+      "usageNote": "Ürün geliştirme, mühendislik ve teknoloji tasarımı metinlerinde sık görülen teknik bir isimdir. «Build», «test» ve «develop» fiilleriyle birlikte kullanılır ve çoğunlukla seri üretimden önceki aşamayı anlatır.",
+      "usageExamples": [
+        "test a prototype",
+        "working prototype",
+        "prototype stage"
+      ],
+      "synonyms": [
+        {
+          "word": "first model",
+          "tr": "ilk model"
+        },
+        {
+          "word": "mock-up",
+          "tr": "maket, taslak model"
+        },
+        {
+          "word": "early version",
+          "tr": "ilk sürüm"
+        },
+        {
+          "word": "test model",
+          "tr": "test modeli"
+        },
+        {
+          "word": "precursor",
+          "tr": "öncü, ön haberci"
+        }
+      ],
+      "caution": "«Prototype», çoğunlukla çalışan ve test edilebilen ilk işlevsel modeli anlatır; «mock-up» ise genellikle yalnızca görünüşü gösteren, çalışmayan bir maket olabilir. «Early version» yazılım gibi ürünlerde daha genel kalır; fiziksel bir makinenin seri üretim öncesi sınanacak ilk modelini vurgularken «prototype» daha nettir.",
+      "ieltsExample": "Engineers usually build several prototypes before a product is considered ready for mass production."
+    },
+    {
+      "id": "silicon-chip",
+      "word": "silicon chip",
+      "pos": "İFADE",
+      "trMeaning": "silisyon çipi, mikroçip",
+      "trExplanation": "Bilgisayar, hesap makinesi ve elektronik cihazlarda veri işleyen çok küçük silisyum parçasıdır.",
+      "enDefinition": "a tiny piece of silicon that carries out calculations inside computers and other electronic devices",
+      "example": {
+        "en": "A single silicon chip can hold billions of microscopic transistors.",
+        "tr": "Tek bir silisyum çipi milyarlarca mikroskobik transistör barındırabilir.",
+        "highlight": "silicon chip"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Donanım ve teknoloji konulu metinlerde teknik anlam bilgisini gösterir ve konuşmada alan kelimesi çeşitliliği kazandırır.",
+      "ieltsHow": "Reading'de teknoloji tarihiyle ilgili pasajlarda ve Speaking Part 3'te teknolojinin gelişimini tartışırken geçer.",
+      "usageNote": "Donanım, elektronik ve yarı iletken teknolojisiyle ilgili teknik metinlerde kullanılan bir terimdir. Genellikle «silicon chip» ya da kısaca «chip» biçiminde geçer ve bilgisayarın işlem gücünü anlatırken tercih edilir.",
+      "usageExamples": [
+        "a silicon chip",
+        "silicon chip manufacturing",
+        "silicon chips inside computers"
+      ],
+      "synonyms": [
+        {
+          "word": "microchip",
+          "tr": "mikroçip, yonga"
+        },
+        {
+          "word": "semiconductor chip",
+          "tr": "yarı iletken çip"
+        },
+        {
+          "word": "integrated circuit",
+          "tr": "entegre devre"
+        },
+        {
+          "word": "microcircuit",
+          "tr": "mikro devre"
+        },
+        {
+          "word": "chip",
+          "tr": "çip, yonga"
+        }
+      ],
+      "caution": "«Silicon chip» özellikle silisyumdan üretilen çipi belirtir; «microchip» ve «integrated circuit» daha genel terimlerdir ve farklı malzemelerden yapılan devreleri de kapsar. Günlük teknik dışı metinlerde kısaca «chip» denebilir, ancak malzeme ve üretim bağlamını öne çıkarmak istediğinde «silicon chip» tercih edilir.",
+      "ieltsExample": "Modern smartphones depend on powerful silicon chips that process huge amounts of data."
+    },
+    {
+      "id": "telecommunications",
+      "word": "telecommunications",
+      "pos": "İSİM",
+      "trMeaning": "telekomünikasyon, uzak iletişim",
+      "trExplanation": "Mesajların telefon, radyo veya televizyon gibi araçlarla uzak mesafeye iletilip alınmasıdır.",
+      "enDefinition": "the process of sending and receiving information over long distances using phones, radio, or similar systems",
+      "example": {
+        "en": "Telecommunications companies are competing to build faster mobile networks.",
+        "tr": "Telekomünikasyon şirketleri daha hızlı mobil ağlar kurmak için yarışıyor.",
+        "highlight": "Telecommunications"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Akademik ve güncel konularda sık geçen bu terim, okuma hızını artırır ve yazıda konuyla ilgili isabetli kelime kullanımı sağlar.",
+      "ieltsHow": "Reading'de teknoloji ve iletişim pasajlarında, Listening'de haber bültenlerinde ve Writing'de altyapı sorunlarını yazarken kullanılabilir.",
+      "usageNote": "Haberlerde, iş dünyasında ve teknoloji politikalarıyla ilgili akademik metinlerde sık kullanılan bir isimdir. Genellikle sektörden söz ederken «the telecommunications industry» gibi sıfat görevinde ya da tekil fiille kullanılır.",
+      "usageExamples": [
+        "the telecommunications industry",
+        "telecommunications network",
+        "invest in telecommunications"
+      ],
+      "synonyms": [
+        {
+          "word": "telecoms",
+          "tr": "telekom sektörü"
+        },
+        {
+          "word": "long-distance communication",
+          "tr": "uzak mesafe iletişimi"
+        },
+        {
+          "word": "electronic communication",
+          "tr": "elektronik iletişim"
+        },
+        {
+          "word": "data transmission",
+          "tr": "veri iletimi"
+        }
+      ],
+      "caution": "«Telecommunications» sektörü ya da teknolojiyi bütün olarak adlandıran çoğul biçimli, tekil fiil alan bir isimdir; sıfat görevinde de («telecommunications industry») kullanılır. «Telecoms» daha çok sektörden bahseden gündelik iş dilidir, «data transmission» ise yalnızca veri iletimine odaklanır; telefon, radyo ve interneti kapsayan geniş alanı anlatırken «telecommunications» daha kapsamlıdır.",
+      "ieltsExample": "Investment in telecommunications infrastructure has transformed rural areas in many developing countries."
+    },
+    {
+      "id": "vision",
+      "word": "vision",
+      "pos": "İSİM",
+      "trMeaning": "vizyon, hayal, tasavvur",
+      "trExplanation": "Bir şeyin zihinde canlandırılan fikri veya geleceğe dair tasarımıdır.",
+      "enDefinition": "an idea or picture in your mind of what something could or should be like",
+      "example": {
+        "en": "The founder had a clear vision of a world connected by smartphones.",
+        "tr": "Kurucunun, akıllı telefonlarla birbirine bağlanan bir dünyaya dair net bir vizyonu vardı.",
+        "highlight": "vision"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Fikir ve hedefleri anlatırken güçlü ve soyut bir kelime kullanımı sağlayarak sözcük puanını yükseltir.",
+      "ieltsHow": "Speaking Part 3'te liderlik ve gelecek sorularında, Writing Task 2'de teknolojinin topluma etkisini tartışırken kullanılabilir.",
+      "usageNote": "Liderlik, iş dünyası ve gelecek tasarımıyla ilgili konuşma ve yazılarda güçlü, olumlu bir tonla kullanılır. «Have a vision», «share a vision» ve «a clear vision of» kalıplarıyla sık görülür.",
+      "usageExamples": [
+        "a clear vision",
+        "share a vision",
+        "vision of the future"
+      ],
+      "synonyms": [
+        {
+          "word": "foresight",
+          "tr": "öngörü yeteneği"
+        },
+        {
+          "word": "aspiration",
+          "tr": "yüksek hedef, özlem"
+        },
+        {
+          "word": "blueprint",
+          "tr": "yol haritası, plan"
+        },
+        {
+          "word": "outlook",
+          "tr": "bakış açısı"
+        },
+        {
+          "word": "conception",
+          "tr": "tasavvur, kavrayış"
+        }
+      ],
+      "caution": "«Vision», geleceğe dair ilham veren ve net bir zihinsel tablo anlamı taşır; «foresight» ise gelişmeleri önceden kestirme yeteneğini vurgular. «Aspiration» bir isteği veya hedefi anlatır ama bu hedefin ayrıntılı bir resmini içermek zorunda değildir; bir liderin ya da kurumun gelecek tasarımını anlatırken «vision» en güçlü seçimdir.",
+      "ieltsExample": "Effective leaders need a clear vision of how technology can improve public services."
+    },
+    {
+      "id": "cutting-edge",
+      "word": "cutting edge",
+      "pos": "İFADE",
+      "trMeaning": "en ileri nokta, zirve",
+      "trExplanation": "Bir şeyin gelişim sürecinde ulaşılan en son ve en yenilikçi aşamayı ifade eder.",
+      "enDefinition": "the newest and most advanced stage in the development of a technology or field",
+      "example": {
+        "en": "The research lab works at the cutting edge of artificial intelligence.",
+        "tr": "Araştırma laboratuvarı yapay zekânın en ileri noktasında çalışıyor.",
+        "highlight": "cutting edge"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Teknolojinin en son aşamasını anlatan güçlü bir ifade olarak yazı ve konuşmada ileri düzey kelime bilgisi gösterir.",
+      "ieltsHow": "Reading'de bilim ve teknoloji metinlerinde, Speaking'de yenilikçi buluşları anlatırken 'at the cutting edge of' kalıbıyla kullanılır.",
+      "usageNote": "Teknoloji, bilim ve inovasyon içerikli akademik metinlerde ileri düzey bir sıfat ya da isim olarak geçer. Sıfat olarak isimden önce («cutting-edge technology»), isim olarak ise «at the cutting edge of» kalıbıyla kullanılır.",
+      "usageExamples": [
+        "cutting-edge technology",
+        "at the cutting edge",
+        "cutting-edge research"
+      ],
+      "synonyms": [
+        {
+          "word": "state-of-the-art",
+          "tr": "en son teknoloji"
+        },
+        {
+          "word": "leading-edge",
+          "tr": "en ileri düzey"
+        },
+        {
+          "word": "groundbreaking",
+          "tr": "çığır açan"
+        },
+        {
+          "word": "high-tech",
+          "tr": "yüksek teknoloji"
+        },
+        {
+          "word": "advanced",
+          "tr": "ileri düzey"
+        }
+      ],
+      "caution": "«Cutting edge» hem «at the cutting edge of» kalıbında isim hem de isimden önce sıfat olarak kullanılır ve genellikle teknoloji, araştırma gibi alanlarda en ileri aşamayı belirtir. «State-of-the-art» çoğunlukla cihazın ulaşılabilir en iyi teknik donanımına işaret eder, «groundbreaking» ise 'ilk ve çığır açıcı' vurgusu yapar; bir alanın mevcut en ileri noktasını anlatıyorsan «cutting edge» daha doğaldır.",
+      "ieltsExample": "Hospitals are increasingly adopting cutting-edge technology to diagnose diseases at an earlier stage."
+    },
+    {
+      "id": "cyber",
+      "word": "cyber",
+      "pos": "SIFAT",
+      "trMeaning": "siber, bilgisayar ve internetle ilgili",
+      "trExplanation": "Bilgisayarları, özellikle de interneti kapsayan veya onlarla ilgili olan bir şeyi tanımlar.",
+      "enDefinition": "connected with computers, the internet, and online systems",
+      "example": {
+        "en": "Governments are investing more in cyber security to protect personal data.",
+        "tr": "Hükümetler kişisel verileri korumak için siber güvenliğe daha fazla yatırım yapıyor.",
+        "highlight": "cyber"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Günümüzde sık tartışılan dijital güvenlik konularında doğru ve güncel bir kelime kullanımı sağlar.",
+      "ieltsHow": "Writing Task 2'de internet güvenliği ve gizlilik sorularında, Speaking'de ise çevrimiçi risklerden bahsederken kullanılır.",
+      "usageNote": "Bilgisayar güvenliği, internet suçları ve dijital politikalar bağlamında resmi ve akademik metinlerde kullanılır. Neredeyse her zaman «security», «crime», «attack» gibi isimlerle birleşik sıfat öbeği oluşturur.",
+      "usageExamples": [
+        "cyber security",
+        "cyber attack",
+        "cyber crime"
+      ],
+      "synonyms": [
+        {
+          "word": "digital",
+          "tr": "dijital, sayısal"
+        },
+        {
+          "word": "online",
+          "tr": "çevrimiçi, bağlantılı"
+        },
+        {
+          "word": "networked",
+          "tr": "ağa bağlı"
+        },
+        {
+          "word": "electronic",
+          "tr": "elektronik ortamla ilgili"
+        },
+        {
+          "word": "computer-related",
+          "tr": "bilgisayarla ilgili"
+        }
+      ],
+      "caution": "«Cyber» tek başına yüklem olarak kullanılmaz; neredeyse her zaman «cyber security», «cyber crime» gibi kalıplaşmış birleşik adlarda sıfat görevi görür. «Digital» çok daha geniş bir alanı kapsar, «online» ise yalnızca internete bağlı olmayı belirtir; saldırı, suç ve güvenlik gibi internet kaynaklı tehditleri tanımlarken «cyber» daha isabetlidir.",
+      "ieltsExample": "As cyber crime becomes more sophisticated, governments must invest heavily in security systems."
+    },
+    {
+      "id": "dated",
+      "word": "dated",
+      "pos": "SIFAT",
+      "trMeaning": "eski, modası geçmiş",
+      "trExplanation": "Zamanın gerisinde kalmış, günün koşullarına göre artık eski görünen şeyleri tanımlar.",
+      "enDefinition": "no longer modern or useful because it belongs to an earlier time",
+      "example": {
+        "en": "The office software looked dated compared with newer online tools.",
+        "tr": "Ofis yazılımı, daha yeni çevrimiçi araçlarla karşılaştırıldığında eski görünüyordu.",
+        "highlight": "dated"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "'Old' yerine kullanılacak daha isabetli bir sıfat, kelime çeşitliliğini artırır ve doğal bir üslup kazandırır.",
+      "ieltsHow": "Speaking Part 1'de eski teknolojiler hakkında konuşurken ve Writing'de geleneksel yöntemlerin yetersizliğini anlatırken kullanılabilir.",
+      "usageNote": "Bir teknolojinin ya da tasarımın zamanın gerisinde kaldığını yumuşak bir eleştiriyle anlatırken sıfat olarak kullanılır. Genellikle «look», «seem» ve «feel» gibi bağ fiillerinin ardından gelir.",
+      "usageExamples": [
+        "seem dated",
+        "dated software",
+        "a dated design"
+      ],
+      "synonyms": [
+        {
+          "word": "outdated",
+          "tr": "güncelliğini yitirmiş"
+        },
+        {
+          "word": "old-fashioned",
+          "tr": "eski moda"
+        },
+        {
+          "word": "obsolete",
+          "tr": "kullanımdan kalkmış"
+        },
+        {
+          "word": "outmoded",
+          "tr": "modası geçmiş"
+        },
+        {
+          "word": "archaic",
+          "tr": "çok eski, arkaik"
+        }
+      ],
+      "caution": "«Dated», bir şeyin eskimiş göründüğünü ama hâlâ işlevini sürdürebileceğini ima eder; «obsolete» ise artık hiç kullanılmadığını ve tamamen işlevsiz kaldığını söyler. «Archaic» çok eski dönemlere ait dil veya nesneler için ağır bir sözcüktür; bir cihazın ya da tasarımın 'zamanın gerisinde kalmış' görüntüsünü yumuşak biçimde eleştirmek için «dated» daha uygundur.",
+      "ieltsExample": "Although the library's computer system now looks dated, it still meets basic student needs."
+    },
+    {
+      "id": "labour-saving",
+      "word": "labour-saving",
+      "pos": "SIFAT",
+      "trMeaning": "emek tasarrufu sağlayan, işi kolaylaştıran",
+      "trExplanation": "Çok fazla çaba ve zaman harcanmasını önleyen bir cihazı veya yöntemi tanımlar.",
+      "enDefinition": "designed to reduce the effort or time needed to do a job",
+      "example": {
+        "en": "Washing machines were once praised as labour-saving inventions for busy households.",
+        "tr": "Çamaşır makineleri bir zamanlar yoğun evler için emek tasarrufu sağlayan buluşlar olarak övülüyordu.",
+        "highlight": "labour-saving"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Teknolojinin günlük hayatı kolaylaştırmasını anlatırken akademik ve özgün bir sıfat kullanımı sağlar.",
+      "ieltsHow": "Reading'de ev aletleri tarihini anlatan metinlerde ve Writing'de teknolojinin yaşamı kolaylaştırmasını tartışırken geçer.",
+      "usageNote": "Teknoloji tarihi, ev aletleri ve günlük yaşamın kolaylaşmasıyla ilgili metinlerde kullanılan olumlu bir sıfattır. Neredeyse her zaman bir isimden önce («labour-saving devices») gelir; yükleme genellikle konmaz.",
+      "usageExamples": [
+        "labour-saving devices",
+        "labour-saving technology",
+        "labour-saving inventions"
+      ],
+      "synonyms": [
+        {
+          "word": "time-saving",
+          "tr": "zaman tasarrufu sağlayan"
+        },
+        {
+          "word": "efficient",
+          "tr": "verimli, işi hızlandıran"
+        },
+        {
+          "word": "automated",
+          "tr": "otomatik çalışan"
+        },
+        {
+          "word": "effort-saving",
+          "tr": "çaba tasarrufu sağlayan"
+        },
+        {
+          "word": "convenient",
+          "tr": "kullanımı kolay"
+        }
+      ],
+      "caution": "«Labour-saving» özellikle fiziksel emeği ya da iş yükünü azaltan cihaz ve yöntemleri tanımlar; «automated» bir işin makine tarafından kendiliğinden yapıldığını vurgular. «Time-saving» yalnızca kazanılan zamana odaklanır, «efficient» ise kaynakların daha az israfla kullanılmasını anlatır; insan gücünü hafifletme fikrini öne çıkarmak istediğinde «labour-saving» daha belirgindir.",
+      "ieltsExample": "Household labour-saving devices have given many parents more time for paid work and leisure."
+    },
+    {
+      "id": "portable",
+      "word": "portable",
+      "pos": "SIFAT",
+      "trMeaning": "taşınabilir, portatif",
+      "trExplanation": "Kolayca taşınabilecek veya yer değiştirilebilecek kadar hafif ve küçük olan şeyi tanımlar.",
+      "enDefinition": "small and light enough to be carried around easily",
+      "example": {
+        "en": "Portable chargers let travellers power their devices almost anywhere.",
+        "tr": "Taşınabilir şarj aletleri, yolcuların cihazlarını neredeyse her yerde şarj etmesine olanak tanır.",
+        "highlight": "Portable"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Cihazların özelliklerini anlatırken kullanışlı ve doğal bir sıfat olarak konuşma akıcılığını destekler.",
+      "ieltsHow": "Speaking Part 1'de favori cihazlarını anlatırken, Reading'de teknoloji ürünlerini tanıtan metinlerde karşına çıkar.",
+      "usageNote": "Cihazların boyut, ağırlık ve kullanım özelliklerini anlatırken günlük konuşmada ve ürün tanıtımlarında sık görülür. Genellikle isimden önce («portable charger») ya da «to be» fiilinden sonra kullanılır.",
+      "usageExamples": [
+        "portable device",
+        "portable charger",
+        "highly portable"
+      ],
+      "synonyms": [
+        {
+          "word": "mobile",
+          "tr": "taşınabilir, mobil"
+        },
+        {
+          "word": "lightweight",
+          "tr": "hafif, düşük ağırlıklı"
+        },
+        {
+          "word": "compact",
+          "tr": "küçük ve derli toplu"
+        },
+        {
+          "word": "handheld",
+          "tr": "el tipi, avuç içi"
+        },
+        {
+          "word": "transportable",
+          "tr": "nakledilebilir, taşınabilir"
+        }
+      ],
+      "caution": "«Portable», kolayca taşınacak biçimde tasarlanmış cihazları anlatır; «mobile» daha çok hareket halindeyken kullanılabilen ya da hareket kabiliyeti olan şeyleri («mobile network») belirtir. «Lightweight» yalnızca ağırlığın azlığına işaret eder, «handheld» ise elde tutulacak kadar küçük olmayı gerektirir; bir ürünün taşınmak üzere tasarlandığını vurgularken «portable» en açık seçimdir.",
+      "ieltsExample": "Portable solar panels allow residents in remote areas to charge essential devices."
+    },
+    {
+      "id": "virtual",
+      "word": "virtual",
+      "pos": "SIFAT",
+      "trMeaning": "sanal, çevrimiçi",
+      "trExplanation": "Gerçek dünyada değil de bilgisayar veya internet ortamında yapılan, görülen şeyleri tanımlar.",
+      "enDefinition": "existing or happening on computers or the internet rather than in physical reality",
+      "example": {
+        "en": "Students can now attend virtual classes from anywhere in the world.",
+        "tr": "Öğrenciler artık dünyanın her yerinden sanal derslere katılabilir.",
+        "highlight": "virtual"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Eğitim ve çalışma hayatındaki dijital dönüşümü anlatırken sık başvurulan güncel bir sözcüktür.",
+      "ieltsHow": "Writing Task 2'de uzaktan eğitim sorularında ve Speaking Part 3'te online toplantıları tartışırken kullanılır.",
+      "usageNote": "Eğitim, çalışma hayatı ve dijital teknolojilerdeki yeni uygulamaları anlatan güncel metinlerde sık kullanılır. İsimden önce gelir («virtual classroom», «virtual meeting») ve fiziksel olmayan, dijital ortamı belirtir.",
+      "usageExamples": [
+        "virtual classroom",
+        "virtual meeting",
+        "virtual reality"
+      ],
+      "synonyms": [
+        {
+          "word": "online",
+          "tr": "çevrimiçi, internet üzerinden"
+        },
+        {
+          "word": "digital",
+          "tr": "dijital ortamda"
+        },
+        {
+          "word": "simulated",
+          "tr": "benzetimle oluşturulmuş"
+        },
+        {
+          "word": "computer-generated",
+          "tr": "bilgisayarca üretilmiş"
+        },
+        {
+          "word": "remote",
+          "tr": "uzaktan yapılan"
+        }
+      ],
+      "caution": "«Virtual» bilgisayar ortamında var olan ya da gerçekleşen bir durumu anlatır ve fiziksel karşılığı olmadığını ima eder; «online» yalnızca internet bağlantısı üzerinden yürütülmeyi belirtir. «Simulated» gerçek bir durumun taklit edildiğini vurgular; ders, toplantı veya gerçeklik gibi kavramların fiziksel mekân yerine dijital ortamda kurulduğunu anlatırken «virtual» daha kapsamlıdır.",
+      "ieltsExample": "Virtual classrooms may widen access to education for students in isolated regions."
+    },
+    {
+      "id": "access",
+      "word": "access",
+      "pos": "FİİL",
+      "trMeaning": "erişmek, ulaşmak",
+      "trExplanation": "Özellikle bilgisayar aracılığıyla bilgiye veya bir kaynağa ulaşmayı ifade eder.",
+      "enDefinition": "to reach or open information or a service, especially by using a computer",
+      "example": {
+        "en": "Users can access the database from any device.",
+        "tr": "Kullanıcılar veri tabanına her cihazdan erişebilir.",
+        "highlight": "access"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bilgiye ulaşma temasını anlatan sorularda temel ve sık kullanılan bir fiil olarak yazıyı güçlendirir.",
+      "ieltsHow": "Reading'de dijital kaynaklarla ilgili metinlerde ve Writing'de internetin bilgiye erişimi kolaylaştırmasını anlatırken kullanılır.",
+      "usageNote": "Bilgi teknolojileri, hukuk ve eğitimle ilgili metinlerde sık geçen geçişli bir fiildir. Genellikle «access information/data», «access the internet» ve «be able to access» yapılarıyla kullanılır.",
+      "usageExamples": [
+        "access the internet",
+        "access information easily",
+        "remotely access files"
+      ],
+      "synonyms": [
+        {
+          "word": "retrieve",
+          "tr": "erişip getirmek"
+        },
+        {
+          "word": "reach",
+          "tr": "ulaşmak, erişmek"
+        },
+        {
+          "word": "log into",
+          "tr": "oturum açmak"
+        },
+        {
+          "word": "obtain",
+          "tr": "elde etmek"
+        },
+        {
+          "word": "enter",
+          "tr": "girmek, ulaşmak"
+        }
+      ],
+      "caution": "«Access» geçişli bir fiildir ve doğrudan nesne alır («access the database»); ardından «to» gelmez, bu kalıp isim hâli için geçerlidir. «Log into» bir hesaba kimlik bilgileriyle girmeyi gerektirir, «reach» ise fiziksel ya da genel ulaşmayı anlatır; bilgiye ya da dijital bir kaynağa ulaşmayı belirtirken «access» en doğal fiildir.",
+      "ieltsExample": "Students in rural areas can now access online libraries through basic mobile connections."
+    },
+    {
+      "id": "revolutionize",
+      "word": "revolutionize",
+      "pos": "FİİL",
+      "trMeaning": "köklü biçimde değiştirmek, devrim yaratmak",
+      "trExplanation": "Bir şeyi tamamen değiştirip çok daha iyi hale getirmek anlamına gelir.",
+      "enDefinition": "to change something completely, usually by making it much better or more effective",
+      "example": {
+        "en": "Smartphones have revolutionized the way people communicate and shop.",
+        "tr": "Akıllı telefonlar, insanların iletişim kurma ve alışveriş yapma biçimini kökten değiştirdi.",
+        "highlight": "revolutionized"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir değişimin büyüklüğünü vurgulayan güçlü bir fiil, yazıda ve konuşmada ileri seviye kelime kullanımı sağlar.",
+      "ieltsHow": "Writing Task 2'de teknolojinin toplum üzerindeki etkisini anlatırken ve Speaking'de buluşların sonuçlarını tartışırken kullanılabilir.",
+      "usageNote": "Bir buluşun ya da teknolojinin bir alanı kökten değiştirmesini anlatan akademik ve gazete metinlerinde geçer. Genellikle «revolutionize the way» ya da «revolutionize an industry» kalıplarıyla olumlu bir tonla kullanılır.",
+      "usageExamples": [
+        "revolutionize the industry",
+        "revolutionize healthcare",
+        "revolutionized communication"
+      ],
+      "synonyms": [
+        {
+          "word": "transform",
+          "tr": "kökten dönüştürmek"
+        },
+        {
+          "word": "overhaul",
+          "tr": "baştan sona yenilemek"
+        },
+        {
+          "word": "reshape",
+          "tr": "yeniden şekillendirmek"
+        },
+        {
+          "word": "modernize",
+          "tr": "çağdaşlaştırmak, güncellemek"
+        },
+        {
+          "word": "change dramatically",
+          "tr": "çarpıcı biçimde değiştirmek"
+        }
+      ],
+      "caution": "«Revolutionize» bir alanı kökten ve çoğunlukla daha iyi yönde değiştiren güçlü bir fiildir; «modernize» sadece güncel standartlara uyarlamayı, «overhaul» ise baştan sona elden geçirip onarmayı anlatır. «Transform» da güçlüdür ama biçim değişikliğine odaklanır; bir buluşun bütün bir sektörü ya da yaşam biçimini temelden sarstığını vurgulamak istediğinde «revolutionize» daha etkilidir.",
+      "ieltsExample": "The internet has revolutionized the way small businesses advertise and sell their products."
+    },
+    {
+      "id": "scroll",
+      "word": "scroll",
+      "pos": "FİİL",
+      "trMeaning": "kaydırmak, ekranda ilerlemek",
+      "trExplanation": "Bir ekranda metnin veya bilginin farklı bir bölümünü görmek için görüntüyü hareket ettirmektir.",
+      "enDefinition": "to move text or images up or down on a screen to see another part",
+      "example": {
+        "en": "Scroll down to read the rest of the online article.",
+        "tr": "Çevrimiçi makalenin geri kalanını okumak için aşağı kaydır.",
+        "highlight": "Scroll"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Günlük dijital eylemleri ifade eden bu fiil, konuşmada doğallık ve günlük dil kullanımı sağlar.",
+      "ieltsHow": "Speaking Part 1'de internet kullanımından bahsederken ve Listening'de ekran kullanımıyla ilgili yönergelerde geçebilir.",
+      "usageNote": "Ekran kullanımını ve internet alışkanlıklarını anlatan konuşma dilinde ve yönergelerde sık görülen bir fiildir. «Down», «up» ve «through» edatlarıyla birlikte kullanılır: «scroll through messages».",
+      "usageExamples": [
+        "scroll down",
+        "scroll through messages",
+        "scroll up"
+      ],
+      "synonyms": [
+        {
+          "word": "browse",
+          "tr": "göz atarak taramak"
+        },
+        {
+          "word": "swipe",
+          "tr": "parmakla kaydırmak"
+        },
+        {
+          "word": "page through",
+          "tr": "sayfaları hızla çevirmek"
+        },
+        {
+          "word": "navigate",
+          "tr": "ekranda gezinmek"
+        },
+        {
+          "word": "move down",
+          "tr": "aşağı doğru ilerlemek"
+        }
+      ],
+      "caution": "«Scroll» ekrandaki içeriği dikey olarak yukarı ya da aşağı hareket ettirmeyi anlatır ve çoğunlukla «scroll down/through» kalıplarıyla kullanılır. «Swipe» dokunmatik ekranda parmakla, çoğu zaman yatay kaydırma hareketidir; «browse» ise belirli bir yön olmadan içeriklere göz atmayı belirtir. Sayfa boyunca aşağı ilerlemekten söz ediyorsan «scroll» en kesin fiildir.",
+      "ieltsExample": "Many readers now scroll through headlines instead of reading full articles carefully."
+    },
+    {
+      "id": "surpass",
+      "word": "surpass",
+      "pos": "FİİL",
+      "trMeaning": "geçmek, aşmak, üstün olmak",
+      "trExplanation": "Bir şeyden daha iyi olmak, onu nicelik ya da nitelik olarak geride bırakmaktır.",
+      "enDefinition": "to do better than something else or to become greater than a particular level",
+      "example": {
+        "en": "Online sales have surpassed those of traditional stores in many countries.",
+        "tr": "Çevrimiçi satışlar birçok ülkede geleneksel mağazalarınkini geçti.",
+        "highlight": "surpassed"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "'Exceed' ve 'be more than' yerine kullanılabilecek güçlü bir fiil, veri tanımlamada kelime çeşitliliği sağlar.",
+      "ieltsHow": "Writing Task 1'de grafiklerdeki artışları anlatırken ve Writing Task 2'de bir eğilimin başka bir değeri aştığını ifade ederken kullanılır.",
+      "usageNote": "Writing Task 1'de veri karşılaştırırken ve akademik metinlerde bir düzeyi aşmayı anlatırken kullanılır. Geçişli bir fiildir; «surpass expectations» ya da «surpass a record» gibi isim tamlamalarıyla geçer.",
+      "usageExamples": [
+        "surpass expectations",
+        "surpass last year's figure",
+        "surpass a record"
+      ],
+      "synonyms": [
+        {
+          "word": "exceed",
+          "tr": "sınırı aşmak"
+        },
+        {
+          "word": "outperform",
+          "tr": "daha iyi performans göstermek"
+        },
+        {
+          "word": "outstrip",
+          "tr": "açık ara geride bırakmak"
+        },
+        {
+          "word": "overtake",
+          "tr": "öne geçmek, geçmek"
+        },
+        {
+          "word": "outdo",
+          "tr": "üstün gelmek, geçmek"
+        }
+      ],
+      "caution": "«Surpass» hem sayısal değerleri hem de nitelik bakımından üstünlüğü ifade edebilir ve olumlu bir 'geride bırakma' tonu taşır. «Exceed» daha çok sayı, sınır veya beklenti gibi ölçülebilir değerlerde kullanılır; «outperform» ise ölçülen performansın rakibe göre daha iyi olduğunu vurgular. Bir başarıyı ya da düzeyi genel anlamda aşmayı anlatırken «surpass» daha esnektir.",
+      "ieltsExample": "Renewable energy production is expected to surpass coal in several major economies."
+    },
+    {
+      "id": "live-up-to-something",
+      "word": "live up to something",
+      "pos": "İFADE",
+      "trMeaning": "beklentiyi karşılamak, hakkını vermek",
+      "trExplanation": "Bir şeyin kendisinden beklenen kalite veya düzey kadar iyi olmasını ifade eder.",
+      "enDefinition": "to be as good as what people expect or what was promised",
+      "example": {
+        "en": "The new gadget did not live up to the hype surrounding its launch.",
+        "tr": "Yeni cihaz, lansmanı etrafında yaratılan beklentiyi karşılayamadı.",
+        "highlight": "live up to"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Beklenti ve değerlendirme anlatan doğal bir phrasal verb olarak konuşmada akıcılığı ve kelime puanını artırır.",
+      "ieltsHow": "Speaking Part 3'te yeni ürünleri değerlendirirken ve Writing'de reklamların vaatleri hakkında yazarken kullanılabilir.",
+      "usageNote": "Bir ürün, kişi ya da performansın beklentileri karşılayıp karşılamadığını değerlendirirken konuşma ve yazıda kullanılır. Çoğunlukla «live up to expectations/the hype» kalıbında ve olumsuz cümlelerde görülür.",
+      "usageExamples": [
+        "live up to expectations",
+        "live up to the hype",
+        "failed to live up to"
+      ],
+      "synonyms": [
+        {
+          "word": "meet expectations",
+          "tr": "beklentileri karşılamak"
+        },
+        {
+          "word": "fulfil a promise",
+          "tr": "vaadi yerine getirmek"
+        },
+        {
+          "word": "match up to",
+          "tr": "beklenen düzeyde olmak"
+        },
+        {
+          "word": "measure up",
+          "tr": "beklentiyi karşılamak"
+        },
+        {
+          "word": "satisfy demands",
+          "tr": "talepleri karşılamak"
+        }
+      ],
+      "caution": "«Live up to» genellikle «expectations», «promise» veya «hype» gibi bir isimle tamamlanır ve sıklıkla olumsuz biçimde («did not live up to») hayal kırıklığını dile getirir. «Meet expectations» daha nötr ve resmi bir kalıptır; «fulfil a promise» ise yalnızca verilen sözün tutulmasına odaklanır. Büyük bir ilgi ya da beklentiyle sunulan bir şeyin bu beklentiyi karşılayıp karşılamadığını değerlendirirken «live up to» daha doğaldır.",
+      "ieltsExample": "Despite aggressive advertising, the new device failed to live up to its promises."
+    },
+    {
+      "id": "takeover-2",
+      "word": "takeover",
+      "pos": "İSİM",
+      "trMeaning": "ele geçirme, kontrolü devralma",
+      "trExplanation": "Bir şeyin kontrolünün yeni bir kişi, grup veya güç tarafından alınması durumudur.",
+      "enDefinition": "the act of gaining control of something, especially by a new group or force",
+      "example": {
+        "en": "The takeover of everyday tasks by artificial intelligence is changing how we work.",
+        "tr": "Günlük görevlerin yapay zekâ tarafından ele geçirilmesi çalışma biçimimizi değiştiriyor.",
+        "highlight": "takeover"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Teknolojinin bir alanı ele geçirmesini anlatan bu isim, güçlü ve ileri düzey bir kelime kullanımı sunar.",
+      "ieltsHow": "Reading'de iş dünyası ve teknoloji pasajlarında, Speaking'de otomasyonun etkilerini tartışırken kullanılabilir.",
+      "usageNote": "İş dünyası, siyaset ve teknolojinin görevleri devralmasıyla ilgili haberlerde ve akademik metinlerde kullanılan bir isimdir. Genellikle «the takeover of something (by something)» yapısında geçer.",
+      "usageExamples": [
+        "a hostile takeover",
+        "takeover of the company",
+        "a corporate takeover"
+      ],
+      "synonyms": [
+        {
+          "word": "acquisition",
+          "tr": "şirket satın alma"
+        },
+        {
+          "word": "buyout",
+          "tr": "hisse satın alımı"
+        },
+        {
+          "word": "seizure",
+          "tr": "zorla ele geçirme"
+        },
+        {
+          "word": "coup",
+          "tr": "ani yönetim darbesi"
+        },
+        {
+          "word": "occupation",
+          "tr": "işgal, kontrolü alma"
+        }
+      ],
+      "caution": "«Takeover» bir kontrolün yeni bir güç ya da grup tarafından ele geçirilmesini genel biçimde anlatır; «acquisition» ve «buyout» özellikle şirket satın alımına işaret eden iş terimleridir. «Coup» ani ve çoğunlukla zorla yönetim değişikliği, «seizure» ise yasal ya da zorla el koyma anlamı taşır; teknolojinin görevleri devralması gibi mecazi durumlarda en uygun sözcük «takeover»dır.",
+      "ieltsExample": "Some economists fear that the takeover of routine jobs by machines will increase unemployment."
+    },
+    {
+      "id": "awash",
+      "word": "awash",
+      "pos": "SIFAT",
+      "trMeaning": "dolu, bolca, taşmış",
+      "trExplanation": "Bir şeyin ortamda çok büyük miktarda bulunduğunu ifade eder; genellikle 'awash with' kalıbıyla kullanılır.",
+      "enDefinition": "having a very large amount or supply of something",
+      "example": {
+        "en": "The market is awash with cheap smartphones that few people really need.",
+        "tr": "Piyasa, çok az kişinin gerçekten ihtiyaç duyduğu ucuz akıllı telefonlarla dolu.",
+        "highlight": "awash"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "'Full of' veya 'crowded with' yerine kullanılan bu sıfat, betimlemeyi güçlendirir ve ileri düzey kelime bilgisi gösterir.",
+      "ieltsHow": "Reading'de tüketim ve bilgi çağı temalı metinlerde, Writing'de 'awash with information' gibi ifadelerde kullanılabilir.",
+      "usageNote": "Bir ortamın aşırı miktarda bir şeyle dolduğunu anlatan mecazi, çoğunlukla eleştirel bir sıfattır. Neredeyse her zaman «be awash with something» kalıbında, yüklem konumunda kullanılır.",
+      "usageExamples": [
+        "awash with information",
+        "awash with cheap products",
+        "awash with data"
+      ],
+      "synonyms": [
+        {
+          "word": "flooded",
+          "tr": "taşmış, dolu"
+        },
+        {
+          "word": "inundated",
+          "tr": "dolu, boğulmuş"
+        },
+        {
+          "word": "overflowing",
+          "tr": "ağzına kadar dolu"
+        },
+        {
+          "word": "brimming",
+          "tr": "olumlu anlamda dolu"
+        },
+        {
+          "word": "saturated",
+          "tr": "doygun, aşırı yüklü"
+        }
+      ],
+      "caution": "«Awash» neredeyse her zaman «with» ile ve yüklem konumunda kullanılır: bir şeyin aşırı bol olduğunu, çoğu zaman olumsuz ya da eleştirel bir tonla anlatır. «Flooded» ve «inundated» gerçek su basmasını da ifade edebilir; «brimming» ise genellikle olumlu bir doluluğu («brimming with ideas») çağrıştırır. Bir ortamın istenmeyen ya da başa çıkılamayacak kadar çok şeyle dolduğunu söylerken «awash» daha çarpıcıdır.",
+      "ieltsExample": "Modern consumers are awash with advertising messages, making it harder to make rational choices."
+    },
+    {
+      "id": "be-a-tribute-to",
+      "word": "be a tribute to",
+      "pos": "İFADE",
+      "trMeaning": "bir şeyin göstergesi olmak, hakkını vermek",
+      "trExplanation": "Bir kişinin veya şeyin iyi niteliklerini açıkça gösteren bir durum olduğunu ifade eder.",
+      "enDefinition": "to clearly show or prove the good qualities of someone or something",
+      "example": {
+        "en": "The smooth launch of the app was a tribute to the team's careful planning.",
+        "tr": "Uygulamanın sorunsuz başlatılması, ekibin dikkatli planlamasının bir göstergesiydi.",
+        "highlight": "a tribute to"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Bir başarının ardındaki nitelikleri vurgulayan bu kalıp, akademik yazıda ve konuşmada özgün bir ifade sağlar.",
+      "ieltsHow": "Speaking Part 2'de başarılı bir projeyi anlatırken ve Writing'de bir başarının nedenlerini açıklarken kullanılabilir.",
+      "usageNote": "Bir başarının arkasındaki beceriyi ya da iyi nitelikleri takdirle vurgulayan resmi bir ifadedir. Genellikle «something is a tribute to somebody/something» yapısında olumlu bir bağlamda kullanılır.",
+      "usageExamples": [
+        "be a tribute to",
+        "be a tribute to their skill",
+        "be a fitting tribute to"
+      ],
+      "synonyms": [
+        {
+          "word": "be a testament to",
+          "tr": "bir şeyin kanıtı olmak"
+        },
+        {
+          "word": "testify to",
+          "tr": "açıkça kanıtlamak"
+        },
+        {
+          "word": "attest to",
+          "tr": "tanıklık etmek, doğrulamak"
+        },
+        {
+          "word": "demonstrate",
+          "tr": "ortaya koymak, göstermek"
+        },
+        {
+          "word": "reflect well on",
+          "tr": "olumlu yansımak"
+        }
+      ],
+      "caution": "«Be a tribute to» bir başarının ya da niteliğin ardındaki iyi özellikleri takdirle öne çıkarır; sıklıkla insanların becerisi, özverisi ya da bir kurumun değeriyle birlikte kullanılır. «Be a testament to» çok yakın bir eşanlamlıdır ve daha resmi bir tonda 'kanıt' fikrini vurgular; «testify to» ile «attest to» ise daha çok bir belge ya da bulgunun bir şeyi doğrulaması anlamına gelir. Bir başarının takdiri hak ettiğini ve onu yaratan nitelikleri gösterdiğini söylerken «be a tribute to» daha sıcak bir ifadedir.",
+      "ieltsExample": "The bridge's design continues to be a tribute to the engineers who built it."
+    },
+    {
+      "id": "redundant-2",
+      "word": "redundant",
+      "pos": "SIFAT",
+      "trMeaning": "gereksiz, fazlalık, ihtiyaç duyulmayan",
+      "trExplanation": "Bir şeyin artık gerekli olmadığını veya başka bir şeyin yerini almasıyla işlevsiz kaldığını ifade eder.",
+      "enDefinition": "no longer needed or useful, often because something else has replaced it",
+      "example": {
+        "en": "Many routine tasks became redundant after the software was automated.",
+        "tr": "Yazılım otomatikleştirildikten sonra birçok rutin görev gereksiz hale geldi.",
+        "highlight": "redundant"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "'Unnecessary' kelimesinin daha akademik karşılığı olarak yazıda kelime çeşitliliğini ve puanı artırır.",
+      "ieltsHow": "Writing Task 2'de otomasyonun iş gücü üzerindeki etkisini tartışırken ve Reading'de teknoloji metinlerinde geçer.",
+      "usageNote": "Otomasyon, iş gücü ve gereksiz hale gelen görevlerle ilgili akademik ve siyasi metinlerde sık geçer. Genellikle «become/be redundant» yapısında kullanılır; İngiliz İngilizcesinde «be made redundant» işten çıkarılmak anlamına gelir.",
+      "usageExamples": [
+        "become redundant",
+        "redundant tasks",
+        "largely redundant"
+      ],
+      "synonyms": [
+        {
+          "word": "unnecessary",
+          "tr": "gereksiz, lüzumsuz"
+        },
+        {
+          "word": "superfluous",
+          "tr": "ihtiyaç fazlası"
+        },
+        {
+          "word": "obsolete",
+          "tr": "kullanımdan kalkmış"
+        },
+        {
+          "word": "dispensable",
+          "tr": "vazgeçilebilir, önemsiz"
+        },
+        {
+          "word": "surplus",
+          "tr": "fazla, ihtiyaç dışı"
+        }
+      ],
+      "caution": "«Redundant», bir şeyin başka bir şeyin yerini aldığı için artık gerekli olmadığını ima eder; «unnecessary» sadece gereksizliği söyler, «obsolete» ise eskidiği için kullanımdan kalktığını belirtir. «Superfluous» ihtiyaçtan fazla olanı anlatır. İngiliz İngilizcesinde «be made redundant» ayrıca 'işten çıkarılmak' demektir; otomasyonun görevleri gereksiz bırakmasını anlatırken «redundant» daha isabetlidir.",
+      "ieltsExample": "As automation spreads, some traditional skills may become redundant, so workers need retraining."
+    },
+    {
+      "id": "guise",
+      "word": "guise",
+      "pos": "İSİM",
+      "trMeaning": "görünüş, kılık, maske",
+      "trExplanation": "Bir kişinin veya şeyin dışarıdan görünen biçimi ya da büründüğü kılıktır; sıklıkla 'under the guise of' kalıbıyla kullanılır.",
+      "enDefinition": "the way someone or something appears to be, often hiding the real truth",
+      "example": {
+        "en": "Some apps collect personal data under the guise of improving user experience.",
+        "tr": "Bazı uygulamalar, kullanıcı deneyimini iyileştirme kisvesi altında kişisel veri topluyor.",
+        "highlight": "guise"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "'Under the guise of' kalıbı, gizli amacı anlatan güçlü ve ileri seviye bir ifade olarak yazıya derinlik katar.",
+      "ieltsHow": "Reading'de reklam ve gizlilik metinlerinde ve Writing'de şirketlerin veri toplama yöntemlerini eleştirirken kullanılabilir.",
+      "usageNote": "Gizlilik, reklam ve aldatma temalı haberlerde ve akademik metinlerde eleştirel bir tonla kullanılır. Neredeyse her zaman «under the guise of» kalıbında geçer.",
+      "usageExamples": [
+        "under the guise of",
+        "under the guise of charity",
+        "a guise of respectability"
+      ],
+      "synonyms": [
+        {
+          "word": "disguise",
+          "tr": "kimliği gizleyen kılık"
+        },
+        {
+          "word": "pretext",
+          "tr": "bahane, sözde gerekçe"
+        },
+        {
+          "word": "facade",
+          "tr": "yanıltıcı dış görünüş"
+        },
+        {
+          "word": "appearance",
+          "tr": "dış görünüş"
+        },
+        {
+          "word": "cloak",
+          "tr": "örtü, gizleyici kılıf"
+        }
+      ],
+      "caution": "«Guise» çoğunlukla «under the guise of» kalıbıyla gelir ve bir şeyin gerçek amacını saklayan aldatıcı bir görünüşü anlatır. «Pretext» bir eylemi meşrulaştırmak için ileri sürülen yanlış gerekçedir; «facade» ise bir binanın ya da kişinin gerçek yüzünü gizleyen dış cephesidir. Bir uygulamanın kendi çıkarını 'iyi niyetli bir amaç' arkasına sakladığını söylerken «guise» en doğal terimdir.",
+      "ieltsExample": "Some online platforms gather user data under the guise of offering free services."
+    },
+    {
+      "id": "date",
+      "word": "date",
+      "pos": "FİİL",
+      "trMeaning": "tarihini belirlemek, yaşını saptamak",
+      "trExplanation": "Bir şeyin ne zaman yapıldığını veya ne kadar zamandır var olduğunu belirlemek anlamına gelir.",
+      "enDefinition": "to find out or state when something was made or how old it is",
+      "example": {
+        "en": "Researchers used special tests to date the ancient wooden tools.",
+        "tr": "Araştırmacılar, antik ahşap aletlerin tarihini belirlemek için özel testler kullandı.",
+        "highlight": "date"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Arkeoloji ve bilim metinlerinde nesnelerin yaşını anlatan temel bir fiil olarak okuma sorularında işe yarar.",
+      "ieltsHow": "Reading'de tarih ve arkeoloji pasajlarında ve Listening'de müzelerle ilgili derslerde karşına çıkabilir.",
+      "usageNote": "Arkeoloji, paleontoloji ve tarih metinlerinde bir nesnenin yaşını saptamayı anlatan akademik bir fiildir. Genellikle «date the fossils/remains» ya da «be dated to a period» gibi yapılarla kullanılır.",
+      "usageExamples": [
+        "date the fossils",
+        "accurately date the remains",
+        "date ancient artefacts"
+      ],
+      "synonyms": [
+        {
+          "word": "determine the age of",
+          "tr": "yaşını belirlemek"
+        },
+        {
+          "word": "carbon-date",
+          "tr": "karbon testiyle tarihlendirmek"
+        },
+        {
+          "word": "establish the age of",
+          "tr": "yaşını saptamak"
+        },
+        {
+          "word": "assign a date to",
+          "tr": "tarih atfetmek"
+        },
+        {
+          "word": "age",
+          "tr": "yaşını ölçmek"
+        }
+      ],
+      "caution": "«Date» bu anlamda geçişli bir fiildir ve nesnenin yaşını bilimsel ya da tarihsel yöntemlerle saptamayı belirtir. «Carbon-date» yalnızca radyoaktif karbon yöntemine özgüdür; «determine the age of» ise aynı anlamı veren açıklayıcı bir ifadedir. Bir fosilin, kalıntının ya da eserinin ne zamana ait olduğunu belirlemekten söz ederken kısa ve akademik «date» fiili tercih edilir.",
+      "ieltsExample": "Scientists used radiocarbon analysis to date the wooden boat found beneath the lake."
+    },
+    {
+      "id": "dump",
+      "word": "dump",
+      "pos": "FİİL",
+      "trMeaning": "atm, boşaltmak, gelişigüzel bırakmak",
+      "trExplanation": "İstenmeyen bir maddeyi veya atığı uygun görülmeyen bir yere bırakmak ya da boşaltmak demektir.",
+      "enDefinition": "to get rid of unwanted material by leaving it somewhere carelessly or illegally",
+      "example": {
+        "en": "Some companies illegally dump old electronic equipment in developing countries.",
+        "tr": "Bazı şirketler eski elektronik ekipmanları gelişmekte olan ülkelere yasa dışı şekilde atıyor.",
+        "highlight": "dump"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Çevre sorunlarını anlatan yazılarda isabetli bir fiil kullanımı sağlar ve konuyla ilgili kelime bilgisini gösterir.",
+      "ieltsHow": "Writing Task 2'de atık ve kirlilik sorularında ve Reading'de geri dönüşümle ilgili metinlerde kullanılabilir.",
+      "usageNote": "Çevre sorunları, atık ve geri dönüşüm konulu metinlerde sık geçen, olumsuz çağrışımlı bir fiildir. Genellikle «dump waste», «dump something illegally» ve «dump something in the sea» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "dump waste",
+        "illegally dump e-waste",
+        "dump old equipment"
+      ],
+      "synonyms": [
+        {
+          "word": "discard",
+          "tr": "elden çıkarmak, atmak"
+        },
+        {
+          "word": "dispose of",
+          "tr": "güvenle bertaraf etmek"
+        },
+        {
+          "word": "unload",
+          "tr": "yükü boşaltmak"
+        },
+        {
+          "word": "jettison",
+          "tr": "yükü atarak kurtulmak"
+        },
+        {
+          "word": "ditch",
+          "tr": "terk edip atmak"
+        }
+      ],
+      "caution": "«Dump» atığın düzensiz, izinsiz ya da uygunsuz bir yere bırakılması gibi olumsuz bir çağrışım taşır. «Dispose of» daha resmi ve nötrdür ve uygun biçimde bertaraf etmeyi de kapsar; «discard» ise bir şeyi artık istemediğin için atmak demektir, yasa dışılık ima etmez. Çevreye zarar veren sorumsuz atma eyleminden söz ederken «dump» daha güçlü ve eleştirel bir seçimdir.",
+      "ieltsExample": "Stricter laws are needed to stop factories from dumping chemical waste into rivers."
+    },
+    {
+      "id": "tricky",
+      "word": "tricky",
+      "pos": "SIFAT",
+      "trMeaning": "zor, çetrefilli, zorlu",
+      "trExplanation": "Yapılması ya da çözülmesi kolay olmayan, dikkat gerektiren bir durumu tanımlar.",
+      "enDefinition": "difficult to deal with or do because it needs care or skill",
+      "example": {
+        "en": "Designing a reliable security system can be a tricky task for small firms.",
+        "tr": "Güvenilir bir güvenlik sistemi tasarlamak küçük şirketler için zorlu bir görev olabilir.",
+        "highlight": "tricky"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "'Difficult' yerine kullanılan bu doğal sıfat, konuşmada ifade çeşitliliği ve kelime puanı kazandırır.",
+      "ieltsHow": "Speaking'de zorluklardan bahsederken ve Writing'de sorunların çözümünü tartışırken rahatça kullanılabilir.",
+      "usageNote": "Bir işin, sorunun ya da durumun zor ve dikkat gerektirdiğini anlatan konuşma dilinde yaygın bir sıfattır. Genellikle isimden önce («a tricky task») ya da «it is tricky to do something» yapısında kullanılır.",
+      "usageExamples": [
+        "a tricky problem",
+        "tricky situation",
+        "tricky decisions"
+      ],
+      "synonyms": [
+        {
+          "word": "difficult",
+          "tr": "zor, zahmetli"
+        },
+        {
+          "word": "challenging",
+          "tr": "zorlu ama geliştirici"
+        },
+        {
+          "word": "delicate",
+          "tr": "hassas, dikkat isteyen"
+        },
+        {
+          "word": "thorny",
+          "tr": "çetrefilli, sıkıntılı"
+        },
+        {
+          "word": "problematic",
+          "tr": "sorunlu, sıkıntı yaratan"
+        }
+      ],
+      "caution": "«Tricky» dikkat ve beceri gerektiren, kolay olmayan ama çoğunlukla aşılabilir bir zorluğu anlatır ve konuşma dilinde daha yaygındır. «Challenging» zorluğu olumlu ve geliştirici bir çerçevede sunar; «thorny» ise genellikle hassas ve tartışmalı sorunlar («a thorny issue») için kullanılır. Bir işin veya durumun 'biraz zor ve dikkat istediğini' doğal biçimde söylemek istediğinde «tricky» daha uygundur.",
+      "ieltsExample": "Balancing data security with user convenience remains a tricky issue for app developers."
+    },
+    {
+      "id": "awkward",
+      "word": "awkward",
+      "pos": "SIFAT",
+      "trMeaning": "hantal, kullanışsız, garip",
+      "trExplanation": "Kullanımı kolay olmayan, hantal veya sosyal açıdan rahatsız edici durumları tanımlar.",
+      "enDefinition": "difficult or uncomfortable to use, handle, or deal with",
+      "example": {
+        "en": "The first smart glasses were awkward to wear and quickly lost popularity.",
+        "tr": "İlk akıllı gözlükler takması hantal geliyordu ve popülaritesini hızla kaybetti.",
+        "highlight": "awkward"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir ürünün kullanışsızlığını anlatan ifade gücü yüksek bir sıfat olarak tanımlamaları zenginleştirir.",
+      "ieltsHow": "Speaking'de deneyimlerini anlatırken ve Writing'de tasarım kusurlarını tartışırken kullanılabilir.",
+      "usageNote": "Bir cihazın kullanımının ya da bir durumun rahatsız edici, hantal veya sosyal açıdan garip olduğunu anlatan doğal bir sıfattır. Genellikle «awkward to use/wear» ve «an awkward situation» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "an awkward design",
+        "awkward to use",
+        "socially awkward"
+      ],
+      "synonyms": [
+        {
+          "word": "unwieldy",
+          "tr": "hantal, kullanımı zor"
+        },
+        {
+          "word": "cumbersome",
+          "tr": "hantal ve zahmetli"
+        },
+        {
+          "word": "clumsy",
+          "tr": "beceriksizce yapılmış"
+        },
+        {
+          "word": "inconvenient",
+          "tr": "kullanışsız, zahmetli"
+        },
+        {
+          "word": "embarrassing",
+          "tr": "utanç verici"
+        }
+      ],
+      "caution": "«Awkward» bir şeyin kullanımının rahatsız edici, hantal ya da sosyal açıdan garip olduğunu anlatır. «Unwieldy» ve «cumbersome» daha çok boyut, ağırlık ya da karmaşıklık nedeniyle idaresi zor olan şeyler için kullanılır; «clumsy» ise beceriksiz bir hareketi ya da özensiz tasarımı belirtir. Takması ya da kullanması deneyim açısından rahatsız edici bir cihazı anlatırken «awkward» daha genel ve doğaldır.",
+      "ieltsExample": "Early virtual reality headsets were heavy and awkward to wear for long periods."
+    }
+  ]
+}

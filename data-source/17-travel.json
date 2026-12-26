@@ -1,0 +1,1558 @@
+{
+  "lesson": 17,
+  "id": "travel",
+  "title": "Travel",
+  "description": "Vocabulary about travel, destinations, landscapes and describing places in the city and countryside.",
+  "words": [
+    {
+      "id": "countryside",
+      "word": "countryside",
+      "pos": "İSİM",
+      "trMeaning": "kırsal bölge, taşra",
+      "trExplanation": "Şehirlerin dışında kalan, doğal alanları ve tarım arazilerini kapsayan kırsal kesimdir.",
+      "enDefinition": "the open land and natural scenery outside towns and cities",
+      "example": {
+        "en": "Many families spend their weekends in the countryside to escape the noise of the city.",
+        "tr": "Birçok aile şehrin gürültüsünden kaçmak için hafta sonlarını kırsal bölgede geçirir.",
+        "highlight": "countryside"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Yaşam tarzı ve tatil konularında kırsal hayatı anlatırken kelime çeşitliliğini artırır.",
+      "ieltsHow": "Speaking'de memleketinizi veya bir tatilinizi anlatırken, Writing Task 1'de kırsal nüfus grafiklerini yorumlarken kullanılabilir.",
+      "usageNote": "Şehirlerin dışındaki kırsal alanı ve doğal manzarayı anlatan isimdir; genellikle belirli tanımlıkla «in the countryside» biçiminde ve sayılamaz olarak kullanılır.",
+      "usageExamples": [
+        "in the countryside",
+        "the open countryside",
+        "explore the countryside"
+      ],
+      "synonyms": [
+        {
+          "word": "rural areas",
+          "tr": "kırsal bölgeler, taşra"
+        },
+        {
+          "word": "the country",
+          "tr": "kırlar, şehir dışı"
+        },
+        {
+          "word": "rural landscape",
+          "tr": "kırsal manzara"
+        },
+        {
+          "word": "natural surroundings",
+          "tr": "doğal çevre"
+        },
+        {
+          "word": "provinces",
+          "tr": "taşra, iller"
+        }
+      ],
+      "caution": "«Countryside» şehir dışındaki açık araziyi ve doğal manzarayı anlatır ve «in the countryside» kalıbıyla kullanılır. «The country» aynı anlamda kullanılabilir ama 'ülke' anlamıyla karışabildiği için bazen belirsizdir; «rural areas» ise daha resmi ve istatistiksel bir ifadedir. Kırsal yaşamı ya da manzarayı canlı biçimde betimlerken «countryside» en doğal kelimedir.",
+      "ieltsExample": "Living in the countryside offers fresh air and peace, but job opportunities are limited."
+    },
+    {
+      "id": "destination",
+      "word": "destination",
+      "pos": "İSİM",
+      "trMeaning": "varış noktası, destinasyon",
+      "trExplanation": "Bir yolculuğun ya da seyahatin sonunda ulaşılmak istenen yerdir.",
+      "enDefinition": "the place a traveller is heading towards at the end of a trip",
+      "example": {
+        "en": "Our final destination was a small fishing town on the northern coast.",
+        "tr": "Son varış noktamız kuzey kıyısındaki küçük bir balıkçı kasabasıydı.",
+        "highlight": "destination"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Seyahat ve turizm konularında tercih edilen yerleri net biçimde anlatmayı sağlar.",
+      "ieltsHow": "Speaking Part 2'de unutulmaz bir yolculuğu anlatırken ve Writing Task 2'de turizm sorunlarını tartışırken kullanılır.",
+      "usageNote": "Bir yolculuğun sonunda ulaşılmak istenen yeri anlatan isimdir; turizm ve seyahat metinlerinde «popular/holiday destination», «final destination» ve «tourist destination» kalıplarıyla sık geçer.",
+      "usageExamples": [
+        "a popular tourist destination",
+        "final destination",
+        "holiday destination"
+      ],
+      "synonyms": [
+        {
+          "word": "end point",
+          "tr": "varış noktası, son nokta"
+        },
+        {
+          "word": "goal",
+          "tr": "hedef, amaç"
+        },
+        {
+          "word": "target",
+          "tr": "hedef, erek"
+        },
+        {
+          "word": "stopover",
+          "tr": "mola yeri, konaklama"
+        },
+        {
+          "word": "terminus",
+          "tr": "son istasyon, uç nokta"
+        }
+      ],
+      "caution": "«Destination» özellikle seyahat bağlamında ulaşılmak istenen yeri anlatır ve turizm dilinde sık kullanılır. «Goal» ve «target» daha çok soyut amaçları belirtir; «stopover» ise yolculuk sırasında verilen kısa molayı anlatır ve nihai varış noktası değildir. Bir tatilin ya da seyahatin varış yerinden söz ederken «destination» en doğru ve yerleşik terimdir.",
+      "ieltsExample": "The city has become a popular destination for young travellers seeking affordable cultural experiences."
+    },
+    {
+      "id": "effect",
+      "word": "effect",
+      "pos": "İSİM",
+      "trMeaning": "etki, sonuç",
+      "trExplanation": "Bir olayın veya eylemin bir şey üzerinde yarattığı değişim ya da sonuçtur.",
+      "enDefinition": "a change or result that happens because of an action or event",
+      "example": {
+        "en": "Tourism has had a huge effect on the economy of the island.",
+        "tr": "Turizm, adanın ekonomisi üzerinde büyük bir etki yarattı.",
+        "highlight": "effect"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "WRITING TASK 1",
+        "READING"
+      ],
+      "ieltsWhy": "Akademik yazıda neden-sonuç ilişkilerini doğru kurmayı ve fikir geliştirmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de turizmin etkilerini tartışırken ve Writing Task 1'de değişim grafiklerini yorumlarken kullanılır.",
+      "usageNote": "Bir eylem ya da olayın yol açtığı değişim veya sonucu anlatır; en sık «have an effect on», «side effect» ve «positive/negative effect» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "have a positive effect",
+        "a side effect",
+        "the effect of tourism"
+      ],
+      "synonyms": [
+        {
+          "word": "impact",
+          "tr": "güçlü etki, tesir"
+        },
+        {
+          "word": "influence",
+          "tr": "etki, yönlendirme"
+        },
+        {
+          "word": "consequence",
+          "tr": "sonuç, netice"
+        },
+        {
+          "word": "outcome",
+          "tr": "sonuç, çıktı"
+        },
+        {
+          "word": "repercussion",
+          "tr": "dolaylı sonuç, yankı"
+        }
+      ],
+      "caution": "«Effect» bir nedenin doğurduğu değişimi en genel biçimiyle anlatır ve «have an effect on» kalıbıyla çok yaygındır. «Impact» daha güçlü ve çarpıcı bir etkiyi vurgular; «consequence» ise çoğunlukla olumsuz ya da dolaylı bir sonucu belirtir. Etkinin yönünü ve derecesini nötr biçimde anlatmak istediğinde «effect» en güvenli ve esnek seçimdir.",
+      "ieltsExample": "Rising tourist numbers have had a noticeable effect on housing prices in coastal towns."
+    },
+    {
+      "id": "inhabitant",
+      "word": "inhabitant",
+      "pos": "İSİM",
+      "trMeaning": "sakin, yerli, oturan",
+      "trExplanation": "Belirli bir yerde yaşayan insan ya da hayvandır.",
+      "enDefinition": "a person or animal that lives in a certain place",
+      "example": {
+        "en": "The village has fewer than two hundred inhabitants, most of whom are farmers.",
+        "tr": "Köyün çoğu çiftçi olan iki yüzden az sakini var.",
+        "highlight": "inhabitants"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 1",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Yerleşim yerlerini ve nüfus yapısını anlatan metinlerde anlamayı kolaylaştıran temel kelimedir.",
+      "ieltsHow": "Reading'de şehir tanıtım metinlerinde, Writing Task 1'de nüfus verilerini betimlerken karşına çıkar.",
+      "usageNote": "Belirli bir yerde yaşayan insan ya da hayvanı anlatan resmi bir isimdir; nüfus ve yerleşim metinlerinde «local inhabitants», «permanent inhabitants» ve «the town's inhabitants» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "local inhabitants",
+        "permanent inhabitants",
+        "the island's inhabitants"
+      ],
+      "synonyms": [
+        {
+          "word": "resident",
+          "tr": "sakin, oturan kimse"
+        },
+        {
+          "word": "dweller",
+          "tr": "sakin, yaşayan"
+        },
+        {
+          "word": "occupant",
+          "tr": "oturan, kullanıcı"
+        },
+        {
+          "word": "native",
+          "tr": "yerli, doğma büyüme"
+        },
+        {
+          "word": "townspeople",
+          "tr": "kasaba halkı"
+        }
+      ],
+      "caution": "«Inhabitant» bir yerde yaşayan kişiyi ya da hayvanı nötr ve resmi biçimde anlatır. «Resident» daha çok resmi kayıtlara ve ikamete dayalı hukuki bir ton taşır; «native» ise o yerde doğmuş olmayı veya özgün halktan olmayı vurgular. Bir köyün ya da adanın nüfusunu betimlerken «inhabitants» en genel ve uygun terimdir.",
+      "ieltsExample": "Most inhabitants of the remote island depend on fishing and small-scale tourism for their income."
+    },
+    {
+      "id": "itinerary",
+      "word": "itinerary",
+      "pos": "İSİM",
+      "trMeaning": "seyahat planı, güzergâh",
+      "trExplanation": "Bir yolculukta ziyaret edilecek yerlerin ve yapılacak işlerin ayrıntılı programıdır.",
+      "enDefinition": "a detailed schedule listing the places to visit and activities planned for a trip",
+      "example": {
+        "en": "Our guide handed out a detailed itinerary with times for every museum visit.",
+        "tr": "Rehberimiz her müze ziyaretinin saatini gösteren ayrıntılı bir seyahat planı dağıttı.",
+        "highlight": "itinerary"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Seyahat organizasyonu anlatan sorularda ve diyaloglarda kilit bilgileri takip etmeyi sağlar.",
+      "ieltsHow": "Listening'de tur planı veya otobüs programı dinlerken, Speaking Part 2'de bir geziyi planlarken kullanılır.",
+      "usageNote": "Bir yolculukta ziyaret edilecek yerleri ve yapılacakları saatleriyle gösteren ayrıntılı planı anlatan isimdir; «a detailed itinerary», «plan an itinerary» ve «on the itinerary» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a detailed itinerary",
+        "plan an itinerary",
+        "on the itinerary"
+      ],
+      "synonyms": [
+        {
+          "word": "travel plan",
+          "tr": "seyahat planı"
+        },
+        {
+          "word": "schedule",
+          "tr": "zaman çizelgesi, program"
+        },
+        {
+          "word": "route plan",
+          "tr": "güzergâh planı"
+        },
+        {
+          "word": "programme",
+          "tr": "program, ajanda"
+        },
+        {
+          "word": "timetable",
+          "tr": "zaman çizelgesi"
+        }
+      ],
+      "caution": "«Itinerary» bir seyahate özgü, ziyaret edilecek yerleri ve etkinlikleri kapsayan ayrıntılı programı anlatır. «Schedule» daha genel bir zaman çizelgesidir ve iş ya da ders programları için de kullanılır; «route» ise yalnızca gidilen yolu belirtir ve zaman planını içermez. Bir gezinin tüm duraklarını ve zamanlamasını kapsayan belgeyi kastederken «itinerary» en kesin kelimedir.",
+      "ieltsExample": "Our guide prepared a detailed itinerary so that we could visit every major site without rushing."
+    },
+    {
+      "id": "journey",
+      "word": "journey",
+      "pos": "İSİM",
+      "trMeaning": "yolculuk, seyahat",
+      "trExplanation": "Genellikle uzun süren veya uzak bir yere yapılan yolculuktur.",
+      "enDefinition": "an act of travelling from one place to another, often over a long distance",
+      "example": {
+        "en": "The journey across the mountains took nearly ten hours by coach.",
+        "tr": "Dağların arasından yapılan yolculuk otobüsle neredeyse on saat sürdü.",
+        "highlight": "journey"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Seyahat anlatılarında kullanılan bu kelime, kişisel deneyimleri akıcı biçimde aktarmaya yardımcı olur.",
+      "ieltsHow": "Speaking Part 2'de bir yolculuk hikâyesi anlatırken ve Listening'de seyahat diyaloglarında geçer.",
+      "usageNote": "Genellikle uzun süren ya da uzak bir yere yapılan yolculuğu anlatır; «make a journey», «a long journey» ve «the journey from A to B» kalıplarıyla sık kullanılır.",
+      "usageExamples": [
+        "a long journey",
+        "make a journey",
+        "the journey home"
+      ],
+      "synonyms": [
+        {
+          "word": "trip",
+          "tr": "kısa gezi, yolculuk"
+        },
+        {
+          "word": "voyage",
+          "tr": "deniz yolculuğu"
+        },
+        {
+          "word": "expedition",
+          "tr": "keşif gezisi"
+        },
+        {
+          "word": "trek",
+          "tr": "uzun zorlu yürüyüş"
+        },
+        {
+          "word": "passage",
+          "tr": "deniz geçişi, yolculuk"
+        }
+      ],
+      "caution": "«Journey» bir noktadan diğerine yapılan yolculuğun kendisine, özellikle de uzaklığına ve deneyimine odaklanır. «Trip» çoğunlukla gidip dönülen kısa bir gezi ya da tatili anlatır; «voyage» ise uzun deniz ya da uzay yolculukları için kullanılır. Uzun ve zorlu bir yolculuğu ya da mecazen kişisel bir gelişim sürecini anlatırken «journey» daha etkileyici ve uygundur.",
+      "ieltsExample": "The journey from the airport to the mountain village took almost five hours by bus."
+    },
+    {
+      "id": "landscape",
+      "word": "landscape",
+      "pos": "İSİM",
+      "trMeaning": "manzara, arazi, peyzaj",
+      "trExplanation": "Geniş bir araziye baktığında görebildiğin her şeyi, doğal görünümü ifade eder.",
+      "enDefinition": "the visible features of a wide area of land, such as hills, fields and rivers",
+      "example": {
+        "en": "The train window offered a spectacular view of the snowy landscape.",
+        "tr": "Tren penceresi karlı manzaranın muhteşem bir görüntüsünü sunuyordu.",
+        "highlight": "landscape"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 1",
+        "READING"
+      ],
+      "ieltsWhy": "Bir yeri betimlerken sıradan 'view' yerine daha güçlü ve akademik bir seçenek sunar.",
+      "ieltsHow": "Speaking Part 2'de güzel bir yeri tarif ederken ve Writing Task 1'de harita sorularında kullanılır.",
+      "usageNote": "Geniş bir arazinin görünen doğal özelliklerini, yani tepeler, tarlalar, nehirler gibi unsurların bütününü anlatan isimdir; «a diverse landscape», «the surrounding landscape» ve «dramatic landscape» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a diverse landscape",
+        "the surrounding landscape",
+        "a dramatic landscape"
+      ],
+      "synonyms": [
+        {
+          "word": "scenery",
+          "tr": "manzara, doğa görünümü"
+        },
+        {
+          "word": "terrain",
+          "tr": "arazi yapısı"
+        },
+        {
+          "word": "panorama",
+          "tr": "geniş manzara, panorama"
+        },
+        {
+          "word": "vista",
+          "tr": "geniş güzel manzara"
+        },
+        {
+          "word": "countryside",
+          "tr": "kırsal alan"
+        }
+      ],
+      "caution": "«Landscape» geniş bir arazinin hem doğal biçimini hem de genel görünümünü anlatır. «Scenery» daha çok göze hoş görünen manzarayı vurgular ve sayılamaz bir isimdir; «terrain» ise arazinin yüzey yapısını ve yürüyüşe uygunluğunu öne çıkarır. Bir bölgenin coğrafi karakterini orman, dağ, ova gibi özellikleriyle birlikte betimlerken «landscape» en kapsamlı kelimedir.",
+      "ieltsExample": "The region's landscape ranges from sandy beaches to steep, forested mountains."
+    },
+    {
+      "id": "luggage",
+      "word": "luggage",
+      "pos": "İSİM",
+      "trMeaning": "bagaj, valizler",
+      "trExplanation": "Seyahat ederken yanında taşıdığın valiz, çanta ve benzeri eşyaların tamamıdır.",
+      "enDefinition": "the bags and cases a person takes along when travelling",
+      "example": {
+        "en": "Passengers must collect their luggage from the belt after landing.",
+        "tr": "Yolcular indikten sonra bagajlarını banttan almalıdır.",
+        "highlight": "luggage"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Havalimanı ve seyahat diyaloglarında en sık geçen, sayılamayan bir isim olarak doğru kullanım gerektirir.",
+      "ieltsHow": "Listening'de anons ve havalimanı konuşmalarında, Speaking Part 1'de seyahat alışkanlıklarını anlatırken geçer.",
+      "usageNote": "Seyahatte taşınan valiz ve çantaların tamamını anlatan sayılamaz bir isimdir; «a piece of luggage», «hand luggage» ve «collect your luggage» kalıplarıyla kullanılır, çoğul eki almaz.",
+      "usageExamples": [
+        "a piece of luggage",
+        "hand luggage",
+        "collect your luggage"
+      ],
+      "synonyms": [
+        {
+          "word": "baggage",
+          "tr": "bagaj, yolcu eşyası"
+        },
+        {
+          "word": "belongings",
+          "tr": "kişisel eşyalar"
+        },
+        {
+          "word": "bags",
+          "tr": "çantalar, valizler"
+        },
+        {
+          "word": "suitcases",
+          "tr": "valizler, bavullar"
+        },
+        {
+          "word": "gear",
+          "tr": "gündelik: eşya, donanım"
+        }
+      ],
+      "caution": "«Luggage» seyahatte taşınan tüm çanta ve valizleri kapsayan sayılamaz bir isimdir; «a luggage» ya da «luggages» denmez, «a piece of luggage» ya da «items of luggage» denir. «Baggage» ile neredeyse eş anlamlıdır ancak Amerikan İngilizcesinde ve havalimanı terimlerinde («baggage claim») daha yaygındır. Tek tek valizleri kastederken «suitcases» ya da «bags» daha somuttur; toplu ve sayılamaz bir kavram için «luggage» doğru seçimdir.",
+      "ieltsExample": "Travellers should keep their luggage with them at all times in crowded stations."
+    },
+    {
+      "id": "peak",
+      "word": "peak",
+      "pos": "İSİM",
+      "trMeaning": "zirve, en yüksek nokta",
+      "trExplanation": "Bir dağın en üst noktası ya da bir şeyin ulaştığı en yüksek seviyedir.",
+      "enDefinition": "the highest point of a mountain or the greatest level something reaches",
+      "example": {
+        "en": "We climbed to the peak before sunrise and watched the valley light up.",
+        "tr": "Gün doğmadan önce zirveye tırmandık ve vadinin aydınlanışını izledik.",
+        "highlight": "peak"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Grafik yorumlarken en yüksek değeri tarif etmek ve doğal güzellikleri anlatmak için güçlü bir kelimedir.",
+      "ieltsHow": "Writing Task 1'de grafiklerin en yüksek noktasını tarif ederken, Speaking Part 2'de bir dağ yürüyüşünü anlatırken kullanılır.",
+      "usageNote": "Bir dağın en yüksek noktasını ya da bir şeyin ulaştığı en yüksek düzeyi anlatan isimdir; hem doğa betimlemelerinde hem de grafik yorumlamada «reach a peak», «at its peak» ve «peak season» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "reach a peak",
+        "at its peak",
+        "snow-capped peak"
+      ],
+      "synonyms": [
+        {
+          "word": "summit",
+          "tr": "dağ zirvesi, doruk"
+        },
+        {
+          "word": "apex",
+          "tr": "en üst nokta, doruk"
+        },
+        {
+          "word": "pinnacle",
+          "tr": "zirve, en yüksek derece"
+        },
+        {
+          "word": "climax",
+          "tr": "en yüksek nokta, doruğa çıkma"
+        },
+        {
+          "word": "crest",
+          "tr": "zirve, tepe"
+        }
+      ],
+      "caution": "«Peak» bir dağın en yüksek noktası olduğu kadar bir değerin ya da etkinliğin en yüksek düzeyini de anlatır ve grafik yorumlamada çok kullanılır. «Summit» daha çok dağın zirvesini ve mecazen siyasi zirve toplantılarını belirtir; «climax» ise bir sürecin en heyecanlı ya da kritik anını vurgular. Grafikteki en yüksek değeri ya da turizmin yoğun dönemini anlatırken «peak» en doğal ve kesin kelimedir.",
+      "ieltsExample": "Visitor numbers reached a peak of 80,000 in July before falling sharply in autumn."
+    },
+    {
+      "id": "trend",
+      "word": "trend",
+      "pos": "İSİM",
+      "trMeaning": "eğilim, yönelim, trend",
+      "trExplanation": "Bir şeyin zaman içinde genel olarak geliştiği yön veya yaygın eğilimdir.",
+      "enDefinition": "a general direction in which something is developing or changing over time",
+      "example": {
+        "en": "There is a growing trend towards short weekend breaks among young travellers.",
+        "tr": "Genç gezginler arasında kısa hafta sonu kaçamaklarına yönelik artan bir eğilim var.",
+        "highlight": "trend"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Veri yorumlama ve toplumsal değişimleri tartışmada temel akademik kelimelerden biridir.",
+      "ieltsHow": "Writing Task 1'de grafiklerdeki eğilimleri anlatırken, Task 2'de turizm alışkanlıklarındaki değişimi tartışırken geçer.",
+      "usageNote": "Bir şeyin zaman içinde geliştiği genel yönü ya da yaygın eğilimi anlatan isimdir; grafik ve toplumsal değişim metinlerinde «a growing trend», «upward/downward trend» ve «trend towards» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a growing trend",
+        "an upward trend",
+        "trend towards remote work"
+      ],
+      "synonyms": [
+        {
+          "word": "tendency",
+          "tr": "eğilim, yatkınlık"
+        },
+        {
+          "word": "direction",
+          "tr": "yön, doğrultu"
+        },
+        {
+          "word": "movement",
+          "tr": "hareket, akım"
+        },
+        {
+          "word": "pattern",
+          "tr": "örüntü, düzen"
+        },
+        {
+          "word": "inclination",
+          "tr": "eğilim, meyil"
+        }
+      ],
+      "caution": "«Trend» zaman içinde gözlemlenen ve genellikle verilerle desteklenen genel bir yönelişi anlatır. «Tendency» bir kişinin ya da şeyin doğal yatkınlığını belirtir ve istatistiksel bir seyir anlamı taşımaz; «direction» ise sadece yönü gösterir ve değişim vurgusu zayıftır. Grafiklerdeki uzun vadeli eğilimleri ya da toplumsal alışkanlıklardaki değişimi anlatırken «trend» en isabetli kelimedir.",
+      "ieltsExample": "The graph shows a clear upward trend in international tourism between 2010 and 2019."
+    },
+    {
+      "id": "village",
+      "word": "village",
+      "pos": "İSİM",
+      "trMeaning": "köy, küçük yerleşim",
+      "trExplanation": "Genellikle kırsal alanda bulunan, kasabadan daha küçük ev ve bina topluluğudur.",
+      "enDefinition": "a small community of houses and buildings, usually located in the countryside",
+      "example": {
+        "en": "The tiny village at the foot of the hill has only one shop and a church.",
+        "tr": "Tepenin eteğindeki küçücük köyde yalnızca bir dükkân ve bir kilise var.",
+        "highlight": "village"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Memleket ve yaşam yeri sorularında basit ama sık ihtiyaç duyulan bir yerleşim kelimesidir.",
+      "ieltsHow": "Speaking Part 1'de nerede yaşadığını anlatırken, Part 2'de sakin bir yer tarif ederken kullanılır.",
+      "usageNote": "Genellikle kırsal alanda bulunan, kasabadan küçük ev ve bina topluluğunu anlatan isimdir; «a small village», «a fishing village» ve «village life» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a small village",
+        "a fishing village",
+        "village life"
+      ],
+      "synonyms": [
+        {
+          "word": "hamlet",
+          "tr": "küçük köy, mezra"
+        },
+        {
+          "word": "small town",
+          "tr": "küçük kasaba"
+        },
+        {
+          "word": "settlement",
+          "tr": "yerleşim yeri"
+        },
+        {
+          "word": "community",
+          "tr": "topluluk, cemaat"
+        },
+        {
+          "word": "rural community",
+          "tr": "kırsal topluluk"
+        }
+      ],
+      "caution": "«Village» birkaç düzine ya da binlerce kişinin yaşadığı, genellikle kırsal bir yerleşimi anlatır. «Hamlet» daha da küçük, çoğunlukla birkaç evden oluşan yerleşimdir; «small town» ise idari ve ticari açıdan köyden daha gelişmiş bir yerleşimi belirtir. Kırsal niteliği öne çıkan küçük bir topluluğu anlatırken «village» en yaygın ve doğal kelimedir.",
+      "ieltsExample": "The village has preserved its traditional stone houses and attracts visitors interested in rural heritage."
+    },
+    {
+      "id": "adventurous",
+      "word": "adventurous",
+      "pos": "SIFAT",
+      "trMeaning": "maceracı, macerayı seven",
+      "trExplanation": "Risk almaya veya yeni deneyimler yaşamaya istekli olan kişi ya da şeydir.",
+      "enDefinition": "eager to try new, exciting or risky experiences",
+      "example": {
+        "en": "Adventurous travellers often prefer hiking through remote forests to lying on a beach.",
+        "tr": "Maceracı gezginler genellikle sahilde uzanmak yerine uzak ormanlarda yürüyüş yapmayı tercih eder.",
+        "highlight": "Adventurous"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Kişilik ve tatil tercihlerini betimlerken sıradan kelimeler yerine daha canlı bir sıfat sunar.",
+      "ieltsHow": "Speaking'de kendini veya bir arkadaşını anlatırken, Writing'de macera turizmini tartışırken kullanılır.",
+      "usageNote": "Yeni, heyecan verici ya da riskli deneyimlere açık olan kişiyi ya da şeyi anlatan sıfattır; «adventurous traveller», «adventurous spirit» ve «an adventurous trip» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "an adventurous traveller",
+        "adventurous spirit",
+        "an adventurous holiday"
+      ],
+      "synonyms": [
+        {
+          "word": "daring",
+          "tr": "cesur, gözü pek"
+        },
+        {
+          "word": "bold",
+          "tr": "atılgan, gözü pek"
+        },
+        {
+          "word": "intrepid",
+          "tr": "korkusuz, cesur"
+        },
+        {
+          "word": "venturesome",
+          "tr": "maceracı, atılgan"
+        },
+        {
+          "word": "enterprising",
+          "tr": "girişimci, atılgan"
+        }
+      ],
+      "caution": "«Adventurous» yeni ve heyecan verici deneyimler yaşamaya istekli olmayı anlatır ve olumsuz bir çağrışım taşımaz. «Daring» ve «bold» daha çok cesaret ve risk alma vurgusu yapar; «reckless» ise düşüncesizce risk almayı belirtir ve olumsuzdur. Bir gezginin ya da tatilin macera arzusunu anlatırken «adventurous» en dengeli ve olumlu sıfattır.",
+      "ieltsExample": "Adventurous visitors often prefer exploring remote regions rather than following crowded tourist routes."
+    },
+    {
+      "id": "budget",
+      "word": "budget",
+      "pos": "İSİM",
+      "trMeaning": "bütçe, para planı",
+      "trExplanation": "Belirli bir süre içinde farklı amaçlara ne kadar para harcanabileceğini gösteren plandır.",
+      "enDefinition": "a plan showing how much money is available and how it will be spent",
+      "example": {
+        "en": "Backpackers usually travel on a tight budget and stay in cheap hostels.",
+        "tr": "Sırt çantalı gezginler genellikle kısıtlı bir bütçeyle seyahat eder ve ucuz pansiyonlarda kalır.",
+        "highlight": "budget"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Seyahat maliyetleri ve harcama alışkanlıkları üzerine konuşurken doğal bir kelime dağarcığı sağlar.",
+      "ieltsHow": "Speaking Part 1'de tatil harcamalarını anlatırken, Listening'de rezervasyon konuşmalarında geçer.",
+      "usageNote": "Belirli bir süre içinde paranın nasıl harcanacağını gösteren planı ya da ayrılabilir parayı anlatan isimdir; seyahat bağlamında «on a tight budget», «limited budget» ve «budget travel» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "on a tight budget",
+        "a limited budget",
+        "budget travel"
+      ],
+      "synonyms": [
+        {
+          "word": "funds",
+          "tr": "para kaynağı, ödenek"
+        },
+        {
+          "word": "allowance",
+          "tr": "ödenek, harçlık"
+        },
+        {
+          "word": "allocation",
+          "tr": "tahsisat, pay"
+        },
+        {
+          "word": "financial plan",
+          "tr": "mali plan"
+        },
+        {
+          "word": "resources",
+          "tr": "kaynaklar, imkânlar"
+        }
+      ],
+      "caution": "«Budget» hem bir harcama planını hem de o plana ayrılan para miktarını anlatır. «Funds» çoğunlukla belirli bir amaç için hazır bulunan para kaynağını belirtir; «allowance» ise düzenli olarak verilen harçlık ya da ödeneği vurgular. Hem planlama hem de kısıtlı harcama durumunu birlikte anlatmak istediğinde, özellikle «on a tight budget» gibi kalıplarda «budget» en doğal kelimedir.",
+      "ieltsExample": "Many students travel on a tight budget and rely on hostels, trains and cheap street food."
+    },
+    {
+      "id": "breath-taking",
+      "word": "breath-taking",
+      "pos": "SIFAT",
+      "trMeaning": "nefes kesici, büyüleyici",
+      "trExplanation": "Güzelliği veya etkileyiciliği karşısında insanı hayrete düşüren şeydir.",
+      "enDefinition": "so beautiful or impressive that it makes you pause in amazement",
+      "example": {
+        "en": "From the top of the cliff, we enjoyed a breath-taking view of the ocean.",
+        "tr": "Uçurumun tepesinden okyanusun nefes kesici manzarasını izledik.",
+        "highlight": "breath-taking"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Bir yeri tarif ederken güçlü bir sıfat kullanmak konuşma ve yazmada puanı yükseltir.",
+      "ieltsHow": "Speaking Part 2'de unutulmaz bir manzarayı anlatırken ve turizm tanıtım metinlerini okurken geçer.",
+      "usageNote": "Güzelliği ya da ihtişamı karşısında insanı hayrete düşüren manzara veya deneyimi anlatan güçlü, olumlu bir sıfattır; «breath-taking view/beauty/scenery» tamlamalarıyla kullanılır.",
+      "usageExamples": [
+        "a breath-taking view",
+        "breath-taking scenery",
+        "absolutely breath-taking"
+      ],
+      "synonyms": [
+        {
+          "word": "stunning",
+          "tr": "hayran bırakan"
+        },
+        {
+          "word": "awe-inspiring",
+          "tr": "hayranlık uyandıran"
+        },
+        {
+          "word": "magnificent",
+          "tr": "muhteşem, görkemli"
+        },
+        {
+          "word": "spectacular",
+          "tr": "olağanüstü, görkemli"
+        },
+        {
+          "word": "amazing",
+          "tr": "şaşırtıcı derecede güzel"
+        }
+      ],
+      "caution": "«Breath-taking» genellikle gözle görülen doğal güzellik ya da ihtişam karşısında duyulan hayranlığı vurgular ve olumlu bir sıfattır. «Awe-inspiring» daha çok saygı ve hayranlık uyandıran büyüklüğü belirtir; «magnificent» ise görkem ve ihtişama odaklanır. Bir manzaranın ya da doğa harikasının insanı nefessiz bırakan güzelliğini anlatırken «breath-taking» en etkileyici ve yerleşik seçimdir.",
+      "ieltsExample": "Standing on the cliff edge, we were rewarded with a breath-taking panorama of the entire bay."
+    },
+    {
+      "id": "coastal",
+      "word": "coastal",
+      "pos": "SIFAT",
+      "trMeaning": "kıyıya ait, kıyıdaki",
+      "trExplanation": "Deniz kıyısıyla ilgili olan veya kıyıya yakın konumda bulunan şeydir.",
+      "enDefinition": "relating to or situated near the edge of the sea",
+      "example": {
+        "en": "The coastal road winds past small beaches and fishing harbours.",
+        "tr": "Kıyı yolu küçük plajlar ve balıkçı limanlarının yanından kıvrılarak geçer.",
+        "highlight": "coastal"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Yer ve konum betimlemelerinde coğrafi ayrıntıları kısa ve kesin biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Reading'de seyahat metinlerinde, Speaking Part 2'de kıyıda bir kasabayı tarif ederken kullanılır.",
+      "usageNote": "Deniz kıyısıyla ilgili ya da kıyıya yakın konumda bulunan yerleri anlatan resmi bir sıfattır; «coastal town/area/road» gibi tamlamalarda kullanılır.",
+      "usageExamples": [
+        "a coastal town",
+        "coastal areas",
+        "the coastal road"
+      ],
+      "synonyms": [
+        {
+          "word": "seaside",
+          "tr": "deniz kıyısındaki"
+        },
+        {
+          "word": "littoral",
+          "tr": "teknik: kıyısal"
+        },
+        {
+          "word": "seashore",
+          "tr": "deniz kıyısı"
+        },
+        {
+          "word": "waterfront",
+          "tr": "su kenarı, rıhtım"
+        },
+        {
+          "word": "maritime",
+          "tr": "denizcilikle ilgili"
+        }
+      ],
+      "caution": "«Coastal» deniz kıyısına ait ya da kıyıda bulunan yerleri anlatır ve «coastal town», «coastal erosion» gibi tamlamalarda resmi bir ton taşır. «Seaside» daha çok tatil ve eğlence bağlamındaki kıyı yerlerini çağrıştırır; «maritime» ise denizcilik ve gemi işletmeciliğiyle ilgilidir. Coğrafi konumu ya da kıyıdaki yerleşimleri tarafsız biçimde betimlerken «coastal» en isabetli sıfattır.",
+      "ieltsExample": "Coastal communities are increasingly threatened by rising sea levels caused by climate change."
+    },
+    {
+      "id": "cosmopolitan",
+      "word": "cosmopolitan",
+      "pos": "SIFAT",
+      "trMeaning": "kozmopolit, çok kültürlü",
+      "trExplanation": "Dünyanın farklı yerlerinden insanları ve kültürleri bir arada barındıran yerdir.",
+      "enDefinition": "full of people and influences from many different countries and cultures",
+      "example": {
+        "en": "Istanbul is a lively, cosmopolitan city where cultures from three continents meet.",
+        "tr": "İstanbul, üç kıtadan gelen kültürlerin buluştuğu canlı ve kozmopolit bir şehirdir.",
+        "highlight": "cosmopolitan"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Şehirleri betimlerken kullanılabilecek ileri düzey, etkileyici bir sıfattır.",
+      "ieltsHow": "Speaking'de yaşadığın veya ziyaret ettiğin bir şehri anlatırken, Writing'de kentleşmeyi tartışırken kullanılır.",
+      "usageNote": "Farklı ülkelerden insanları ve kültürleri bir arada barındıran şehirleri ya da kişileri anlatan olumlu bir sıfattır; «a cosmopolitan city», «cosmopolitan atmosphere» ve «cosmopolitan outlook» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a cosmopolitan city",
+        "cosmopolitan atmosphere",
+        "a cosmopolitan outlook"
+      ],
+      "synonyms": [
+        {
+          "word": "multicultural",
+          "tr": "çok kültürlü"
+        },
+        {
+          "word": "international",
+          "tr": "uluslararası, beynelmilel"
+        },
+        {
+          "word": "metropolitan",
+          "tr": "büyükşehre özgü"
+        },
+        {
+          "word": "worldly",
+          "tr": "dünya görmüş, deneyimli"
+        },
+        {
+          "word": "sophisticated",
+          "tr": "sofistike, kültürlü"
+        }
+      ],
+      "caution": "«Cosmopolitan» bir şehrin farklı kültürlerden insanları barındırmasını ve bu çeşitliliğin canlı bir atmosfer yaratmasını vurgular. «Multicultural» sadece kültürel çeşitliliğin varlığını belirtir ve olumlu bir canlılık çağrışımı taşımaz; «metropolitan» ise daha çok büyük şehrin idari ve coğrafi yapısını anlatır. Küresel bir canlılık ve kültürel açıklık izlenimi vermek istediğinde «cosmopolitan» daha etkileyici bir sıfattır.",
+      "ieltsExample": "Living in a cosmopolitan city exposes young people to diverse cultures and new ways of thinking."
+    },
+    {
+      "id": "diverse",
+      "word": "diverse",
+      "pos": "SIFAT",
+      "trMeaning": "çeşitli, birbirinden farklı",
+      "trExplanation": "Birçok farklı türde insan veya şeyi içeren, çeşitlilik gösteren anlamındadır.",
+      "enDefinition": "containing many different kinds of people or things",
+      "example": {
+        "en": "The region is famous for its diverse landscape, from deserts to green valleys.",
+        "tr": "Bölge, çöllerden yeşil vadilere uzanan çeşitli manzarasıyla ünlüdür.",
+        "highlight": "diverse"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Akademik yazıda farklılıkları anlatmak için 'different' kelimesinin güçlü bir alternatifidir.",
+      "ieltsHow": "Writing Task 2'de kültür ve göç konularında, Speaking Part 3'te toplumsal çeşitliliği tartışırken kullanılır.",
+      "usageNote": "Birçok farklı türde insan ya da şeyi içeren, çeşitlilik gösteren anlamında akademik metinlerde 'different'ın güçlü bir alternatifidir; «a diverse range of», «culturally diverse» ve «diverse landscape» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a diverse range of",
+        "culturally diverse",
+        "a diverse landscape"
+      ],
+      "synonyms": [
+        {
+          "word": "varied",
+          "tr": "çeşitli, türlü"
+        },
+        {
+          "word": "multifaceted",
+          "tr": "çok yönlü, çok boyutlu"
+        },
+        {
+          "word": "manifold",
+          "tr": "çok çeşitli, muhtelif"
+        },
+        {
+          "word": "assorted",
+          "tr": "türlü türlü, karışık"
+        },
+        {
+          "word": "heterogeneous",
+          "tr": "heterojen, ayrı bileşenli"
+        }
+      ],
+      "caution": "«Diverse» çoğunlukla çok sayıda farklı unsurun bir arada bulunduğu bir bütünü anlatır ve «a diverse range of» kalıbıyla çok yaygındır. «Different» yalnızca farklılığı belirtir ve çeşitliliğin zenginliğini ima etmez; «heterogeneous» ise daha teknik ve sosyolojik bir tondadır. Bir topluluğun, manzaranın ya da seçeneklerin zengin çeşitliliğini akademik bir dille vurgularken «diverse» en uygun sıfattır.",
+      "ieltsExample": "Cities offer a diverse range of job opportunities that small villages simply cannot match."
+    },
+    {
+      "id": "luxurious",
+      "word": "luxurious",
+      "pos": "SIFAT",
+      "trMeaning": "lüks, gösterişli",
+      "trExplanation": "Çok konforlu, pahalı ve üst düzey olanaklar sunan şeydir.",
+      "enDefinition": "very comfortable, expensive and of high quality",
+      "example": {
+        "en": "They spent their anniversary in a luxurious hotel overlooking the bay.",
+        "tr": "Yıl dönümlerini koya bakan lüks bir otelde geçirdiler.",
+        "highlight": "luxurious"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Konaklama ve tatil tercihlerini anlatırken abartılı olmayan, doğru bir üst düzey sıfattır.",
+      "ieltsHow": "Speaking Part 2'de hayalindeki tatili anlatırken ve turizm reklamlarını okurken karşına çıkar.",
+      "usageNote": "Çok konforlu, pahalı ve üstün nitelikli olanaklar sunan yerleri ya da şeyleri anlatan olumlu bir sıfattır; «a luxurious hotel», «luxurious surroundings» ve «luxurious lifestyle» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a luxurious hotel",
+        "luxurious surroundings",
+        "a luxurious lifestyle"
+      ],
+      "synonyms": [
+        {
+          "word": "lavish",
+          "tr": "cömertçe donatılmış, görkemli"
+        },
+        {
+          "word": "opulent",
+          "tr": "zengin, ihtişamlı"
+        },
+        {
+          "word": "deluxe",
+          "tr": "lüks, üst düzey"
+        },
+        {
+          "word": "plush",
+          "tr": "konforlu ve lüks"
+        },
+        {
+          "word": "sumptuous",
+          "tr": "görkemli, ihtişamlı"
+        }
+      ],
+      "caution": "«Luxurious» yüksek konfor, kalite ve maliyetin bir arada olduğunu anlatır ve olumlu bir ton taşır. «Extravagant» aşırı harcama ve savurganlık çağrışımı taşıdığı için olumsuz olabilir; «ostentatious» ise gösteriş merakını ve bu yüzden yapaylığı eleştirir. Bir otelin ya da tatilin konfor ve kalitesini överken «luxurious» en dengeli ve olumlu sıfattır.",
+      "ieltsExample": "The hotel offers luxurious rooms and personalised services, but its prices exclude most ordinary tourists."
+    },
+    {
+      "id": "mountainous",
+      "word": "mountainous",
+      "pos": "SIFAT",
+      "trMeaning": "dağlık, dağlarla kaplı",
+      "trExplanation": "Çok sayıda dağın bulunduğu veya dağlarla kaplı olan bölgeyi anlatır.",
+      "enDefinition": "having many mountains or covered with mountains",
+      "example": {
+        "en": "Hiking is popular in the mountainous north, where the air is fresh and cool.",
+        "tr": "Havanın taze ve serin olduğu dağlık kuzeyde doğa yürüyüşü popülerdir.",
+        "highlight": "mountainous"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Coğrafi betimlemede arazi yapısını tek kelimeyle anlatmayı sağlayan kullanışlı bir sıfattır.",
+      "ieltsHow": "Reading'de ülke tanıtımlarında, Speaking Part 2'de memleketinin coğrafyasını anlatırken geçer.",
+      "usageNote": "Çok sayıda dağ bulunan ya da dağlarla kaplı bir bölgeyi anlatan coğrafi sıfattır; genellikle «mountainous region/area/terrain» tamlamalarıyla kullanılır.",
+      "usageExamples": [
+        "a mountainous region",
+        "mountainous terrain",
+        "a mountainous island"
+      ],
+      "synonyms": [
+        {
+          "word": "hilly",
+          "tr": "tepelik, engebeli"
+        },
+        {
+          "word": "highland",
+          "tr": "dağlık, yayla"
+        },
+        {
+          "word": "alpine",
+          "tr": "alpin, yüksek dağlara özgü"
+        },
+        {
+          "word": "rugged",
+          "tr": "kayalık, engebeli"
+        },
+        {
+          "word": "elevated",
+          "tr": "yüksek, yükseltilmiş"
+        }
+      ],
+      "caution": "«Mountainous» bir bölgenin dağlarla kaplı ya da çok dağlık olduğunu belirtir. «Hilly» daha alçak tepelerle dolu araziyi anlatır ve dağ ölçeğinden uzaktır; «alpine» ise özellikle yüksek dağların kar sınırının üzerindeki kuşağını ve buradaki bitki örtüsünü belirtir. Genel coğrafi betimlemede bir bölgenin arazi yapısını anlatırken «mountainous» en kapsayıcı ve nötr terimdir.",
+      "ieltsExample": "Building railways is considerably more expensive in mountainous regions than on flat plains."
+    },
+    {
+      "id": "picturesque",
+      "word": "picturesque",
+      "pos": "SIFAT",
+      "trMeaning": "pitoresk, resim gibi güzel",
+      "trExplanation": "Görünüşü resim gibi hoş, çekici ve akılda kalıcı olan yer için kullanılır.",
+      "enDefinition": "visually charming and attractive, as if from a painting",
+      "example": {
+        "en": "We stayed in a picturesque fishing village with narrow streets and colourful boats.",
+        "tr": "Dar sokakları ve rengârenk tekneleri olan pitoresk bir balıkçı köyünde kaldık.",
+        "highlight": "picturesque"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir yeri betimlerken 'beautiful' kelimesinin yerine daha etkileyici ve ileri seviye bir sıfat sunar.",
+      "ieltsHow": "Speaking Part 2'de güzel bir yer tarif ederken ve seyahat dergisi metinlerini okurken geçer.",
+      "usageNote": "Görünüşü resim gibi güzel, çekici ve akılda kalıcı yerleri anlatan olumlu bir sıfattır; özellikle turistik betimlemelerde «a picturesque village/town/harbour» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a picturesque village",
+        "picturesque harbour",
+        "a picturesque setting"
+      ],
+      "synonyms": [
+        {
+          "word": "scenic",
+          "tr": "manzarası güzel"
+        },
+        {
+          "word": "charming",
+          "tr": "büyüleyici, çekici"
+        },
+        {
+          "word": "quaint",
+          "tr": "şirin, eski usul"
+        },
+        {
+          "word": "idyllic",
+          "tr": "huzur verici, cennet gibi"
+        },
+        {
+          "word": "colourful",
+          "tr": "renkli, canlı"
+        }
+      ],
+      "caution": "«Picturesque» bir yerin görsel olarak resim gibi güzel ve estetik açıdan çekici olduğunu vurgular. «Scenic» daha çok geniş doğal manzaraları ve güzergâhları anlatır; «quaint» ise eski moda ve küçük ölçekli oluşun çekiciliğini öne çıkarır. Tarihi dokusu, renkli evleri ya da kıyısıyla adeta tablo gibi görünen bir yerleşimi betimlerken «picturesque» en isabetli sıfattır.",
+      "ieltsExample": "The picturesque harbour, lined with pastel-coloured houses, attracts photographers from all over the world."
+    },
+    {
+      "id": "quaint",
+      "word": "quaint",
+      "pos": "SIFAT",
+      "trMeaning": "şirin, eski usul",
+      "trExplanation": "Özellikle eski moda ve alışılmadık oluşuyla çekici ve sevimli olan şeydir.",
+      "enDefinition": "attractively old-fashioned and unusual in an appealing way",
+      "example": {
+        "en": "The town is full of quaint little cafés and antique shops.",
+        "tr": "Kasaba şirin küçük kafeler ve antika dükkânlarıyla dolu.",
+        "highlight": "quaint"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Eski ve küçük yerleşimleri betimlerken abartıdan uzak, incelikli bir sıfat sağlar.",
+      "ieltsHow": "Speaking Part 2'de tarihi bir kasabayı anlatırken ve Reading'de kültür turizmi metinlerinde geçer.",
+      "usageNote": "Eski moda ve alışılmadık oluşuyla çekici ve sevimli olan yerleri ya da nesneleri anlatan olumlu bir sıfattır; genellikle «a quaint village», «quaint little shops» ve «quaint cottages» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a quaint village",
+        "quaint little shops",
+        "quaint cottages"
+      ],
+      "synonyms": [
+        {
+          "word": "charming",
+          "tr": "büyüleyici, sevimli"
+        },
+        {
+          "word": "old-fashioned",
+          "tr": "eski moda, nostaljik"
+        },
+        {
+          "word": "picturesque",
+          "tr": "resim gibi güzel"
+        },
+        {
+          "word": "antiquated",
+          "tr": "eski usul, demode"
+        },
+        {
+          "word": "endearing",
+          "tr": "sevimli, cana yakın"
+        }
+      ],
+      "caution": "«Quaint» eski moda ve küçük ölçekli olanın yarattığı sevimli çekiciliği anlatır ve olumlu bir ton taşır. «Old-fashioned» nötr ya da olumsuz olabilir ve sadece güncelliğini yitirmişliği belirtir; «antiquated» ise açıkça olumsuz bir tonda demode olmuşluğu vurgular. Bir kasabanın eski usul sokaklarını ve dükkânlarını sevgiyle betimlerken «quaint» daha sıcak ve olumlu bir seçimdir.",
+      "ieltsExample": "Tourists love the quaint stone houses and tiny bakeries that give the town its character."
+    },
+    {
+      "id": "remote",
+      "word": "remote",
+      "pos": "SIFAT",
+      "trMeaning": "uzak, ücra, ıssız",
+      "trExplanation": "Şehirlerden ve kalabalıktan uzakta, ulaşılması zor olan yer için kullanılır.",
+      "enDefinition": "located far away from towns and difficult to reach",
+      "example": {
+        "en": "The island is so remote that supplies arrive only once a month.",
+        "tr": "Ada o kadar ücra ki erzak yalnızca ayda bir geliyor.",
+        "highlight": "remote"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Uzak yerleri anlatırken 'far' kelimesinden daha akademik ve güçlü bir betimleme sunar.",
+      "ieltsHow": "Speaking Part 2'de sakin bir yer anlatırken, Writing Task 2'de kırsal bölgelerin izolasyonunu tartışırken kullanılır.",
+      "usageNote": "Şehirlerden uzak, ulaşılması zor ve genellikle ıssız yerleri anlatan sıfattır; «a remote village/island/area» ve «remote from» kalıplarıyla kullanılır. İnsanlar için 'mesafeli, soğuk' anlamına da gelir.",
+      "usageExamples": [
+        "a remote village",
+        "a remote island",
+        "remote areas"
+      ],
+      "synonyms": [
+        {
+          "word": "isolated",
+          "tr": "izole, kopuk"
+        },
+        {
+          "word": "far-flung",
+          "tr": "çok uzak, ücra"
+        },
+        {
+          "word": "secluded",
+          "tr": "gözlerden uzak, kuytu"
+        },
+        {
+          "word": "inaccessible",
+          "tr": "ulaşılması zor"
+        },
+        {
+          "word": "cut-off",
+          "tr": "bağlantısı kesilmiş"
+        }
+      ],
+      "caution": "«Remote» bir yerin hem uzaklığını hem de ulaşım zorluğunu ve yerleşimden kopukluğunu anlatır. «Distant» sadece mesafeyi belirtir ve kolay ulaşılabilen uzak yerler için de kullanılır; «secluded» ise daha çok başkalarından gizlenmiş, kuytu ve sakin yerleri vurgular. Bir köyün ya da adanın altyapıdan ve şehir hayatından kopuk konumunu vurgularken «remote» en güçlü ve yaygın sıfattır.",
+      "ieltsExample": "Doctors are often reluctant to work in remote areas where medical facilities are poorly equipped."
+    },
+    {
+      "id": "rough",
+      "word": "rough",
+      "pos": "SIFAT",
+      "trMeaning": "engebeli, pürüzlü; kaba taslak",
+      "trExplanation": "Yüzeyi düzgün olmayan, zorlu veya yaklaşık hesaplanmış anlamlarına gelebilir.",
+      "enDefinition": "uneven and not smooth, or approximate rather than exact",
+      "example": {
+        "en": "The rough track to the village is difficult to drive on after heavy rain.",
+        "tr": "Köye giden engebeli patikada sağanak yağıştan sonra araç kullanmak zordur.",
+        "highlight": "rough"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Hem arazi betimlemede hem de yaklaşık tahminleri ifade etmede kullanılan çok yönlü bir kelimedir.",
+      "ieltsHow": "Reading'de yol tariflerinde ve Writing Task 1'de yaklaşık değerleri belirtirken karşına çıkar.",
+      "usageNote": "Pürüzlü ve engebeli bir yüzeyi ya da yolu anlatır; aynı zamanda «a rough estimate/guess» gibi kalıplarla yaklaşık hesapları belirtir. Günlük ve akademik metinlerde her iki anlamıyla da yaygındır.",
+      "usageExamples": [
+        "a rough track",
+        "rough estimate",
+        "rough surface"
+      ],
+      "synonyms": [
+        {
+          "word": "uneven",
+          "tr": "düzgün olmayan, engebeli"
+        },
+        {
+          "word": "bumpy",
+          "tr": "tümsekli, engebeli"
+        },
+        {
+          "word": "rugged",
+          "tr": "kayalık, pürüzlü"
+        },
+        {
+          "word": "approximate",
+          "tr": "yaklaşık, tahmini"
+        },
+        {
+          "word": "coarse",
+          "tr": "kaba, pürüzlü"
+        }
+      ],
+      "caution": "«Rough» bir yüzeyin düzgün olmamasını anlattığı gibi, bir hesaplamanın kesin olmadığını da belirtir. «Uneven» ve «bumpy» yalnızca fiziksel düzensizliği anlatır; «approximate» ise sadece yaklaşıklık anlamındadır. Hem engebeli bir patikayı hem de yaklaşık bir tahmini tek kelimeyle ve doğal biçimde ifade etmek istediğinde «rough» çok yönlü bir seçimdir.",
+      "ieltsExample": "A rough estimate suggests that the repairs will cost around ten thousand pounds."
+    },
+    {
+      "id": "rural",
+      "word": "rural",
+      "pos": "SIFAT",
+      "trMeaning": "kırsal, köyle ilgili",
+      "trExplanation": "Köyde veya kırsal kesimde gerçekleşen, şehirle ilgisi olmayan anlamındadır.",
+      "enDefinition": "connected with the countryside rather than towns or cities",
+      "example": {
+        "en": "More young people are leaving rural areas in search of better jobs.",
+        "tr": "Daha iyi işler arayan daha fazla genç kırsal bölgelerden ayrılıyor.",
+        "highlight": "rural"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "WRITING TASK 1",
+        "READING"
+      ],
+      "ieltsWhy": "Göç, kentleşme ve nüfus konularında akademik dilin vazgeçilmez sıfatlarından biridir.",
+      "ieltsHow": "Writing Task 2'de kır-kent göçünü tartışırken, Task 1'de nüfus grafiklerini yorumlarken geçer.",
+      "usageNote": "Kırsal kesimle, köyle ilgili olan anlamında akademik ve resmi bir sıfattır; «rural areas/communities/development» tamlamalarıyla kullanılır ve genellikle «urban»ın karşıtıdır.",
+      "usageExamples": [
+        "rural areas",
+        "rural communities",
+        "rural development"
+      ],
+      "synonyms": [
+        {
+          "word": "agricultural",
+          "tr": "tarımsal, zirai"
+        },
+        {
+          "word": "pastoral",
+          "tr": "kırsal, çobanlığa ait"
+        },
+        {
+          "word": "rustic",
+          "tr": "köy işi, kırsal"
+        },
+        {
+          "word": "agrarian",
+          "tr": "tarımsal, toprakla ilgili"
+        },
+        {
+          "word": "provincial",
+          "tr": "taşraya ait, taşralı"
+        }
+      ],
+      "caution": "«Rural» kent dışındaki tüm alanları, nüfusu ve yaşam biçimini resmi ve tarafsız biçimde anlatır. «Agricultural» sadece tarımla ilgili olanı belirtir ve kırsal yaşamın diğer yönlerini kapsamaz; «rustic» ise daha çok köy işi, kaba ve sade bir estetiği çağrıştırır. Nüfus, göç ve kalkınma gibi istatistiksel ya da politik konularda «rural» en uygun ve standart terimdir.",
+      "ieltsExample": "Governments should invest more in rural healthcare so that villagers receive the same standards of care."
+    },
+    {
+      "id": "scenic",
+      "word": "scenic",
+      "pos": "SIFAT",
+      "trMeaning": "manzarası güzel, doğal güzelliği olan",
+      "trExplanation": "Güzel kırsal manzaralarla çevrili olan yol, yer veya güzergâhı anlatır.",
+      "enDefinition": "offering attractive views of beautiful natural surroundings",
+      "example": {
+        "en": "We took the scenic route along the river instead of the motorway.",
+        "tr": "Otoyol yerine nehir boyunca uzanan manzarası güzel güzergâhı seçtik.",
+        "highlight": "scenic"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Seyahat ve manzara betimlemelerinde doğal güzelliği vurgulayan pratik bir sıfattır.",
+      "ieltsHow": "Speaking Part 2'de bir yolculuğu anlatırken ve Listening'de tur rotası dinlerken geçer.",
+      "usageNote": "Güzel doğal manzaralar sunan yolları, güzergâhları ve bölgeleri anlatan olumlu bir sıfattır; en sık «scenic route», «scenic views» ve «scenic beauty» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a scenic route",
+        "scenic views",
+        "scenic beauty"
+      ],
+      "synonyms": [
+        {
+          "word": "panoramic",
+          "tr": "panoramik, geniş manzaralı"
+        },
+        {
+          "word": "picturesque",
+          "tr": "resim gibi güzel"
+        },
+        {
+          "word": "spectacular",
+          "tr": "olağanüstü güzel, görkemli"
+        },
+        {
+          "word": "breathtaking",
+          "tr": "nefes kesici"
+        },
+        {
+          "word": "dramatic",
+          "tr": "çarpıcı, etkileyici"
+        }
+      ],
+      "caution": "«Scenic» bir yolun, bölgenin ya da güzergâhın güzel doğal manzaralar sunduğunu anlatır ve özellikle seyahat ile rota betimlemelerinde kullanılır. «Picturesque» daha çok yerleşimlerin resim gibi görünüşüne odaklanır; «panoramic» ise geniş ve kuş bakışı bir görünümü vurgular. Bir yolculuk güzergâhının doğal güzelliğini öne çıkarırken «scenic» en yerleşik ve doğal sıfattır.",
+      "ieltsExample": "Driving along the scenic coastal route takes longer, but the views more than justify the extra time."
+    },
+    {
+      "id": "stunning",
+      "word": "stunning",
+      "pos": "SIFAT",
+      "trMeaning": "hayran bırakan, çok güzel",
+      "trExplanation": "Son derece güzel, etkileyici ve insanı şaşırtacak derecede çarpıcı olan şeydir.",
+      "enDefinition": "extremely beautiful or impressive in a way that surprises you",
+      "example": {
+        "en": "The sunset over the lake was absolutely stunning.",
+        "tr": "Göl üzerindeki gün batımı gerçekten çok etkileyiciydi.",
+        "highlight": "stunning"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 1",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Sıradan 'very beautiful' ifadesi yerine kullanılabilecek güçlü bir üstünlük sıfatıdır.",
+      "ieltsHow": "Speaking'de bir manzarayı veya deneyimi anlatırken puan getiren etkileyici bir kelimedir.",
+      "usageNote": "Son derece güzel, etkileyici ve insanı şaşırtacak kadar çarpıcı olan şeyleri anlatan güçlü ve olumlu bir sıfattır; «absolutely stunning», «a stunning view» ve «stunning architecture» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "absolutely stunning",
+        "a stunning view",
+        "stunning architecture"
+      ],
+      "synonyms": [
+        {
+          "word": "breathtaking",
+          "tr": "nefes kesici"
+        },
+        {
+          "word": "spectacular",
+          "tr": "olağanüstü, görkemli"
+        },
+        {
+          "word": "gorgeous",
+          "tr": "çok güzel, göz alıcı"
+        },
+        {
+          "word": "dazzling",
+          "tr": "göz kamaştırıcı"
+        },
+        {
+          "word": "remarkable",
+          "tr": "dikkat çekici, olağanüstü"
+        }
+      ],
+      "caution": "«Stunning» güzelliğin yanı sıra hayret ve şaşkınlık uyandıran çarpıcılığı vurgular. «Beautiful» daha sıradan ve genel bir güzelliği belirtir; «gorgeous» ise daha çok gündelik ve duygusal bir hayranlık tonu taşır. Bir manzaranın ya da yapının beklenmedik ölçüde etkileyici ve çarpıcı güzelliğini vurgulamak istediğinde «stunning» en güçlü ve akademik metinlerde de kabul gören seçimdir.",
+      "ieltsExample": "The coastal road offers stunning views of the sea, especially at sunrise."
+    },
+    {
+      "id": "tough-2",
+      "word": "tough",
+      "pos": "SIFAT",
+      "trMeaning": "dayanıklı, sağlam; zorlu",
+      "trExplanation": "Kolayca kırılmayan, güçlü ya da zorlu koşullara dayanabilen anlamındadır.",
+      "enDefinition": "strong and not easily damaged, or difficult and demanding",
+      "example": {
+        "en": "These tough walking boots are designed for long treks in the mountains.",
+        "tr": "Bu sağlam yürüyüş botları dağlardaki uzun yürüyüşler için tasarlanmıştır.",
+        "highlight": "tough"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Hem eşyaların dayanıklılığını hem zorlu deneyimleri anlatırken kullanılan çok yönlü bir sıfattır.",
+      "ieltsHow": "Speaking'de seyahat ekipmanlarını anlatırken, Reading'de macera turizmi metinlerinde geçer.",
+      "usageNote": "Hem dayanıklı ve zor koşullara dirençli nesneleri hem de zorlu, çetin işleri anlatan çok yönlü bir sıfattır; «tough boots», «a tough journey» ve «tough conditions» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "tough walking boots",
+        "a tough journey",
+        "tough conditions"
+      ],
+      "synonyms": [
+        {
+          "word": "durable",
+          "tr": "dayanıklı, uzun ömürlü"
+        },
+        {
+          "word": "sturdy",
+          "tr": "sağlam, berk"
+        },
+        {
+          "word": "resilient",
+          "tr": "esnek ve dayanıklı"
+        },
+        {
+          "word": "arduous",
+          "tr": "zorlu, yorucu"
+        },
+        {
+          "word": "demanding",
+          "tr": "zorlu, çok talepkâr"
+        }
+      ],
+      "caution": "«Tough» maddi dayanıklılığı ve zorlu koşulları aynı sözcükle anlatabilen esnek bir sıfattır. «Durable» ve «sturdy» yalnızca fiziksel sağlamlığı belirtir; «arduous» ise sadece uzun ve yorucu bir çabayı anlatır. Hem sağlam bir eşyayı hem de çetin bir yolculuğu betimlemek istediğinde «tough» doğal ve çok yönlü bir tercihtir; ancak resmi akademik yazıda 'zorlu' anlamı için «arduous» ya da «demanding» daha kesin olabilir.",
+      "ieltsExample": "The expedition was physically tough, yet every member described it as a life-changing experience."
+    },
+    {
+      "id": "unspoilt",
+      "word": "unspoilt",
+      "pos": "SIFAT",
+      "trMeaning": "el değmemiş, bozulmamış",
+      "trExplanation": "Uzun süredir değişmemiş, yeni yapılarla doğallığı bozulmamış güzel yer için kullanılır.",
+      "enDefinition": "still beautiful and natural because it has not been changed by modern development",
+      "example": {
+        "en": "The island's unspoilt beaches attract visitors who want peace and quiet.",
+        "tr": "Adanın el değmemiş plajları huzur ve sakinlik arayan ziyaretçileri çekiyor.",
+        "highlight": "unspoilt"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Doğal ve korunmuş yerleri betimlerken kullanılan ileri düzey, etkileyici bir sıfattır.",
+      "ieltsHow": "Speaking Part 2'de güzel bir doğa noktasını anlatırken, Writing'de turizmin çevreye etkisini tartışırken kullanılır.",
+      "usageNote": "Modern gelişmeyle doğallığı bozulmamış, el değmemiş güzel yerleri anlatan olumlu ve ileri düzey bir sıfattır; «unspoilt beaches», «unspoilt countryside» ve «unspoilt coastline» kalıplarıyla kullanılır. Amerikan İngilizcesinde «unspoiled» biçimi yaygındır.",
+      "usageExamples": [
+        "unspoilt beaches",
+        "unspoilt countryside",
+        "unspoilt coastline"
+      ],
+      "synonyms": [
+        {
+          "word": "pristine",
+          "tr": "el değmemiş, bakir"
+        },
+        {
+          "word": "untouched",
+          "tr": "el değmemiş, dokunulmamış"
+        },
+        {
+          "word": "undeveloped",
+          "tr": "gelişmemiş, imara açılmamış"
+        },
+        {
+          "word": "natural",
+          "tr": "doğal, yapay olmayan"
+        },
+        {
+          "word": "unblemished",
+          "tr": "kusursuz, lekesiz"
+        }
+      ],
+      "caution": "«Unspoilt» bir yerin turizm ya da yapılaşma gibi modern gelişmelerle güzelliğini ve doğallığını yitirmediğini vurgular. «Undeveloped» yalnızca gelişmemişliği belirtir ve olumlu bir güzellik çağrışımı taşımaz; «pristine» ise neredeyse hiç insan eli değmemiş, kusursuz biçimde bakir olmayı anlatır. Doğal güzelliği korunmuş bir kıyı ya da kırsal bölgeyi överken «unspoilt» en isabetli sıfattır.",
+      "ieltsExample": "Strict planning laws are needed to protect the island's unspoilt coastline from mass tourism."
+    },
+    {
+      "id": "urban",
+      "word": "urban",
+      "pos": "SIFAT",
+      "trMeaning": "kentsel, şehirle ilgili",
+      "trExplanation": "Şehirde veya kasabada bulunan, kent yaşamına ait olan şeydir.",
+      "enDefinition": "belonging to or located in a city or town",
+      "example": {
+        "en": "Rapid urban growth has created problems such as traffic jams and air pollution.",
+        "tr": "Hızlı kentsel büyüme trafik sıkışıklığı ve hava kirliliği gibi sorunlar yarattı.",
+        "highlight": "urban"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "WRITING TASK 1",
+        "READING"
+      ],
+      "ieltsWhy": "Kentleşme, göç ve çevre konularında akademik yazıda sık gereken temel bir sıfattır.",
+      "ieltsHow": "Writing Task 2'de şehir sorunlarını tartışırken, Task 1'de kentsel nüfus grafiklerini yorumlarken kullanılır.",
+      "usageNote": "Şehre ya da kasabaya ait olan, kentle ilgili anlamında akademik ve resmi bir sıfattır; «urban areas/population/development/planning» tamlamalarıyla kullanılır ve «rural»ın karşıtıdır.",
+      "usageExamples": [
+        "urban areas",
+        "urban development",
+        "urban population"
+      ],
+      "synonyms": [
+        {
+          "word": "metropolitan",
+          "tr": "büyükşehre ait"
+        },
+        {
+          "word": "municipal",
+          "tr": "belediyeye ait, kentsel"
+        },
+        {
+          "word": "civic",
+          "tr": "şehre ait, sivil"
+        },
+        {
+          "word": "inner-city",
+          "tr": "şehir merkezine ait"
+        },
+        {
+          "word": "city",
+          "tr": "şehir, kent"
+        }
+      ],
+      "caution": "«Urban» bir şehrin ya da kasabanın tamamına ait olan nüfusu, planlamayı ve yaşam biçimini anlatır ve tarafsız bir akademik tondadır. «Municipal» daha çok belediye yönetimine ve resmi hizmetlere işaret eder; «inner-city» ise özellikle şehir merkezindeki eski ve genellikle yoksul mahalleleri belirtir. Kentleşme, nüfus ve altyapı gibi konularda «urban» en genel ve standart sıfattır.",
+      "ieltsExample": "Rapid urban expansion has swallowed up valuable farmland around many major cities."
+    },
+    {
+      "id": "affect",
+      "word": "affect",
+      "pos": "FİİL",
+      "trMeaning": "etkilemek, tesir etmek",
+      "trExplanation": "Bir şeyin başka bir şey üzerinde değişime yol açacak biçimde etki yapmasıdır.",
+      "enDefinition": "to produce a change in someone or something",
+      "example": {
+        "en": "Heavy tourism can affect the daily lives of local residents.",
+        "tr": "Yoğun turizm yerel sakinlerin günlük yaşamını etkileyebilir.",
+        "highlight": "affect"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "WRITING TASK 1",
+        "READING"
+      ],
+      "ieltsWhy": "Neden-sonuç cümlelerinde doğru fiil seçimi akademik yazının temel puan ölçütlerindendir.",
+      "ieltsHow": "Writing Task 2'de turizmin etkilerini yazarken ve Task 1'de değişimin nedenlerini açıklarken kullanılır.",
+      "usageNote": "Bir şeyin başka bir şey üzerinde değişime yol açacak biçimde etki yapması anlamındadır; en çok «affect somebody/something» ve «be affected by» kalıplarıyla kullanılır ve isim olarak kullanılan «effect» ile karıştırılmamalıdır.",
+      "usageExamples": [
+        "affect daily life",
+        "be affected by tourism",
+        "seriously affect"
+      ],
+      "synonyms": [
+        {
+          "word": "influence",
+          "tr": "etkilemek, yönlendirmek"
+        },
+        {
+          "word": "impact",
+          "tr": "güçlü biçimde etkilemek"
+        },
+        {
+          "word": "alter",
+          "tr": "değiştirmek, farklılaştırmak"
+        },
+        {
+          "word": "impinge on",
+          "tr": "etkilemek, dokunmak"
+        },
+        {
+          "word": "shape",
+          "tr": "biçimlendirmek, şekillendirmek"
+        }
+      ],
+      "caution": "«Affect» bir şey üzerinde değişim yaratan etkiyi fiil olarak anlatır; isim hâli «effect»tir ve ikisi sıkça karıştırılır. «Influence» çoğunlukla dolaylı ve yönlendirici bir etkiyi vurgular; «impact» ise daha güçlü ve çoğunlukla olumsuz bir etkiye işaret eder. Nötr bir neden-sonuç ilişkisi kurmak ve «be affected by» gibi kalıpları kullanmak için «affect» en doğru fiildir.",
+      "ieltsExample": "Rising sea levels are likely to affect millions of people living in low-lying coastal areas."
+    },
+    {
+      "id": "fluctuate",
+      "word": "fluctuate",
+      "pos": "FİİL",
+      "trMeaning": "dalgalanmak, iniş çıkış göstermek",
+      "trExplanation": "Bir değerin bir düzeyden diğerine sık sık değişmesi ve düzensiz biçimde inip çıkmasıdır.",
+      "enDefinition": "to rise and fall repeatedly or change frequently between levels",
+      "example": {
+        "en": "Hotel prices fluctuate considerably depending on the season.",
+        "tr": "Otel fiyatları sezona bağlı olarak önemli ölçüde dalgalanır.",
+        "highlight": "fluctuate"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Grafiklerdeki düzensiz değişimleri doğru fiillerle anlatmak Writing Task 1'de puanı doğrudan artırır.",
+      "ieltsHow": "Writing Task 1'de çizgi grafiklerini yorumlarken ve ekonomi temalı metinlerde geçer.",
+      "usageNote": "Bir değerin düzenli olmasa da sık sık inip çıkması anlamında grafik ve ekonomi metinlerinde kullanılan resmi bir fiildir; «fluctuate between X and Y», «fluctuate wildly» ve «fluctuate significantly» kalıplarıyla geçer.",
+      "usageExamples": [
+        "fluctuate between two levels",
+        "fluctuate wildly",
+        "fluctuate significantly"
+      ],
+      "synonyms": [
+        {
+          "word": "oscillate",
+          "tr": "dalgalanmak, salınmak"
+        },
+        {
+          "word": "vary",
+          "tr": "değişmek, farklılık göstermek"
+        },
+        {
+          "word": "waver",
+          "tr": "bocalamak, kararsız kalmak"
+        },
+        {
+          "word": "seesaw",
+          "tr": "inip çıkmak, gidip gelmek"
+        },
+        {
+          "word": "swing",
+          "tr": "hızla değişmek, savrulmak"
+        }
+      ],
+      "caution": "«Fluctuate» bir değerin düzensiz ama sık biçimde yükselip düşmesini anlatır ve grafik yorumlamada en sık kullanılan fiildir. «Vary» sadece farklılık göstermeyi belirtir ve mutlaka iniş çıkış anlamı taşımaz; «oscillate» ise daha teknik bir tonda iki uç arasında düzenli salınımı vurgular. Fiyatların, sayıların ya da oranların dalgalı seyrini anlatırken «fluctuate» en doğal ve kesin seçimdir.",
+      "ieltsExample": "The percentage of tourists visiting the region fluctuated between 20% and 35% throughout the year."
+    }
+  ]
+}

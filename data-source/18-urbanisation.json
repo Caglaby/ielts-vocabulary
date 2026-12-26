@@ -1,0 +1,3007 @@
+{
+  "lesson": 18,
+  "id": "urbanisation",
+  "title": "Urbanisation",
+  "description": "Vocabulary about urban growth, city problems, solutions and everyday life in cities.",
+  "words": [
+    {
+      "id": "challenge",
+      "word": "challenge",
+      "pos": "İSİM",
+      "trMeaning": "zorluk, güç iş",
+      "trExplanation": "Başarıyla üstesinden gelmek için büyük zihinsel veya fiziksel çaba gerektiren şeydir.",
+      "enDefinition": "a demanding task or problem that requires great effort or skill to handle",
+      "example": {
+        "en": "Providing affordable housing is one of the biggest challenges facing rapidly growing cities.",
+        "tr": "Uygun fiyatlı konut sağlamak, hızla büyüyen şehirlerin karşılaştığı en büyük zorluklardan biridir.",
+        "highlight": "challenges"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Şehir hayatının zorluklarını anlatan kompozisyonlarda temel ve güçlü bir isim sağlar.",
+      "ieltsHow": "Writing Task 2'de sorun odaklı yazılarda ve Speaking Part 3'te kentsel yaşam sorularında sık kullanılır.",
+      "usageNote": "Bir işin ya da sorunun üstesinden gelmek için gereken çabayı anlatan sayılabilir isimdir; «face a challenge», «a major challenge», «the challenge of doing something», «pose a challenge» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "face a major challenge",
+        "pose a serious challenge",
+        "the challenge of housing"
+      ],
+      "synonyms": [
+        {
+          "word": "difficulty",
+          "tr": "zorluk, güçlük"
+        },
+        {
+          "word": "obstacle",
+          "tr": "karşılaşılan engel"
+        },
+        {
+          "word": "problem",
+          "tr": "çözülmesi gereken sorun"
+        },
+        {
+          "word": "test",
+          "tr": "zorlu sınav"
+        },
+        {
+          "word": "hurdle",
+          "tr": "aşılması gereken engel"
+        }
+      ],
+      "caution": "«Challenge» üstesinden gelinmesi gereken zorlayıcı bir görev ya da sınav niteliği taşır; «problem» ise daha olumsuz ve çözüm bekleyen bir aksaklığı anlatır. «Obstacle» ilerlemeyi doğrudan engelleyen bir bariyerdir; bir işin zorlu ve beceri isteyen yönünü vurgulamak için «challenge» daha uygundur.",
+      "ieltsExample": "One major challenge for city planners is balancing economic growth with residents' quality of life."
+    },
+    {
+      "id": "compromise",
+      "word": "compromise",
+      "pos": "İSİM",
+      "trMeaning": "uzlaşma, ödün",
+      "trExplanation": "İki tarafın da isteklerinden biraz ödün vererek vardığı anlaşmadır.",
+      "enDefinition": "an agreement reached when two sides each accept less than they originally wanted",
+      "example": {
+        "en": "After long negotiations, residents and developers reached a compromise on the height of the new buildings.",
+        "tr": "Uzun görüşmelerin ardından sakinler ve müteahhitler, yeni binaların yüksekliği konusunda bir uzlaşmaya vardı.",
+        "highlight": "compromise"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Uzlaşma ve denge fikrini akademik bir dille ifade ederek çözüm odaklı bir ton yaratır.",
+      "ieltsHow": "Writing Task 2'de politika çözümlerini tartışırken ve Speaking Part 3'te ortak kararlardan bahsederken kullanılır.",
+      "usageNote": "İki tarafın da isteklerinden ödün vererek vardığı anlaşmayı anlatır; «reach a compromise», «a reasonable compromise», «strike a compromise between», «compromise solution» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "reach a compromise",
+        "strike a compromise between",
+        "a workable compromise"
+      ],
+      "synonyms": [
+        {
+          "word": "settlement",
+          "tr": "resmî uzlaşma"
+        },
+        {
+          "word": "concession",
+          "tr": "tek taraflı ödün"
+        },
+        {
+          "word": "middle ground",
+          "tr": "orta yol"
+        },
+        {
+          "word": "deal",
+          "tr": "karşılıklı anlaşma"
+        },
+        {
+          "word": "accommodation",
+          "tr": "uzlaşmacı çözüm"
+        }
+      ],
+      "caution": "«Compromise» her iki tarafın da ödün verdiği karşılıklı anlaşmayı vurgular; «settlement» ise genellikle hukuki bir uyuşmazlığın resmî çözümüdür. «Concession» tek taraflı verilen ödündür; tarafların ortada buluştuğu sonucu anlatırken «compromise» ya da «middle ground» daha isabetlidir.",
+      "ieltsExample": "A compromise between developers and residents could preserve part of the historic market."
+    },
+    {
+      "id": "dilemma",
+      "word": "dilemma",
+      "pos": "İSİM",
+      "trMeaning": "ikilem, çıkmaz",
+      "trExplanation": "İki seçenek arasında zor bir seçim yapma durumudur.",
+      "enDefinition": "a situation in which a difficult choice must be made between two options",
+      "example": {
+        "en": "Many young people face a dilemma between staying in their village and moving to a crowded city.",
+        "tr": "Birçok genç insan, köyünde kalmak ile kalabalık bir şehre taşınmak arasında bir ikilemle karşı karşıya.",
+        "highlight": "dilemma"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "İki zor seçenek arasında kalmayı etkileyici bir isimle anlatarak yazıya derinlik katar.",
+      "ieltsHow": "Writing Task 2'de deneme yazılarında ve Speaking Part 3'te ikilem içeren sorularda kullanılır.",
+      "usageNote": "İki seçenek arasında zor bir karar verme durumunu anlatır; «face a dilemma», «be in a dilemma», «a moral dilemma», «the dilemma of choosing between» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "face a moral dilemma",
+        "be caught in a dilemma",
+        "a dilemma over housing"
+      ],
+      "synonyms": [
+        {
+          "word": "predicament",
+          "tr": "çıkmaz durum"
+        },
+        {
+          "word": "quandary",
+          "tr": "kararsızlık hâli"
+        },
+        {
+          "word": "conundrum",
+          "tr": "çözülmesi zor sorun"
+        },
+        {
+          "word": "catch-22",
+          "tr": "içinden çıkılmaz durum"
+        },
+        {
+          "word": "plight",
+          "tr": "kötü durum"
+        }
+      ],
+      "caution": "«Dilemma» özellikle iki (bazen daha fazla) seçenek arasında zorunlu bir seçim yapmayı anlatır; «predicament» ise içinden çıkılması güç, hoş olmayan bir durumu ifade eder ve seçenek sunmak zorunda değildir. «Quandary» kararsızlığı vurgular; ödünleşim içeren ciddi bir seçimde «dilemma» daha kesindir.",
+      "ieltsExample": "Governments face a dilemma between expanding housing rapidly and protecting remaining green spaces."
+    },
+    {
+      "id": "megacity",
+      "word": "megacity",
+      "pos": "İSİM",
+      "trMeaning": "mega kent, dev metropol",
+      "trExplanation": "Nüfusu on milyonu aşan çok büyük şehirdir.",
+      "enDefinition": "an extremely large city, typically with more than ten million residents",
+      "example": {
+        "en": "Tokyo is often cited as the world's largest megacity by population.",
+        "tr": "Tokyo, nüfus bakımından genellikle dünyanın en büyük mega kenti olarak anılır.",
+        "highlight": "megacity"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Hızlı kentleşmeyi anlatan metinlerde güncel ve isabetli bir kavram sunar.",
+      "ieltsHow": "Reading'de kentleşme pasajlarında, Writing Task 2'de nüfus artışı yazılarında ve Listening'de derslerde geçer.",
+      "usageNote": "Genellikle 10 milyondan fazla nüfuslu dev kentleri anlatır; «a sprawling megacity», «rapidly growing megacities», «one of the largest megacities» kalıplarıyla kentleşme metinlerinde geçer.",
+      "usageExamples": [
+        "a sprawling megacity",
+        "one of the largest megacities",
+        "rapidly growing megacities"
+      ],
+      "synonyms": [
+        {
+          "word": "metropolis",
+          "tr": "ana kent"
+        },
+        {
+          "word": "giant city",
+          "tr": "dev kent"
+        },
+        {
+          "word": "conurbation",
+          "tr": "bitişik kentler topluluğu"
+        },
+        {
+          "word": "supercity",
+          "tr": "süper kent"
+        },
+        {
+          "word": "urban agglomeration",
+          "tr": "kentsel yığılma"
+        }
+      ],
+      "caution": "«Megacity» nüfusu on milyonu aşan çok büyük kentler için kullanılan belirli bir terimdir; «metropolis» ise bir bölgenin ana kenti anlamına gelir ve nüfus eşiği belirtmez. «Conurbation» birbirine karışmış birden fazla kentten oluşan bölgeyi anlatır; tek bir dev kenti kastediyorsanız «megacity» en doğru sözcüktür.",
+      "ieltsExample": "Providing clean water and reliable transport for a megacity requires enormous long-term planning."
+    },
+    {
+      "id": "migrant",
+      "word": "migrant",
+      "pos": "İSİM",
+      "trMeaning": "göçmen, göç eden kişi",
+      "trExplanation": "Genellikle iş bulmak amacıyla başka bir ülkeye veya yere giden kişidir.",
+      "enDefinition": "a person who moves to another place or country, usually seeking work or better conditions",
+      "example": {
+        "en": "Thousands of rural migrants move to the coast every year in search of jobs in tourism.",
+        "tr": "Her yıl binlerce kırsal göçmen, turizmde iş bulma umuduyla kıyı bölgelerine taşınıyor.",
+        "highlight": "migrants"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Göç olgusunu ve göç eden insanları doğru terimlerle anlatmayı sağlar.",
+      "ieltsHow": "Reading'de göç ve kentleşme metinlerinde, Writing Task 2'de nüfus hareketleriyle ilgili yazılarda geçer.",
+      "usageNote": "Bir yerden başka bir yere, genellikle iş ya da daha iyi koşullar için taşınan kişiyi anlatır; «rural migrants», «economic migrant», «migrant workers» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "rural migrants",
+        "migrant workers",
+        "economic migrants"
+      ],
+      "synonyms": [
+        {
+          "word": "immigrant",
+          "tr": "ülkeye gelen göçmen"
+        },
+        {
+          "word": "emigrant",
+          "tr": "ülkeden giden göçmen"
+        },
+        {
+          "word": "newcomer",
+          "tr": "yeni gelen kişi"
+        },
+        {
+          "word": "settler",
+          "tr": "kalıcı yerleşimci"
+        },
+        {
+          "word": "mover",
+          "tr": "taşınan kişi"
+        }
+      ],
+      "caution": "«Migrant» taşınan kişiyi yön belirtmeden anlatır ve iç göçü (rural migrants) de kapsar; «immigrant» ülkeye gelen, «emigrant» ülkeden giden kişidir. «Settler» ise genellikle bir bölgeye kalıcı olarak yerleşen kişidir; ülke içindeki kentlere akın eden grupları anlatırken «migrant» en doğal terimdir.",
+      "ieltsExample": "Many rural migrants send part of their wages back to their families in the countryside."
+    },
+    {
+      "id": "overpopulation",
+      "word": "overpopulation",
+      "pos": "İSİM",
+      "trMeaning": "aşırı nüfus",
+      "trExplanation": "Belirli bir yerde taşıyabileceğinden çok daha fazla insanın yaşamasıdır.",
+      "enDefinition": "the condition of having too many people living in one area for its resources",
+      "example": {
+        "en": "Overpopulation in the capital has put enormous pressure on water and transport systems.",
+        "tr": "Başkentteki aşırı nüfus, su ve ulaşım sistemleri üzerinde muazzam bir baskı oluşturdu.",
+        "highlight": "Overpopulation"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Aşırı nüfus gibi küresel bir sorunu tek kelimeyle, akademik biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de kent sorunları üzerine yazarken ve Speaking Part 3'te nüfus sorularında kullanılır.",
+      "usageNote": "Bir bölgede nüfusun taşınabilecek kapasiteyi aşmasını anlatır; «overpopulation in», «the problem of overpopulation», «overpopulation puts pressure on» kalıplarıyla kullanılır. Sayılamayan bir isimdir.",
+      "usageExamples": [
+        "overpopulation in urban areas",
+        "the problem of overpopulation",
+        "overpopulation puts pressure on"
+      ],
+      "synonyms": [
+        {
+          "word": "overcrowding",
+          "tr": "fiziksel aşırı kalabalık"
+        },
+        {
+          "word": "population explosion",
+          "tr": "nüfus patlaması"
+        },
+        {
+          "word": "excess population",
+          "tr": "aşırı nüfus"
+        },
+        {
+          "word": "demographic pressure",
+          "tr": "nüfus baskısı"
+        },
+        {
+          "word": "population growth",
+          "tr": "nüfus artışı"
+        }
+      ],
+      "caution": "«Overpopulation» bir bölgenin kaynaklarının taşıyamayacağı kadar kalabalık olmasını anlatır; «overcrowding» ise mekânların (ev, toplu taşıma) fiziksel olarak sıkışık olmasını ifade eder. «Population growth» nötr bir artışı söyler, aşırılık yargısı taşımaz; kaynakların yetersiz kaldığı durumu vurgulamak için «overpopulation» gerekir.",
+      "ieltsExample": "Overpopulation in coastal cities has led to severe water shortages and soaring rents."
+    },
+    {
+      "id": "poverty",
+      "word": "poverty",
+      "pos": "İSİM",
+      "trMeaning": "yoksulluk, sefalet",
+      "trExplanation": "Yoksul olma, temel ihtiyaçları karşılayacak gelirden yoksun olma durumudur.",
+      "enDefinition": "the state of being extremely poor and lacking basic necessities",
+      "example": {
+        "en": "Many slum dwellers remain trapped in poverty for generations.",
+        "tr": "Birçok gecekondu sakini, nesiller boyunca yoksulluğun içinde sıkışıp kalıyor.",
+        "highlight": "poverty"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yoksulluk gibi temel toplumsal sorunları güçlü ve doğru bir isimle ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de toplumsal eşitsizlik yazılarında ve Reading'de kalkınma metinlerinde sık geçer.",
+      "usageNote": "Temel ihtiyaçları karşılayacak gelirden yoksun olma durumunu anlatan sayılamayan isimdir; «extreme poverty», «live in poverty», «poverty line», «trap families in poverty» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "extreme poverty",
+        "live below the poverty line",
+        "be trapped in poverty"
+      ],
+      "synonyms": [
+        {
+          "word": "destitution",
+          "tr": "mutlak sefalet"
+        },
+        {
+          "word": "hardship",
+          "tr": "maddi sıkıntı"
+        },
+        {
+          "word": "penury",
+          "tr": "büyük yoksulluk"
+        },
+        {
+          "word": "deprivation",
+          "tr": "temel yoksunluk"
+        },
+        {
+          "word": "need",
+          "tr": "temel ihtiyaç sıkıntısı"
+        }
+      ],
+      "caution": "«Poverty» düşük gelir ve temel ihtiyaçlardan yoksunluğu anlatan standart ve nötr terimdir; «hardship» daha genel bir zorluk ve sıkıntıyı ifade eder. «Destitution» ise mutlak sefaleti ve hiçbir şeye sahip olmamayı vurgulayan daha edebî ve güçlü bir sözcüktür; politika metinlerinde «poverty» ya da «deprivation» tercih edilir.",
+      "ieltsExample": "Investing in education is widely seen as the most effective way to reduce rural poverty."
+    },
+    {
+      "id": "setback",
+      "word": "setback",
+      "pos": "İSİM",
+      "trMeaning": "aksilik, gerileme",
+      "trExplanation": "İlerlemeyi geciktiren ya da durumu daha kötü yapan sorundur.",
+      "enDefinition": "a problem that slows progress or makes a situation worse than before",
+      "example": {
+        "en": "The collapse of the new bridge was a serious setback for the city's transport plan.",
+        "tr": "Yeni köprünün çökmesi, şehrin ulaşım planı için ciddi bir gerileme oldu.",
+        "highlight": "setback"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir planın karşılaştığı aksiliği akademik bir isimle anlatarak argümanı gerçekçi kılar.",
+      "ieltsHow": "Writing Task 2'de politika başarısızlıklarını tartışırken ve Reading'de haber metinlerinde geçer.",
+      "usageNote": "Bir planın ilerlemesini yavaşlatan ya da durumu kötüleştiren olumsuz gelişmeyi anlatır; «a serious setback», «a setback for», «suffer a setback» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a serious setback",
+        "a setback for the project",
+        "suffer a major setback"
+      ],
+      "synonyms": [
+        {
+          "word": "blow",
+          "tr": "ağır darbe"
+        },
+        {
+          "word": "reverse",
+          "tr": "tersine dönüş"
+        },
+        {
+          "word": "obstacle",
+          "tr": "önündeki engel"
+        },
+        {
+          "word": "hindrance",
+          "tr": "engelleyici etken"
+        },
+        {
+          "word": "stumble",
+          "tr": "sendeleme, aksilik"
+        }
+      ],
+      "caution": "«Setback» büyük ölçüde ilerleme kaydedilmişken ortaya çıkan ve durumu geriye götüren bir aksiliktir; «obstacle» ise henüz aşılmamış, önünde duran bir engeldir. «Blow» duygusal olarak daha ağır bir darbe vurgusu taşır; projelerdeki gecikme ve gerilemeleri anlatmak için «setback» en isabetli sözcüktür.",
+      "ieltsExample": "The cancellation of the metro extension was a major setback for the city's climate strategy."
+    },
+    {
+      "id": "slum",
+      "word": "slum",
+      "pos": "İSİM",
+      "trMeaning": "gecekondu mahallesi, varoş",
+      "trExplanation": "Özellikle şehirlerde çok yoksul ve kalabalık olan yerleşim alanıdır.",
+      "enDefinition": "a crowded, run-down district where very poor people live, often lacking basic services",
+      "example": {
+        "en": "The city council promised to improve sanitation in the overcrowded slum.",
+        "tr": "Belediye meclisi, aşırı kalabalık gecekondu mahallesindeki kanalizasyon ve temizlik altyapısını iyileştireceğine söz verdi.",
+        "highlight": "slum"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Hızlı kentleşmenin yol açtığı yoksul yerleşimleri anlatan metinlerde temel bir kelimedir.",
+      "ieltsHow": "Reading'de kentleşme ve tarih metinlerinde, Writing Task 2'de konut sorunları yazılarında geçer.",
+      "usageNote": "Yoksul ve kalabalık, altyapısı yetersiz kent mahallelerini anlatır; «urban slums», «slum dwellers», «grow up in a slum», «slum clearance» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "urban slums",
+        "slum dwellers",
+        "grow up in a slum"
+      ],
+      "synonyms": [
+        {
+          "word": "shantytown",
+          "tr": "gecekondu bölgesi"
+        },
+        {
+          "word": "ghetto",
+          "tr": "yoksul getto"
+        },
+        {
+          "word": "informal settlement",
+          "tr": "enformel yerleşim"
+        },
+        {
+          "word": "favela",
+          "tr": "favelas gecekondu"
+        },
+        {
+          "word": "rookery",
+          "tr": "sefalet mahallesi"
+        }
+      ],
+      "caution": "«Slum» yoksulluk, kalabalık ve kötü konut koşullarıyla tanımlanan kent mahallesini anlatır; «informal settlement» ise yasal statüsü belirsiz, kendi kendine kurulmuş yerleşimleri vurgulayan daha teknik ve nötr bir terimdir. «Ghetto» etnik ya da dinsel azınlıkların ayrımcılıkla sıkıştırıldığı mahalle çağrışımı taşır; genel yoksul mahalle için «slum» daha uygundur.",
+      "ieltsExample": "Improving sanitation and drainage in the city's slums would prevent frequent disease outbreaks."
+    },
+    {
+      "id": "adequate",
+      "word": "adequate",
+      "pos": "SIFAT",
+      "trMeaning": "yeterli, kâfi",
+      "trExplanation": "Bir ihtiyacı karşılamaya yetecek kadar olan şeydir.",
+      "enDefinition": "enough in amount or quality for a particular purpose or need",
+      "example": {
+        "en": "Too many neighbourhoods still lack adequate access to clean drinking water.",
+        "tr": "Pek çok mahalle hâlâ temiz içme suyuna yeterli erişimden yoksun.",
+        "highlight": "adequate"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yeterlilik düzeyini akademik ve dengeli bir sıfatla ifade ederek argümanı netleştirir.",
+      "ieltsHow": "Writing Task 2'de kamu hizmetlerini değerlendirirken ve Reading'de politika metinlerinde sık geçer.",
+      "usageNote": "Bir amaç ya da ihtiyaç için miktar veya nitelik bakımından yeterli olmayı anlatan sıfattır; «adequate housing», «adequate access to», «adequate funding», «barely adequate» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "adequate housing",
+        "adequate access to healthcare",
+        "barely adequate funding"
+      ],
+      "synonyms": [
+        {
+          "word": "sufficient",
+          "tr": "miktarca yeterli"
+        },
+        {
+          "word": "satisfactory",
+          "tr": "tatmin edici"
+        },
+        {
+          "word": "acceptable",
+          "tr": "kabul edilebilir"
+        },
+        {
+          "word": "reasonable",
+          "tr": "makul düzeyde"
+        },
+        {
+          "word": "passable",
+          "tr": "kabul edilebilir düzeyde"
+        }
+      ],
+      "caution": "«Adequate» bir ihtiyacı karşılamaya yeterli ama genellikle gösterişsiz, orta düzey bir yeterliliği anlatır; «sufficient» ise miktarın yeterliliğini daha nötr ve ölçülebilir biçimde söyler. «Satisfactory» memnuniyet eşiğini vurgular; konut, su ve sağlık gibi temel haklardan söz ederken «adequate» en yaygın terimdir.",
+      "ieltsExample": "Every resident should have adequate access to affordable healthcare and reliable public transport."
+    },
+    {
+      "id": "booming",
+      "word": "booming",
+      "pos": "SIFAT",
+      "trMeaning": "patlama yaşayan, hızla büyüyen",
+      "trExplanation": "Hızla artan, özellikle ekonomik açıdan canlılık gösteren şeydir.",
+      "enDefinition": "growing or expanding very quickly, especially in economic terms",
+      "example": {
+        "en": "The booming construction sector has attracted thousands of workers to the city.",
+        "tr": "Hızla büyüyen inşaat sektörü, binlerce işçiyi şehre çekti.",
+        "highlight": "booming"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Hızlı ekonomik büyümeyi canlı ve etkili bir sıfatla anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de şehir ekonomisi yazılarında ve Reading'de ekonomi haberlerinde geçer.",
+      "usageNote": "Hızla büyüyen, özellikle ekonomik canlılık gösteren sektör, kent ya da pazarı niteleyen sıfattır; «booming economy», «booming construction sector», «booming demand for» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "booming economy",
+        "booming construction sector",
+        "booming demand for housing"
+      ],
+      "synonyms": [
+        {
+          "word": "thriving",
+          "tr": "canlı, gelişen"
+        },
+        {
+          "word": "flourishing",
+          "tr": "serpilip gelişen"
+        },
+        {
+          "word": "roaring",
+          "tr": "gürül gürül işleyen"
+        },
+        {
+          "word": "prosperous",
+          "tr": "müreffeh, zengin"
+        },
+        {
+          "word": "fast-growing",
+          "tr": "hızla büyüyen"
+        }
+      ],
+      "caution": "«Booming» ekonomik ya da ticari bir patlama ve hızlı büyüme vurgusu taşır; «thriving» ise sağlıklı ve canlı biçimde gelişen her türlü canlı ya da işi anlatır. «Prosperous» refah ve zenginleşmeyi belirtir ama hızlı büyüme şartı koymaz; inşaat, turizm gibi sektörlerdeki hızlı genişlemeyi anlatmak için «booming» en güçlüdür.",
+      "ieltsExample": "The booming tourism sector has created thousands of jobs but also driven up local housing costs."
+    },
+    {
+      "id": "catastrophic",
+      "word": "catastrophic",
+      "pos": "SIFAT",
+      "trMeaning": "felakete yol açan, yıkıcı",
+      "trExplanation": "Son derece zararlı olan, büyük yıkıma ya da maddi kayba neden olan şeydir.",
+      "enDefinition": "causing enormous harm, ruin or serious damage on a very large scale",
+      "example": {
+        "en": "Poorly planned drainage can lead to catastrophic flooding during heavy rains.",
+        "tr": "İyi planlanmamış drenaj sistemleri, şiddetli yağışlarda yıkıcı sellere yol açabilir.",
+        "highlight": "catastrophic"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir sorunun yıkıcı boyutunu güçlü bir sıfatla vurgulayarak yazının etkisini artırır.",
+      "ieltsHow": "Writing Task 2'de çevre ve altyapı sorunlarında ve Reading'de afet haberlerinde kullanılır.",
+      "usageNote": "Çok büyük ölçekte zarar, yıkım ya da felakete yol açan durumları niteleyen güçlü sıfattır; «catastrophic flooding», «catastrophic consequences», «catastrophic failure» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "catastrophic flooding",
+        "catastrophic consequences",
+        "catastrophic failure of infrastructure"
+      ],
+      "synonyms": [
+        {
+          "word": "disastrous",
+          "tr": "felakete yol açan"
+        },
+        {
+          "word": "calamitous",
+          "tr": "felaket getiren"
+        },
+        {
+          "word": "devastating",
+          "tr": "yıkıcı, tahripkâr"
+        },
+        {
+          "word": "ruinous",
+          "tr": "mahvedici, yıkıcı"
+        },
+        {
+          "word": "cataclysmic",
+          "tr": "kıyamet gibi"
+        }
+      ],
+      "caution": "«Catastrophic» geniş ölçekli, felaket düzeyinde bir zararı anlatır ve çoğunlukla olayın kendisini ya da sonuçlarını niteler; «disastrous» ise biraz daha genel ve bazen abartılı biçimde başarısız bir girişimi de tanımlar. «Devastating» duygusal etkiyi de vurgular; altyapı çökmesi ve iklim felaketleri gibi teknik bağlamlarda «catastrophic» daha resmîdir.",
+      "ieltsExample": "A catastrophic failure of the ageing drainage network could flood much of the city centre."
+    },
+    {
+      "id": "decent",
+      "word": "decent",
+      "pos": "SIFAT",
+      "trMeaning": "makul, düzgün, iyi",
+      "trExplanation": "Toplumun kabul edebileceği düzeyde iyi veya yeterli olan şeydir.",
+      "enDefinition": "of a reasonably good quality that is acceptable or respectable",
+      "example": {
+        "en": "Every family deserves decent housing with safe water and electricity.",
+        "tr": "Her aile güvenli su ve elektriğin bulunduğu düzgün bir konutu hak eder.",
+        "highlight": "decent"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Makul ve kabul edilebilir yaşam standardını doğal bir sıfatla ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de konut ve yaşam koşulları yazılarında ve Speaking Part 3'te sık kullanılır.",
+      "usageNote": "Toplumun kabul edebileceği, makul ve saygın düzeyde iyi olanı anlatan sıfattır; «decent housing», «decent work», «a decent standard of living», «decent wages» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "decent housing",
+        "a decent standard of living",
+        "decent wages"
+      ],
+      "synonyms": [
+        {
+          "word": "respectable",
+          "tr": "saygın, düzgün"
+        },
+        {
+          "word": "satisfactory",
+          "tr": "tatmin edici"
+        },
+        {
+          "word": "reasonable",
+          "tr": "makul düzeyde"
+        },
+        {
+          "word": "acceptable",
+          "tr": "kabul edilebilir"
+        },
+        {
+          "word": "proper",
+          "tr": "standartlara uygun"
+        }
+      ],
+      "caution": "«Decent» iyi ama olağanüstü değil, insan onuruna yaraşır anlamında olumlu bir sıfattır; «satisfactory» daha nötr ve teknik bir yeterlilik bildirir. «Proper» ise kurallara ve standarda uygunluğu vurgular; konut, ücret ve yaşam koşulları gibi insani standartlardan söz ederken «decent» daha doğal ve etkilidir.",
+      "ieltsExample": "Migrant workers often struggle to find decent accommodation close to their workplaces."
+    },
+    {
+      "id": "double-edged",
+      "word": "double-edged",
+      "pos": "SIFAT",
+      "trMeaning": "iki ucu keskin, çift etkili",
+      "trExplanation": "Bir olumlu ve bir olumsuz etkisi birlikte bulunan şeydir.",
+      "enDefinition": "having both a positive and a negative effect at the same time",
+      "example": {
+        "en": "Rapid urban growth is a double-edged sword, bringing jobs but also serious pollution.",
+        "tr": "Hızlı kentsel büyüme iki ucu keskin bir kılıçtır; iş getirirken ciddi kirlilik de getirir.",
+        "highlight": "double-edged"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir gelişmenin hem olumlu hem olumsuz yanını tek sıfatla dengeli biçimde anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de avantaj-dezavantaj yazılarında ve Speaking Part 3'te kalkınmayı tartışırken kullanılır.",
+      "usageNote": "Aynı anda hem olumlu hem olumsuz etkisi olan şeyleri anlatan sıfattır; neredeyse her zaman «a double-edged sword» kalıbıyla kullanılır.",
+      "usageExamples": [
+        "a double-edged sword",
+        "a double-edged effect",
+        "prove double-edged"
+      ],
+      "synonyms": [
+        {
+          "word": "two-sided",
+          "tr": "iki yönlü"
+        },
+        {
+          "word": "ambiguous",
+          "tr": "iki anlamlı"
+        },
+        {
+          "word": "mixed",
+          "tr": "olumlu olumsuz karışık"
+        },
+        {
+          "word": "paradoxical",
+          "tr": "çelişkili görünen"
+        },
+        {
+          "word": "two-edged",
+          "tr": "çift taraflı"
+        }
+      ],
+      "caution": "«Double-edged» özellikle «double-edged sword» kalıbıyla bir gelişmenin hem yarar hem zarar getirdiğini anlatır; «mixed» ise sonuçların kısmen iyi kısmen kötü olduğunu daha yalın ve genel bir sözcükle söyler. «Ambiguous» belirsizlik ve iki farklı yorum anlamına gelir, yarar-zarar ikiliği taşımaz; avantaj ve dezavantajı dengeli biçimde vurgulamak için «double-edged» en etkili ifadedir.",
+      "ieltsExample": "Tourism is a double-edged sword for historic cities, generating income while eroding local culture."
+    },
+    {
+      "id": "one-sided",
+      "word": "one-sided",
+      "pos": "SIFAT",
+      "trMeaning": "tek taraflı, dengeli olmayan",
+      "trExplanation": "Dengeli veya adil olmayan, yalnızca bir yönü dikkate alan şeydir.",
+      "enDefinition": "unfair or unbalanced because it considers only one point of view",
+      "example": {
+        "en": "The newspaper was criticized for giving a one-sided account of the housing crisis.",
+        "tr": "Gazete, konut krizini tek taraflı bir biçimde ele aldığı için eleştirildi.",
+        "highlight": "one-sided"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Dengesiz veya taraflı bir görüşü eleştirirken isabetli bir sıfat sunar.",
+      "ieltsHow": "Writing Task 2'de argümanları eleştirirken ve Reading'de medya ve tartışma metinlerinde geçer.",
+      "usageNote": "Yalnızca bir bakış açısını dikkate alan, dengeli veya adil olmayanı anlatan sıfattır; «a one-sided account», «one-sided argument», «one-sided view of» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a one-sided account",
+        "a one-sided argument",
+        "one-sided view of history"
+      ],
+      "synonyms": [
+        {
+          "word": "biased",
+          "tr": "taraflı, önyargılı"
+        },
+        {
+          "word": "partisan",
+          "tr": "siyasi taraflı"
+        },
+        {
+          "word": "unfair",
+          "tr": "adil olmayan"
+        },
+        {
+          "word": "unbalanced",
+          "tr": "dengesiz, tek yönlü"
+        },
+        {
+          "word": "prejudiced",
+          "tr": "önyargılı, peşin hükümlü"
+        }
+      ],
+      "caution": "«One-sided» bir anlatının yalnızca tek yönünü sunduğunu, karşıt görüşlere yer vermediğini vurgular; «biased» ise önyargıyla çarpıtmayı, «partisan» ise belirli bir siyasi tarafı kayırmayı ima eder. Eksik ama kasıtlı olmayan bir anlatım için «one-sided», kasıtlı çarpıtma için «biased» daha güçlüdür.",
+      "ieltsExample": "A one-sided account of urban growth ignores the cultural and economic benefits it can bring."
+    },
+    {
+      "id": "long-sighted",
+      "word": "long-sighted",
+      "pos": "SIFAT",
+      "trMeaning": "uzak görüşlü, ileri görüşlü",
+      "trExplanation": "Kelime anlamıyla uzağı net görüp yakını bulanık gören; mecazen ilerideki sonuçları öngörebilen kişidir.",
+      "enDefinition": "able to see distant objects clearly, or figuratively having wise plans for the future",
+      "example": {
+        "en": "A long-sighted mayor invested in public transport before the city became overcrowded.",
+        "tr": "İleri görüşlü bir belediye başkanı, şehir aşırı kalabalıklaşmadan önce toplu ulaşıma yatırım yaptı.",
+        "highlight": "long-sighted"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Uzun vadeli düşünen politikaları övmek için ileri düzey ve etkili bir sıfat sağlar.",
+      "ieltsHow": "Writing Task 2'de sürdürülebilir planlardan bahsederken ve Speaking Part 3'te liderlik sorularında kullanılır.",
+      "usageNote": "İleri görüşlü, uzun vadeli sonuçları öngörebilen anlamında politika, liderlik ve planlama bağlamlarında kullanılan sıfattır; Amerikan İngilizcesinde «far-sighted» yaygındır.",
+      "usageExamples": [
+        "a long-sighted policy",
+        "long-sighted leadership",
+        "a long-sighted approach to planning"
+      ],
+      "synonyms": [
+        {
+          "word": "far-sighted",
+          "tr": "ileri görüşlü"
+        },
+        {
+          "word": "visionary",
+          "tr": "vizyon sahibi"
+        },
+        {
+          "word": "forward-looking",
+          "tr": "ileriye dönük"
+        },
+        {
+          "word": "prescient",
+          "tr": "önsezili, isabetli"
+        },
+        {
+          "word": "prudent",
+          "tr": "tedbirli, sağgörülü"
+        }
+      ],
+      "caution": "«Long-sighted» kişinin ya da politikanın uzun vadeli sonuçları görebildiğini anlatır; «visionary» ise hayal gücüyle dönüştürücü bir vizyon sunmayı vurgular ve daha coşkulu bir tondadır. «Prudent» temkinli ve tedbirli olmayı anlatır, öngörüyü şart koşmaz; uzun vadeli planlamayı övmek için «long-sighted» daha isabetlidir.",
+      "ieltsExample": "A long-sighted transport strategy would invest in rail before road congestion becomes unmanageable."
+    },
+    {
+      "id": "overpriced",
+      "word": "overpriced",
+      "pos": "SIFAT",
+      "trMeaning": "fiyatı şişirilmiş, çok pahalı",
+      "trExplanation": "Değerine göre gereğinden fazla pahalı olan şeydir.",
+      "enDefinition": "much more expensive than it is actually worth",
+      "example": {
+        "en": "Many critics argue that the new apartments are overpriced and remain empty.",
+        "tr": "Pek çok eleştirmen, yeni dairelerin fiyatlarının şişirilmiş olduğunu ve boş kaldığını savunuyor.",
+        "highlight": "overpriced"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Aşırı pahalı hizmet veya ürünleri eleştirirken doğal ve güçlü bir sıfat sunar.",
+      "ieltsHow": "Speaking Part 1 ve Part 3'te fiyatlar hakkında konuşurken ve Writing Task 2'de konut maliyetlerini tartışırken kullanılır.",
+      "usageNote": "Değerine göre gereğinden çok pahalı olanı anlatan sıfattır; «overpriced housing», «grossly overpriced», «an overpriced product» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "grossly overpriced",
+        "overpriced housing",
+        "overpriced public transport"
+      ],
+      "synonyms": [
+        {
+          "word": "exorbitant",
+          "tr": "fahiş pahalı"
+        },
+        {
+          "word": "expensive",
+          "tr": "yüksek fiyatlı"
+        },
+        {
+          "word": "pricey",
+          "tr": "pahalı, tuzlu"
+        },
+        {
+          "word": "inflated",
+          "tr": "şişirilmiş fiyatlı"
+        },
+        {
+          "word": "steep",
+          "tr": "dik, yüksek fiyatlı"
+        }
+      ],
+      "caution": "«Overpriced» bir şeyin fiyatının gerçek değerinin üzerinde olduğunu yargılayan eleştirel bir sıfattır; «expensive» yalnızca yüksek fiyatı söyler, değer yargısı taşımaz. «Exorbitant» ise fiyatın kabul edilemez derecede yüksek olduğunu vurgular; özellikle konut ve hizmetlerde değer-fiyat uyumsuzluğunu eleştirirken «overpriced» en isabetli terimdir.",
+      "ieltsExample": "Many young professionals view the new city-centre flats as overpriced and small."
+    },
+    {
+      "id": "overworked",
+      "word": "overworked",
+      "pos": "SIFAT",
+      "trMeaning": "aşırı çalışan, yükü fazla olan",
+      "trExplanation": "Gereğinden fazla çalışmak zorunda kalan, tükenmiş kişidir.",
+      "enDefinition": "having to work too hard or for too many hours",
+      "example": {
+        "en": "Overworked nurses in the city's public hospitals are demanding better staffing.",
+        "tr": "Şehrin devlet hastanelerinde aşırı çalışan hemşireler daha fazla personel talep ediyor.",
+        "highlight": "Overworked"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Çalışma hayatındaki aşırı yükü betimleyerek toplumsal sorunları somutlaştırmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de çalışma koşulları yazılarında ve Speaking Part 3'te iş-yaşam dengesi sorularında kullanılır.",
+      "usageNote": "Gereğinden uzun saatler çalışan ya da iş yükü fazla olan kişileri anlatır; «overworked employees», «overworked nurses», «overworked and underpaid» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "overworked employees",
+        "overworked nurses",
+        "overworked and underpaid"
+      ],
+      "synonyms": [
+        {
+          "word": "overburdened",
+          "tr": "aşırı yüklenmiş"
+        },
+        {
+          "word": "exhausted",
+          "tr": "tükenmiş, bitkin"
+        },
+        {
+          "word": "burned out",
+          "tr": "tükenmişlik yaşayan"
+        },
+        {
+          "word": "strained",
+          "tr": "zorlanmış, gergin"
+        },
+        {
+          "word": "overloaded",
+          "tr": "aşırı iş yüklü"
+        }
+      ],
+      "caution": "«Overworked» kişinin çalışma saatlerinin ya da iş yükünün aşırı olduğunu nesnel biçimde anlatır; «exhausted» ve «burned out» ise bu yükün yol açtığı tükenmişlik ve bitkinlik sonucunu vurgular. «Overburdened» daha çok kurumlara ve sistemlere de uygulanır; çalışanların saat ve yük fazlalığını anlatırken «overworked» daha doğrudan ve nettir.",
+      "ieltsExample": "Overworked junior doctors in city hospitals are increasingly moving to better-staffed rural clinics."
+    },
+    {
+      "id": "short-sighted",
+      "word": "short-sighted",
+      "pos": "SIFAT",
+      "trMeaning": "miyop; öngörüsüz",
+      "trExplanation": "Kelime anlamıyla yakını net görüp uzağı bulanık gören; mecazen geleceği düşünmeden hareket eden demektir.",
+      "enDefinition": "unable to see distant objects clearly, or failing to consider the long-term effects of actions",
+      "example": {
+        "en": "Critics called the decision to sell public parks short-sighted, as residents will lose green space for decades.",
+        "tr": "Eleştirmenler, kamusal parkların satılması kararını öngörüsüz buldu; çünkü sakinler onlarca yıl yeşil alandan mahrum kalacak.",
+        "highlight": "short-sighted"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Uzun vadeli sonuçları göz ardı eden kararları eleştirmek için güçlü bir sıfat sağlar.",
+      "ieltsHow": "Writing Task 2'de politika eleştirilerinde ve Speaking Part 3'te çevre ve planlama sorularında kullanılır.",
+      "usageNote": "Uzun vadeli sonuçları göz ardı eden karar ya da politikaları eleştirel bir tonla anlatan sıfattır; «a short-sighted decision», «short-sighted policy», «be short-sighted» kalıplarıyla kullanılır. Amerikan İngilizcesinde «nearsighted» daha çok göz kusuru için, «short-sighted» mecazi anlamda da kullanılır.",
+      "usageExamples": [
+        "a short-sighted decision",
+        "short-sighted policy",
+        "be short-sighted"
+      ],
+      "synonyms": [
+        {
+          "word": "myopic",
+          "tr": "öngörüsüz, miyop"
+        },
+        {
+          "word": "imprudent",
+          "tr": "tedbirsiz, düşüncesiz"
+        },
+        {
+          "word": "ill-advised",
+          "tr": "yersiz, hatalı"
+        },
+        {
+          "word": "unwise",
+          "tr": "akılsızca, yersiz"
+        },
+        {
+          "word": "narrow-minded",
+          "tr": "dar görüşlü"
+        }
+      ],
+      "caution": "«Short-sighted» özellikle geleceği düşünmeden verilen kararları ve politikaları eleştirir; «myopic» aynı mecazi anlamda daha resmî ve akademik bir tondadır. «Ill-advised» kararın hatalı ve yersiz olduğunu söyler ama uzun vade vurgusu zayıftır; planlama politikalarının geleceği ihmal ettiğini vurgularken «short-sighted» en açık terimdir.",
+      "ieltsExample": "Cutting funding for parks to save money is a short-sighted decision that will harm future generations."
+    },
+    {
+      "id": "staggering",
+      "word": "staggering",
+      "pos": "SIFAT",
+      "trMeaning": "şaşırtıcı derecede büyük, akıl almaz",
+      "trExplanation": "Aşırı büyüklüğü nedeniyle insanı şoke eden, hayrete düşüren şeydir.",
+      "enDefinition": "so surprisingly large in amount or scale that it shocks people",
+      "example": {
+        "en": "The staggering rise in property prices has made home ownership impossible for many young people.",
+        "tr": "Konut fiyatlarındaki akıl almaz artış, birçok genç için ev sahibi olmayı imkânsız hâle getirdi.",
+        "highlight": "staggering"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "WRITING TASK 1",
+        "READING"
+      ],
+      "ieltsWhy": "Şaşırtıcı büyüklükteki verileri etkili biçimde vurgulayarak yazıya güçlü bir ton katar.",
+      "ieltsHow": "Writing Task 2'de istatistiksel bir sorunu anlatırken ve Writing Task 1'de çarpıcı verileri betimlerken kullanılır.",
+      "usageNote": "Miktar ya da ölçek bakımından şaşırtıcı derecede büyük olanı anlatan güçlü sıfattır; «a staggering number of», «a staggering rise in», «staggering cost» kalıplarıyla veri ve istatistik vurgularında kullanılır.",
+      "usageExamples": [
+        "a staggering number of",
+        "a staggering rise in costs",
+        "staggering levels of inequality"
+      ],
+      "synonyms": [
+        {
+          "word": "astonishing",
+          "tr": "hayret verici"
+        },
+        {
+          "word": "astounding",
+          "tr": "hayrete düşürücü"
+        },
+        {
+          "word": "mind-boggling",
+          "tr": "akıl almaz"
+        },
+        {
+          "word": "shocking",
+          "tr": "şoke edici"
+        },
+        {
+          "word": "stunning",
+          "tr": "çarpıcı, şaşırtıcı"
+        }
+      ],
+      "caution": "«Staggering» sayısal büyüklüğün insanı hayrete düşüren ölçeğini vurgular; «shocking» ise daha çok ahlaki ya da duygusal sarsıntı yaratır. «Astounding» ve «astonishing» olumlu şaşkınlık da taşıyabilir; bir artışın ya da yoksulluk oranının ürkütücü boyutunu vurgularken «staggering» en uygun tondur.",
+      "ieltsExample": "The staggering cost of housing in the capital has forced many key workers to commute long distances."
+    },
+    {
+      "id": "address",
+      "word": "address",
+      "pos": "FİİL",
+      "trMeaning": "ele almak, çözmeye çalışmak",
+      "trExplanation": "Bir sorun veya konuyla ilgilenmek, onu çözmek için harekete geçmektir.",
+      "enDefinition": "to give attention to and try to deal with a problem or issue",
+      "example": {
+        "en": "The report urges the government to address the shortage of affordable housing immediately.",
+        "tr": "Rapor, hükümeti uygun fiyatlı konut kıtlığını derhal ele almaya çağırıyor.",
+        "highlight": "address"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Sorunları çözmeye yönelik resmî ve akademik bir fiil kullanarak yazıya profesyonel bir ton kazandırır.",
+      "ieltsHow": "Writing Task 2'de çözüm paragraflarında ve Speaking Part 3'te politika önerilerinden bahsederken kullanılır.",
+      "usageNote": "Bir sorun ya da konuyla ciddi biçimde ilgilenip çözmeye çalışmak anlamında resmî fiildir; «address a problem», «address the issue of», «address concerns», «address the root causes of» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "address the root causes",
+        "address a growing problem",
+        "address public concerns"
+      ],
+      "synonyms": [
+        {
+          "word": "tackle",
+          "tr": "ele alıp uğraşmak"
+        },
+        {
+          "word": "deal with",
+          "tr": "ilgilenmek, ele almak"
+        },
+        {
+          "word": "confront",
+          "tr": "yüzleşip çözmek"
+        },
+        {
+          "word": "attend to",
+          "tr": "özenle ilgilenmek"
+        },
+        {
+          "word": "resolve",
+          "tr": "kesin çözmek"
+        }
+      ],
+      "caution": "«Address» bir soruna dikkat çekip onu ele almayı başlatmayı vurgular, sorunun tamamen çözüldüğünü garanti etmez; «resolve» ise sorunun kesin olarak çözülmesini anlatır. «Tackle» daha enerjik ve doğrudan bir mücadele tonu taşır; resmî rapor ve politika dilinde «address» en yaygın fiildir.",
+      "ieltsExample": "City authorities must address the shortage of affordable housing before the situation worsens."
+    },
+    {
+      "id": "aggravate",
+      "word": "aggravate",
+      "pos": "FİİL",
+      "trMeaning": "kötüleştirmek, ağırlaştırmak",
+      "trExplanation": "Bir sorunu ya da yaralanmayı daha ciddi ve şiddetli hâle getirmektir.",
+      "enDefinition": "to make a problem, injury or bad situation more serious or severe",
+      "example": {
+        "en": "Cutting public transport budgets would only aggravate traffic congestion in the city centre.",
+        "tr": "Toplu ulaşım bütçelerini kesmek, şehir merkezindeki trafik sıkışıklığını yalnızca kötüleştirir.",
+        "highlight": "aggravate"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir sorunu daha da kötüleştiren etkenleri ileri düzey bir fiille ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de neden-sonuç yazılarında ve Reading'de sağlık ve çevre metinlerinde geçer.",
+      "usageNote": "Bir sorunu, yaralanmayı ya da kötü durumu daha ciddi hâle getirmek anlamında kullanılan resmî fiildir; «aggravate a problem», «aggravate congestion», «aggravate an injury» kalıplarıyla geçer.",
+      "usageExamples": [
+        "aggravate traffic congestion",
+        "aggravate an existing problem",
+        "aggravate health problems"
+      ],
+      "synonyms": [
+        {
+          "word": "worsen",
+          "tr": "daha kötü yapmak"
+        },
+        {
+          "word": "exacerbate",
+          "tr": "iyice şiddetlendirmek"
+        },
+        {
+          "word": "intensify",
+          "tr": "yoğunlaştırmak, artırmak"
+        },
+        {
+          "word": "compound",
+          "tr": "içinden çıkılmaz kılmak"
+        },
+        {
+          "word": "heighten",
+          "tr": "artırmak, yükseltmek"
+        }
+      ],
+      "caution": "«Aggravate» resmî bağlamda bir sorunu daha ciddi ve şiddetli hâle getirmeyi anlatır; «worsen» aynı anlama gelen daha nötr ve genel fiildir. «Exacerbate» ise zaten kötü olan bir durumu daha da kötüleştirmeyi vurgular ve akademik yazıda daha yüksek bir tona sahiptir; yaralanma ve hastalıklar için «aggravate» de yaygındır.",
+      "ieltsExample": "Building more ring roads often aggravates air pollution rather than solving congestion."
+    },
+    {
+      "id": "deteriorate",
+      "word": "deteriorate",
+      "pos": "FİİL",
+      "trMeaning": "kötüleşmek, bozulmak",
+      "trExplanation": "Zaman içinde giderek daha kötü bir duruma gelmektir.",
+      "enDefinition": "to become progressively worse in quality or condition over time",
+      "example": {
+        "en": "Without regular maintenance, public housing quickly deteriorates.",
+        "tr": "Düzenli bakım yapılmadığında, kamu konutları hızla kötüleşir.",
+        "highlight": "deteriorates"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Zamanla kötüleşen bir durumu akademik ve kesin bir fiille anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de kentsel yaşam koşullarını tartışırken ve Reading'de raporlarda sık geçer.",
+      "usageNote": "Zaman içinde bir durumun ya da niteliğin giderek bozulmasını anlatan geçişsiz fiildir; «deteriorate rapidly», «deteriorate over time», «conditions deteriorate» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "deteriorate rapidly",
+        "deteriorate over time",
+        "living conditions deteriorate"
+      ],
+      "synonyms": [
+        {
+          "word": "decline",
+          "tr": "gerilemek, zayıflamak"
+        },
+        {
+          "word": "degenerate",
+          "tr": "yozlaşmak, bozulmak"
+        },
+        {
+          "word": "decay",
+          "tr": "çürümek, çözülmek"
+        },
+        {
+          "word": "crumble",
+          "tr": "parçalanıp çökmek"
+        },
+        {
+          "word": "worsen",
+          "tr": "kötüleşmek, bozulmak"
+        }
+      ],
+      "caution": "«Deteriorate» kalite ve koşulların zamanla bozulmasını anlatır ve hem fiziksel yapılar hem sağlık, ilişkiler için kullanılabilir; «decay» daha çok organik çürümeyi ya da yavaş yozlaşmayı vurgular. «Crumble» fiziksel çöküşü, bir yapının parçalanmasını anlatır; binaların bakımsızlıkla bozulmasını genel olarak anlatmak için «deteriorate» daha doğrudur.",
+      "ieltsExample": "Without investment, the city's Victorian sewers will continue to deteriorate and leak raw waste."
+    },
+    {
+      "id": "exacerbate",
+      "word": "exacerbate",
+      "pos": "FİİL",
+      "trMeaning": "daha da kötüleştirmek, şiddetlendirmek",
+      "trExplanation": "Kötü olan bir durumu veya sorunu daha da kötü hâle getirmektir.",
+      "enDefinition": "to make an already bad situation or problem even worse",
+      "example": {
+        "en": "Building more highways often exacerbates congestion instead of relieving it.",
+        "tr": "Daha fazla otoyol yapmak, trafiği rahatlatmak yerine sıkışıklığı çoğu zaman daha da kötüleştirir.",
+        "highlight": "exacerbates"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir sorunu şiddetlendiren etkenleri ileri düzey bir kelimeyle ifade ederek kelime puanını yükseltir.",
+      "ieltsHow": "Writing Task 2'de sorunların nedenlerini açıklarken ve Reading'de akademik metinlerde geçer.",
+      "usageNote": "Zaten kötü olan bir durumu daha da kötüleştirmeyi anlatan yüksek tonda ve resmî bir fiildir; «exacerbate a problem», «exacerbate inequality», «exacerbate the housing crisis» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "exacerbate the housing crisis",
+        "exacerbate existing inequalities",
+        "exacerbate climate change"
+      ],
+      "synonyms": [
+        {
+          "word": "aggravate",
+          "tr": "ağırlaştırmak, kötüleştirmek"
+        },
+        {
+          "word": "worsen",
+          "tr": "daha kötü etmek"
+        },
+        {
+          "word": "compound",
+          "tr": "daha da zorlaştırmak"
+        },
+        {
+          "word": "intensify",
+          "tr": "şiddetini artırmak"
+        },
+        {
+          "word": "inflame",
+          "tr": "körükleyip büyütmek"
+        }
+      ],
+      "caution": "«Exacerbate» bir sorunun önceden var olduğunu ve yeni bir etkenle şiddetlendiğini ima eden akademik bir fiildir; «worsen» daha basit ve nötrdür. «Aggravate» bir sorunu ya da yarayı ağırlaştırmak için de kullanılabilir; akademik IELTS yazılarında neden-sonuç vurgusunu güçlendirmek için «exacerbate» en etkili seçenektir.",
+      "ieltsExample": "Unregulated rent increases have exacerbated the shortage of affordable homes in inner-city neighbourhoods."
+    },
+    {
+      "id": "exclude",
+      "word": "exclude",
+      "pos": "FİİL",
+      "trMeaning": "dışlamak, hariç tutmak",
+      "trExplanation": "Birini veya bir şeyi bir grubun, yerin ya da etkinliğin dışında bırakmaktır.",
+      "enDefinition": "to keep someone or something out of a group, place or activity",
+      "example": {
+        "en": "High ticket prices exclude low-income residents from many cultural events in the city.",
+        "tr": "Yüksek bilet fiyatları, düşük gelirli sakinleri şehirdeki birçok kültürel etkinliğin dışında bırakıyor.",
+        "highlight": "exclude"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir grubun dışında bırakılmayı anlatan temel ve çok yönlü bir fiil sağlar.",
+      "ieltsHow": "Writing Task 2'de eşitlik ve fırsat yazılarında ve Reading'de sosyal politika metinlerinde geçer.",
+      "usageNote": "Birini ya da bir şeyi bir grubun, yerin ya da etkinliğin dışında bırakmak anlamında geçişli fiildir; «exclude somebody from», «feel excluded», «socially excluded», «exclude a possibility» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "exclude somebody from a service",
+        "feel socially excluded",
+        "exclude low-income families"
+      ],
+      "synonyms": [
+        {
+          "word": "bar",
+          "tr": "resmen menetmek"
+        },
+        {
+          "word": "shut out",
+          "tr": "dışarıda bırakmak"
+        },
+        {
+          "word": "omit",
+          "tr": "hariç tutmak"
+        },
+        {
+          "word": "marginalise",
+          "tr": "toplumsal olarak dışlamak"
+        },
+        {
+          "word": "keep out",
+          "tr": "uzak tutmak"
+        }
+      ],
+      "caution": "«Exclude» birini ya da bir şeyi dışarıda bırakmayı nötr biçimde anlatır; «bar» ise resmî bir kural ya da yasakla engellemeyi vurgular. «Marginalise» toplumsal olarak kenara itmeyi ve güçsüzleştirmeyi anlatır; yüksek fiyatların düşük gelirlileri etkinliklerden dışarıda bırakması gibi durumlarda «exclude» en doğal fiildir.",
+      "ieltsExample": "Poorly designed public spaces can exclude people with disabilities from everyday city life."
+    },
+    {
+      "id": "flourish",
+      "word": "flourish",
+      "pos": "FİİL",
+      "trMeaning": "gelişmek, serpilmek",
+      "trExplanation": "Başarılı bir biçimde büyümek ve gelişmek, güçlü bir hâle gelmektir.",
+      "enDefinition": "to grow, develop or succeed strongly and successfully",
+      "example": {
+        "en": "Small local businesses began to flourish after the council improved the market square.",
+        "tr": "Belediye meclisi pazar meydanını iyileştirdikten sonra küçük yerel işletmeler gelişmeye başladı.",
+        "highlight": "flourish"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Başarılı biçimde gelişmeyi anlatan olumlu ve güçlü bir fiil sunar.",
+      "ieltsHow": "Writing Task 2'de ekonomik ve kültürel gelişme yazılarında ve Speaking Part 3'te şehir hayatı sorularında kullanılır.",
+      "usageNote": "Bir işin, kültürün ya da canlının güçlü ve başarılı biçimde gelişip serpilmesini anlatan geçişsiz fiildir; «flourish in», «begin to flourish», «a flourishing arts scene» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "local businesses flourish",
+        "a flourishing arts scene",
+        "flourish in a supportive environment"
+      ],
+      "synonyms": [
+        {
+          "word": "thrive",
+          "tr": "serpilip gelişmek"
+        },
+        {
+          "word": "prosper",
+          "tr": "zenginleşip gelişmek"
+        },
+        {
+          "word": "blossom",
+          "tr": "çiçek gibi açmak"
+        },
+        {
+          "word": "burgeon",
+          "tr": "hızla filizlenmek"
+        },
+        {
+          "word": "boom",
+          "tr": "patlama yaşamak"
+        }
+      ],
+      "caution": "«Flourish» bir şeyin uygun koşullarda sağlıklı ve canlı biçimde gelişmesini, çoğu zaman olumlu bir estetik tonla anlatır; «thrive» benzer olmakla birlikte özellikle zor koşullarda gelişip başarılı olmayı da vurgular. «Prosper» daha çok maddi refah ve ekonomi içindir; küçük işletmeler ve kültürel yaşamın canlanmasından söz ederken «flourish» akıcı ve doğaldır.",
+      "ieltsExample": "Independent bookshops can flourish when local councils keep high-street rents affordable."
+    },
+    {
+      "id": "linger",
+      "word": "linger",
+      "pos": "FİİL",
+      "trMeaning": "oyalanmak, geç kalmak; sürmek",
+      "trExplanation": "Beklenenden daha uzun süre bir yerde kalmak ya da bir şeyin etkisinin sürmesidir.",
+      "enDefinition": "to stay in a place or continue longer than expected or usual",
+      "example": {
+        "en": "Homeless people often linger around the station late at night because they have nowhere else to go.",
+        "tr": "Evsiz insanlar, gidecek başka yerleri olmadığı için gece geç saatlerde istasyon çevresinde oyalanır.",
+        "highlight": "linger"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Beklenenden uzun süren kalışları veya etkileri anlatan doğal bir fiil sağlar.",
+      "ieltsHow": "Reading'de öykü ve gözlem metinlerinde, Speaking Part 2'de bir anıyı anlatırken kullanılabilir.",
+      "usageNote": "Beklenenden uzun süre bir yerde kalmak ya da bir etkinin sürmesini anlatan geçişsiz fiildir; «linger in the street», «linger behind», «a lingering smell», «doubts linger» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "linger in the doorway",
+        "linger late into the night",
+        "doubts linger among residents"
+      ],
+      "synonyms": [
+        {
+          "word": "loiter",
+          "tr": "amaçsızca oyalanmak"
+        },
+        {
+          "word": "dawdle",
+          "tr": "oyalanıp kalmak"
+        },
+        {
+          "word": "remain",
+          "tr": "yerinde kalmak"
+        },
+        {
+          "word": "persist",
+          "tr": "ısrarla sürmek"
+        },
+        {
+          "word": "hang around",
+          "tr": "etrafta takılmak"
+        }
+      ],
+      "caution": "«Linger» bir yerde isteyerek ya da farkında olmadan beklenenden uzun kalmayı anlatır; «loiter» ise özellikle kamusal alanda amaçsızca oyalanmayı, çoğu zaman şüpheli bir tonla ifade eder. «Persist» bir etkinin, alışkanlığın ya da sorunun sürmesini belirtir; fiziksel bir mekânda kalış için «linger» en nötr ve doğal seçenektir.",
+      "ieltsExample": "A faint smell of diesel still lingers in the narrow streets around the old bus depot."
+    },
+    {
+      "id": "raise",
+      "word": "raise",
+      "pos": "FİİL",
+      "trMeaning": "gündeme getirmek, ortaya atmak",
+      "trExplanation": "Bir konuyu dikkate alınması için tartışmaya ya da yazıya konu etmektir.",
+      "enDefinition": "to mention or introduce a subject so that others consider or discuss it",
+      "example": {
+        "en": "The residents raised serious concerns about safety at the public meeting.",
+        "tr": "Sakinler, halk toplantısında güvenlikle ilgili ciddi endişeleri gündeme getirdi.",
+        "highlight": "raised"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir konuyu gündeme getirmeyi resmî ve akademik bir fiille ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de tez cümlesi kurarken ve Speaking Part 3'te sorunları dile getirirken kullanılır.",
+      "usageNote": "Bir konuyu, sorunu ya da endişeyi gündeme getirmek anlamında resmî fiildir; «raise an issue», «raise concerns about», «raise questions», «raise awareness of» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "raise serious concerns",
+        "raise an important question",
+        "raise awareness of the issue"
+      ],
+      "synonyms": [
+        {
+          "word": "bring up",
+          "tr": "gündeme getirmek"
+        },
+        {
+          "word": "mention",
+          "tr": "kısaca değinmek"
+        },
+        {
+          "word": "broach",
+          "tr": "konuyu açmak"
+        },
+        {
+          "word": "highlight",
+          "tr": "öne çıkarmak"
+        },
+        {
+          "word": "voice",
+          "tr": "dile getirmek"
+        }
+      ],
+      "caution": "«Raise» bir konuyu resmî bir ortamda tartışmaya açmayı vurgular; «mention» ise kısaca değinmeyi anlatır ve daha zayıftır. «Bring up» aynı anlama gelmekle birlikte daha konuşma diline yakındır; yazılı ve resmî toplantı bağlamında «raise a concern» ya da «raise an issue» kalıbı en doğal seçimdir.",
+      "ieltsExample": "Residents raised concerns about noise and air pollution at the public consultation on the airport expansion."
+    },
+    {
+      "id": "remedy",
+      "word": "remedy",
+      "pos": "FİİL",
+      "trMeaning": "iyileştirmek, düzeltmek",
+      "trExplanation": "Yanlış giden bir şeyi düzeltmek veya daha iyi hâle getirmek için bir şey yapmaktır.",
+      "enDefinition": "to correct or improve a faulty or unsatisfactory situation",
+      "example": {
+        "en": "The city hopes to remedy the shortage of school places by building new classrooms.",
+        "tr": "Şehir, yeni sınıflar inşa ederek okul kontenjanı kıtlığını düzeltmeyi umuyor.",
+        "highlight": "remedy"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir sorunu düzeltmeye yönelik çabayı resmî bir fiille ifade ederek çözüm paragrafını güçlendirir.",
+      "ieltsHow": "Writing Task 2'de öneri sunarken ve Reading'de sağlık ve politika metinlerinde geçer.",
+      "usageNote": "Yanlış giden bir durumu ya da yetersizliği düzeltmeyi, iyileştirmeyi anlatan resmî geçişli fiildir; «remedy a situation», «remedy a shortage», «remedy the damage», «remedy an injustice» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "remedy a shortage",
+        "remedy the damage",
+        "remedy an injustice"
+      ],
+      "synonyms": [
+        {
+          "word": "rectify",
+          "tr": "hatayı düzeltmek"
+        },
+        {
+          "word": "correct",
+          "tr": "yanlışı düzeltmek"
+        },
+        {
+          "word": "redress",
+          "tr": "telafi edip gidermek"
+        },
+        {
+          "word": "ameliorate",
+          "tr": "iyileştirmek, hafifletmek"
+        },
+        {
+          "word": "solve",
+          "tr": "çözüm bulmak"
+        }
+      ],
+      "caution": "«Remedy» bir eksiği ya da yanlışı düzeltici önlem almayı anlatır ve resmî bir tona sahiptir; «solve» ise bir soruna çözüm bulmayı daha genel biçimde ifade eder. «Rectify» özellikle açık bir hatayı ya da yanlışlığı düzeltmeyi vurgular; yetersiz hizmet ve adaletsizlik gibi sistemik sorunlarda «remedy» daha uygundur.",
+      "ieltsExample": "The council introduced free bus passes to remedy the isolation of elderly residents in outer estates."
+    },
+    {
+      "id": "resolve",
+      "word": "resolve",
+      "pos": "FİİL",
+      "trMeaning": "çözmek, sona erdirmek",
+      "trExplanation": "Bir sorunu veya zorluğu çözmek ya da ortadan kaldırmaktır.",
+      "enDefinition": "to find a solution to a problem or put an end to a difficulty",
+      "example": {
+        "en": "Local authorities are under pressure to resolve the dispute over the new housing estate.",
+        "tr": "Yerel yönetimler, yeni konut sitesiyle ilgili anlaşmazlığı çözmek için baskı altında.",
+        "highlight": "resolve"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Anlaşmazlık veya sorunları sona erdirmeyi akademik ve kesin bir fiille anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de çözüm odaklı yazılarda ve Listening'de iş ve toplum temalı konuşmalarda geçer.",
+      "usageNote": "Bir sorunu, tartışmayı ya da anlaşmazlığı kesin biçimde çözmek, sona erdirmek anlamındaki resmî fiildir; «resolve a dispute», «resolve a conflict», «resolve the issue», «resolve differences» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "resolve a dispute",
+        "resolve a conflict",
+        "resolve differences peacefully"
+      ],
+      "synonyms": [
+        {
+          "word": "settle",
+          "tr": "resmen sonuca bağlamak"
+        },
+        {
+          "word": "solve",
+          "tr": "sorunu çözmek"
+        },
+        {
+          "word": "reconcile",
+          "tr": "uzlaştırıp barıştırmak"
+        },
+        {
+          "word": "iron out",
+          "tr": "pürüzleri gidermek"
+        },
+        {
+          "word": "clear up",
+          "tr": "açıklığa kavuşturmak"
+        }
+      ],
+      "caution": "«Resolve» özellikle anlaşmazlık, çatışma ve tartışmaların karşılıklı çabayla sona erdirilmesini vurgular; «solve» ise daha çok bir problemin ya da bilmecenin cevabını bulmayı anlatır. «Settle» bir uyuşmazlığı resmî bir anlaşmayla sonuçlandırmayı ifade eder; iki taraf arasındaki ihtilafı bitirmekten söz ederken «resolve» en isabetli fiildir.",
+      "ieltsExample": "Mediation services can help neighbours resolve disputes over parking and noise without going to court."
+    },
+    {
+      "id": "worsen",
+      "word": "worsen",
+      "pos": "FİİL",
+      "trMeaning": "kötüleşmek, kötüleştirmek",
+      "trExplanation": "Daha kötü bir duruma gelmek veya bir şeyi daha kötü yapmaktır.",
+      "enDefinition": "to become worse, or to make something worse than it was",
+      "example": {
+        "en": "Air quality in the city centre is expected to worsen as traffic continues to rise.",
+        "tr": "Trafik artmaya devam ettikçe şehir merkezindeki hava kalitesinin kötüleşmesi bekleniyor.",
+        "highlight": "worsen"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "WRITING TASK 1",
+        "READING"
+      ],
+      "ieltsWhy": "Olumsuz bir durumun kötüye gidişini net ve doğal bir fiille ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de sorunların gelişimini anlatırken ve Writing Task 1'de eğilimleri betimlerken kullanılır.",
+      "usageNote": "Bir durumun daha kötü hâle gelmesini ya da bir şeyi daha kötü yapmayı anlatan nötr fiildir; hem geçişsiz hem geçişli kullanılabilir: «conditions worsen», «worsen the crisis».",
+      "usageExamples": [
+        "conditions worsen rapidly",
+        "worsen the crisis",
+        "worsen air quality"
+      ],
+      "synonyms": [
+        {
+          "word": "deteriorate",
+          "tr": "giderek bozulmak"
+        },
+        {
+          "word": "decline",
+          "tr": "gerilemek, azalmak"
+        },
+        {
+          "word": "aggravate",
+          "tr": "durumu ağırlaştırmak"
+        },
+        {
+          "word": "exacerbate",
+          "tr": "şiddetini artırmak"
+        },
+        {
+          "word": "get worse",
+          "tr": "kötüye gitmek"
+        }
+      ],
+      "caution": "«Worsen» en nötr ve doğrudan terimdir; hem kendiliğinden kötüleşmeyi hem de bir etkenin durumu kötüleştirmesini anlatır. «Deteriorate» kalite ve koşulların zamanla bozulmasına odaklanır; «exacerbate» ise bir etkenin zaten kötü olan durumu şiddetlendirdiğini vurgulayan akademik bir fiildir. Basit ve net bir kötüleşme için «worsen» yeterlidir.",
+      "ieltsExample": "Poorly insulated social housing worsens both winter illness rates and household energy costs."
+    },
+    {
+      "id": "amend",
+      "word": "amend",
+      "pos": "FİİL",
+      "trMeaning": "değiştirmek, düzeltmek",
+      "trExplanation": "Bir metni, yasayı ya da planı daha iyi ve doğru hâle getirmek için değiştirmektir.",
+      "enDefinition": "to make small changes to a law, document or plan in order to improve or correct it",
+      "example": {
+        "en": "Parliament voted to amend the housing law so that tenants receive stronger protection.",
+        "tr": "Parlamento, kiracıların daha güçlü koruma alması için konut yasasını değiştirmek üzere oy kullandı.",
+        "highlight": "amend"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Yasa veya metin değişikliklerini resmî ve akademik bir fiille ifade etmeyi sağlar.",
+      "ieltsHow": "Reading'de hukuk ve politika metinlerinde, Writing Task 2'de yasal düzenleme önerilerinde geçer.",
+      "usageNote": "Bir yasa, sözleşme, belge ya da planı iyileştirmek veya düzeltmek için küçük değişiklikler yapmak anlamında resmî fiildir; «amend a law», «amend legislation», «amend a contract», «amend the constitution» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "amend the housing law",
+        "amend legislation",
+        "amend a contract"
+      ],
+      "synonyms": [
+        {
+          "word": "revise",
+          "tr": "gözden geçirip düzeltmek"
+        },
+        {
+          "word": "modify",
+          "tr": "kısmen değiştirmek"
+        },
+        {
+          "word": "alter",
+          "tr": "değişikliğe uğratmak"
+        },
+        {
+          "word": "correct",
+          "tr": "hatasını düzeltmek"
+        },
+        {
+          "word": "update",
+          "tr": "güncel hâle getirmek"
+        }
+      ],
+      "caution": "«Amend» özellikle yasa, sözleşme ve resmî metinlerde küçük ama hedefli düzeltmeleri anlatır; «change» ve «alter» ise her türlü değişikliği kapsayan genel fiillerdir. «Revise» bir metni baştan sona gözden geçirip geliştirmeyi vurgular; yasal maddede yapılan kısmi düzeltme için «amend» en kesin terimdir.",
+      "ieltsExample": "Parliament should amend the rent regulations so that landlords must justify sudden increases."
+    },
+    {
+      "id": "exclusion",
+      "word": "exclusion",
+      "pos": "İSİM",
+      "trMeaning": "dışlama, hariç tutma",
+      "trExplanation": "Birinin veya bir şeyin bir etkinliğe, gruba ya da yere katılmasına izin verilmemesidir.",
+      "enDefinition": "the act of not allowing someone or something to join a group, place or activity",
+      "example": {
+        "en": "Digital exclusion means that elderly residents without internet access cannot use many online services.",
+        "tr": "Dijital dışlama, internet erişimi olmayan yaşlı sakinlerin birçok çevrimiçi hizmeti kullanamaması anlamına gelir.",
+        "highlight": "exclusion"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Toplumsal dışlanmayı akademik bir isimle ifade ederek sosyal sorunları güçlü biçimde anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de eşitsizlik yazılarında ve Reading'de sosyal bilim metinlerinde geçer.",
+      "usageNote": "Birinin ya da bir şeyin bir grubun, hizmetin ya da etkinliğin dışında bırakılmasını anlatır; «social exclusion», «digital exclusion», «the exclusion of», «exclusion from» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "social exclusion",
+        "digital exclusion",
+        "exclusion from public services"
+      ],
+      "synonyms": [
+        {
+          "word": "marginalisation",
+          "tr": "toplumsal ötekileştirme"
+        },
+        {
+          "word": "omission",
+          "tr": "dışarıda bırakma"
+        },
+        {
+          "word": "rejection",
+          "tr": "reddedip dışlama"
+        },
+        {
+          "word": "discrimination",
+          "tr": "ayrımcı dışlama"
+        },
+        {
+          "word": "isolation",
+          "tr": "yalıtıp uzaklaştırma"
+        }
+      ],
+      "caution": "«Exclusion» birinin bir grubun ya da hizmetin dışında tutulmasını nötr biçimde anlatır; «discrimination» ise bu dışlamanın önyargıya dayalı ve haksız olduğunu vurgular. «Marginalisation» toplumsal olarak kenara itilme sürecini anlatır; erişimden yoksun kalma durumunu (digital exclusion) anlatırken «exclusion» en yaygın terimdir.",
+      "ieltsExample": "Poorly planned digital services risk deepening the exclusion of elderly and low-income residents."
+    },
+    {
+      "id": "inclusion",
+      "word": "inclusion",
+      "pos": "İSİM",
+      "trMeaning": "dahil etme, kapsama, katılım",
+      "trExplanation": "Birini veya bir şeyi bir grubun, listenin ya da etkinliğin parçası hâline getirme işidir.",
+      "enDefinition": "the act of making someone or something part of a group, list or activity",
+      "example": {
+        "en": "The council's new transport plan emphasises social inclusion for people with disabilities.",
+        "tr": "Belediyenin yeni ulaşım planı, engelli bireyler için sosyal katılımı vurguluyor.",
+        "highlight": "inclusion"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Herkesi kapsayan politikaları anlatmak için güncel ve akademik bir isim sunar.",
+      "ieltsHow": "Writing Task 2'de eşitlik ve erişilebilirlik yazılarında ve Speaking Part 3'te toplumsal uyum sorularında kullanılır.",
+      "usageNote": "Birini ya da bir şeyi bir grubun, hizmetin ya da etkinliğin parçası hâline getirmeyi anlatan isimdir; «social inclusion», «financial inclusion», «the inclusion of», «inclusion in decision-making» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "social inclusion",
+        "the inclusion of people with disabilities",
+        "inclusion in decision-making"
+      ],
+      "synonyms": [
+        {
+          "word": "incorporation",
+          "tr": "içine dahil etme"
+        },
+        {
+          "word": "integration",
+          "tr": "topluma bütünleştirme"
+        },
+        {
+          "word": "involvement",
+          "tr": "sürece katılım"
+        },
+        {
+          "word": "accessibility",
+          "tr": "erişilebilir kılma"
+        },
+        {
+          "word": "belonging",
+          "tr": "aidiyet duygusu"
+        }
+      ],
+      "caution": "«Inclusion» herkesi kapsayan politika ve uygulamaları anlatır ve özellikle engelliler, yaşlılar gibi dışlanma riski taşıyan gruplar bağlamında kullanılır; «integration» ise grupların topluma kaynaşma sürecini vurgular. «Involvement» katılımı söyler ama eşitlik ve erişim boyutu taşımaz; politika dilinde «inclusion» daha kapsayıcıdır.",
+      "ieltsExample": "The city's transport plan places social inclusion and accessibility at the centre of its design."
+    },
+    {
+      "id": "rag",
+      "word": "rag",
+      "pos": "İSİM",
+      "trMeaning": "bez parçası, eski çaput",
+      "trExplanation": "Yıpranmış ya da yırtılmış eski bir kumaş parçasıdır.",
+      "enDefinition": "a torn or worn-out piece of old cloth, often used for cleaning",
+      "example": {
+        "en": "The windows of the abandoned house were blocked with old rags and cardboard.",
+        "tr": "Terk edilmiş evin pencereleri eski bez parçaları ve kartonla kapatılmıştı.",
+        "highlight": "rags"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Yoksulluk ve eski eşyalarla ilgili betimlemelerde somut ve doğal bir isim sağlar.",
+      "ieltsHow": "Reading'de tarihî ve edebî metinlerde, Speaking Part 2'de bir yeri betimlerken geçebilir.",
+      "usageNote": "Yıpranmış, yırtılmış eski bez parçasını anlatır; genellikle çoğul «old rags», «a dirty rag», «rags and cardboard», «dressed in rags» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a dirty rag",
+        "old rags",
+        "dressed in rags"
+      ],
+      "synonyms": [
+        {
+          "word": "cloth",
+          "tr": "her türlü bez"
+        },
+        {
+          "word": "scrap of cloth",
+          "tr": "bez parçası"
+        },
+        {
+          "word": "tatter",
+          "tr": "yırtık bez parçası"
+        },
+        {
+          "word": "duster",
+          "tr": "toz alma bezi"
+        },
+        {
+          "word": "wipe",
+          "tr": "silme bezi"
+        }
+      ],
+      "caution": "«Rag» yıpranmış, yırtık ve genellikle temizlik için kullanılan eski bez parçasıdır; «cloth» ise her türlü bez ve kumaşı kapsayan nötr terimdir. «Duster» özel olarak toz almak için üretilmiş bezdir; eski ve yıpranmış bez vurgusu için «rag» ya da «scrap of cloth» tercih edin.",
+      "ieltsExample": "Many families in the Victorian slum survived by collecting rags for paper mills and second-hand dealers."
+    },
+    {
+      "id": "mount",
+      "word": "mount",
+      "pos": "FİİL",
+      "trMeaning": "birikmek, artmak, yükselmek",
+      "trExplanation": "Zamanla giderek artmak, yükselmek ya da çoğalmaktır.",
+      "enDefinition": "to increase gradually, grow larger or rise over time",
+      "example": {
+        "en": "Garbage continues to mount in the streets because the collection service has stopped.",
+        "tr": "Toplama hizmeti durduğu için sokaklarda çöp birikmeye devam ediyor.",
+        "highlight": "mount"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Giderek artan sorunları veya birikimleri etkili bir fiille ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de kentsel sorunların büyümesini anlatırken ve Reading'de haber metinlerinde geçer.",
+      "usageNote": "Bir sorunun, borcun, kanıtın ya da baskının zamanla birikip artmasını anlatan resmî geçişsiz fiildir; «mounting pressure», «debts mount», «concerns are mounting», «mounting evidence» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "mounting pressure",
+        "debts continue to mount",
+        "mounting evidence of health risks"
+      ],
+      "synonyms": [
+        {
+          "word": "accumulate",
+          "tr": "üst üste birikmek"
+        },
+        {
+          "word": "escalate",
+          "tr": "hızla tırmanmak"
+        },
+        {
+          "word": "intensify",
+          "tr": "giderek yoğunlaşmak"
+        },
+        {
+          "word": "pile up",
+          "tr": "yiğilip çoğalmak"
+        },
+        {
+          "word": "rise",
+          "tr": "yükselmeye devam etmek"
+        }
+      ],
+      "caution": "«Mount» özellikle olumsuz bir şeyin (borç, baskı, kanıt, sorun) zamanla üst üste birikerek büyümesini anlatır; «increase» ise her türlü sayısal ya da genel artış için nötrdür. «Accumulate» fiziksel ve sayılabilir birikimi vurgular; baskı ve endişe gibi soyut yüklerin giderek ağırlaşmasından söz ederken «mount» çok doğal bir seçimdir.",
+      "ieltsExample": "Pressure is mounting on city councils to reopen public toilets and keep streets clean."
+    },
+    {
+      "id": "scarce",
+      "word": "scarce",
+      "pos": "SIFAT",
+      "trMeaning": "kıt, yetersiz, az bulunur",
+      "trExplanation": "Bulunması ya da elde edilmesi zor olan, az miktarda bulunan şeydir.",
+      "enDefinition": "existing only in small amounts and therefore hard to find or obtain",
+      "example": {
+        "en": "As cities expand, clean water and affordable land become increasingly scarce.",
+        "tr": "Şehirler genişledikçe temiz su ve uygun fiyatlı arazi giderek daha kıt hâle geliyor.",
+        "highlight": "scarce"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kaynakların azlığını akademik ve güçlü bir sıfatla ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de kaynak ve konut sorunlarında ve Reading'de ekonomi metinlerinde sık geçer.",
+      "usageNote": "Bir kaynağın az bulunduğunu ve bu yüzden elde edilmesinin zor olduğunu anlatan sıfattır; «become scarce», «increasingly scarce», «scarce resources», «scarce water» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "increasingly scarce",
+        "scarce resources",
+        "become scarce"
+      ],
+      "synonyms": [
+        {
+          "word": "limited",
+          "tr": "sayıca sınırlı"
+        },
+        {
+          "word": "in short supply",
+          "tr": "arzı kıt"
+        },
+        {
+          "word": "sparse",
+          "tr": "seyrek, dağınık"
+        },
+        {
+          "word": "scant",
+          "tr": "yetersiz, kıt"
+        },
+        {
+          "word": "rare",
+          "tr": "nadir bulunan"
+        }
+      ],
+      "caution": "«Scarce» bir kaynağın ihtiyaca göre yetersiz kaldığını vurgular; «rare» ise doğal olarak az bulunan ve nadir görülen şeyler için kullanılır. «Limited» daha nötr bir sınırlılık bildirir; su, arazi ve uygun fiyatlı konut gibi artan talep karşısında yetişemeyen kaynaklardan söz ederken «scarce» en güçlü terimdir.",
+      "ieltsExample": "As demand for urban land grows, affordable plots near city centres become increasingly scarce."
+    },
+    {
+      "id": "cast-offs",
+      "word": "cast-offs",
+      "pos": "İSİM",
+      "trMeaning": "eski püskü eşyalar",
+      "trExplanation": "Sahibinin artık istemediği, genellikle eski giysi ve eşyalardır.",
+      "enDefinition": "old clothes or items that their owner no longer wants and gives away",
+      "example": {
+        "en": "Poorer families often relied on the cast-offs of wealthier neighbours for their children's clothing.",
+        "tr": "Daha yoksul aileler, çocuklarının giysileri için sıklıkla daha varlıklı komşularının eski püskü eşyalarına güvenirdi.",
+        "highlight": "cast-offs"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Yoksulluk ve tüketim alışkanlıklarını anlatan metinlerde özgün ve betimleyici bir isim sağlar.",
+      "ieltsHow": "Reading'de tarihî ve toplumsal metinlerde, Speaking Part 2'de alışveriş veya aile anılarında geçebilir.",
+      "usageNote": "Sahibinin artık istemediği, genellikle eski giysi ve eşyaları anlatan çoğul isimdir; «the cast-offs of», «cast-off clothes» kalıplarıyla kullanılır. Tekil «cast-off» sıfat olarak da geçer.",
+      "usageExamples": [
+        "cast-off clothes",
+        "the cast-offs of the rich",
+        "wear somebody's cast-offs"
+      ],
+      "synonyms": [
+        {
+          "word": "hand-me-downs",
+          "tr": "aileden kalan giysi"
+        },
+        {
+          "word": "discarded items",
+          "tr": "atılmış eşyalar"
+        },
+        {
+          "word": "leftovers",
+          "tr": "artakalan eşyalar"
+        },
+        {
+          "word": "old clothes",
+          "tr": "eski giysiler"
+        },
+        {
+          "word": "remnants",
+          "tr": "geriye kalanlar"
+        }
+      ],
+      "caution": "«Cast-offs» başkalarının artık istemediği ve genellikle başkasına verdiği giysi ve eşyaları anlatır; «hand-me-downs» özellikle ailede büyükten küçüğe aktarılan giysiler içindir. «Discarded items» daha resmî ve genel bir ifadedir; yoksulluk ve mahalle yaşamı anlatılarında «cast-offs» güçlü ve betimleyici bir sözcüktür.",
+      "ieltsExample": "For decades, poorer residents of the parish depended on the cast-offs of wealthier merchants."
+    },
+    {
+      "id": "ubiquitous",
+      "word": "ubiquitous",
+      "pos": "SIFAT",
+      "trMeaning": "her yerde bulunan, yaygın",
+      "trExplanation": "Aynı anda her yerde var olan ya da çok sık rastlanan şeydir.",
+      "enDefinition": "seeming to be present everywhere at the same time",
+      "example": {
+        "en": "Security cameras have become ubiquitous in modern cities, raising concerns about privacy.",
+        "tr": "Güvenlik kameraları modern şehirlerde her yerde bulunur hâle geldi ve mahremiyet konusunda endişeleri artırdı.",
+        "highlight": "ubiquitous"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir şeyin her yere yayıldığını ileri düzey ve etkileyici bir sıfatla anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de teknoloji ve reklam tartışmalarında ve Reading'de güncel makalelerde geçer.",
+      "usageNote": "Aynı anda her yerde var görünen ya da çok yaygın olan şeyleri niteleyen resmî sıfattır; «become ubiquitous», «ubiquitous in modern cities», «the ubiquitous smartphone» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "become ubiquitous",
+        "ubiquitous in modern cities",
+        "the ubiquitous security camera"
+      ],
+      "synonyms": [
+        {
+          "word": "pervasive",
+          "tr": "her şeye nüfuz eden"
+        },
+        {
+          "word": "omnipresent",
+          "tr": "her yerde hazır"
+        },
+        {
+          "word": "widespread",
+          "tr": "çok yaygın"
+        },
+        {
+          "word": "universal",
+          "tr": "herkesçe geçerli"
+        },
+        {
+          "word": "everywhere",
+          "tr": "her yerde mevcut"
+        }
+      ],
+      "caution": "«Ubiquitous» bir şeyin neredeyse her yerde aynı anda bulunduğunu abartılı ve etkileyici bir tonla anlatır; «widespread» ise daha nötr ve ölçülü bir yaygınlık bildirir. «Pervasive» genellikle olumsuz bir etkinin her şeye sindiğini vurgular; teknoloji ve alışkanlıkların her yere yayılmasını anlatırken «ubiquitous» daha dengelidir.",
+      "ieltsExample": "Payment apps are now ubiquitous in Chinese cities, where even street vendors accept them."
+    },
+    {
+      "id": "apparel",
+      "word": "apparel",
+      "pos": "İSİM",
+      "trMeaning": "giysi, kıyafet",
+      "trExplanation": "Özellikle belirli bir türde satılan giysi ve kıyafetleri ifade eden resmî sözcüktür.",
+      "enDefinition": "clothing, especially of a particular type or for a particular purpose",
+      "example": {
+        "en": "The city's garment district is famous for producing affordable sports apparel.",
+        "tr": "Şehrin konfeksiyon bölgesi, uygun fiyatlı spor giyim üretmesiyle ünlüdür.",
+        "highlight": "apparel"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Giysi ve moda sektöründen resmî bir dille söz etmeyi sağlayan isabetli bir isimdir.",
+      "ieltsHow": "Reading'de ticaret ve moda metinlerinde, Speaking Part 1'de alışveriş sorularında geçebilir.",
+      "usageNote": "Özellikle belirli bir türde veya amaca yönelik satılan giysileri anlatan resmî isimdir; «sports apparel», «apparel industry», «apparel brands», «protective apparel» kalıplarıyla kullanılır. Sayılamayan bir isimdir.",
+      "usageExamples": [
+        "sports apparel",
+        "the apparel industry",
+        "apparel brands"
+      ],
+      "synonyms": [
+        {
+          "word": "clothing",
+          "tr": "genel giyim"
+        },
+        {
+          "word": "garments",
+          "tr": "giysi ürünleri"
+        },
+        {
+          "word": "attire",
+          "tr": "resmî kıyafet"
+        },
+        {
+          "word": "garments and textiles",
+          "tr": "giyim ve tekstil"
+        },
+        {
+          "word": "wear",
+          "tr": "günlük giyim"
+        }
+      ],
+      "caution": "«Apparel» özellikle ticari ve sektörel bağlamda giyim ürünlerini anlatır; «clothing» en genel ve doğal terimdir. «Attire» belirli bir amaç ya da durum için giyilen kıyafeti (resmî kıyafet, spor kıyafeti) vurgular; sektör, marka ve satış bağlamında «apparel» daha resmî ve kesindir.",
+      "ieltsExample": "The city's apparel factories now focus on technical sportswear rather than cheap everyday clothing."
+    },
+    {
+      "id": "tradesman",
+      "word": "tradesman",
+      "pos": "İSİM",
+      "trMeaning": "esnaf, satıcı; zanaatkâr",
+      "trExplanation": "Özellikle dükkân sahibi olan, mal alıp satan ya da el işi yapan kişidir.",
+      "enDefinition": "a man who buys and sells goods, or a skilled worker who does practical work",
+      "example": {
+        "en": "The local tradesman sold fresh bread from his small shop for over forty years.",
+        "tr": "Yerel esnaf, kırk yılı aşkın süre boyunca küçük dükkânından taze ekmek sattı.",
+        "highlight": "tradesman"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Küçük esnafı ve zanaatkârları anlatan tarihî ve toplumsal metinlerde temel bir isimdir.",
+      "ieltsHow": "Reading'de kent tarihi metinlerinde ve Listening'de mesleklerle ilgili diyaloglarda geçer.",
+      "usageNote": "Dükkân sahibi esnafı ya da el becerisiyle çalışan zanaatkârı anlatır; «a local tradesman», «skilled tradesman», «tradesmen and shopkeepers» kalıplarıyla kullanılır. Çoğulu «tradesmen»dir.",
+      "usageExamples": [
+        "a local tradesman",
+        "skilled tradesman",
+        "tradesmen and shopkeepers"
+      ],
+      "synonyms": [
+        {
+          "word": "shopkeeper",
+          "tr": "dükkân sahibi"
+        },
+        {
+          "word": "craftsman",
+          "tr": "el becerili zanaatkâr"
+        },
+        {
+          "word": "merchant",
+          "tr": "toptan tüccar"
+        },
+        {
+          "word": "vendor",
+          "tr": "seyyar satıcı"
+        },
+        {
+          "word": "artisan",
+          "tr": "el sanatkârı"
+        }
+      ],
+      "caution": "«Tradesman» İngiliz İngilizcesinde hem küçük esnafı hem de tesisatçı, marangoz gibi el becerili çalışanı anlatabilir; «shopkeeper» yalnızca dükkân işleten kişidir. «Craftsman» el emeğiyle nitelikli ürün yapan zanaatkârdır; tarihî mahallelerdeki küçük esnaf ve zanaatkârları birlikte anlatırken «tradesman» uygun bir terimdir.",
+      "ieltsExample": "In the nineteenth century, a tradesman might live above his shop on the busy high street."
+    },
+    {
+      "id": "pawnbroker",
+      "word": "pawnbroker",
+      "pos": "İSİM",
+      "trMeaning": "rehinci, tefeci",
+      "trExplanation": "Değerli eşyalar karşılığında borç para veren; borç geri ödenmezse eşyayı satabilen kişidir.",
+      "enDefinition": "a person who lends money in return for valuable items that can be sold if not repaid",
+      "example": {
+        "en": "In hard times, many poor families turned to the pawnbroker to pay their rent.",
+        "tr": "Zor zamanlarda birçok yoksul aile, kirasını ödemek için rehinciye başvurdu.",
+        "highlight": "pawnbroker"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Yoksulluk ve borçlanmayı anlatan öykü ve tarih metinlerinde özgün bir kelime sağlar.",
+      "ieltsHow": "Reading'de tarihî ve edebî metinlerde geçer; Speaking Part 2'de eski bir mahalleyi anlatırken kullanılabilir.",
+      "usageNote": "Değerli eşya rehin alarak borç para veren kişiyi anlatır; «go to a pawnbroker», «a pawnbroker's shop», «turn to a pawnbroker» kalıplarıyla özellikle tarihî ve yoksulluk temalı metinlerde geçer.",
+      "usageExamples": [
+        "go to a pawnbroker",
+        "a pawnbroker's shop",
+        "turn to a pawnbroker"
+      ],
+      "synonyms": [
+        {
+          "word": "moneylender",
+          "tr": "genel borç veren"
+        },
+        {
+          "word": "usurer",
+          "tr": "faizci tefeci"
+        },
+        {
+          "word": "lender",
+          "tr": "borç veren kurum"
+        },
+        {
+          "word": "loan shark",
+          "tr": "acımasız tefeci"
+        },
+        {
+          "word": "broker",
+          "tr": "rehin aracısı"
+        }
+      ],
+      "caution": "«Pawnbroker» karşılığında değerli bir eşya rehin alarak borç veren ve eşyayı saklayan kişidir; «moneylender» ise genel olarak borç para veren kişidir, rehin şartı taşımaz. «Usurer» ve «loan shark» aşırı faizle borç verenleri anlatan olumsuz terimlerdir; yasal rehin işlemi yapan kurum ya da kişi için «pawnbroker» nötr ve kesindir.",
+      "ieltsExample": "Poor families often left their Sunday clothes with the pawnbroker when rent was due."
+    },
+    {
+      "id": "nascent",
+      "word": "nascent",
+      "pos": "SIFAT",
+      "trMeaning": "yeni doğmakta olan, gelişmeye başlayan",
+      "trExplanation": "Gelişiminin henüz en erken aşamasında bulunan şeydir.",
+      "enDefinition": "just beginning to develop or come into existence",
+      "example": {
+        "en": "Urban farming is still a nascent industry, but it is growing rapidly in crowded cities.",
+        "tr": "Kentsel tarım henüz gelişmeye başlayan bir sektör, ancak kalabalık şehirlerde hızla büyüyor.",
+        "highlight": "nascent"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yeni gelişmeye başlayan sektörleri veya fikirleri ileri düzey bir sıfatla anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de yeni teknolojileri tartışırken ve Reading'de ekonomi ve bilim metinlerinde geçer.",
+      "usageNote": "Henüz gelişiminin en erken aşamasında olan sektör, fikir ya da oluşumu niteleyen resmî sıfattır; «a nascent industry», «a nascent market», «nascent technology» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a nascent industry",
+        "a nascent market",
+        "nascent technology"
+      ],
+      "synonyms": [
+        {
+          "word": "emerging",
+          "tr": "yeni filizlenen"
+        },
+        {
+          "word": "fledgling",
+          "tr": "yeni kurulmuş"
+        },
+        {
+          "word": "incipient",
+          "tr": "başlangıç aşamasındaki"
+        },
+        {
+          "word": "embryonic",
+          "tr": "embriyonik evrede"
+        },
+        {
+          "word": "burgeoning",
+          "tr": "hızla gelişmeye başlayan"
+        }
+      ],
+      "caution": "«Nascent» bir şeyin henüz çok yeni ve başlangıç aşamasında olduğunu vurgular, büyüyeceğine dair kesinlik içermez; «emerging» ise yükselişte olan ve görünürlük kazanan sektörleri anlatır. «Burgeoning» hızla büyümeye başlamış anlamı taşır; henüz emekleme aşamasındaki bir alanı anlatmak için «nascent» en kesin sözcüktür.",
+      "ieltsExample": "Vertical farming remains a nascent industry, yet investors are already competing for a share."
+    },
+    {
+      "id": "wholly",
+      "word": "wholly",
+      "pos": "ZARF",
+      "trMeaning": "tamamen, bütünüyle",
+      "trExplanation": "Bir şeyin eksiksiz olarak, bütün olarak yapıldığını anlatan zarftır.",
+      "enDefinition": "completely and entirely, without any exception or limitation",
+      "example": {
+        "en": "The plan to solve traffic congestion was not wholly successful.",
+        "tr": "Trafik sıkışıklığını çözme planı tamamen başarılı olmadı.",
+        "highlight": "wholly"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir görüşe tamamen katılmayı veya katılmamayı güçlü bir zarfla ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de görüş belirtirken ve Speaking Part 3'te değerlendirme yaparken kullanılır.",
+      "usageNote": "Bir şeyin tamamen ya da bütünüyle olduğunu vurgulayan resmî zarftır; «wholly successful», «wholly dependent on», «not wholly convinced», «wholly owned» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "not wholly successful",
+        "wholly dependent on",
+        "wholly owned subsidiary"
+      ],
+      "synonyms": [
+        {
+          "word": "completely",
+          "tr": "tamamen, eksiksizce"
+        },
+        {
+          "word": "entirely",
+          "tr": "bütünüyle, tümüyle"
+        },
+        {
+          "word": "totally",
+          "tr": "toptan, tümüyle"
+        },
+        {
+          "word": "fully",
+          "tr": "tam olarak"
+        },
+        {
+          "word": "utterly",
+          "tr": "son derece, tamamen"
+        }
+      ],
+      "caution": "«Wholly» resmî yazıda «tamamen, bir istisna olmadan» anlamını en ağırbaşlı tonla verir; «completely» ve «totally» daha genel ve günlük kullanımdır. «Utterly» genellikle olumsuz sıfatlarla (utterly impossible) yoğunlaştırıcı olarak kullanılır; olumsuzluk bildiren «not wholly» kalıbı ise kibar ve ölçülü bir kısmi karşıtlık için idealdir.",
+      "ieltsExample": "Higher parking charges have been only partly effective and are not wholly welcomed by residents."
+    },
+    {
+      "id": "chronically",
+      "word": "chronically",
+      "pos": "ZARF",
+      "trMeaning": "kronik olarak, sürekli",
+      "trExplanation": "Uzun süre devam eden, alışkanlık hâline gelmiş ve sorun yaratan biçimde demektir.",
+      "enDefinition": "in a long-lasting, persistent and often problematic way",
+      "example": {
+        "en": "The city is chronically short of affordable housing, and young families suffer most.",
+        "tr": "Şehirde uzun süredir uygun fiyatlı konut sıkıntısı yaşanıyor ve en çok genç aileler zarar görüyor.",
+        "highlight": "chronically"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Uzun süredir devam eden sorunları vurgulayarak toplumsal tespitleri güçlendirir.",
+      "ieltsHow": "Writing Task 2'de kronik kent sorunlarını anlatırken ve Reading'de sağlık ve sosyal metinlerde geçer.",
+      "usageNote": "Uzun süredir devam eden, kronikleşmiş ve genellikle sorun yaratan bir durumu vurgulayan zarftır; «chronically short of», «chronically ill», «chronically underfunded», «chronically overcrowded» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "chronically short of funds",
+        "chronically overcrowded schools",
+        "chronically ill patients"
+      ],
+      "synonyms": [
+        {
+          "word": "persistently",
+          "tr": "ısrarla, sürekli"
+        },
+        {
+          "word": "perennially",
+          "tr": "yıllar boyunca"
+        },
+        {
+          "word": "habitually",
+          "tr": "alışkanlık biçiminde"
+        },
+        {
+          "word": "consistently",
+          "tr": "tutarlı biçimde"
+        },
+        {
+          "word": "recurrently",
+          "tr": "tekrar tekrar"
+        }
+      ],
+      "caution": "«Chronically» özellikle bir sorunun uzun süredir ve inatla devam ettiğini, kronikleştiğini vurgular; «repeatedly» ise sadece tekrar tekrar olmayı söyler. «Perennially» daha edebî bir her yıl, yıllardır tonu taşır; yetersizlik ve hastalık gibi kalıcı durumlarda «chronically» en yerleşik zarftır.",
+      "ieltsExample": "Inner-city schools are chronically underfunded, which widens the gap between rich and poor pupils."
+    },
+    {
+      "id": "disposal",
+      "word": "disposal",
+      "pos": "İSİM",
+      "trMeaning": "bertaraf etme, atma, imha",
+      "trExplanation": "Bir şeyden, özellikle atılacak şeylerden kurtulma işidir.",
+      "enDefinition": "the act of removing or getting rid of something, especially by throwing it away",
+      "example": {
+        "en": "Safe disposal of household waste is one of the city's biggest daily challenges.",
+        "tr": "Evsel atıkların güvenli biçimde bertaraf edilmesi, şehrin en büyük günlük sorunlarından biridir.",
+        "highlight": "disposal"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Atık yönetimiyle ilgili çevre yazılarında temel ve akademik bir isim sağlar.",
+      "ieltsHow": "Writing Task 2'de atık sorunları yazılarında ve Reading'de çevre ve belediye metinlerinde geçer.",
+      "usageNote": "Bir şeyden, özellikle atık ve çöpten kurtulma, onu güvenli biçimde bertaraf etme işini anlatır; «waste disposal», «refuse disposal», «safe disposal of», «at somebody's disposal» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "waste disposal",
+        "safe disposal of hazardous waste",
+        "a waste disposal site"
+      ],
+      "synonyms": [
+        {
+          "word": "removal",
+          "tr": "uzaklaştırma işlemi"
+        },
+        {
+          "word": "dumping",
+          "tr": "izinsiz boşaltma"
+        },
+        {
+          "word": "discarding",
+          "tr": "elden çıkarma"
+        },
+        {
+          "word": "clearance",
+          "tr": "temizleyip kaldırma"
+        },
+        {
+          "word": "waste management",
+          "tr": "atık yönetimi"
+        }
+      ],
+      "caution": "«Disposal» atığın güvenli ve düzenli biçimde bertaraf edilmesini anlatan resmî terimdir; «dumping» ise genellikle izinsiz ve sorumsuzca boşaltmayı, olumsuz bir çağrışımla ifade eder. «Waste management» toplama, ayrıştırma ve geri dönüşümü de kapsayan daha geniş sürecin adıdır; yalnızca atma ve bertaraf etme aşaması için «disposal» denmelidir.",
+      "ieltsExample": "Safe disposal of electronic waste requires specialised facilities that most small towns currently lack."
+    },
+    {
+      "id": "sewage",
+      "word": "sewage",
+      "pos": "İSİM",
+      "trMeaning": "kanalizasyon atığı, lağım suyu",
+      "trExplanation": "Tuvaletlerden ve kanalizasyondan gelen atık madde ve sudur.",
+      "enDefinition": "waste matter and dirty water carried away from homes through pipes",
+      "example": {
+        "en": "Untreated sewage was pumped straight into the river for decades.",
+        "tr": "Arıtılmamış kanalizasyon atığı onlarca yıl doğrudan nehre pompalandı.",
+        "highlight": "sewage"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Altyapı ve hijyen sorunlarını anlatan metinlerde gerekli ve isabetli bir isimdir.",
+      "ieltsHow": "Reading'de kentleşme ve sağlık metinlerinde, Listening'de belediye hizmetleriyle ilgili konuşmalarda geçer.",
+      "usageNote": "Evlerden kanalizasyon borularıyla taşınan atık su ve pis maddeyi anlatan sayılamayan isimdir; «raw sewage», «untreated sewage», «sewage treatment plant», «sewage system» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "untreated sewage",
+        "raw sewage",
+        "a sewage treatment plant"
+      ],
+      "synonyms": [
+        {
+          "word": "wastewater",
+          "tr": "atık su"
+        },
+        {
+          "word": "effluent",
+          "tr": "arıtma deşarjı"
+        },
+        {
+          "word": "sewerage",
+          "tr": "kanalizasyon şebekesi"
+        },
+        {
+          "word": "waste matter",
+          "tr": "atık madde"
+        },
+        {
+          "word": "slop",
+          "tr": "bulaşık pisliği"
+        }
+      ],
+      "caution": "«Sewage» borulardan akan pis su ve atık maddenin kendisidir; «sewerage» ise bu atığı taşıyan kanalizasyon şebekesinin sistemidir ve ikisi sıkça karıştırılır. «Effluent» arıtma tesisinden ya da sanayiden çıkan sıvı atığı anlatır; evsel atık su için «sewage» ya da «wastewater» tercih edilmelidir.",
+      "ieltsExample": "Every year, millions of litres of untreated sewage flow into rivers surrounding the megacity."
+    },
+    {
+      "id": "neglected",
+      "word": "neglected",
+      "pos": "SIFAT",
+      "trMeaning": "ihmal edilmiş, bakımsız",
+      "trExplanation": "Yeterince ilgi, bakım ya da özen görmemiş olan şeydir.",
+      "enDefinition": "not given enough care, attention or maintenance",
+      "example": {
+        "en": "The neglected playground was finally renovated by local volunteers.",
+        "tr": "İhmal edilmiş oyun parkı sonunda yerel gönüllüler tarafından yenilendi.",
+        "highlight": "neglected"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Bakımsız kalmış yerleri veya konuları etkili bir sıfatla betimlemeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de kamu hizmetlerini eleştirirken ve Reading'de kent ve tarih metinlerinde geçer.",
+      "usageNote": "Yeterli ilgi, bakım ya da özen görmemiş kişi, yer ya da konuyu niteleyen sıfattır; «a neglected building», «neglected children», «feel neglected», «a neglected issue» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a neglected building",
+        "feel neglected",
+        "a neglected issue"
+      ],
+      "synonyms": [
+        {
+          "word": "dilapidated",
+          "tr": "harap, bakımsız"
+        },
+        {
+          "word": "abandoned",
+          "tr": "tamamen terk edilmiş"
+        },
+        {
+          "word": "untended",
+          "tr": "bakımsız bırakılmış"
+        },
+        {
+          "word": "overlooked",
+          "tr": "göz ardı edilmiş"
+        },
+        {
+          "word": "run-down",
+          "tr": "yıpranmış, bakımsız"
+        }
+      ],
+      "caution": "«Neglected» bir şeye yeterince ilgi ve bakım gösterilmediğini vurgular ve hem binalar hem insanlar hem de konular için kullanılır; «dilapidated» yalnızca fiziksel olarak harap durumdaki yapıları anlatır. «Abandoned» tamamen terk edilmiş anlamı taşır; hâlâ kullanılan ama bakımsız kalmış yerler için «neglected» daha doğrudur.",
+      "ieltsExample": "The neglected canal-side warehouses could be converted into affordable studios for local artists."
+    },
+    {
+      "id": "dust-yard",
+      "word": "dust-yard",
+      "pos": "İSİM",
+      "trMeaning": "çöp toplama ve ayrıştırma avlusu",
+      "trExplanation": "Belediye çapında düzenli katı atık yönetimi sağlayan örnek bir toplama ve işleme sistemidir.",
+      "enDefinition": "an organized municipal site or system for collecting and sorting household waste",
+      "example": {
+        "en": "The Victorian dust-yard collected and sorted rubbish from nearby homes before it was sold or burned.",
+        "tr": "Viktorya dönemi çöp avlusu, satılmadan ya da yakılmadan önce yakındaki evlerin çöpünü toplayıp ayrıştırırdı.",
+        "highlight": "dust-yard"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Tarihî atık yönetimi sistemlerini anlatan metinlerde özel bir terimi doğru anlamayı sağlar.",
+      "ieltsHow": "Reading'de Viktorya dönemi kentleriyle ilgili tarihî pasajlarda ve Listening'de derslerde geçebilir.",
+      "usageNote": "Viktorya dönemi belediyelerinde evsel çöpün toplanıp ayrıştırıldığı örgütlü çöp avlusunu ya da sistemi anlatan tarihî bir terimdir; «the Victorian dust-yard», «dust-yard system», «a municipal dust-yard» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a Victorian dust-yard",
+        "the dust-yard system",
+        "a municipal dust-yard"
+      ],
+      "synonyms": [
+        {
+          "word": "refuse yard",
+          "tr": "çöp toplama avlusu"
+        },
+        {
+          "word": "waste depot",
+          "tr": "atık deposu"
+        },
+        {
+          "word": "scavenging yard",
+          "tr": "çöp ayrıştırma avlusu"
+        },
+        {
+          "word": "dumping ground",
+          "tr": "atık döküm alanı"
+        },
+        {
+          "word": "rubbish tip",
+          "tr": "çöp döküm alanı"
+        }
+      ],
+      "caution": "«Dust-yard» tarihî ve kurumsal bir çöp toplama ve ayrıştırma sistemi ya da avlusudur; «rubbish tip» ve «dumping ground» ise modern ya da gelişigüzel çöp döküm alanlarını anlatır ve olumsuz ton taşır. Victoria dönemi kent temizliği anlatılırken «dust-yard» özgün ve doğru terimdir; güncel atık tesisleri için «waste depot» kullanılır.",
+      "ieltsExample": "The Victorian dust-yard sorted household rubbish into useful materials long before modern recycling schemes existed."
+    },
+    {
+      "id": "immortalize",
+      "word": "immortalize",
+      "pos": "FİİL",
+      "trMeaning": "ölümsüzleştirmek, unutulmaz kılmak",
+      "trExplanation": "Birini ya da bir şeyi çok uzun süre hatırlanacak hâle getirmektir.",
+      "enDefinition": "to make a person, event or place remembered for a very long time",
+      "example": {
+        "en": "The novelist immortalized the old industrial slums in one of his most famous books.",
+        "tr": "Romancı, en ünlü kitaplarından birinde eski sanayi gecekondularını ölümsüzleştirdi.",
+        "highlight": "immortalized"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir kişiyi veya yeri kalıcı biçimde ölümsüzleştirmeyi anlatan etkili bir fiil sağlar.",
+      "ieltsHow": "Speaking Part 2'de ünlü bir kişiyi anlatırken ve Reading'de edebiyat ve tarih metinlerinde geçer.",
+      "usageNote": "Bir kişiyi, yeri ya da olayı kalıcı biçimde hatırlanır kılmak anlamındaki geçişli fiildir; «immortalize somebody in a novel», «immortalized in verse» kalıplarıyla kullanılır. İngiliz İngilizcesinde «immortalise» yazımı da geçerlidir.",
+      "usageExamples": [
+        "immortalize a poet in verse",
+        "immortalized in a famous novel",
+        "immortalize a historic moment"
+      ],
+      "synonyms": [
+        {
+          "word": "commemorate",
+          "tr": "törenle anmak"
+        },
+        {
+          "word": "memorialize",
+          "tr": "anıtla ölümsüzleştirmek"
+        },
+        {
+          "word": "preserve for posterity",
+          "tr": "geleceğe aktarmak"
+        },
+        {
+          "word": "celebrate",
+          "tr": "yücelterek anmak"
+        },
+        {
+          "word": "enshrine",
+          "tr": "kutsayıp saklamak"
+        }
+      ],
+      "caution": "«Immortalize» bir kişi ya da anı sanat, edebiyat veya kayıt yoluyla ölümsüz kılmayı vurgular; «commemorate» ise anma töreni, plaket ya da anıtla saygı göstermeyi anlatır. «Preserve for posterity» daha genel bir koruma ifadesidir; bir romanın ya da tablonun bir kişiyi kalıcı kılmasından söz ederken «immortalize» en isabetli fiildir.",
+      "ieltsExample": "Charles Dickens immortalized the crowded slums of nineteenth-century London in his early novels."
+    },
+    {
+      "id": "spring-up-2",
+      "word": "spring up",
+      "pos": "İFADE",
+      "trMeaning": "bir anda ortaya çıkmak, türemek",
+      "trExplanation": "Aniden var olmaya başlamak, hızla ortaya çıkmaktır.",
+      "enDefinition": "to appear or come into existence suddenly and quickly",
+      "example": {
+        "en": "Informal settlements spring up around the city whenever housing is in short supply.",
+        "tr": "Konut sıkıntısı olduğunda şehrin çevresinde enformel yerleşimler bir anda ortaya çıkar.",
+        "highlight": "spring up"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Aniden ortaya çıkan yapıları veya yerleşimleri anlatan doğal bir phrasal verb sağlar.",
+      "ieltsHow": "Reading'de kentleşme metinlerinde ve Speaking Part 3'te şehirlerin değişiminden bahsederken kullanılır.",
+      "usageNote": "Aniden ve hızla ortaya çıkmak, türemek anlamında geçişsiz phrasal verb'dir; «spring up around», «spring up overnight», «new cafés spring up» kalıplarıyla kullanılır. Geçmiş zamanı «sprang up»dır.",
+      "usageExamples": [
+        "spring up overnight",
+        "spring up around the city",
+        "new shops spring up"
+      ],
+      "synonyms": [
+        {
+          "word": "crop up",
+          "tr": "beklenmedikçe türemek"
+        },
+        {
+          "word": "appear suddenly",
+          "tr": "bir anda belirmek"
+        },
+        {
+          "word": "emerge",
+          "tr": "ortaya çıkıvermek"
+        },
+        {
+          "word": "mushroom",
+          "tr": "mantar gibi çoğalmak"
+        },
+        {
+          "word": "pop up",
+          "tr": "hemen belirivermek"
+        }
+      ],
+      "caution": "«Spring up» özellikle yapılar, işletmeler ve yerleşimlerin kısa sürede ve beklenmedik biçimde ortaya çıkmasını anlatır; «appear» daha nötr ve geneldir. «Crop up» çoğunlukla sorun ve konuların beklenmedik biçimde ortaya çıkması için kullanılır; «mushroom» ise hızlı çoğalmayı abartan bir benzetmedir. «Spring up» en doğal ve orta tonlu seçenektir.",
+      "ieltsExample": "Cheap student flats and cafés have sprung up around the university campus in recent years."
+    },
+    {
+      "id": "filth",
+      "word": "filth",
+      "pos": "İSİM",
+      "trMeaning": "pislik, iğrenç kirlilik",
+      "trExplanation": "İğrenç derecede kirli olan madde ya da pisliktir.",
+      "enDefinition": "disgusting dirt or waste that makes a place extremely dirty",
+      "example": {
+        "en": "Residents complained that filth in the narrow alleys was spreading disease.",
+        "tr": "Sakinler, dar sokaklardaki pisliğin hastalık yaydığından şikâyet etti.",
+        "highlight": "filth"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kötü hijyen koşullarını güçlü ve betimleyici bir isimle anlatmayı sağlar.",
+      "ieltsHow": "Reading'de tarihî ve toplumsal metinlerde, Speaking Part 2'de bir yeri betimlerken geçebilir.",
+      "usageNote": "İğrenç derecede kirli madde, pislik ve atığı anlatan sayılamayan, güçlü olumsuz tonlu bir isimdir; «filth and squalor», «covered in filth», «filth in the streets» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "covered in filth",
+        "filth and squalor",
+        "filth in the alleys"
+      ],
+      "synonyms": [
+        {
+          "word": "grime",
+          "tr": "yapışkan kir"
+        },
+        {
+          "word": "dirt",
+          "tr": "yüzeysel kir"
+        },
+        {
+          "word": "muck",
+          "tr": "ıslak pislik"
+        },
+        {
+          "word": "squalor",
+          "tr": "sefalet ortamı"
+        },
+        {
+          "word": "contamination",
+          "tr": "yoğun kirlilik"
+        }
+      ],
+      "caution": "«Filth» son derece iğrenç ve yoğun bir kir ya da pislik anlamı taşır; «dirt» ise daha nötr ve gündelik kirdir. «Squalor» pislikle birlikte yoksulluk ve bakımsızlığın yarattığı sefalet ortamını anlatır; hastalık yayan iğrenç atıklardan söz ederken «filth» en güçlü sözcüktür. Resmî raporlarda «filth» yerine «grime» ya da «unhygienic conditions» tercih edilebilir.",
+      "ieltsExample": "Volunteers cleared tonnes of filth from the abandoned alley behind the market hall."
+    },
+    {
+      "id": "merchant",
+      "word": "merchant",
+      "pos": "İSİM",
+      "trMeaning": "tüccar, satıcı",
+      "trExplanation": "Geçimini mal alıp satarak, kâr amacıyla ticaret yaparak kazanan kişidir.",
+      "enDefinition": "a person whose business involves buying and selling goods for profit",
+      "example": {
+        "en": "Wealthy merchants built large houses along the river in the eighteenth century.",
+        "tr": "Varlıklı tüccarlar on sekizinci yüzyılda nehir boyunca büyük evler inşa ettirdi.",
+        "highlight": "merchants"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Ticaretle uğraşan kişileri anlatan tarihî ve ekonomi temalı metinlerde temel bir isimdir.",
+      "ieltsHow": "Reading'de kent tarihi ve ticaret metinlerinde, Listening'de tarih derslerinde geçer.",
+      "usageNote": "Mal alıp satarak kâr elde eden tüccarı, özellikle toptan ticaret yapan kişiyi anlatır; «wealthy merchants», «merchant ships», «wine merchant», «merchant class» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "wealthy merchants",
+        "merchant ships",
+        "a wine merchant"
+      ],
+      "synonyms": [
+        {
+          "word": "trader",
+          "tr": "genel tüccar"
+        },
+        {
+          "word": "dealer",
+          "tr": "belirli mal satıcısı"
+        },
+        {
+          "word": "businessman",
+          "tr": "iş insanı"
+        },
+        {
+          "word": "vendor",
+          "tr": "mal satıcısı"
+        },
+        {
+          "word": "wholesaler",
+          "tr": "toptan satıcı"
+        }
+      ],
+      "caution": "«Merchant» genellikle tarihî ya da uluslararası ölçekte alım satım yapan, toptan ticaretle uğraşan tüccarı anlatır; «shopkeeper» küçük bir dükkân işleten esnaftır. «Trader» daha genel ve güncel bir terimdir; «dealer» ise belirli bir malın (araba, sanat eseri) alım satımıyla uğraşan kişidir. Tarihî kent ticareti anlatılarında «merchant» en doğal sözcüktür.",
+      "ieltsExample": "Medieval merchants grew rich by trading wool and cloth with ports across the North Sea."
+    },
+    {
+      "id": "bug-2",
+      "word": "bug",
+      "pos": "İSİM",
+      "trMeaning": "böcek; yazılım hatası",
+      "trExplanation": "Çok küçük bir böcek ya da bir bilgisayar programındaki hata veya sorundur.",
+      "enDefinition": "a tiny insect, or a fault that stops a computer program working properly",
+      "example": {
+        "en": "Residents complained about bugs and rats in the neglected apartment block.",
+        "tr": "Sakinler, ihmal edilmiş apartman bloğundaki böcekler ve sıçanlardan şikâyet etti.",
+        "highlight": "bugs"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Günlük sorunları veya küçük canlıları anlatan samimi ve çok yönlü bir kelime sağlar.",
+      "ieltsHow": "Speaking Part 1'de teknoloji sorunlarından veya ev sorunlarından bahsederken ve Listening'de günlük diyaloglarda geçer.",
+      "usageNote": "Çok küçük böcek anlamındadır ve günlük dilde böcek için kullanılır; ayrıca bilgisayar yazılımındaki hatayı da ifade eder: «a stomach bug», «bugs and rats», «fix a software bug».",
+      "usageExamples": [
+        "a stomach bug",
+        "bugs and rats",
+        "fix a software bug"
+      ],
+      "synonyms": [
+        {
+          "word": "insect",
+          "tr": "küçük böcek"
+        },
+        {
+          "word": "pest",
+          "tr": "zararlı haşere"
+        },
+        {
+          "word": "fault",
+          "tr": "yazılım hatası"
+        },
+        {
+          "word": "glitch",
+          "tr": "küçük arıza"
+        },
+        {
+          "word": "germ",
+          "tr": "hastalık mikrobu"
+        }
+      ],
+      "caution": "«Bug» günlük ve samimi bir küçük böcek sözcüğüdür; bilimsel ya da resmî metinlerde «insect» tercih edilir. «Pest» zararlı böcek anlamında daha olumsuz bir ton taşır. Bilgisayar bağlamında «bug» yazılımdaki hatayı, «glitch» ise kısa süreli küçük aksaklığı anlatır; samimi konuşma ve dinleme metinlerinde «bug» çok doğaldır.",
+      "ieltsExample": "Tenants complained that bugs in the damp basement flats were making children ill."
+    },
+    {
+      "id": "cinder",
+      "word": "cinder",
+      "pos": "İSİM",
+      "trMeaning": "kül, kor, cüruf",
+      "trExplanation": "Yanmış odun ya da kömürden geriye kalan çok küçük parçadır.",
+      "enDefinition": "a small piece of partly burnt wood or coal left after a fire",
+      "example": {
+        "en": "A single glowing cinder from the stove set fire to the wooden floor.",
+        "tr": "Sobadan düşen tek bir kor parçası ahşap zemini tutuşturdu.",
+        "highlight": "cinder"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Soba ve kömürle ısınma gibi tarihî kent betimlemelerinde somut bir isim sağlar.",
+      "ieltsHow": "Reading'de tarihî ve edebî metinlerde, Listening'de geçmiş yaşamla ilgili konuşmalarda geçebilir.",
+      "usageNote": "Yandıktan sonra kısmen kömürleşmiş odun ya da kömür parçasını, koru anlatır; «a glowing cinder», «cinders and ash», «burnt cinders» kalıplarıyla özellikle tarihî ısınma ve yangın betimlemelerinde geçer.",
+      "usageExamples": [
+        "a glowing cinder",
+        "cinders and ash",
+        "burnt cinders"
+      ],
+      "synonyms": [
+        {
+          "word": "ember",
+          "tr": "yanan kor"
+        },
+        {
+          "word": "hot coal",
+          "tr": "alevli kömür"
+        },
+        {
+          "word": "ash",
+          "tr": "yanmış kül"
+        },
+        {
+          "word": "soot",
+          "tr": "siyah is"
+        },
+        {
+          "word": "clinker",
+          "tr": "yanmış cüruf"
+        }
+      ],
+      "caution": "«Cinder» kısmen yanmış küçük kömür ya da odun parçasıdır, «ember» ise hâlâ kor hâlinde parlayan ateş parçasıdır. «Ash» yanma sonrası kalan küldür, «cinder» değildir. Yangın çıkaran kor parçası için «glowing cinder» ya da «ember» doğru, tamamen yanıp kül olmuş artık için «ash» doğrudur.",
+      "ieltsExample": "In Victorian tenements, a single cinder falling from a coal stove could start a deadly fire."
+    },
+    {
+      "id": "notorious",
+      "word": "notorious",
+      "pos": "SIFAT",
+      "trMeaning": "kötü şöhretli, adı çıkmış",
+      "trExplanation": "Kötü bir şey veya davranışla ünlü olan, bu yönüyle tanınan yerdir.",
+      "enDefinition": "well known for something bad or undesirable",
+      "example": {
+        "en": "The district was notorious for its overcrowded slums and high crime rates.",
+        "tr": "Bölge, aşırı kalabalık gecekonduları ve yüksek suç oranlarıyla kötü bir şöhrete sahipti.",
+        "highlight": "notorious"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kötü bir şöhreti vurgulayan güçlü ve akademik bir sıfat sunar.",
+      "ieltsHow": "Writing Task 2'de sorunlu bölgeleri anlatırken ve Reading'de haber ve kent metinlerinde sık geçer.",
+      "usageNote": "Kötü ya da istenmeyen bir şeyle tanınan, adı çıkmış anlamındaki sıfattır; neredeyse her zaman «notorious for» edatıyla ve yüklem konumunda kullanılır: «the area was notorious for crime».",
+      "usageExamples": [
+        "notorious for its slums",
+        "a notorious crime hotspot",
+        "notorious for corruption"
+      ],
+      "synonyms": [
+        {
+          "word": "infamous",
+          "tr": "kötü şöhretli"
+        },
+        {
+          "word": "ill-famed",
+          "tr": "adı çıkmış"
+        },
+        {
+          "word": "disreputable",
+          "tr": "kötü tanınmış"
+        },
+        {
+          "word": "scandalous",
+          "tr": "skandal yaratan"
+        },
+        {
+          "word": "unsavoury",
+          "tr": "hoş olmayan"
+        }
+      ],
+      "caution": "«Notorious» ünün olumsuz ve genellikle ahlaki açıdan kötü bir özellikten kaynaklandığını vurgular; «famous» ise olumlu ya da nötr ünü belirtir ve ikisi asla birbirinin yerine kullanılmamalıdır. «Infamous» daha da güçlü bir kötü şöhret ve rezillik tonu taşır; suç, kirlilik ve kötü koşullarla anılan yerler için «notorious» standart seçimdir.",
+      "ieltsExample": "The district was once notorious for its crime rate but has since become a thriving arts hub."
+    },
+    {
+      "id": "hereditary",
+      "word": "hereditary",
+      "pos": "SIFAT",
+      "trMeaning": "kalıtsal, irsi",
+      "trExplanation": "Bir özellik ya da hastalığın anne babadan çocuğa geçmesini tanımlar.",
+      "enDefinition": "describes a trait or illness passed down from parents to their children",
+      "example": {
+        "en": "Scientists studied whether the illness was hereditary or caused by poor living conditions.",
+        "tr": "Bilim insanları, hastalığın kalıtsal mı yoksa kötü yaşam koşullarından mı kaynaklandığını araştırdı.",
+        "highlight": "hereditary"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kalıtım yoluyla geçen özellikleri bilimsel ve akademik bir dille ifade etmeyi sağlar.",
+      "ieltsHow": "Reading'de bilim ve sağlık metinlerinde, Writing Task 2'de doğa-yetiştirme tartışmalarında geçebilir.",
+      "usageNote": "Anne babadan çocuğa geçen genetik özellik ya da hastalıkları anlatan sıfattır; «a hereditary disease», «hereditary factors», «a hereditary predisposition» kalıplarıyla tıp ve biyoloji metinlerinde kullanılır.",
+      "usageExamples": [
+        "a hereditary disease",
+        "hereditary factors",
+        "a hereditary predisposition"
+      ],
+      "synonyms": [
+        {
+          "word": "genetic",
+          "tr": "kalıtımsal genetik"
+        },
+        {
+          "word": "inherited",
+          "tr": "soydan geçen"
+        },
+        {
+          "word": "inborn",
+          "tr": "doğuştan gelen"
+        },
+        {
+          "word": "familial",
+          "tr": "aileden geçen"
+        },
+        {
+          "word": "heritable",
+          "tr": "kalıtımla geçen"
+        }
+      ],
+      "caution": "«Hereditary» özellikle anne babadan çocuğa aktarılan hastalık ve özellikleri anlatır; «genetic» genlerin tümüyle ilgilidir ve kalıtım yoluyla geçiş şartı taşımaz. «Inborn» doğuştan var olan anlamındadır, sonraki kuşaklara geçtiğini söylemez. Bir hastalığın aile soyunda aktarıldığını vurgulamak için «hereditary» ya da «inherited» en doğrudur.",
+      "ieltsExample": "Medical researchers are still debating whether the condition is mainly hereditary or shaped by environment."
+    },
+    {
+      "id": "of-the-first-order",
+      "word": "of the first order",
+      "pos": "İFADE",
+      "trMeaning": "birinci dereceden, son derece önemli",
+      "trExplanation": "Çok önemli ya da kendi türünde dikkate değer, birinci sınıf olan şeydir.",
+      "enDefinition": "extremely important or significant; of the highest level of its kind",
+      "example": {
+        "en": "The lack of clean water in the slum is a public health problem of the first order.",
+        "tr": "Gecekonduda temiz su eksikliği, birinci dereceden bir halk sağlığı sorunudur.",
+        "highlight": "of the first order"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir sorunun olağanüstü önemini vurgulayan ileri düzey ve etkili bir ifade sunar.",
+      "ieltsHow": "Writing Task 2'de önemli sorunları tanımlarken ve Reading'de köşe yazılarında geçebilir.",
+      "usageNote": "Bir şeyin son derece önemli, en üst düzeyde olduğunu vurgulayan resmî ve biraz eski tonda bir kalıptır; genellikle isimden sonra gelir: «a problem of the first order», «a talent of the first order».",
+      "usageExamples": [
+        "a problem of the first order",
+        "a challenge of the first order",
+        "an achievement of the first order"
+      ],
+      "synonyms": [
+        {
+          "word": "of the highest importance",
+          "tr": "en yüksek önemde"
+        },
+        {
+          "word": "first-rate",
+          "tr": "birinci sınıf"
+        },
+        {
+          "word": "paramount",
+          "tr": "son derece önemli"
+        },
+        {
+          "word": "top priority",
+          "tr": "en öncelikli iş"
+        },
+        {
+          "word": "pre-eminent",
+          "tr": "üstün nitelikli"
+        }
+      ],
+      "caution": "«Of the first order» bir sorunun ya da niteliğin olağanüstü büyüklüğünü ve önemini vurgulayan edebî ve resmî bir kalıptır; «first-rate» ise daha çok niteliğin mükemmelliğini övmek için kullanılır. «Paramount» sıfat olarak doğrudan isimden önce gelir; resmî rapor dilinde «a problem of the first order» güçlü ve yerleşik bir kalıptır.",
+      "ieltsExample": "Managing the city's ageing water infrastructure is a challenge of the first order for the next mayor."
+    },
+    {
+      "id": "in-the-eyes-of-somebody",
+      "word": "in the eyes of somebody",
+      "pos": "İFADE",
+      "trMeaning": "birinin gözünde, birinin görüşüne göre",
+      "trExplanation": "Bir durumun ya da kişinin başka birinin fikrine veya bakış açısına göre nasıl göründüğüdür.",
+      "enDefinition": "in the opinion or judgement of a particular person or group",
+      "example": {
+        "en": "In the eyes of many residents, the new shopping centre has destroyed the neighbourhood's character.",
+        "tr": "Birçok sakinin gözünde yeni alışveriş merkezi, mahallenin dokusunu yok etti.",
+        "highlight": "In the eyes of"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir konuya farklı bir bakış açısından bakmayı doğal ve akıcı bir ifadeyle sağlar.",
+      "ieltsHow": "Writing Task 2'de karşıt görüşleri sunarken ve Speaking Part 3'te toplumsal algıları tartışırken kullanılır.",
+      "usageNote": "Bir kişi ya da grubun görüşüne, yargısına göre anlamına gelen resmî kalıptır; cümlede genellikle başta ya da sonra gelir: «in the eyes of the law», «in the eyes of many residents».",
+      "usageExamples": [
+        "in the eyes of the law",
+        "in the eyes of local residents",
+        "in the eyes of the public"
+      ],
+      "synonyms": [
+        {
+          "word": "from the perspective of",
+          "tr": "bakış açısından"
+        },
+        {
+          "word": "according to",
+          "tr": "göre, uyarınca"
+        },
+        {
+          "word": "in the view of",
+          "tr": "görüşüne göre"
+        },
+        {
+          "word": "as seen by",
+          "tr": "tarafından görüldüğü gibi"
+        },
+        {
+          "word": "in the opinion of",
+          "tr": "kanısına göre"
+        }
+      ],
+      "caution": "«In the eyes of somebody» bir kişi ya da topluluğun değer yargısını ve bakış açısını vurgulayan resmî bir kalıptır; «according to» ise kaynağı nötr biçimde belirtir ve yargı tonu taşımaz. «From the perspective of» daha analitik bir bakış açısını anlatır; bir grubun bir olguyu nasıl değerlendirdiğini anlatırken «in the eyes of residents» çok doğal ve etkileyicidir.",
+      "ieltsExample": "In the eyes of many older residents, the new high-rises have erased the neighbourhood's traditional character."
+    },
+    {
+      "id": "incinerator",
+      "word": "incinerator",
+      "pos": "İSİM",
+      "trMeaning": "atık yakma fırını",
+      "trExplanation": "Atık maddeleri yakmak için kullanılan düzeneğe veya tesise verilen addır.",
+      "enDefinition": "a facility or device designed to burn waste materials at high temperatures",
+      "example": {
+        "en": "The city built a modern incinerator to burn rubbish and generate electricity from it.",
+        "tr": "Şehir, çöpü yakıp ondan elektrik üretmek için modern bir atık yakma tesisi kurdu.",
+        "highlight": "incinerator"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Atık yönetimi ve enerji üretimiyle ilgili çevre metinlerinde isabetli bir teknik terim sağlar.",
+      "ieltsHow": "Reading'de çevre ve atık yönetimi pasajlarında, Writing Task 2'de atık çözümlerini tartışırken geçer.",
+      "usageNote": "Atıkları yüksek sıcaklıkta yakarak yok eden tesisi ya da fırını anlatan sayılabilir isimdir; «waste incinerator», «a modern incinerator», «incinerator ash», «incinerator plant» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a waste incinerator",
+        "incinerator ash",
+        "a modern incinerator"
+      ],
+      "synonyms": [
+        {
+          "word": "waste-to-energy plant",
+          "tr": "atıktan enerji tesisi"
+        },
+        {
+          "word": "waste burning facility",
+          "tr": "atık yakma tesisi"
+        },
+        {
+          "word": "furnace",
+          "tr": "endüstriyel fırın"
+        },
+        {
+          "word": "burner",
+          "tr": "atık yakıcı"
+        },
+        {
+          "word": "kiln",
+          "tr": "yüksek ısılı fırın"
+        }
+      ],
+      "caution": "«Incinerator» evsel ya da sanayi atığını yüksek sıcaklıkta yakmak üzere tasarlanmış tesistir; «furnace» ve «kiln» ise ısıtma, eritme ya da pişirme amaçlı genel fırınlardır. «Crematorium» yalnızca insan cenazelerini yakan tesise denir; belediye atıklarını yakan tesis için «incinerator» ya da «waste-to-energy plant» doğru terimdir.",
+      "ieltsExample": "The proposed incinerator could burn most of the city's rubbish and generate electricity for thousands of homes."
+    }
+  ]
+}

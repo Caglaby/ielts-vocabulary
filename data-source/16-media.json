@@ -1,0 +1,2300 @@
+{
+  "lesson": 16,
+  "id": "media",
+  "title": "Media",
+  "description": "Vocabulary about news, media influence and the information people receive every day.",
+  "words": [
+    {
+      "id": "author",
+      "word": "author",
+      "pos": "İSİM",
+      "trMeaning": "yazar, eser sahibi",
+      "trExplanation": "Kitap, makale ya da oyun gibi bir yazılı eseri kaleme alan kişidir.",
+      "enDefinition": "the person who writes a book, article, play, or other written work",
+      "example": {
+        "en": "The author of the article argued that social media companies should be held responsible for false information.",
+        "tr": "Makalenin yazarı, sosyal medya şirketlerinin yanlış bilgilerden sorumlu tutulması gerektiğini savundu.",
+        "highlight": "author"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Kaynak belirtirken ve metinlerdeki kişileri tanıtırken kullanılan temel ve işlevsel bir akademik kelimedir.",
+      "ieltsHow": "Reading'de metin kaynağını anlamada, Speaking Part 1'de kitap ve okuma sorularında ve Writing Task 2'de bir görüşe atıf yaparken kullanılır.",
+      "usageNote": "Bir kitabın, makalenin veya diğer yazılı eserin yaratıcısını anlatan resmî isimdir; «the author of the article», «best-selling author» ve «co-author» gibi kalıplarla akademik metinlerde kaynak belirtirken kullanılır.",
+      "usageExamples": [
+        "author of the article",
+        "best-selling author of thrillers",
+        "cite the original author"
+      ],
+      "synonyms": [
+        {
+          "word": "writer",
+          "tr": "yazar, kalem erbabı"
+        },
+        {
+          "word": "creator",
+          "tr": "eserin yaratıcısı"
+        },
+        {
+          "word": "originator",
+          "tr": "özgün fikrin sahibi"
+        },
+        {
+          "word": "novelist",
+          "tr": "roman yazarı"
+        },
+        {
+          "word": "biographer",
+          "tr": "biyografi yazarı"
+        }
+      ],
+      "caution": "«Author» bir eserin sahibi ve sorumlusu olan kişiyi anlatır ve akademik atıflarda «writer»dan daha resmî ve kesindir; «writer» geçimini yazarlıkla sağlayan ya da yazma eylemini yapan kişiyi vurgular, «originator» ise özgün fikri ilk ortaya atan kişiye işaret eder. Makale, kitap veya raporun sahibini belirtirken «the author of...» en uygun ifadedir.",
+      "ieltsExample": "The author of the report claims that social media platforms have failed to protect young users from harmful content."
+    },
+    {
+      "id": "bias",
+      "word": "bias",
+      "pos": "İSİM",
+      "trMeaning": "önyargı, taraflılık, yanlılık",
+      "trExplanation": "Bir kişiyi, grubu ya da fikri diğerine haksız biçimde tercih etme eğilimidir.",
+      "enDefinition": "an unfair preference for or against a person, group, or idea that affects judgment",
+      "example": {
+        "en": "The report was criticized for showing a clear bias in favour of the ruling party.",
+        "tr": "Rapor, iktidar partisinin lehine açık bir taraflılık göstermesi nedeniyle eleştirildi.",
+        "highlight": "bias"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Medya tarafsızlığı ve önyargı konularını tartışırken kullanılan kilit bir akademik kelimedir.",
+      "ieltsHow": "Writing Task 2'de haber kaynaklarının tarafsızlığını değerlendirirken, Reading'de medya temalı metinlerde ve Speaking Part 3'te medyanın etkisi sorularında geçer.",
+      "usageNote": "Bir kişi, grup ya da fikir lehine ya da aleyhine adaletsiz bir eğilimi anlatan isimdir; «bias in favour of/against», «political bias» ve «show/have a bias» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "political bias in news reports",
+        "bias in favour of the government",
+        "accused of clear bias"
+      ],
+      "synonyms": [
+        {
+          "word": "prejudice",
+          "tr": "önyargı, peşin hüküm"
+        },
+        {
+          "word": "partiality",
+          "tr": "taraflılık, yan tutma"
+        },
+        {
+          "word": "favouritism",
+          "tr": "kayırma, taraf tutma"
+        },
+        {
+          "word": "slant",
+          "tr": "bakış açısı sapması"
+        },
+        {
+          "word": "leaning",
+          "tr": "eğilim, meyil"
+        }
+      ],
+      "caution": "«Bias» bir kişinin ya da kurumun yargısını etkileyen tek yönlü eğilimi anlatır ve medya, araştırma ve yargı bağlamlarında nötr bir terimdir; «prejudice» daha güçlü bir duygusal ön yargıyı, «slant» ise haberin belirli bir bakış açısıyla sunulmasını vurgular. Haber kaynaklarının tarafsızlığını değerlendirirken «bias» en temel akademik terimdir.",
+      "ieltsExample": "Media regulators should require news outlets to disclose any political bias that might influence their reporting."
+    },
+    {
+      "id": "censorship",
+      "word": "censorship",
+      "pos": "İSİM",
+      "trMeaning": "sansür, yasaklama",
+      "trExplanation": "Kitapların, filmlerin ya da haberlerin belirli bölümlerinin çıkarılması veya yasaklanması işlemidir.",
+      "enDefinition": "the practice of removing or banning parts of books, films, or news reports",
+      "example": {
+        "en": "Journalists protested against strict censorship that prevented them from reporting on the protests.",
+        "tr": "Gazeteciler, protestoları haber yapmalarını engelleyen sıkı sansürü protesto etti.",
+        "highlight": "censorship"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "İfade özgürlüğü ve medya denetimi tartışmalarında güçlü bir argüman kurmayı sağlayan anahtar kelimedir.",
+      "ieltsHow": "Writing Task 2'de medya üzerindeki devlet denetimini tartışırken, Reading'de siyaset ve basın özgürlüğü metinlerinde ve Speaking Part 3'te sansür sorularında geçer.",
+      "usageNote": "Kitapların, filmlerin veya haberlerin belirli bölümlerinin çıkarılması ya da yasaklanması uygulamasını anlatan sayılamaz isimdir; «strict/state/media censorship», «impose censorship» ve «censorship of the press» kalıplarıyla geçer.",
+      "usageExamples": [
+        "strict government censorship",
+        "impose media censorship",
+        "censorship of online content"
+      ],
+      "synonyms": [
+        {
+          "word": "suppression",
+          "tr": "bastırma, engelleme"
+        },
+        {
+          "word": "restriction",
+          "tr": "kısıtlama, sınırlama"
+        },
+        {
+          "word": "blackout",
+          "tr": "haber karartması"
+        },
+        {
+          "word": "thought control",
+          "tr": "düşünce denetimi"
+        },
+        {
+          "word": "banning",
+          "tr": "yasaklama, men etme"
+        }
+      ],
+      "caution": "«Censorship» medya ve sanat içeriğinin otorite tarafından sistematik biçimde denetlenip kısıtlanmasını anlatır; «ban» tek bir eserin veya yayının yasaklanmasıdır, «suppression» ise bilgi ya da muhalefetin güç kullanılarak bastırılmasını vurgular. Basın özgürlüğü ve ifade özgürlüğü tartışmalarında «censorship» en yerleşik terimdir.",
+      "ieltsExample": "Excessive censorship of the internet may protect some citizens from harmful content, but it also limits access to independent information."
+    },
+    {
+      "id": "current-affairs",
+      "word": "current affairs",
+      "pos": "İFADE",
+      "trMeaning": "güncel olaylar, güncel haberler",
+      "trExplanation": "Şu anda meydana gelen, özellikle siyasi ve toplumsal olaylarla ilgili haberlerdir.",
+      "enDefinition": "news and discussion about political and social events that are happening right now",
+      "example": {
+        "en": "Watching programmes about current affairs helps young people understand what is happening in their country.",
+        "tr": "Güncel olaylarla ilgili programlar izlemek, gençlerin ülkelerinde neler olup bittiğini anlamasına yardımcı olur.",
+        "highlight": "current affairs"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Haber ve güncel konular hakkında konuşurken doğal ve konuya uygun bir ifade kullanmayı sağlar.",
+      "ieltsHow": "Speaking Part 1'de haberleri nasıl takip ettiğin sorulduğunda, Speaking Part 3'te medya alışkanlıklarını tartışırken ve Listening'de radyo programlarında geçer.",
+      "usageNote": "Şu anda yaşanan siyasi ve toplumsal olaylarla ilgili haberleri anlatan çoğul ifadedir; «current affairs programmes», «discuss current affairs» ve «keep up with current affairs» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "keep up with current affairs",
+        "current affairs programmes on television",
+        "discuss current affairs in class"
+      ],
+      "synonyms": [
+        {
+          "word": "current events",
+          "tr": "güncel olaylar"
+        },
+        {
+          "word": "the news",
+          "tr": "haberler, gündem"
+        },
+        {
+          "word": "topical issues",
+          "tr": "güncel konular"
+        },
+        {
+          "word": "hard news",
+          "tr": "ciddi güncel haberler"
+        },
+        {
+          "word": "world affairs",
+          "tr": "dünya gündemi"
+        }
+      ],
+      "caution": "«Current affairs» özellikle siyaset, ekonomi ve toplumla ilgili ciddi güncel gelişmeleri ve bunların tartışıldığı programları anlatır; «current events» daha çok tek tek olayları, «the news» ise genel haber bütününü ifade eder. Haber programları ve ciddi gündem tartışmaları bağlamında «current affairs» daha profesyonel bir terimdir.",
+      "ieltsExample": "Following current affairs regularly helps young people understand how political decisions affect their daily lives."
+    },
+    {
+      "id": "expos",
+      "word": "exposé",
+      "pos": "İSİM",
+      "trMeaning": "ifşa eden haber, teşhir yazısı",
+      "trExplanation": "Özellikle şok edici ya da gizli tutulmuş gerçekleri kamuya açıklayan haber veya rapordur.",
+      "enDefinition": "a report that reveals shocking or hidden facts about a situation to the public",
+      "example": {
+        "en": "The newspaper published a shocking exposé about how factory owners were exploiting child workers.",
+        "tr": "Gazete, fabrika sahiplerinin çocuk işçileri nasıl sömürdüğüne dair şok edici bir teşhir haberi yayımladı.",
+        "highlight": "exposé"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Araştırmacı gazeteciliğin gücünü anlatan ileri düzey bu kelime, medya temalı metinlerde anlamayı derinleştirir.",
+      "ieltsHow": "Reading'de araştırmacı gazetecilik ve skandal metinlerinde, Speaking Part 2'de bir haber anlatırken ve Speaking Part 3'te medyanın rolünü tartışırken kullanılabilir.",
+      "usageNote": "Gizli kalmış skandal ya da usulsüzlükleri kamuoyuna açıklayan araştırmacı haberi veya raporu anlatan isimdir (Fransızcadan gelen «exposé» son hece vurgulu okunur); «a shocking exposé of corruption» ve «publish an exposé» kalıplarıyla geçer.",
+      "usageExamples": [
+        "shocking exposé of corruption",
+        "publish a political exposé",
+        "investigative exposé reveals scandal"
+      ],
+      "synonyms": [
+        {
+          "word": "revelation",
+          "tr": "ifşa, açığa çıkarma"
+        },
+        {
+          "word": "uncovering",
+          "tr": "ortaya çıkarma, ifşaat"
+        },
+        {
+          "word": "disclosure",
+          "tr": "açıklama, ifşa"
+        },
+        {
+          "word": "investigative report",
+          "tr": "araştırmacı haber"
+        }
+      ],
+      "caution": "«Exposé» gizli kalmış skandalı belgelerle ortaya koyan hazır bir haber ya da raporu anlatır; «revelation» beklenmedik bir gerçeğin açığa çıkmasıdır, «disclosure» ise daha nötr ve resmî bir açıklamayı ifade eder. Gazeteciliğin skandalı belgeleyerek teşhir ettiği haber türünü adlandırırken «exposé» en keskin terimdir.",
+      "ieltsExample": "The magazine's exposé on illegal waste dumping forced the government to launch an immediate investigation."
+    },
+    {
+      "id": "exposure",
+      "word": "exposure",
+      "pos": "İSİM",
+      "trMeaning": "medyada görünürlük, kamuoyu ilgisi",
+      "trExplanation": "Bir kişinin ya da şeyin gazete, televizyon gibi medya araçlarında gördüğü ilgi ya da dikkattir.",
+      "enDefinition": "the attention or publicity that someone or something receives from newspapers, television, and other media",
+      "example": {
+        "en": "The scandal gave the young politician far more media exposure than he had ever expected.",
+        "tr": "Skandal, genç politikacıya beklediğinden çok daha fazla medyada görünürlük kazandırdı.",
+        "highlight": "exposure"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Medyanın kişilere veya ürünlere sağladığı ilgiyi anlatan bu kelime, reklam ve ünlü kültürü tartışmalarında işe yarar.",
+      "ieltsHow": "Writing Task 2'de medyanın ünlüler üzerindeki etkisini veya reklamcılığı tartışırken, Reading'de medya metinlerinde ve Speaking Part 3'te geçer.",
+      "usageNote": "Bu derste bir kişinin veya şeyin medyada gördüğü ilgi ve görünürlük anlamındadır; «media exposure», «gain/receive exposure» ve «brand exposure» kalıplarıyla kullanılır ve sayılamaz isimdir.",
+      "usageExamples": [
+        "gain valuable media exposure",
+        "constant exposure to advertising",
+        "increase brand exposure online"
+      ],
+      "synonyms": [
+        {
+          "word": "publicity",
+          "tr": "tanıtım, kamuoyu ilgisi"
+        },
+        {
+          "word": "visibility",
+          "tr": "görünürlük, bilinirlik"
+        },
+        {
+          "word": "attention",
+          "tr": "ilgi, dikkat"
+        },
+        {
+          "word": "coverage",
+          "tr": "haber kapsamı"
+        },
+        {
+          "word": "limelight",
+          "tr": "ilgi odağı, şöhret ışığı"
+        }
+      ],
+      "caution": "«Exposure» medyanın bir kişi ya da ürüne sağladığı görünürlüğü anlatır ve olumlu ya da olumsuz olabilir; «publicity» genellikle kasıtlı tanıtımı ve halkla ilişkiler çalışmasını ima eder, «coverage» ise haberlerin belirli bir olayı ele alış biçimini vurgular. Reklam, ünlü kültürü ve marka görünürlüğü tartışmalarında «media exposure» çok doğal bir eşdizimdir.",
+      "ieltsExample": "Young influencers often seek media exposure without considering how it might affect their privacy and mental health."
+    },
+    {
+      "id": "free-press",
+      "word": "free press",
+      "pos": "İFADE",
+      "trMeaning": "özgür basın",
+      "trExplanation": "Hükümetin müdahalesi ya da sansürü olmadan çalışabilen basın kuruluşlarını ifade eder.",
+      "enDefinition": "newspapers and journalists that can report the news without government control or censorship",
+      "example": {
+        "en": "A strong free press is essential for holding politicians accountable and protecting democracy.",
+        "tr": "Güçlü bir özgür basın, politikacıları hesap vermeye zorlamak ve demokrasiyi korumak için şarttır.",
+        "highlight": "free press"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Demokrasi, basın özgürlüğü ve hesap verebilirlik tartışmalarında güçlü ve anlam yüklü bir ifadedir.",
+      "ieltsHow": "Writing Task 2'de basın özgürlüğünün önemini savunurken, Speaking Part 3'te medya ve iktidar ilişkisini tartışırken ve Reading'de siyaset metinlerinde geçer.",
+      "usageNote": "Hükümet denetimi veya sansürü olmadan çalışabilen basın kuruluşlarını anlatan ifadedir; genellikle «a free press», «freedom of the press» ve «a strong/independent free press» kalıplarıyla demokrasi tartışmalarında geçer.",
+      "usageExamples": [
+        "a strong free press",
+        "protect the free press",
+        "free press holds politicians accountable"
+      ],
+      "synonyms": [
+        {
+          "word": "independent media",
+          "tr": "bağımsız medya"
+        },
+        {
+          "word": "freedom of the press",
+          "tr": "basın özgürlüğü"
+        },
+        {
+          "word": "uncensored journalism",
+          "tr": "sansürsüz gazetecilik"
+        },
+        {
+          "word": "unrestricted press",
+          "tr": "kısıtlanmamış basın"
+        },
+        {
+          "word": "fourth estate",
+          "tr": "dördüncü kuvvet"
+        }
+      ],
+      "caution": "«Free press» sansürden bağımsız çalışan basın kuruluşlarını anlatır; «freedom of the press» bu özgürlüğün hukuki ve ilkesel adıdır, «independent media» ise özellikle siyasi ve ticari çıkar gruplarından bağımsızlığı vurgular. Demokraside basının denetim işlevini savunurken «a free press» güçlü ve yaygın bir ifadedir.",
+      "ieltsExample": "Without a free press, citizens would have little reliable information about how their leaders use public money."
+    },
+    {
+      "id": "ideology",
+      "word": "ideology",
+      "pos": "İSİM",
+      "trMeaning": "ideoloji, dünya görüşü",
+      "trExplanation": "Bir grubun veya siyasi partinin sahip olduğu fikirler ve inançlar bütünüdür.",
+      "enDefinition": "a set of ideas and beliefs shared by a political party, group, or society",
+      "example": {
+        "en": "The newspaper's editorial page clearly reflects the ideology of its conservative owner.",
+        "tr": "Gazetenin başyazı sayfası, muhafazakâr sahibinin ideolojisini açıkça yansıtıyor.",
+        "highlight": "ideology"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Siyasi ve toplumsal görüşleri adlandıran bu kelime, medya ve siyaset temalı metinlerde üst düzey bir ifade sunar.",
+      "ieltsHow": "Reading'de siyaset ve medya metinlerinde, Writing Task 2'de medyanın siyasi görüşleri nasıl şekillendirdiğini yazarken ve Speaking Part 3'te geçer.",
+      "usageNote": "Bir siyasi parti, grup veya toplum tarafından paylaşılan fikir ve inanç sistemini anlatan isimdir; «political ideology», «conservative/liberal ideology» ve «ideology of the party» kalıplarıyla geçer.",
+      "usageExamples": [
+        "political ideology shapes news coverage",
+        "conservative ideology of the newspaper",
+        "challenge dominant political ideology"
+      ],
+      "synonyms": [
+        {
+          "word": "doctrine",
+          "tr": "öğreti, doktrin"
+        },
+        {
+          "word": "creed",
+          "tr": "inanç sistemi, akide"
+        },
+        {
+          "word": "worldview",
+          "tr": "dünya görüşü"
+        },
+        {
+          "word": "belief system",
+          "tr": "inanç sistemi"
+        },
+        {
+          "word": "dogma",
+          "tr": "kemikleşmiş öğreti"
+        }
+      ],
+      "caution": "«Ideology» özellikle siyasi ve toplumsal yapıyı şekillendiren organize fikir ve inanç bütününü anlatır; «worldview» bireyin dünyayı algılama biçimidir, «doctrine» ise bir öğretinin resmî ilkelerini vurgular. Medyanın siyasi duruşunu veya bir partinin düşünce sistemini açıklarken «ideology» en uygun terimdir.",
+      "ieltsExample": "A newspaper owned by a wealthy businessman may reflect the ideology of its owner rather than its readers' views."
+    },
+    {
+      "id": "mass-media",
+      "word": "mass media",
+      "pos": "İFADE",
+      "trMeaning": "kitle iletişim araçları, kitle medyası",
+      "trExplanation": "Gazete, televizyon, radyo ve internet gibi geniş kitlelere ulaşan iletişim araçlarının tümüdür.",
+      "enDefinition": "newspapers, television, radio, and the internet, seen as a group reaching large audiences",
+      "example": {
+        "en": "The mass media play a powerful role in shaping public opinion about important political issues.",
+        "tr": "Kitle iletişim araçları, önemli siyasi konularda kamuoyunu şekillendirmede güçlü bir rol oynar.",
+        "highlight": "mass media"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Televizyon, gazete ve internetin toplu etkisini tek bir ifadeyle anlatarak akademik yazıda kısalık ve netlik sağlar.",
+      "ieltsHow": "Writing Task 2'de medyanın toplum üzerindeki etkisini yazarken, Speaking Part 3'te medya türlerini tartışırken ve Reading'de iletişim metinlerinde geçer.",
+      "usageNote": "Gazete, televizyon, radyo ve internet gibi geniş kitlelere aynı anda ulaşan iletişim araçlarının tümünü anlatan ifadedir; «the mass media» biçiminde çoğul fiille kullanılır («the mass media play/have...»).",
+      "usageExamples": [
+        "influence of the mass media",
+        "mass media shape public opinion",
+        "mass media coverage of elections"
+      ],
+      "synonyms": [
+        {
+          "word": "the media",
+          "tr": "medya, basın yayın"
+        },
+        {
+          "word": "broadcasting",
+          "tr": "radyo-televizyon yayıncılığı"
+        },
+        {
+          "word": "the press",
+          "tr": "yazılı basın"
+        },
+        {
+          "word": "electronic media",
+          "tr": "elektronik medya"
+        },
+        {
+          "word": "communication channels",
+          "tr": "iletişim kanalları"
+        }
+      ],
+      "caution": "«Mass media» gazete, TV, radyo ve internetin oluşturduğu kolektif gücü tek bir kavram olarak anlatır; «the media» daha genel ve gündelik bir terimdir, «the press» ise yalnızca yazılı ve gazetecilik basınını kapsar. Kitle iletişim araçlarının toplum üzerindeki toplu etkisini vurgularken «the mass media» akademik yazıda daha güçlü bir ifadedir.",
+      "ieltsExample": "The mass media have enormous power to shape public opinion during election campaigns."
+    },
+    {
+      "id": "newsstand",
+      "word": "newsstand",
+      "pos": "İSİM",
+      "trMeaning": "gazete bayii, gazete büfesi",
+      "trExplanation": "Gazete ve dergilerin satıldığı küçük satış yeri ya da büfesidir.",
+      "enDefinition": "a small shop or stand where newspapers and magazines are sold to the public",
+      "example": {
+        "en": "He buys a newspaper from the newsstand near the station every morning before work.",
+        "tr": "Her sabah işe gitmeden önce istasyon yakınındaki gazete büfesinden bir gazete alır.",
+        "highlight": "newsstand"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Günlük yaşam ve şehir tasvirlerinde kullanılan somut bir isim olup konuşmada doğallık kazandırır.",
+      "ieltsHow": "Speaking Part 1'de gazete okuma alışkanlıkların sorulduğunda, Listening'de yön tarifi ve alışveriş diyaloglarında ve Reading'de kısa öykülerde geçer.",
+      "usageNote": "Gazete ve dergilerin satıldığı küçük büfe veya tezgâhı anlatan somut bir isimdir; «buy a paper at a newsstand» ve «newsstand near the station» kalıplarıyla günlük ve şehir tasvirlerinde geçer.",
+      "usageExamples": [
+        "buy a magazine at a newsstand",
+        "newsstand near the station",
+        "street-corner newsstand sells papers"
+      ],
+      "synonyms": [
+        {
+          "word": "kiosk",
+          "tr": "küçük satış büfesi"
+        },
+        {
+          "word": "newsagent",
+          "tr": "gazete bayii"
+        },
+        {
+          "word": "stall",
+          "tr": "tezgâh, satış yeri"
+        },
+        {
+          "word": "booth",
+          "tr": "küçük büfe"
+        },
+        {
+          "word": "paper shop",
+          "tr": "gazete dükkânı"
+        }
+      ],
+      "caution": "«Newsstand» özellikle sokakta veya istasyon gibi kalabalık noktalarda gazete ve dergi satan küçük bir tezgâh veya büfeyi anlatır; «kiosk» daha çok küçük büfe anlamına gelir ve başka ürünler de satabilir, «newsagent» ise İngiliz İngilizcesinde gazete bayisinin kendisini ifade eder. Bir şehirde gazete alınacak yeri betimlerken «newsstand» en açık ve doğal terimdir.",
+      "ieltsExample": "Although many commuters now read news on their phones, the small newsstand outside the station still attracts loyal customers."
+    },
+    {
+      "id": "paparazzi",
+      "word": "paparazzi",
+      "pos": "İSİM",
+      "trMeaning": "paparazziler, ünlü takipçisi fotoğrafçılar",
+      "trExplanation": "Ünlüleri takip ederek fotoğraflarını çeken ve bunları gazetelere satan fotoğrafçılardır.",
+      "enDefinition": "photographers who follow famous people everywhere in order to sell their pictures to newspapers",
+      "example": {
+        "en": "The actress complained that paparazzi had followed her car for hours and even blocked her driveway.",
+        "tr": "Aktris, paparazzilerin saatlerce arabasını takip ettiğinden ve hatta garaj yolunu kapattığından şikâyet etti.",
+        "highlight": "paparazzi"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Ünlü kültürü ve medyanın mahremiyete müdahalesi konularını tartışırken kullanılan tanınmış ve etkili bir kelimedir.",
+      "ieltsHow": "Speaking Part 3'te ünlülerin özel hayatının ihlalini tartışırken, Reading'de magazin ve medya metinlerinde ve Listening'de haberlerde geçer.",
+      "usageNote": "Ünlüleri her yerde takip edip fotoğraflarını çeken ve bunları magazin basınına satan fotoğrafçıları anlatan çoğul isimdir; «hounded by paparazzi» ve «paparazzi pursued the actress» gibi kalıplarla geçer, tekili «paparazzo»dur.",
+      "usageExamples": [
+        "hounded by the paparazzi",
+        "paparazzi followed her car",
+        "paparazzi waiting outside hotels"
+      ],
+      "synonyms": [
+        {
+          "word": "celebrity photographers",
+          "tr": "ünlü fotoğrafçıları"
+        },
+        {
+          "word": "tabloid photographers",
+          "tr": "magazin fotoğrafçıları"
+        },
+        {
+          "word": "pursuit photographers",
+          "tr": "takipçi fotoğrafçılar"
+        },
+        {
+          "word": "freelance photographers",
+          "tr": "serbest çalışan fotoğrafçılar"
+        }
+      ],
+      "caution": "«Paparazzi» yalnızca ünlüleri takip ederek kâr amacıyla fotoğraf çeken ve sıklıkla mahremiyeti ihlal eden fotoğrafçı grubunu anlatır; «photographers» nötr ve genel bir terimdir, «the press» ise tüm gazetecilik kurumunu kapsar. Ünlü takibinin rahatsız edici ve saldırgan yönünü vurgulamak için «paparazzi» tek uygun kelimedir.",
+      "ieltsExample": "Paparazzi should be legally prevented from chasing celebrities' cars, as their reckless pursuit endangers public safety."
+    },
+    {
+      "id": "publicity",
+      "word": "publicity",
+      "pos": "İSİM",
+      "trMeaning": "tanıtım, reklam, kamuoyu ilgisi",
+      "trExplanation": "Medyanın bir kişiye ya da şeye gösterdiği ilgi, dikkat ve tanıtımdır.",
+      "enDefinition": "attention that someone or something receives from the media, often to help promote something",
+      "example": {
+        "en": "The film received little publicity before its release but became a huge hit through word of mouth.",
+        "tr": "Film gösterime girmeden önce çok az tanıtım aldı ancak ağızdan ağıza yayılarak büyük bir başarıya dönüştü.",
+        "highlight": "publicity"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Medya ilgisi, reklam ve ün kavramlarını anlatan bu kelime, pazarlama ve kitle iletişimi tartışmalarında sık işe yarar.",
+      "ieltsHow": "Speaking Part 3'te reklamların etkisini tartışırken, Writing Task 2'de ünlülerin neden bu kadar ilgi gördüğünü yazarken ve Listening'de iş toplantılarında geçer.",
+      "usageNote": "Bir kişiye, ürüne ya da etkinliğe medyanın veya halkla ilişkiler çalışmalarının sağladığı ilgi ve tanıtımı anlatan sayılamaz isimdir; «generate/get publicity», «bad/good publicity» ve «publicity campaign» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "generate lots of publicity",
+        "bad publicity damaged the brand",
+        "publicity stunt for the film"
+      ],
+      "synonyms": [
+        {
+          "word": "promotion",
+          "tr": "tanıtım, teşvik"
+        },
+        {
+          "word": "advertising",
+          "tr": "reklamcılık, ilan"
+        },
+        {
+          "word": "public relations",
+          "tr": "halkla ilişkiler"
+        },
+        {
+          "word": "attention",
+          "tr": "kamu ilgisi, dikkat"
+        },
+        {
+          "word": "hype",
+          "tr": "aşırı şişirme, abartı"
+        }
+      ],
+      "caution": "«Publicity» bir kişi ya da şeyin kamuoyunda ve medyada gördüğü ilgiyi anlatır ve çoğunlukla ücretsiz ya da haber değeri taşıyan ilgiyi kapsar; «advertising» parayla satın alınan reklamı, «promotion» ise satışı artırmaya yönelik tanıtım faaliyetlerini ifade eder. Olumlu ya da olumsuz medya ilgisinin genel adı için «publicity» tercih edilir.",
+      "ieltsExample": "The controversial advertisement attracted enormous publicity, which boosted sales despite widespread criticism."
+    },
+    {
+      "id": "relevance",
+      "word": "relevance",
+      "pos": "İSİM",
+      "trMeaning": "ilgililik, alaka, uygunluk",
+      "trExplanation": "Bir şeyin şu anda olan ya da konuşulan şeyle ne kadar bağlantılı veya yararlı olduğunu gösterir.",
+      "enDefinition": "the degree to which something is connected or useful to the matter being discussed",
+      "example": {
+        "en": "Teachers often complain that the school curriculum has little relevance to the real lives of students.",
+        "tr": "Öğretmenler, okul müfredatının öğrencilerin gerçek hayatlarıyla çok az ilgisi olduğundan sık sık şikâyet eder.",
+        "highlight": "relevance"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir fikrin konuyla bağlantısını değerlendirirken kullanılan bu kelime, akademik yazıda tutarlılık ve puan artışı sağlar.",
+      "ieltsHow": "Writing Task 2'de eğitim programlarının güncelliğini tartışırken, Reading'de değerlendirme metinlerinde ve Speaking Part 3'te bilginin güncelliği sorularında geçer.",
+      "usageNote": "Bir şeyin tartışılan konuyla ya da günümüzle ne kadar bağlantılı ve yararlı olduğunu anlatan isimdir; «relevance to something», «have/lose relevance» ve «of little/great relevance» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "relevance to modern life",
+        "lose relevance over time",
+        "question the relevance of exams"
+      ],
+      "synonyms": [
+        {
+          "word": "pertinence",
+          "tr": "ilgililik, uygunluk"
+        },
+        {
+          "word": "applicability",
+          "tr": "uygulanabilirlik, kullanılabilirlik"
+        },
+        {
+          "word": "bearing",
+          "tr": "ilgi, bağlantı"
+        },
+        {
+          "word": "significance",
+          "tr": "önem, anlam"
+        },
+        {
+          "word": "importance",
+          "tr": "önem, ehemmiyet"
+        }
+      ],
+      "caution": "«Relevance» bir şeyin konuyla doğrudan bağlantılı ve güncel açıdan yararlı olmasını anlatır; «importance» sadece önem derecesini belirtir, «applicability» ise bir bilgi ya da kuralın pratikte uygulanabilirliğini vurgular. Eğitim müfredatı, güncel bilgi veya argümanın konuyla bağlantısını değerlendirirken «relevance» en isabetli kelimedir.",
+      "ieltsExample": "Many students question the relevance of traditional exams to the practical skills needed in modern workplaces."
+    },
+    {
+      "id": "safeguard",
+      "word": "safeguard",
+      "pos": "İSİM",
+      "trMeaning": "güvence, koruyucu önlem",
+      "trExplanation": "Birini ya da bir şeyi olası tehlikelerden korumak için konulan kural, yasa ya da önlemdir.",
+      "enDefinition": "a rule, law, or system designed to protect people from harm, danger, or unfair treatment",
+      "example": {
+        "en": "Strong legal safeguards are needed to protect children's privacy when they use social media.",
+        "tr": "Çocukların sosyal medya kullanırken mahremiyetini korumak için güçlü yasal güvencelere ihtiyaç vardır.",
+        "highlight": "safeguards"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Koruyucu yasal önlemleri anlatan bu kelime, teknoloji ve haklar tartışmalarında çözüm odaklı bir dil sağlar.",
+      "ieltsHow": "Writing Task 2'de çocukların çevrimiçi güvenliği için öneriler sunarken, Reading'de yasa ve düzenleme metinlerinde ve Speaking Part 3'te geçer.",
+      "usageNote": "Birini ya da bir şeyi olası tehlikelere karşı korumak üzere konulan yasal veya kurumsal önlemleri anlatan isimdir; genellikle çoğul «safeguards» biçiminde «legal safeguards» ve «safeguards against abuse» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "legal safeguards protect children",
+        "safeguards against data misuse",
+        "introduce stronger privacy safeguards"
+      ],
+      "synonyms": [
+        {
+          "word": "protection",
+          "tr": "koruma, himaye"
+        },
+        {
+          "word": "precaution",
+          "tr": "tedbir, ihtiyat"
+        },
+        {
+          "word": "security measure",
+          "tr": "güvenlik önlemi"
+        },
+        {
+          "word": "defence",
+          "tr": "savunma, koruma"
+        },
+        {
+          "word": "guarantee",
+          "tr": "güvence, teminat"
+        }
+      ],
+      "caution": "«Safeguard» genellikle yasalarda veya kurumların işleyişinde yer alan ve kötüye kullanmayı önlemeyi amaçlayan yapısal önlemleri anlatır; «precaution» daha çok olası bir tehlikeye karşı önceden alınan tedbirdir, «protection» ise korumanın kendisini ve sonucunu ifade eder. Yasa, sözleşme ve kurumsal denetim metinlerinde «legal safeguards» gibi kalıplarla kullanılması en doğrusudur.",
+      "ieltsExample": "Stronger legal safeguards are required to prevent employers from accessing workers' private social media accounts."
+    },
+    {
+      "id": "tabloid",
+      "word": "tabloid",
+      "pos": "İSİM",
+      "trMeaning": "bulvar gazetesi, tabloid",
+      "trExplanation": "Küçük boyutlu sayfaları, çok sayıda fotoğrafı ve kısa, sansasyonel haberleri olan gazete türüdür.",
+      "enDefinition": "a small-format newspaper full of pictures, short reports, and often shocking celebrity stories",
+      "example": {
+        "en": "The tabloid printed a sensational story about the singer's marriage without checking whether it was true.",
+        "tr": "Bulvar gazetesi, doğru olup olmadığını kontrol etmeden şarkıcının evliliği hakkında sansasyonel bir haber bastı.",
+        "highlight": "tabloid"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Gazete türlerini ayırt eden bu kelime, medya karşılaştırmalarında ve okuma metinlerinde anlamayı keskinleştirir.",
+      "ieltsHow": "Reading'de medya ve basın temalı pasajlarda, Speaking Part 3'te kaliteli gazetecilik ile magazin haberciliğini karşılaştırırken ve Listening'de geçer.",
+      "usageNote": "Küçük boyutlu, bol fotoğraflı ve sansasyonel magazin haberleriyle tanınan gazete türünü anlatan isimdir; «tabloid newspapers/press», «tabloid headlines» ve «a tabloid story» kalıplarıyla geçer.",
+      "usageExamples": [
+        "sensational tabloid headlines",
+        "tabloid press coverage",
+        "a story in the tabloids"
+      ],
+      "synonyms": [
+        {
+          "word": "popular press",
+          "tr": "popüler basın"
+        },
+        {
+          "word": "gutter press",
+          "tr": "magazin basını"
+        },
+        {
+          "word": "scandal sheet",
+          "tr": "dedikodu gazetesi"
+        },
+        {
+          "word": "sensationalist paper",
+          "tr": "sansasyonel gazete"
+        },
+        {
+          "word": "yellow press",
+          "tr": "sarı basın"
+        }
+      ],
+      "caution": "«Tabloid» belirli bir biçim ve içerik türünü, yani sansasyonel ve magazinsel gazeteciliği anlatan nötr bir terimdir; «gutter press» ve «scandal sheet» ise bu gazeteleri aşağılayan, olumsuz yüklü ifadelerdir, «broadsheet» ise ciddi ve kaliteli gazetelerin karşıtıdır. Gazete türlerini nesnel biçimde karşılaştırırken «tabloid» güvenli ve tarafsız bir seçimdir.",
+      "ieltsExample": "While broadsheet newspapers focus on serious analysis, tabloids often prioritise celebrity gossip and shocking headlines."
+    },
+    {
+      "id": "attention-grabbing",
+      "word": "attention–grabbing",
+      "pos": "SIFAT",
+      "trMeaning": "dikkat çekici, göz alıcı",
+      "trExplanation": "İnsanların dikkatini hemen çeken, ilgi uyandıran bir şeyi anlatır.",
+      "enDefinition": "so interesting or shocking that it immediately attracts people's notice and holds their attention",
+      "example": {
+        "en": "Clickbait websites often use attention-grabbing headlines to make readers open stories they do not need.",
+        "tr": "Tık tuzağı siteleri, okuyuculara ihtiyaçları olmayan haberleri açtırmak için sık sık dikkat çekici başlıklar kullanır.",
+        "highlight": "attention-grabbing"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Reklam ve başlık dilini betimleyen bu bileşik sıfat, medya eleştirisi yaparken ifadeyi güçlendirir.",
+      "ieltsHow": "Writing Task 2'de tık tuzağı ve sansasyonel manşetleri eleştirirken, Reading'de medya metinlerinde ve Speaking Part 3'te haber başlıkları hakkında konuşurken geçer.",
+      "usageNote": "İnsanların dikkatini anında çeken sözleri, başlıkları veya görselleri niteleyen bileşik sıfattır; genellikle «attention-grabbing headlines» ve «attention-grabbing tactics» gibi isimlerden önce gelir.",
+      "usageExamples": [
+        "attention-grabbing headlines attract clicks",
+        "attention-grabbing advertising campaign",
+        "attention-grabbing opening scene"
+      ],
+      "synonyms": [
+        {
+          "word": "eye-catching",
+          "tr": "göz alıcı, dikkat çekici"
+        },
+        {
+          "word": "striking",
+          "tr": "çarpıcı, göze çarpan"
+        },
+        {
+          "word": "arresting",
+          "tr": "dikkat durdurucu"
+        },
+        {
+          "word": "captivating",
+          "tr": "etkileyici, büyüleyici"
+        },
+        {
+          "word": "compelling",
+          "tr": "sürükleyici, ikna edici"
+        }
+      ],
+      "caution": "«Attention-grabbing» bir şeyin dikkati hemen ve çoğu zaman yüzeysel biçimde çektiğini anlatır; «eye-catching» daha çok görsel çekiciliği vurgular, «provocative» ise bilerek tartışma ya da tepki yaratmayı amaçlar. Haber başlıkları, reklamlar ve tık tuzağı içeriklerini eleştirel biçimde betimlerken «attention-grabbing» çok doğal bir bileşik sıfattır.",
+      "ieltsExample": "Clickbait websites rely on attention-grabbing headlines that exaggerate stories in order to increase advertising revenue."
+    },
+    {
+      "id": "biased",
+      "word": "biased",
+      "pos": "SIFAT",
+      "trMeaning": "taraflı, önyargılı",
+      "trExplanation": "Bir kişiyi ya da grubu haksız biçimde diğerlerinden üstün tutan bir tutumu anlatır.",
+      "enDefinition": "unfairly favouring one person, group, or side over another because of personal opinions",
+      "example": {
+        "en": "Critics claimed that the television channel's coverage of the election was heavily biased towards the government.",
+        "tr": "Eleştirmenler, televizyon kanalının seçim yayınlarının hükümet lehine ağır biçimde taraflı olduğunu iddia etti.",
+        "highlight": "biased"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Haber kaynaklarının adil olup olmadığını değerlendirirken kullanılan bu sıfat, medya eleştirisinde temel bir kelimedir.",
+      "ieltsHow": "Writing Task 2'de medyanın tarafsızlığını tartışırken, Reading'de medya analizi metinlerinde ve Speaking Part 3'te haber kaynakları hakkında konuşurken geçer.",
+      "usageNote": "Bir kişiyi, grubu ya da tarafı diğerine haksız biçimde üstün tutan tutumu niteleyen sıfattır; «biased towards/in favour of/against», «heavily biased» ve «biased reporting» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "biased news coverage",
+        "heavily biased towards the government",
+        "accused of being biased"
+      ],
+      "synonyms": [
+        {
+          "word": "partisan",
+          "tr": "partizan, taraf tutan"
+        },
+        {
+          "word": "one-sided",
+          "tr": "tek yanlı, taraflı"
+        },
+        {
+          "word": "prejudiced",
+          "tr": "önyargılı, peşin hükümlü"
+        },
+        {
+          "word": "tendentious",
+          "tr": "amaçlı taraflı"
+        },
+        {
+          "word": "slanted",
+          "tr": "çarpıtılmış, yanlı"
+        }
+      ],
+      "caution": "«Biased» bir haberin, yargının ya da kişinin adil olmayan biçimde bir tarafı kayırdığını anlatır; «partisan» daha çok açık bir siyasi partiye ya da gruba bağlılığı vurgular, «one-sided» ise yalnızca tek bir tarafın görüşünün sunulduğunu söyler. Medyanın tarafsızlığını eleştirirken «biased» en genel ve en güçlü sıfattır.",
+      "ieltsExample": "Viewers are more likely to trust a news channel if its reporting is not visibly biased towards any political party."
+    },
+    {
+      "id": "celebrity",
+      "word": "celebrity",
+      "pos": "İSİM",
+      "trMeaning": "ünlü, meşhur kimse",
+      "trExplanation": "Özellikle eğlence dünyasında tanınan, çok sayıda insan tarafından bilinen kişidir.",
+      "enDefinition": "a famous person, especially one who works in film, music, sport, or television",
+      "example": {
+        "en": "Many teenagers dream of becoming a celebrity, but few understand how little privacy fame brings.",
+        "tr": "Birçok genç ünlü olmayı hayal eder, ancak çok azı şöhretin ne kadar az mahremiyet getirdiğini anlar.",
+        "highlight": "celebrity"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Ünlüler, şöhret ve medya kültürü hakkında konuşurken vazgeçilmez bir isim olup günlük konuşmayı akıcı kılar.",
+      "ieltsHow": "Speaking Part 1'de rol modeller sorulduğunda, Speaking Part 3'te ünlülerin toplum üzerindeki etkisini tartışırken ve Writing Task 2'de geçer.",
+      "usageNote": "Özellikle eğlence, spor veya televizyon dünyasından tanınan ünlü kişiyi anlatan isimdir; «a celebrity», «celebrities», «celebrity culture/gossip» ve «become a celebrity» kalıplarıyla geçer, sayılamaz biçimde «şöhret» anlamına da gelir.",
+      "usageExamples": [
+        "become an overnight celebrity",
+        "celebrity gossip magazines",
+        "interview a famous celebrity"
+      ],
+      "synonyms": [
+        {
+          "word": "star",
+          "tr": "yıldız, ünlü"
+        },
+        {
+          "word": "public figure",
+          "tr": "kamuya mal olmuş kişi"
+        },
+        {
+          "word": "personality",
+          "tr": "tanınmış sima"
+        },
+        {
+          "word": "VIP",
+          "tr": "çok önemli kişi"
+        },
+        {
+          "word": "luminary",
+          "tr": "ünlü, seçkin kişi"
+        }
+      ],
+      "caution": "«Celebrity» özellikle medya sayesinde tanınan, eğlence ve spor dünyasından kişileri anlatır ve şöhretin getirdiği ilgiyi de ima eder; «star» daha çok mesleki başarıyla parlayan kişidir, «public figure» ise siyasetçi veya aktivist gibi kamusal rolü olan herkesi kapsar. Ünlü kültürü ve magazin basını tartışmalarında «celebrity» en yerleşik kelimedir.",
+      "ieltsExample": "Many young people admire celebrities for their wealth, yet few consider the pressure of constant public scrutiny."
+    },
+    {
+      "id": "distorted",
+      "word": "distorted",
+      "pos": "SIFAT",
+      "trMeaning": "çarpıtılmış, bozulmuş",
+      "trExplanation": "Normal, özgün ya da doğal biçiminden farklı hale getirilmiş, gerçeği yansıtmayan şeyi anlatır.",
+      "enDefinition": "changed from its true, original, or natural form, often giving a false impression",
+      "example": {
+        "en": "The article gave a distorted picture of the accident by leaving out several important facts.",
+        "tr": "Makale, birkaç önemli gerçeği atlayarak kaza hakkında çarpıtılmış bir tablo çizdi.",
+        "highlight": "distorted"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Medyanın gerçeği nasıl çarpıttığını anlatan bu sıfat, eleştirel okuma ve yazmada güçlü bir ifade sunar.",
+      "ieltsHow": "Reading'de medya ve reklam metinlerinde, Writing Task 2'de haberlerin gerçeği yansıtıp yansıtmadığını tartışırken ve Speaking Part 3'te geçer.",
+      "usageNote": "Bir bilginin, tablonun ya da ses/görüntünün gerçeği yansıtmayacak biçimde çarpıtılmış ya da bozulmuş olduğunu niteleyen sıfattır; «distorted picture/view of something», «distorted facts» ve «distorted image» kalıplarıyla geçer.",
+      "usageExamples": [
+        "distorted picture of reality",
+        "distorted facts in the article",
+        "give a distorted impression"
+      ],
+      "synonyms": [
+        {
+          "word": "twisted",
+          "tr": "çarpıtılmış, bozuk"
+        },
+        {
+          "word": "garbled",
+          "tr": "bozuk, anlaşılmaz biçimde aktarılmış"
+        },
+        {
+          "word": "misrepresented",
+          "tr": "yanlış aktarılmış"
+        },
+        {
+          "word": "skewed",
+          "tr": "çarpık, yanlı"
+        },
+        {
+          "word": "inaccurate",
+          "tr": "yanlış, hatalı"
+        }
+      ],
+      "caution": "«Distorted» bir bilginin ya da tablonun kasıtlı veya kasıtsız olarak gerçekliğinden saptırıldığını anlatır; «inaccurate» yalnızca doğru olmadığını söyler, «misrepresented» ise bir şeyin yanlış tanıtıldığını ve genellikle bir çıkarın gözetildiğini ima eder. Medyanın bir olayı seçici bilgilerle çarpık sunduğunu eleştirirken «distorted picture» ifadesi çok etkilidir.",
+      "ieltsExample": "Selective reporting can create a distorted picture of crime, making the public more fearful than the statistics justify."
+    },
+    {
+      "id": "entertaining",
+      "word": "entertaining",
+      "pos": "SIFAT",
+      "trMeaning": "eğlenceli, keyifli",
+      "trExplanation": "İnsanı eğlendiren, hoş vakit geçirmesini sağlayan, komik ve zevkli olan şeyi anlatır.",
+      "enDefinition": "funny, enjoyable, and able to keep people interested and amused for a period of time",
+      "example": {
+        "en": "The documentary was both entertaining and educational, which is why it attracted such a large audience.",
+        "tr": "Belgesel hem eğlenceli hem öğreticiydi, bu yüzden bu kadar geniş bir izleyici kitlesi çekti.",
+        "highlight": "entertaining"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Program ve içerikleri değerlendirirken kullanılan bu sıfat, konuşmada görüş belirtmeyi kolaylaştırır.",
+      "ieltsHow": "Speaking Part 1'de favori TV programların sorulduğunda, Speaking Part 2'de bir film anlatırken ve Speaking Part 3'te medyanın eğlendirme işlevini tartışırken kullanılır.",
+      "usageNote": "İnsanı eğlendiren ve ilgisini canlı tutan şeyleri niteleyen olumlu sıfattır; «highly entertaining», «entertaining and informative» ve «an entertaining film/show» kalıplarıyla medya değerlendirmelerinde kullanılır.",
+      "usageExamples": [
+        "highly entertaining and informative",
+        "an entertaining television series",
+        "both amusing and entertaining"
+      ],
+      "synonyms": [
+        {
+          "word": "amusing",
+          "tr": "eğlenceli, güldürücü"
+        },
+        {
+          "word": "enjoyable",
+          "tr": "keyifli, zevkli"
+        },
+        {
+          "word": "engaging",
+          "tr": "ilgi çekici, sürükleyici"
+        },
+        {
+          "word": "captivating",
+          "tr": "büyüleyici, etkileyici"
+        },
+        {
+          "word": "diverting",
+          "tr": "oyalayıcı, eğlendirici"
+        }
+      ],
+      "caution": "«Entertaining» bir içeriğin insanı eğlendirdiğini ve ilgisini canlı tuttuğunu anlatır; «amusing» daha çok güldürmeyi, «engaging» ise dikkati ve merakı canlı tutmayı vurgular. Bir programın hem keyifli hem de dikkat çekici olduğunu genel olarak değerlendirirken «entertaining» en kapsayıcı terimdir.",
+      "ieltsExample": "Documentaries can be both entertaining and educational, which explains their growing popularity among younger audiences."
+    },
+    {
+      "id": "factual",
+      "word": "factual",
+      "pos": "SIFAT",
+      "trMeaning": "olgusal, gerçeklere dayalı",
+      "trExplanation": "Gerçeklere ve kanıtlara dayanan, doğruluğu kontrol edilebilen bilgiyi anlatır.",
+      "enDefinition": "based on real facts and evidence rather than on opinions or imagination",
+      "example": {
+        "en": "A good news report should be factual and avoid exaggerating events just to attract more readers.",
+        "tr": "İyi bir haber, olgusal olmalı ve sırf daha fazla okuyucu çekmek için olayları abartmaktan kaçınmalıdır.",
+        "highlight": "factual"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bilginin gerçeklere dayandığını belirten bu sıfat, akademik doğruluk ve medya güvenilirliği tartışmalarında önemlidir.",
+      "ieltsHow": "Writing Task 2'de haberlerin doğruluğunu tartışırken, Reading'de bilimsel ve gazetecilik metinlerinde ve Speaking Part 3'te güvenilir kaynaklar sorularında geçer.",
+      "usageNote": "Gerçeklere ve kanıtlara dayanan, yorum ya da hayal gücüne değil doğrulanabilir bilgiye dayanan şeyleri niteleyen resmî sıfattır; «factual information/accuracy/error» ve «factual and objective» kalıplarıyla geçer.",
+      "usageExamples": [
+        "factual and accurate reporting",
+        "factual information about the virus",
+        "factual errors in the article"
+      ],
+      "synonyms": [
+        {
+          "word": "accurate",
+          "tr": "doğru, hatasız"
+        },
+        {
+          "word": "objective",
+          "tr": "nesnel, yansız"
+        },
+        {
+          "word": "evidence-based",
+          "tr": "kanıta dayalı"
+        },
+        {
+          "word": "verifiable",
+          "tr": "doğrulanabilir, kanıtlanabilir"
+        },
+        {
+          "word": "precise",
+          "tr": "kesin, isabetli"
+        }
+      ],
+      "caution": "«Factual» bir içeriğin görüş ve duygulardan çok doğrulanabilir gerçeklere dayandığını anlatır; «accurate» bilginin doğru ve hatasız olduğunu belirtir, «objective» ise tarafsız olmayı ve kişisel yargıdan uzak durmayı vurgular. Haberlerin doğruluğunu ve kanıta dayalı olup olmadığını tartışırken «factual reporting» güçlü bir eşdizimdir.",
+      "ieltsExample": "A trustworthy news report must be factual, clearly distinguishing verified information from the reporter's personal opinion."
+    },
+    {
+      "id": "informative",
+      "word": "informative",
+      "pos": "SIFAT",
+      "trMeaning": "bilgilendirici, aydınlatıcı",
+      "trExplanation": "Çok sayıda yararlı bilgi sunan, insanı konu hakkında aydınlatan şeyi anlatır.",
+      "enDefinition": "providing a lot of useful, clear information that helps people understand a subject better",
+      "example": {
+        "en": "The lecture was so informative that several students stayed behind to ask the speaker more questions.",
+        "tr": "Ders o kadar bilgilendiriciydi ki birkaç öğrenci konuşmacıya daha fazla soru sormak için geride kaldı.",
+        "highlight": "informative"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir içeriğin bilgi değerini övmek için kullanılan bu sıfat, konuşmada olumlu ve dengeli değerlendirme yapmayı sağlar.",
+      "ieltsHow": "Speaking Part 1'de programlar veya kitaplar hakkında konuşurken, Speaking Part 2'de bir belgesel anlatırken ve Speaking Part 3'te medyanın bilgilendirme rolünü tartışırken kullanılır.",
+      "usageNote": "Çok sayıda yararlı ve açıklayıcı bilgi sunan şeyleri niteleyen olumlu sıfattır; «informative and useful», «highly informative» ve «an informative talk/programme» kalıplarıyla değerlendirme yaparken kullanılır.",
+      "usageExamples": [
+        "highly informative and well-researched",
+        "an informative news report",
+        "informative and easy to understand"
+      ],
+      "synonyms": [
+        {
+          "word": "enlightening",
+          "tr": "aydınlatıcı, bilgi verici"
+        },
+        {
+          "word": "instructive",
+          "tr": "öğretici, ders verici"
+        },
+        {
+          "word": "educational",
+          "tr": "eğitici, öğretici"
+        },
+        {
+          "word": "illuminating",
+          "tr": "aydınlatıcı, açıklık getiren"
+        },
+        {
+          "word": "revealing",
+          "tr": "çok şey anlatan, açığa çıkaran"
+        }
+      ],
+      "caution": "«Informative» bir içeriğin bol ve yararlı bilgi verdiğini anlatır; «educational» daha çok öğrenme ve öğretme amacı taşıdığını, «enlightening» ise konuya yeni bir kavrayış kazandırdığını vurgular. Bir belgesel, konuşma ya da haberin bilgi değerini övmek için «informative» en doğal ve dengeli sıfattır.",
+      "ieltsExample": "The documentary provided an informative overview of how artificial intelligence is transforming modern journalism."
+    },
+    {
+      "id": "intrusive",
+      "word": "intrusive",
+      "pos": "SIFAT",
+      "trMeaning": "rahatsız edici, müdahaleci, izinsiz",
+      "trExplanation": "Birini rahatsız eden, mahremiyetine izinsiz giren, kendini kötü hissettiren şeyi anlatır.",
+      "enDefinition": "affecting someone in an annoying way that makes them feel uncomfortable or that invades their privacy",
+      "example": {
+        "en": "Many people find intrusive advertising on their phones so annoying that they install software to block it.",
+        "tr": "Birçok kişi telefonlarındaki müdahaleci reklamları o kadar can sıkıcı buluyor ki onları engellemek için yazılım yüklüyor.",
+        "highlight": "intrusive"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Rahatsız edici derecede müdahaleci içerikleri veya uygulamaları anlatan bu sıfat, teknoloji ve mahremiyet tartışmalarında güçlü bir ifade sunar.",
+      "ieltsHow": "Speaking Part 3'te reklamların ve gözetimin rahatsız ediciliğini tartışırken, Writing Task 2'de çevrimiçi reklamcılık konusunu yazarken ve Reading'de geçer.",
+      "usageNote": "Birini rahatsız eden, özel alanına izinsiz giren davranışları, reklamları veya soruları niteleyen olumsuz sıfattır; «intrusive advertising», «intrusive questions» ve «intrusive surveillance» kalıplarıyla sık geçer.",
+      "usageExamples": [
+        "intrusive online advertising",
+        "intrusive questions about private life",
+        "intrusive surveillance cameras"
+      ],
+      "synonyms": [
+        {
+          "word": "invasive",
+          "tr": "istilacı, müdahaleci"
+        },
+        {
+          "word": "obtrusive",
+          "tr": "göze batıcı, rahatsız edici"
+        },
+        {
+          "word": "prying",
+          "tr": "meraklı, burnunu sokan"
+        },
+        {
+          "word": "meddlesome",
+          "tr": "işe karışan, karışmacı"
+        },
+        {
+          "word": "interfering",
+          "tr": "müdahaleci, karışan"
+        }
+      ],
+      "caution": "«Intrusive» bir şeyin veya kişinin rahatsız edici biçimde başkalarının alanına girdiğini anlatır; «invasive» daha güçlü ve tıbbi ya da teknolojik bir çağrışımla bedene veya mahremiyete fiilen nüfuz etmeyi ima eder, «prying» ise özellikle meraklı gözlerle başkalarının işine burnunu sokan bir kişiyi niteler. Reklam, arama veya kamera gibi rahatsız eden uygulamaları betimlerken «intrusive» en yaygın terimdir.",
+      "ieltsExample": "Many internet users install ad blockers because they find intrusive pop-up advertisements extremely annoying and time-consuming."
+    },
+    {
+      "id": "investigative",
+      "word": "investigative",
+      "pos": "SIFAT",
+      "trMeaning": "araştırmacı, soruşturma niteliğinde",
+      "trExplanation": "Gerçeği ortaya çıkarmak için bir durumu ayrıntılı biçimde incelemeye yönelik olan şeyi anlatır.",
+      "enDefinition": "aimed at carefully examining a situation or crime in order to discover the truth",
+      "example": {
+        "en": "Months of investigative work by reporters finally exposed widespread corruption in the construction industry.",
+        "tr": "Muhabirlerin aylar süren araştırmacı çalışması, inşaat sektöründeki yaygın yolsuzluğu sonunda ortaya çıkardı.",
+        "highlight": "investigative"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Araştırmacı gazeteciliği tanımlayan bu sıfat, medyanın denetim işlevini anlatan metinlerde sık geçer.",
+      "ieltsHow": "Reading'de araştırmacı gazetecilik ve skandal metinlerinde, Writing Task 2'de basının yolsuzluğu ortaya çıkarmadaki rolünü yazarken ve Speaking Part 3'te geçer.",
+      "usageNote": "Gerçeği ortaya çıkarmak için bir durumu ya da suçu ayrıntılı biçimde incelemeye yönelik çalışmayı niteleyen sıfattır; neredeyse her zaman «investigative journalism/reporting/reporter» eşdizimleriyle gelir.",
+      "usageExamples": [
+        "investigative journalism exposed the scandal",
+        "investigative reporter uncovers corruption",
+        "months of investigative work"
+      ],
+      "synonyms": [
+        {
+          "word": "in-depth",
+          "tr": "derinlemesine, ayrıntılı"
+        },
+        {
+          "word": "fact-finding",
+          "tr": "bilgi toplamaya yönelik"
+        },
+        {
+          "word": "detective-style",
+          "tr": "dedektifçe, sorgulayıcı"
+        },
+        {
+          "word": "exhaustive",
+          "tr": "kapsamlı, eksiksiz"
+        },
+        {
+          "word": "probing",
+          "tr": "derinlemesine araştıran"
+        }
+      ],
+      "caution": "«Investigative» özellikle gazeteciliğin belgeleri, tanıkları ve kayıtları inceleyerek yolsuzluğu ortaya çıkarma işlevini anlatan teknik bir sıfattır; «inquisitive» veya «nosy» kişinin meraklı doğasını anlatır ve gazetecilikle sınırlı değildir, «in-depth» ise her türlü ayrıntılı çalışmayı niteleyebilir. Gazetecilik bağlamında «investigative reporting» kalıbı yerleşik ve en kesin ifadedir.",
+      "ieltsExample": "Investigative journalism plays a vital role in exposing corruption that powerful officials would otherwise manage to hide."
+    },
+    {
+      "id": "mainstream",
+      "word": "mainstream",
+      "pos": "SIFAT",
+      "trMeaning": "ana akım, yaygın, hâkim",
+      "trExplanation": "Toplumun çoğu tarafından paylaşılan, kabul gören ve yaygın olan inanç ya da davranışı anlatır.",
+      "enDefinition": "common and accepted by most people in society rather than limited to a small group",
+      "example": {
+        "en": "Environmental concerns have moved from the margins into mainstream politics over the past twenty years.",
+        "tr": "Çevresel kaygılar son yirmi yılda marjinal alandan ana akım siyasete taşındı.",
+        "highlight": "mainstream"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yaygın kabul gören görüşleri ve medya kuruluşlarını anlatan bu sıfat, sosyal ve siyasi analizlerde ifadeyi rafine eder.",
+      "ieltsHow": "Writing Task 2'de alternatif ve ana akım görüşleri karşılaştırırken, Reading'de toplum ve siyaset metinlerinde ve Speaking Part 3'te ana akım medya tartışmalarında geçer.",
+      "usageNote": "Toplumun çoğunluğu tarafından kabul edilen, yaygın görüşleri, kültürü ya da medya kuruluşlarını niteleyen sıfattır; «mainstream media/politics/culture» ve «become mainstream» kalıplarıyla geçer, isim olarak «the mainstream» biçiminde de kullanılır.",
+      "usageExamples": [
+        "mainstream media ignore the issue",
+        "mainstream political parties",
+        "become part of mainstream culture"
+      ],
+      "synonyms": [
+        {
+          "word": "conventional",
+          "tr": "geleneksel, alışılmış"
+        },
+        {
+          "word": "prevailing",
+          "tr": "hâkim, yaygın"
+        },
+        {
+          "word": "dominant",
+          "tr": "baskın, hâkim"
+        },
+        {
+          "word": "established",
+          "tr": "yerleşik, kökleşmiş"
+        },
+        {
+          "word": "orthodox",
+          "tr": "kökleşmiş, ortodoks"
+        }
+      ],
+      "caution": "«Mainstream» toplumun çoğunluğunca benimsenmiş ve artık marjinal sayılmayan görüşleri, medyayı ya da kültürü anlatır; «conventional» geleneksel ve alışılagelmiş olanı vurgular, «dominant» ise güç ve etki bakımından baskın olanı ifade eder. Alternatif veya radikal gruplarla karşılaştırma yaparken «mainstream media» ya da «mainstream politics» kalıpları en doğal seçimdir.",
+      "ieltsExample": "Alternative news sites often challenge stories that are widely accepted by the mainstream media without question."
+    },
+    {
+      "id": "sensationalist",
+      "word": "sensationalist",
+      "pos": "İSİM",
+      "trMeaning": "sansasyon avcısı, abartılı haberci",
+      "trExplanation": "Haberleri gerçeği saptırarak halkın heyecanını ve ilgisini çekecek biçimde sunan kişidir.",
+      "enDefinition": "someone who presents news in an exaggerated way to excite the public, ignoring accuracy",
+      "example": {
+        "en": "The newspaper is run by a sensationalist who cares more about shocking headlines than about the truth.",
+        "tr": "Gazete, gerçekten çok şok edici manşetleri önemseyen bir sansasyon avcısı tarafından yönetiliyor.",
+        "highlight": "sensationalist"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Haberleri abartan kişileri tanımlayan bu ileri düzey kelime, medya eleştirisinde özgün ve etkili bir ifade sağlar.",
+      "ieltsHow": "Reading'de medya eleştirisi metinlerinde, Writing Task 2'de sansasyonel haberciliğin zararlarını tartışırken ve Speaking Part 3'te haber kalitesi sorularında geçer.",
+      "usageNote": "Haberleri gerçeği saptıracak biçimde abartarak sunan kişiyi anlatan isimdir; «a sensationalist who...» kalıbıyla kullanılır. Aynı sözcük sıfat olarak «sensationalist reporting/headlines» biçiminde de görülür.",
+      "usageExamples": [
+        "a sensationalist with no scruples",
+        "run by a ruthless sensationalist",
+        "sensationalist who distorts facts"
+      ],
+      "synonyms": [
+        {
+          "word": "yellow journalist",
+          "tr": "sarı basın gazetecisi"
+        },
+        {
+          "word": "scandal-monger",
+          "tr": "skandal yayıcısı"
+        },
+        {
+          "word": "alarmist",
+          "tr": "abartılı korku yayan kimse"
+        },
+        {
+          "word": "tabloid hack",
+          "tr": "magazin muhabiri"
+        },
+        {
+          "word": "exaggerator",
+          "tr": "abartmacı kimse"
+        }
+      ],
+      "caution": "«Sensationalist» haberi heyecan uyandırmak için bilerek abartan kişiyi anlatır; «yellow journalist» daha resmî ve tarihsel bir terimdir, «alarmist» ise özellikle gereksiz korku ve panik yayan kişiyi vurgular. Sansasyonel haberciliğin sorumlusunu doğrudan kişi olarak nitelemek için «sensationalist» en keskin isimdir; yalnızca üslubu betimlemek için sıfat hâliyle «sensationalist headlines» denir.",
+      "ieltsExample": "A responsible editor should not employ a sensationalist who prioritises shocking headlines over verified facts."
+    },
+    {
+      "id": "superficial",
+      "word": "superficial",
+      "pos": "SIFAT",
+      "trMeaning": "yüzeysel, sığ, derinliksiz",
+      "trExplanation": "Ciddi ya da önemli konular üzerinde hiç düşünmeyen veya bir konuyu yalnızca yüzeyden ele alan şeyi anlatır.",
+      "enDefinition": "never thinking seriously about important matters, or dealing with only the surface of something",
+      "example": {
+        "en": "Critics say that most reality shows are superficial and do nothing to make viewers think deeply.",
+        "tr": "Eleştirmenler, çoğu reality show'un yüzeysel olduğunu ve izleyicileri derin düşünmeye sevk etmediğini söylüyor.",
+        "highlight": "superficial"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "İçeriğin derinliksizliğini eleştirirken kullanılan bu sıfat, medya ve eğitim tartışmalarında güçlü bir değerlendirme sağlar.",
+      "ieltsHow": "Writing Task 2'de reality programlarının veya magazin basınının yüzeyselliğini eleştirirken, Speaking Part 3'te içerik kalitesini tartışırken ve Reading'de geçer.",
+      "usageNote": "Bir konuyu yalnızca yüzeyden ele alan, derinlikten ve ciddi düşünceden yoksun kişileri veya içerikleri niteleyen olumsuz sıfattır; «superficial analysis/knowledge/coverage» ve «superficial and shallow» kalıplarıyla geçer.",
+      "usageExamples": [
+        "superficial television coverage",
+        "superficial analysis of the crisis",
+        "superficial and shallow content"
+      ],
+      "synonyms": [
+        {
+          "word": "shallow",
+          "tr": "sığ, derinliksiz"
+        },
+        {
+          "word": "cursory",
+          "tr": "üstünkörü, gelişigüzel"
+        },
+        {
+          "word": "one-dimensional",
+          "tr": "tek boyutlu, sığ"
+        },
+        {
+          "word": "skin-deep",
+          "tr": "yüzeysel, kabukta kalan"
+        },
+        {
+          "word": "frivolous",
+          "tr": "ciddiyetsiz, uçarı"
+        }
+      ],
+      "caution": "«Superficial» bir içeriğin ya da kişinin derinlikten yoksun olduğunu, yalnızca yüzeysel özelliklerle ilgilendiğini anlatır; «cursory» bir işin hızlı ve üstünkörü yapıldığını, «shallow» ise kişinin veya içeriğin duygusal ve düşünsel bakımdan sığ olduğunu vurgular. Reality programları ve magazin haberciliğinin derinliksizliğini eleştirirken «superficial» en yaygın terimdir.",
+      "ieltsExample": "Some critics claim that social media encourages superficial discussion of complex issues instead of serious debate."
+    },
+    {
+      "id": "unbiased",
+      "word": "unbiased",
+      "pos": "SIFAT",
+      "trMeaning": "tarafsız, önyargısız",
+      "trExplanation": "Kendi görüşlerinden etkilenmeden adil ve dengeli bir yargıya varabilen tutumu anlatır.",
+      "enDefinition": "fair and neutral because personal opinions or feelings do not influence the judgment",
+      "example": {
+        "en": "An unbiased news service presents all sides of a debate so that viewers can form their own opinions.",
+        "tr": "Tarafsız bir haber servisi, izleyicilerin kendi fikirlerini oluşturabilmesi için bir tartışmanın tüm taraflarını sunar.",
+        "highlight": "unbiased"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Medyanın veya bir değerlendirmenin adil ve dengeli olmasını anlatan bu sıfat, tarafsızlık tartışmalarında temel bir kelimedir.",
+      "ieltsHow": "Writing Task 2'de haber kaynaklarının tarafsız olması gerektiğini savunurken, Speaking Part 3'te medya güvenilirliğini tartışırken ve Reading'de geçer.",
+      "usageNote": "Kişisel görüş ve duygulardan etkilenmeden adil ve dengeli bir yargıya varan kişileri, haberleri ya da değerlendirmeleri niteleyen olumlu sıfattır; «unbiased reporting/advice/opinion» ve «completely unbiased» kalıplarıyla geçer.",
+      "usageExamples": [
+        "unbiased and balanced reporting",
+        "provide unbiased information",
+        "completely unbiased legal advice"
+      ],
+      "synonyms": [
+        {
+          "word": "impartial",
+          "tr": "yansız, tarafsız, adil"
+        },
+        {
+          "word": "neutral",
+          "tr": "nötr, tarafsız"
+        },
+        {
+          "word": "objective",
+          "tr": "nesnel, yansız"
+        },
+        {
+          "word": "even-handed",
+          "tr": "eşit mesafeli, adil"
+        },
+        {
+          "word": "non-partisan",
+          "tr": "partizan olmayan, yansız"
+        }
+      ],
+      "caution": "«Unbiased» bir kişi ya da içeriğin önyargıdan arınmış olduğunu anlatır; «impartial» özellikle yargıç ve hakem gibi taraflar arasında eşit mesafede durması gerekenler için kullanılan daha resmî bir terimdir, «neutral» ise çatışmada taraf tutmamayı vurgular. Haber kaynaklarının önyargısızlığını savunurken «unbiased» güçlü ve doğal bir sıfattır.",
+      "ieltsExample": "An unbiased report should present the arguments of both sides before reaching any conclusion about responsibility."
+    },
+    {
+      "id": "well-informed",
+      "word": "well-informed",
+      "pos": "SIFAT",
+      "trMeaning": "iyi bilgilendirilmiş, çok bilgili",
+      "trExplanation": "Bir konu hakkında geniş ve güvenilir bilgiye sahip olan kişiyi anlatır.",
+      "enDefinition": "having plenty of accurate knowledge about a subject gained from reading, listening, and experience",
+      "example": {
+        "en": "Listening to detailed news reports helps citizens become well-informed voters before a national election.",
+        "tr": "Ayrıntılı haber bültenleri dinlemek, vatandaşların ulusal bir seçim öncesinde iyi bilgilendirilmiş seçmenler olmasına yardımcı olur.",
+        "highlight": "well-informed"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bilgili bir toplumun önemini anlatan bu bileşik sıfat, medya ve eğitim konulu yazılarda güçlü bir sıfat çeşitliliği sağlar.",
+      "ieltsHow": "Writing Task 2'de medyanın toplumu bilgilendirmedeki rolünü yazarken, Speaking Part 3'te haber takibinin önemini tartışırken ve Reading'de geçer.",
+      "usageNote": "Bir konu hakkında geniş, güncel ve güvenilir bilgiye sahip kişileri niteleyen bileşik sıfattır; «well-informed decisions/consumers/voters» ve «keep the public well-informed» kalıplarıyla geçer.",
+      "usageExamples": [
+        "well-informed decisions about health",
+        "keep voters well-informed",
+        "a well-informed and educated public"
+      ],
+      "synonyms": [
+        {
+          "word": "knowledgeable",
+          "tr": "bilgili, çok şey bilen"
+        },
+        {
+          "word": "informed",
+          "tr": "bilgilendirilmiş, haberdar"
+        },
+        {
+          "word": "educated",
+          "tr": "eğitimli, kültürlü"
+        },
+        {
+          "word": "aware",
+          "tr": "farkında olan, bilinçli"
+        },
+        {
+          "word": "versed",
+          "tr": "deneyimli, bilgili"
+        }
+      ],
+      "caution": "«Well-informed» bir kişinin bir konuda geniş ve doğru bilgiye sahip olduğunu, bu bilgiyi okuyup takip ederek edindiğini anlatır; «knowledgeable» daha çok belirli bir alandaki uzmanlık bilgisini, «aware» ise yalnızca bir şeyin farkında olmayı ifade eder. Haber takibi, seçmen bilinci ve kamuoyu tartışmalarında «well-informed citizens» çok doğal ve güçlü bir eşdizimdir.",
+      "ieltsExample": "Access to reliable news helps citizens make well-informed decisions when they vote in local and national elections."
+    },
+    {
+      "id": "exploit",
+      "word": "exploit",
+      "pos": "FİİL",
+      "trMeaning": "kendi çıkarı için kullanmak, sömürmek",
+      "trExplanation": "Bir şeyi ya da bazen bir kişiyi kendi yararına olacak biçimde, çoğu zaman haksızca kullanmayı anlatır.",
+      "enDefinition": "to use something or someone in an unfair way to gain an advantage for yourself",
+      "example": {
+        "en": "Some media companies exploit people's fear of crime by publishing frightening stories every day.",
+        "tr": "Bazı medya şirketleri her gün korkutucu haberler yayımlayarak insanların suç korkusunu kendi çıkarları için kullanıyor.",
+        "highlight": "exploit"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Medyanın veya şirketlerin durumları kendi çıkarına kullanmasını anlatan bu fiil, eleştirel yazılarda güçlü bir argüman kurmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de medyanın insanların duygularını sömürmesini eleştirirken, Reading'de iş dünyası ve medya metinlerinde ve Speaking Part 3'te reklam tartışmalarında geçer.",
+      "usageNote": "Bir şeyi ya da kişiyi kendi çıkarı için, çoğu zaman haksız ve sömürücü biçimde kullanmayı anlatan olumsuz fiildir; «exploit someone's fear/ignorance», «exploit natural resources» ve «exploit workers» kalıplarıyla geçer.",
+      "usageExamples": [
+        "exploit people's fears",
+        "exploit cheap migrant labour",
+        "exploit natural resources"
+      ],
+      "synonyms": [
+        {
+          "word": "take advantage of",
+          "tr": "çıkarına kullanmak, istismar etmek"
+        },
+        {
+          "word": "abuse",
+          "tr": "kötüye kullanmak, suistimal etmek"
+        },
+        {
+          "word": "manipulate",
+          "tr": "manipüle etmek, yönlendirmek"
+        },
+        {
+          "word": "capitalize on",
+          "tr": "çıkar sağlamak, faydalanmak"
+        },
+        {
+          "word": "profit from",
+          "tr": "kazanç sağlamak, faydalanmak"
+        }
+      ],
+      "caution": "«Exploit» bir durumu veya kişiyi kendi çıkarı için haksızca kullanmayı anlatır ve güçlü bir ahlaki eleştiri içerir; «use» nötr bir kullanma fiilidir, «take advantage of» ise hem nötr bir fırsatı değerlendirmeyi hem de istismarı anlatabilir. Medyanın insanların korkularını veya cehaletini kendi kazancı için kullanmasını eleştirirken «exploit» en keskin fiildir.",
+      "ieltsExample": "Some media companies deliberately exploit public anxiety about crime in order to attract larger audiences and advertisers."
+    },
+    {
+      "id": "invade",
+      "word": "invade",
+      "pos": "FİİL",
+      "trMeaning": "istila etmek, izinsiz girmek, ihlal etmek",
+      "trExplanation": "Bir yere genellikle zorla ya da kalabalık biçimde izinsiz girmeyi; mecazen mahremiyete saldırmayı anlatır.",
+      "enDefinition": "to enter a place in large numbers or by force, often disturbing people's privacy",
+      "example": {
+        "en": "Photographers sometimes invade the private lives of celebrities in their desperate search for a profitable picture.",
+        "tr": "Fotoğrafçılar, kazançlı bir kare bulma umuduyla bazen ünlülerin özel hayatlarına izinsiz girer.",
+        "highlight": "invade"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Mahremiyete yönelik izinsiz müdahaleyi güçlü bir fiille anlatarak medya eleştirisinde etkili bir ifade sunar.",
+      "ieltsHow": "Speaking Part 3'te paparazzilerin özel hayata müdahalesini tartışırken, Writing Task 2'de ünlülerin mahremiyetini yazarken ve Reading'de geçer.",
+      "usageNote": "Bir yere zorla ya da kalabalık biçimde girmeyi; mecazen birinin mahremiyetine veya özel alanına izinsiz müdahale etmeyi anlatan fiildir; «invade someone's privacy» ve «invade a country» kalıplarıyla geçer.",
+      "usageExamples": [
+        "invade celebrities' privacy",
+        "invade a person's private life",
+        "invade someone's personal space"
+      ],
+      "synonyms": [
+        {
+          "word": "intrude on",
+          "tr": "izinsiz girmek, müdahale etmek"
+        },
+        {
+          "word": "encroach on",
+          "tr": "tecavüz etmek, ihlal etmek"
+        },
+        {
+          "word": "trespass on",
+          "tr": "izinsiz girmek"
+        },
+        {
+          "word": "violate",
+          "tr": "ihlal etmek, bozmak"
+        },
+        {
+          "word": "overrun",
+          "tr": "istila etmek, basmak"
+        }
+      ],
+      "caution": "«Invade» bir yere ya da mahremiyete karşı güçlü, hatta saldırgan bir girişi anlatır; «intrude on» daha yumuşak ve genel bir rahatsız etme anlamı taşır, «violate» ise bir hak ya da yasayı ihlal etmenin hukuki boyutunu vurgular. Paparazzilerin özel hayata saldırgan müdahalesini anlatırken «invade someone's privacy» çok etkili bir kalıptır.",
+      "ieltsExample": "Paparazzi who constantly invade celebrities' privacy should face legal penalties, especially when children are involved."
+    },
+    {
+      "id": "publicize",
+      "word": "publicize",
+      "pos": "FİİL",
+      "trMeaning": "kamuoyuna duyurmak, tanıtmak",
+      "trExplanation": "Bir şeyle ilgili bilgiyi halkın geniş kesimlerinin ulaşabileceği biçimde yayınlamayı anlatır.",
+      "enDefinition": "to make information about something widely known by sharing it with the general public",
+      "example": {
+        "en": "The charity publicized its fundraising campaign through social media and raised enough money in a week.",
+        "tr": "Hayır kurumu bağış kampanyasını sosyal medya aracılığıyla kamuoyuna duyurdu ve bir haftada yeterli parayı topladı.",
+        "highlight": "publicized"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir bilgiyi veya etkinliği kitlelere duyurma eylemini anlatan bu fiil, medya ve kampanya temalı cümlelerde kullanışlıdır.",
+      "ieltsHow": "Writing Task 2'de kamu yararına kampanyaların nasıl duyurulacağını yazarken, Speaking Part 3'te reklam ve tanıtımı tartışırken ve Listening'de duyurularda geçer.",
+      "usageNote": "Bir bilgiyi, etkinliği veya kampanyayı kamuoyunun geniş kesimlerine duyurmak ya da tanıtmak anlamındaki fiildir; «publicize an event/campaign» ve «widely/heavily publicized» biçimleriyle geçer.",
+      "usageExamples": [
+        "publicize the fundraising campaign",
+        "widely publicized court case",
+        "heavily publicized film release"
+      ],
+      "synonyms": [
+        {
+          "word": "promote",
+          "tr": "tanıtmak, duyurmak"
+        },
+        {
+          "word": "advertise",
+          "tr": "reklamını yapmak"
+        },
+        {
+          "word": "announce",
+          "tr": "duyurmak, ilan etmek"
+        },
+        {
+          "word": "broadcast",
+          "tr": "yaymak, herkese duyurmak"
+        },
+        {
+          "word": "make public",
+          "tr": "kamuoyuna açıklamak"
+        }
+      ],
+      "caution": "«Publicize» bir bilgiyi veya etkinliği geniş kitlelere ulaştırmayı anlatır ve iletişim araçlarıyla yapılan duyuruyu vurgular; «advertise» ticari bir ürünü veya hizmeti tanıtmak için reklam vermeyi, «announce» ise resmî bir kararı ya da haberi ilk kez bildirmeyi ifade eder. Bir kampanyanın veya kamu yararına etkinliğin görünürlüğünü artırmak için «publicize» en doğal fiildir.",
+      "ieltsExample": "Charities should publicize their campaigns through social media to reach younger donors who rarely watch television."
+    },
+    {
+      "id": "corruption",
+      "word": "corruption",
+      "pos": "İSİM",
+      "trMeaning": "yolsuzluk, rüşvetçilik, bozulma",
+      "trExplanation": "Özellikle güç sahibi kişilerin yasa dışı ve dürüst olmayan davranışlarla çıkar sağlamasıdır.",
+      "enDefinition": "dishonest or illegal behaviour by powerful officials who abuse their position for personal gain",
+      "example": {
+        "en": "Investigative journalists played a key role in exposing corruption among senior government officials.",
+        "tr": "Araştırmacı gazeteciler, üst düzey hükümet yetkilileri arasındaki yolsuzluğu ortaya çıkarmada kilit rol oynadı.",
+        "highlight": "corruption"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Siyaset, medya ve yönetim temalı metinlerde sık geçen bu kelime, önemli toplumsal sorunları akademik dille ifade etmeyi sağlar.",
+      "ieltsHow": "Reading'de siyaset ve ekonomi metinlerinde, Writing Task 2'de basının yolsuzlukla mücadeleye katkısını yazarken ve Speaking Part 3'te geçer.",
+      "usageNote": "Özellikle güç sahibi kişilerin konumlarını kötüye kullanarak yasa dışı çıkar sağlamasını anlatan sayılamaz isimdir; «political corruption», «fight/tackle corruption» ve «expose corruption» kalıplarıyla geçer.",
+      "usageExamples": [
+        "expose widespread political corruption",
+        "tackle corruption in government",
+        "high-level corruption scandal"
+      ],
+      "synonyms": [
+        {
+          "word": "bribery",
+          "tr": "rüşvetçilik, rüşvet verme"
+        },
+        {
+          "word": "graft",
+          "tr": "yolsuzluk, haksız kazanç"
+        },
+        {
+          "word": "malfeasance",
+          "tr": "görevi kötüye kullanma"
+        },
+        {
+          "word": "nepotism",
+          "tr": "akraba kayırmacılığı"
+        },
+        {
+          "word": "embezzlement",
+          "tr": "zimmete para geçirme"
+        }
+      ],
+      "caution": "«Corruption» güç sahibi kişilerin görevini kötüye kullanarak haksız çıkar elde etmesini anlatan geniş ve resmî bir terimdir; «bribery» yalnızca rüşvet alıp verme suçunu, «fraud» ise aldatma yoluyla dolandırıcılığı ifade eder. Sistemli bir yolsuzluk düzenini ya da genel ahlaki çürümeyi anlatırken «corruption» en kapsayıcı kelimedir.",
+      "ieltsExample": "Investigative reporters risk their careers when they expose corruption among powerful politicians and business leaders."
+    },
+    {
+      "id": "pride-oneself-on",
+      "word": "pride oneself on",
+      "pos": "İFADE",
+      "trMeaning": "bir özelliğiyle gurur duymak, övünmek",
+      "trExplanation": "Belirli bir niteliği ya da becerisiyle özellikle gurur duymak ve bunu öne çıkarmak anlamına gelir.",
+      "enDefinition": "to feel especially proud of a particular quality, skill, or achievement that you have",
+      "example": {
+        "en": "The newspaper prides itself on its independent reporting and refuses to accept money from political parties.",
+        "tr": "Gazete, bağımsız haberciliğiyle gurur duyar ve siyasi partilerden para almayı reddeder.",
+        "highlight": "prides itself on"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir kurumun veya kişinin övündüğü niteliği anlatan bu kalıp, konuşmada doğal ve akıcı bir üslup sağlar.",
+      "ieltsHow": "Speaking Part 1'de gurur duyduğun bir özelliğini anlatırken, Speaking Part 2'de bir kurumu ya da kişiyi tanıtırken ve Speaking Part 3'te medya kuruluşlarını değerlendirirken kullanılabilir.",
+      "usageNote": "Bir kişinin veya kurumun belirli bir niteliği ya da başarısıyla özellikle gurur duyduğunu anlatan dönüşlü kalıptır; her zaman «pride oneself on something/doing something» yapısıyla, iyelik zamiriyle (myself/itself/themselves) kullanılır.",
+      "usageExamples": [
+        "prides itself on accurate reporting",
+        "pride yourself on your reliability",
+        "prides itself on its independence"
+      ],
+      "synonyms": [
+        {
+          "word": "take pride in",
+          "tr": "ile gurur duymak"
+        },
+        {
+          "word": "be proud of",
+          "tr": "onur duymak, övünmek"
+        },
+        {
+          "word": "boast about",
+          "tr": "övünmek, övünçle söz etmek"
+        },
+        {
+          "word": "brag about",
+          "tr": "övünmek, hava atmak"
+        },
+        {
+          "word": "glory in",
+          "tr": "övünç kaynağı yapmak"
+        }
+      ],
+      "caution": "«Pride oneself on» bir niteliğin veya başarının bilinçli olarak övünç kaynağı yapıldığını ve bunun kurumun ya da kişinin kimliğinin parçası olduğunu anlatır; «be proud of» daha basit ve genel bir gururu ifade eder, «boast about» ise başkalarına karşı övünmeyi ve bazen kibir tonunu içerir. Bir gazetenin bağımsızlığıyla veya bir işletmenin kalitesiyle övündüğünü anlatırken «pride itself on» çok doğal ve güçlü bir kalıptır.",
+      "ieltsExample": "The newspaper prides itself on investigative journalism that has exposed several major corruption scandals over the years."
+    },
+    {
+      "id": "reveal",
+      "word": "reveal",
+      "pos": "FİİL",
+      "trMeaning": "açığa çıkarmak, ortaya koymak, ifşa etmek",
+      "trExplanation": "Genellikle gizli ya da saklı tutulan bir şeyi bilinir hale getirmeyi veya göstermeyi anlatır.",
+      "enDefinition": "to make known or show something that was previously hidden, secret, or unknown to others",
+      "example": {
+        "en": "The latest survey revealed that most young people get their news from social media rather than newspapers.",
+        "tr": "Son anket, gençlerin çoğunun haberlerini gazetelerden değil sosyal medyadan aldığını ortaya koydu.",
+        "highlight": "revealed"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Araştırma sonuçlarını ve gizli bilgileri sunarken kullanılan bu fiil, akademik yazıda 'show' yerine güçlü bir seçenek sunar.",
+      "ieltsHow": "Writing Task 1'de grafik ve anket sonuçlarını aktarırken, Writing Task 2'de bir gerçeği ortaya koyarken ve Reading'de bilimsel metinlerde geçer.",
+      "usageNote": "Daha önce gizli, bilinmeyen ya da saklı olan bir şeyi açığa çıkarmayı anlatan resmî fiildir; «reveal the truth/details/findings», «a survey revealed that...» ve edilgen «it was revealed that...» yapılarıyla akademik ve haber dilinde sık geçer.",
+      "usageExamples": [
+        "reveal the truth behind the scandal",
+        "survey reveals alarming trends",
+        "reveal the source of the leak"
+      ],
+      "synonyms": [
+        {
+          "word": "disclose",
+          "tr": "açıklamak, ifşa etmek"
+        },
+        {
+          "word": "expose",
+          "tr": "ortaya çıkarmak, teşhir etmek"
+        },
+        {
+          "word": "uncover",
+          "tr": "gün ışığına çıkarmak"
+        },
+        {
+          "word": "divulge",
+          "tr": "sır olarak açıklamak"
+        },
+        {
+          "word": "unveil",
+          "tr": "perdesini kaldırmak, açıklamak"
+        }
+      ],
+      "caution": "«Reveal» gizli ya da bilinmeyen bir bilgiyi görünür ve bilinir hale getirmeyi anlatır ve kasıt belirtmez; «disclose» resmî kurumların bilinçli açıklamasını vurgular, «expose» ise genellikle skandal ya da yanlış bir şeyi ortaya çıkarıp teşhir etmeyi ima eder. Araştırma sonuçlarını, anket verilerini veya beklenmedik gerçekleri aktarırken «reveal» en nötr ve akademik terimdir.",
+      "ieltsExample": "Recent research has revealed that a significant proportion of teenagers rely entirely on social media for daily news."
+    },
+    {
+      "id": "ill-informed",
+      "word": "ill-informed",
+      "pos": "SIFAT",
+      "trMeaning": "yetersiz bilgilendirilmiş, eksik bilgili",
+      "trExplanation": "Belirli bir konu hakkında bilmesi gerekenden daha az bilgiye sahip olan kişiyi anlatır.",
+      "enDefinition": "knowing much less than you should about a particular subject or important issue",
+      "example": {
+        "en": "Voters who are ill-informed can easily be misled by false stories spreading rapidly online.",
+        "tr": "Eksik bilgili seçmenler, çevrimiçi ortamda hızla yayılan yanlış haberlerle kolayca yanıltılabilir.",
+        "highlight": "ill-informed"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bilgi eksikliğinin yol açtığı sorunları anlatan bu sıfat, medya okuryazarlığı tartışmalarında güçlü bir kelime çeşitliliği sağlar.",
+      "ieltsHow": "Writing Task 2'de yanlış bilginin yayılmasını tartışırken, Speaking Part 3'te medya okuryazarlığı sorularında ve Reading'de sosyal konularda geçer.",
+      "usageNote": "Bir konu hakkında bilmesi gerekenden çok daha az bilgiye sahip kişileri niteleyen olumsuz bileşik sıfattır; genellikle «ill-informed voters/consumers/decisions» kalıplarıyla geçer.",
+      "usageExamples": [
+        "ill-informed voters can be misled",
+        "make ill-informed decisions",
+        "ill-informed public debate"
+      ],
+      "synonyms": [
+        {
+          "word": "misinformed",
+          "tr": "yanlış bilgilendirilmiş"
+        },
+        {
+          "word": "uninformed",
+          "tr": "bilgisiz, habersiz"
+        },
+        {
+          "word": "ignorant",
+          "tr": "cahil, bilgisiz"
+        },
+        {
+          "word": "poorly informed",
+          "tr": "yetersiz bilgili"
+        },
+        {
+          "word": "uneducated",
+          "tr": "eğitimsiz, tahsilsiz"
+        }
+      ],
+      "caution": "«Ill-informed» kişinin bir konuda yetersiz bilgiye sahip olduğunu ve bu yüzden yanlış karar verebileceğini anlatır; «misinformed» yanlış bilgi edinmiş olmayı, «ignorant» ise daha sert ve aşağılayıcı bir bilgisizlik yargısını içerir. Yanlış haberlerin seçmenler veya tüketiciler üzerindeki etkisini tartışırken «ill-informed» daha nötr ve akademik bir tercihtir.",
+      "ieltsExample": "Ill-informed citizens are more vulnerable to fake news, so media literacy should be taught in every school."
+    },
+    {
+      "id": "comply",
+      "word": "comply",
+      "pos": "FİİL",
+      "trMeaning": "uymak, riayet etmek, boyun eğmek",
+      "trExplanation": "Bir emre, kural setine ya da isteğe uygun biçimde hareket etmeyi anlatır.",
+      "enDefinition": "to act in accordance with an order, a set of rules, or an official request",
+      "example": {
+        "en": "Online platforms must comply with strict privacy rules or face large financial penalties from regulators.",
+        "tr": "Çevrimiçi platformlar sıkı gizlilik kurallarına uymak zorundadır, aksi halde düzenleyicilerden büyük mali cezalarla karşılaşır.",
+        "highlight": "comply"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kural ve düzenlemelere uyumu anlatan bu fiil, teknoloji politikaları ve hukuk temalı yazılarda resmi bir üslup sağlar.",
+      "ieltsHow": "Writing Task 2'de sosyal medya şirketlerinin kurallara uyması gerektiğini savunurken, Reading'de teknoloji politikaları metinlerinde ve Speaking Part 3'te geçer.",
+      "usageNote": "Bir emre, kurala ya da resmî talebe uygun davranmayı anlatan resmî fiildir; neredeyse her zaman «comply with a rule/law/request/regulation» yapısıyla kullanılır.",
+      "usageExamples": [
+        "comply with strict privacy rules",
+        "refuse to comply with regulations",
+        "comply with safety standards"
+      ],
+      "synonyms": [
+        {
+          "word": "abide by",
+          "tr": "uymak, riayet etmek"
+        },
+        {
+          "word": "adhere to",
+          "tr": "bağlı kalmak"
+        },
+        {
+          "word": "conform to",
+          "tr": "uyum göstermek"
+        },
+        {
+          "word": "observe",
+          "tr": "uymak, gözetmek"
+        },
+        {
+          "word": "obey",
+          "tr": "itaat etmek"
+        }
+      ],
+      "caution": "«Comply» özellikle resmî makamların, yasaların veya sözleşmelerin koyduğu kurallara uymayı anlatır ve genellikle edilgen bir uyum tonu taşır; «obey» bir emre doğrudan itaati vurgular, «adhere to» ise ilke, kural ya da anlaşmaya bağlı kalmayı ifade eder. Teknoloji şirketlerinin düzenlemelere uyması tartışılırken «comply with regulations» en doğal akademik kalıptır.",
+      "ieltsExample": "Social media companies must comply with data protection laws or face substantial fines from regulators."
+    },
+    {
+      "id": "alarming",
+      "word": "alarming",
+      "pos": "SIFAT",
+      "trMeaning": "endişe verici, ürkütücü, korkutucu",
+      "trExplanation": "İnsanlarda kaygı, korku ya da tedirginlik uyandıran bir şeyi anlatır.",
+      "enDefinition": "causing people to feel worried, frightened, or seriously concerned about a situation",
+      "example": {
+        "en": "The report painted an alarming picture of rising air pollution in the world's largest cities.",
+        "tr": "Rapor, dünyanın en büyük şehirlerinde artan hava kirliliğine dair endişe verici bir tablo çizdi.",
+        "highlight": "alarming"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir sorunun ciddiyetini vurgulayan bu sıfat, veri ve raporların cümlelerinde güçlü bir duygusal etki yaratır.",
+      "ieltsHow": "Writing Task 2'de çevre veya sağlık sorunlarının ciddiyetini vurgularken, Reading'de haber ve rapor metinlerinde ve Speaking Part 3'te geçer.",
+      "usageNote": "İnsanlarda kaygı, korku ya da ciddi tedirginlik uyandıran durumları, rakamları veya haberleri niteleyen sıfattır; «alarming rate/increase/rise/levels» ve «an alarming picture» kalıplarıyla sık geçer.",
+      "usageExamples": [
+        "alarming rise in crime",
+        "at an alarming rate",
+        "paint an alarming picture"
+      ],
+      "synonyms": [
+        {
+          "word": "disturbing",
+          "tr": "endişe verici, rahatsız edici"
+        },
+        {
+          "word": "startling",
+          "tr": "ürkütücü, hayrete düşürücü"
+        },
+        {
+          "word": "frightening",
+          "tr": "korkutucu, ürkütücü"
+        },
+        {
+          "word": "disquieting",
+          "tr": "tedirgin edici"
+        },
+        {
+          "word": "worrying",
+          "tr": "endişe verici, kaygı verici"
+        }
+      ],
+      "caution": "«Alarming» bir durumun sadece korkutucu değil, aynı zamanda ciddi kaygı ve acil dikkat gerektirecek kadar endişe verici olduğunu ima eder; «frightening» doğrudan korku uyandıranı, «startling» ise beklenmedik olup şaşkınlığa yol açanı vurgular. İstatistik, rapor ve eğilimlerin ciddiyetini vurgularken «alarming rate/increase» kalıpları çok güçlüdür.",
+      "ieltsExample": "The alarming increase in plastic waste in the oceans demands immediate action from governments and manufacturers."
+    },
+    {
+      "id": "underreport",
+      "word": "underreport",
+      "pos": "FİİL",
+      "trMeaning": "eksik bildirmek, olduğundan az göstermek",
+      "trExplanation": "Bir olayı ya da durumu olduğundan daha az, eksik ya da yüzeysel biçimde bildirmeyi anlatır.",
+      "enDefinition": "to fail to report something fully, or to make it seem smaller than it really is",
+      "example": {
+        "en": "Critics accused the state broadcaster of trying to underreport the size of the peaceful protests.",
+        "tr": "Eleştirmenler, devlet yayın kurumunu barışçıl protestoların büyüklüğünü olduğundan az göstermeye çalışmakla suçladı.",
+        "highlight": "underreport"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Medyanın bazı olayları bilerek eksik ya da küçük göstermesini anlatan bu fiil, medya eleştirisinde ileri düzey bir ifade sunar.",
+      "ieltsHow": "Reading'de basın özgürlüğü ve haber analizi metinlerinde, Writing Task 2'de medya taraflılığını tartışırken ve Speaking Part 3'te haberlerin eksik sunulması sorularında geçer.",
+      "usageNote": "Bir olayı, sorunu ya da rakamı olduğundan daha az veya eksik bildirmeyi anlatan fiildir; «underreport crime/figures/incidents» biçiminde haber, araştırma ve suç istatistikleri bağlamında kullanılır.",
+      "usageExamples": [
+        "underreport the true scale",
+        "deliberately underreport the protests",
+        "widely underreported public health problem"
+      ],
+      "synonyms": [
+        {
+          "word": "downplay",
+          "tr": "küçümsemek, önemsiz göstermek"
+        },
+        {
+          "word": "play down",
+          "tr": "hafife almak, önemsiz göstermek"
+        },
+        {
+          "word": "minimize",
+          "tr": "asgari göstermek, küçültmek"
+        },
+        {
+          "word": "understate",
+          "tr": "olduğundan az göstermek"
+        },
+        {
+          "word": "gloss over",
+          "tr": "üstünü örtmek, geçiştirmek"
+        }
+      ],
+      "caution": "«Underreport» özellikle rakamların, olayların veya haberlerin gerçek boyutunun altında bildirilmesini anlatır; «downplay» ya da «play down» bir şeyi daha az önemli göstermeyi vurgular, «understate» ise genellikle bir değerin veya duygunun hafife alınmasıdır. Medyanın bir olayı bilerek eksik ya da küçük göstermesini eleştirirken «underreport» en keskin fiildir.",
+      "ieltsExample": "Critics accused the state-owned channel of underreporting the number of people who joined the peaceful demonstrations."
+    },
+    {
+      "id": "relegate",
+      "word": "relegate",
+      "pos": "FİİL",
+      "trMeaning": "düşük konuma indirmek, arka plana atmak",
+      "trExplanation": "Birini ya da bir şeyi daha düşük, daha önemsiz bir konuma ya da sıraya koymayı anlatır.",
+      "enDefinition": "to move someone or something to a lower or less important position or rank",
+      "example": {
+        "en": "Serious political news is often relegated to the final pages while celebrity gossip fills the front.",
+        "tr": "Ciddi siyasi haberler çoğu zaman son sayfalara itilirken ön sayfaları ünlü dedikoduları dolduruyor.",
+        "highlight": "relegated"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir konunun öneminin azaltılmasını veya geri plana atılmasını anlatan bu fiil, medya eleştirisinde rafine bir ifade sağlar.",
+      "ieltsHow": "Reading'de medya ve öncelikler temalı metinlerde, Writing Task 2'de magazin haberlerinin ciddi haberlere baskın gelmesini tartışırken ve Speaking Part 3'te geçer.",
+      "usageNote": "Birini ya da bir şeyi daha düşük, daha önemsiz bir konuma, sıraya veya sayfaya itmeyi anlatan resmî fiildir; en sık «relegate somebody/something to something» ve edilgen «be relegated to...» yapısıyla geçer.",
+      "usageExamples": [
+        "relegated to the back pages",
+        "relegated to a minor role",
+        "relegate environmental issues to the margins"
+      ],
+      "synonyms": [
+        {
+          "word": "downgrade",
+          "tr": "konumunu düşürmek"
+        },
+        {
+          "word": "demote",
+          "tr": "rütbesini düşürmek"
+        },
+        {
+          "word": "push aside",
+          "tr": "kenara itmek"
+        },
+        {
+          "word": "sideline",
+          "tr": "devre dışı bırakmak"
+        },
+        {
+          "word": "consign",
+          "tr": "atmak, mahkûm etmek"
+        }
+      ],
+      "caution": "«Relegate» bir şeyin önem sırasını veya konumunu bilinçli olarak düşürmeyi anlatır ve «to» edatıyla birlikte kullanılır; «demote» daha çok kişinin resmî rütbesinin düşürülmesini ifade eder, «sideline» ise birini ya da konuyu karar sürecinin dışında bırakmayı vurgular. Ciddi haberlerin magazin haberlerinin gerisine itilmesini anlatırken «relegate political news to the back pages» çok etkili bir kalıptır.",
+      "ieltsExample": "Many people complain that serious political reporting is increasingly relegated to the back pages while celebrity gossip dominates."
+    },
+    {
+      "id": "media-hype",
+      "word": "media hype",
+      "pos": "İFADE",
+      "trMeaning": "medya şişirmesi, abartılı medya ilgisi",
+      "trExplanation": "Medyanın bir kişi ya da olay etrafında aşırı, abartılı bir ilgi ve heyecan yaratmasıdır.",
+      "enDefinition": "excessive publicity and excitement that the media create around an event or person",
+      "example": {
+        "en": "Despite all the media hype surrounding the new smartphone, sales were surprisingly disappointing.",
+        "tr": "Yeni akıllı telefon etrafındaki tüm medya şişirmesine rağmen satışlar şaşırtıcı derecede hayal kırıklığı yarattı.",
+        "highlight": "media hype"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Medyanın yapay heyecan yaratmasını anlatan bu ifade, reklam ve ünlü kültürü eleştirilerinde etkili ve doğal bir seçenektir.",
+      "ieltsHow": "Speaking Part 3'te yeni ürünlerin veya filmlerin abartılı tanıtımını tartışırken, Writing Task 2'de reklamcılığı eleştirirken ve Reading'de medya metinlerinde geçer.",
+      "usageNote": "Medyanın bir kişi, ürün ya da olay etrafında yarattığı aşırı ve abartılı ilgi ve heyecanı anlatan ifadedir; «media hype surrounding something» ve «despite all the media hype» kalıplarıyla geçer.",
+      "usageExamples": [
+        "media hype surrounding the election",
+        "dismissed as media hype",
+        "media hype and exaggeration"
+      ],
+      "synonyms": [
+        {
+          "word": "exaggerated publicity",
+          "tr": "abartılı tanıtım, şişirme"
+        },
+        {
+          "word": "frenzy",
+          "tr": "telaşlı heyecan dalgası"
+        },
+        {
+          "word": "overblown coverage",
+          "tr": "abartılı haber kapsamı"
+        },
+        {
+          "word": "sensationalism",
+          "tr": "sansasyonellik, abartılı sunum"
+        },
+        {
+          "word": "exaggeration",
+          "tr": "abartma, şişirme"
+        }
+      ],
+      "caution": "«Media hype» medyanın bir konuyu gerçek öneminden bağımsız olarak aşırı ilgiyle şişirmesini anlatır ve olumsuz bir eleştiri içerir; «publicity» nötr bir tanıtım ve ilgi anlamına gelir, «frenzy» ise abartılı heyecanın yarattığı telaşlı atmosferi vurgular. Yeni ürünlerin, filmlerin veya skandalların abartılı tanıtımını eleştirirken «media hype» en doğal ifadedir.",
+      "ieltsExample": "Despite months of media hype, the new documentary failed to attract significant audiences after its release."
+    },
+    {
+      "id": "impartial",
+      "word": "impartial",
+      "pos": "SIFAT",
+      "trMeaning": "tarafsız, yansız, adil",
+      "trExplanation": "Bir tartışmanın taraflarından hiçbirini tutmayan, eşit mesafede duran tutumu anlatır.",
+      "enDefinition": "not supporting any side in an argument or dispute, treating everyone equally and fairly",
+      "example": {
+        "en": "Judges must remain impartial and decide cases based only on evidence presented in court.",
+        "tr": "Hâkimler tarafsız kalmalı ve davalara yalnızca mahkemede sunulan kanıtlara dayanarak karar vermelidir.",
+        "highlight": "impartial"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yargıçların ve habercilerin tarafsızlığını anlatan bu resmi sıfat, adalet ve medya güvenilirliği yazılarında üslubu yükseltir.",
+      "ieltsHow": "Writing Task 2'de medyanın veya yargının tarafsızlığını tartışırken, Reading'de hukuk ve basın metinlerinde ve Speaking Part 3'te geçer.",
+      "usageNote": "Bir tartışmada taraflardan hiçbirini tutmayan, eşit mesafede duran yargıçları, habercileri veya değerlendirmeleri niteleyen resmî sıfattır; «impartial and independent», «remain impartial» ve «impartial advice/reporting» kalıplarıyla geçer.",
+      "usageExamples": [
+        "remain impartial and independent",
+        "impartial legal advice",
+        "impartial reporting on the conflict"
+      ],
+      "synonyms": [
+        {
+          "word": "unbiased",
+          "tr": "önyargısız, yansız"
+        },
+        {
+          "word": "neutral",
+          "tr": "nötr, tarafsız"
+        },
+        {
+          "word": "even-handed",
+          "tr": "eşit mesafeli, adil"
+        },
+        {
+          "word": "detached",
+          "tr": "mesafeli, duygusuz"
+        },
+        {
+          "word": "disinterested",
+          "tr": "çıkar gözetmeyen, yansız"
+        }
+      ],
+      "caution": "«Impartial» özellikle yargıç, hakem, arabulucu veya haberci gibi taraflar arasında karar vermesi gerekenlerin eşit mesafede durmasını anlatan resmî ve ahlaki bir terimdir; «neutral» daha çok bir çatışmaya katılmamayı ve nötr kalmayı, «unbiased» ise kişisel önyargıdan arınmış olmayı vurgular. Hukuk, yargı ve ciddi gazetecilik bağlamlarında «impartial» en güçlü ve en yerleşik sıfattır.",
+      "ieltsExample": "Public broadcasters have a duty to remain impartial when reporting on elections and political conflicts."
+    },
+    {
+      "id": "invasive",
+      "word": "invasive",
+      "pos": "SIFAT",
+      "trMeaning": "müdahaleci, rahatsız edici, istilacı",
+      "trExplanation": "Bir kişinin düşüncelerine ya da özel hayatına istenmeden giren veya hızla yayılan şeyi anlatır.",
+      "enDefinition": "intruding on someone's privacy or thoughts, or spreading quickly into places where unwanted",
+      "example": {
+        "en": "Wearing cameras on glasses feels invasive to many people because it can record them without consent.",
+        "tr": "Gözlüğe takılan kameralar birçok kişiye müdahaleci geliyor, çünkü rızaları olmadan onları kaydedebiliyor.",
+        "highlight": "invasive"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Mahremiyeti ihlal eden teknolojileri ve uygulamaları betimleyen bu sıfat, tartışmalı konularda hassas bir ifade sunar.",
+      "ieltsHow": "Speaking Part 3'te gözetim teknolojilerini tartışırken, Writing Task 2'de gizlilik ve teknoloji konusunu yazarken ve Reading'de teknoloji metinlerinde geçer.",
+      "usageNote": "Bir kişinin mahremiyetine, düşüncelerine ya da bedenine istenmeden giren veya istenmediği ortamlara hızla yayılan şeyleri niteleyen sıfattır; «invasive technology/surveillance», «invasive species» ve «invasive procedures» kalıplarıyla geçer.",
+      "usageExamples": [
+        "invasive surveillance technology",
+        "invasive medical procedure",
+        "invasive species threaten ecosystems"
+      ],
+      "synonyms": [
+        {
+          "word": "intrusive",
+          "tr": "müdahaleci, rahatsız edici"
+        },
+        {
+          "word": "encroaching",
+          "tr": "sınırları ihlal eden"
+        },
+        {
+          "word": "aggressive",
+          "tr": "agresif, saldırgan yayılan"
+        },
+        {
+          "word": "prying",
+          "tr": "meraklı, burnunu sokan"
+        },
+        {
+          "word": "meddlesome",
+          "tr": "işe karışan, karışmacı"
+        }
+      ],
+      "caution": "«Invasive» bir şeyin sınırları aşıp içeri nüfuz etmesini ve genellikle geri döndürülmesi zor bir müdahaleyi anlatır; «intrusive» ise rahatsız edici ve özel alanı ihlal eden davranış veya uygulamaları niteleyen daha genel bir sıfattır, «aggressive» ise saldırganlığı ve hızlı yayılmayı vurgular. Bedenle ilgili tıbbi işlemler, zararlı yayılan türler ya da mahremiyeti derinden ihlal eden teknolojiler için «invasive» daha keskin ve teknik bir terimdir.",
+      "ieltsExample": "Privacy advocates warn that invasive surveillance technologies can track citizens' movements without their knowledge or consent."
+    },
+    {
+      "id": "reality-tv",
+      "word": "reality TV",
+      "pos": "İFADE",
+      "trMeaning": "gerçeklik programları, reality show",
+      "trExplanation": "Sıradan insanların sürekli kamera önünde gösterildiği, bilgi vermekten çok eğlendirmeyi amaçlayan televizyon programlarıdır.",
+      "enDefinition": "television programmes that film ordinary people's daily lives mainly to entertain rather than inform",
+      "example": {
+        "en": "Reality TV has become enormously popular, yet many viewers admit that the shows are staged.",
+        "tr": "Reality TV son derece popüler hale geldi, ancak birçok izleyici programların kurgulanmış olduğunu kabul ediyor.",
+        "highlight": "Reality TV"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Televizyon kültürü ve popüler medya hakkında konuşurken güncel ve tanıdık bir ifade olup akıcı örnekler vermeyi sağlar.",
+      "ieltsHow": "Speaking Part 1'de TV izleme alışkanlıkların sorulduğunda, Speaking Part 3'te popüler programların etkisini tartışırken ve Writing Task 2'de medya kalitesini yazarken kullanılır.",
+      "usageNote": "Sıradan insanların sürekli kamera önünde gösterildiği, eğlendirmeyi amaçlayan televizyon programlarını anlatan ifadedir; «reality TV shows/programmes», «on reality TV» ve «reality TV star» kalıplarıyla geçer.",
+      "usageExamples": [
+        "reality TV shows",
+        "reality TV star",
+        "reality TV attracts huge audiences"
+      ],
+      "synonyms": [
+        {
+          "word": "reality television",
+          "tr": "gerçeklik televizyonu"
+        },
+        {
+          "word": "unscripted television",
+          "tr": "kurgusuz televizyon"
+        },
+        {
+          "word": "fly-on-the-wall documentaries",
+          "tr": "doğal gözlem belgeselleri"
+        },
+        {
+          "word": "voyeuristic television",
+          "tr": "gözetleme tadında televizyon"
+        },
+        {
+          "word": "trash TV",
+          "tr": "çöp televizyon, aşağılayıcı"
+        }
+      ],
+      "caution": "«Reality TV» kamera önünde sıradan insanların yaşadığı iddia edilen ama çoğu zaman kurgulanmış eğlence programlarını anlatır; «documentary» gerçeği bilgilendirme amacıyla aktarır, «unscripted television» ise daha teknik ve nötr bir sektör terimidir. Program türünü genel izleyiciye betimlerken «reality TV» en tanıdık ifadedir; küçümseme tonu için «trash TV» yeğlenir.",
+      "ieltsExample": "Reality TV programmes are inexpensive to produce, which partly explains why television schedules are full of them."
+    },
+    {
+      "id": "glamorous",
+      "word": "glamorous",
+      "pos": "SIFAT",
+      "trMeaning": "göz alıcı, çekici, cazibeli",
+      "trExplanation": "Heyecan verici, özel ve çekici bir biçimde göz alıcı olan bir şeyi ya da yaşam biçimini anlatır.",
+      "enDefinition": "attractive, exciting, and full of charm in a way that seems special or enviable",
+      "example": {
+        "en": "Magazines often make the lives of celebrities look far more glamorous than they really are.",
+        "tr": "Dergiler, ünlülerin hayatlarını sıklıkla gerçekte olduğundan çok daha göz alıcı gösterir.",
+        "highlight": "glamorous"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Ünlü yaşamını ve medyanın yarattığı imajı betimlerken kullanılan bu sıfat, konuşmaya canlılık ve çeşitlilik katar.",
+      "ieltsHow": "Speaking Part 1'de ünlü olmak ister miydin sorusunda, Speaking Part 2'de hayalindeki mesleği anlatırken ve Speaking Part 3'te medyanın yarattığı imajı tartışırken kullanılır.",
+      "usageNote": "Heyecan verici, çekici ve göz alıcı biçimde özel görünen yaşamları, kişileri veya meslekleri niteleyen olumlu sıfattır; «glamorous lifestyle/job/image» ve «glamorous world of fashion» kalıplarıyla geçer.",
+      "usageExamples": [
+        "glamorous lifestyle of celebrities",
+        "glamorous world of fashion",
+        "lead a glamorous life"
+      ],
+      "synonyms": [
+        {
+          "word": "glitzy",
+          "tr": "gösterişli, parıltılı"
+        },
+        {
+          "word": "alluring",
+          "tr": "çekici, cezbedici"
+        },
+        {
+          "word": "dazzling",
+          "tr": "göz kamaştırıcı"
+        },
+        {
+          "word": "chic",
+          "tr": "şık, zarif"
+        },
+        {
+          "word": "prestigious",
+          "tr": "saygın, prestijli"
+        }
+      ],
+      "caution": "«Glamorous» bir kişinin, mesleğin veya yaşamın cazip, göz alıcı ve imrenilesi bir çekiciliği olduğunu anlatır ve çoğu zaman medyanın yarattığı bir imajı da içerir; «prestigious» daha çok saygınlık ve statüyü, «chic» ise şıklık ve zarafeti vurgular, «glitzy» ise gösterişli ve parıltılı olanı, bazen olumsuz bir yapaylık tonuyla ifade eder. Ünlülerin medyada idealize edilen yaşamını betimlerken «glamorous» en uygun sıfattır.",
+      "ieltsExample": "Magazines often present the fashion industry as a glamorous world, ignoring the low pay and insecurity behind it."
+    },
+    {
+      "id": "rectify",
+      "word": "rectify",
+      "pos": "FİİL",
+      "trMeaning": "düzeltmek, gidermek, telafi etmek",
+      "trExplanation": "Yanlış giden bir şeyi düzeltmeyi ya da onu doğru hale getirmeyi anlatır.",
+      "enDefinition": "to correct something that is wrong or unfair, or to make a bad situation right",
+      "example": {
+        "en": "The newspaper promised to rectify the mistake and published a full apology on its front page.",
+        "tr": "Gazete, hatayı düzeltmeyi vaat etti ve ön sayfasında tam bir özür yayımladı.",
+        "highlight": "rectify"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "'Fix' veya 'correct' yerine kullanılan bu resmi fiil, sorunlara çözüm önerirken akademik kelime çeşitliliğini artırır.",
+      "ieltsHow": "Writing Task 2'de yanlış bilgilerin veya adaletsizliklerin nasıl düzeltileceğini yazarken, Reading'de haber ve politika metinlerinde ve Speaking Part 3'te geçer.",
+      "usageNote": "Yanlış giden bir durumu, hatayı veya adaletsizliği düzeltmeyi anlatan resmî fiildir; «rectify a mistake/error/situation/injustice» kalıplarıyla haber, hukuk ve politika metinlerinde geçer.",
+      "usageExamples": [
+        "rectify the mistake immediately",
+        "rectify the injustice done",
+        "promised to rectify the situation"
+      ],
+      "synonyms": [
+        {
+          "word": "remedy",
+          "tr": "çare bulmak, düzeltmek"
+        },
+        {
+          "word": "redress",
+          "tr": "telafi etmek, gidermek"
+        },
+        {
+          "word": "correct",
+          "tr": "düzeltmek, yanlışı gidermek"
+        },
+        {
+          "word": "amend",
+          "tr": "değiştirerek düzeltmek"
+        },
+        {
+          "word": "set right",
+          "tr": "düzeltmek, yoluna koymak"
+        }
+      ],
+      "caution": "«Rectify» yanlış ya da adaletsiz bir durumu eski doğru hâline getirmeyi anlatan resmî bir fiildir; «correct» daha genel ve gündelik bir düzeltmeyi, «amend» ise bir metni veya yasayı değiştirerek düzeltmeyi ifade eder. Gazetenin hatasını geri alması ya da bir adaletsizliğin giderilmesi gibi ciddi durumlarda «rectify» üslubu yükseltir.",
+      "ieltsExample": "The broadcaster was forced to rectify its error by issuing a public apology and correcting the false claims."
+    }
+  ]
+}

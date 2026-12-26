@@ -1,0 +1,2908 @@
+{
+  "lesson": 15,
+  "id": "arts",
+  "title": "Arts",
+  "description": "Vocabulary about art, music, performance and the creative works that express human emotion and culture.",
+  "words": [
+    {
+      "id": "art-appreciation",
+      "word": "art appreciation",
+      "pos": "İFADE",
+      "trMeaning": "sanat beğenisi, sanatı anlama",
+      "trExplanation": "Bir sanat eserinin değerli niteliklerini anlayıp takdir edebilme bilgisini ve bakış açısını ifade eder.",
+      "enDefinition": "the ability to understand and recognise the qualities that make a work of art valuable",
+      "example": {
+        "en": "Visiting galleries regularly helps students develop a deeper art appreciation.",
+        "tr": "Galerileri düzenli ziyaret etmek öğrencilerin daha derin bir sanat beğenisi geliştirmesine yardımcı olur.",
+        "highlight": "art appreciation"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Sanat eğitiminin önemini tartışırken kullanılan bu ifade, konuya akademik bir çerçeve kazandırır.",
+      "ieltsHow": "Speaking Part 2'de bir müze ziyaretini anlatırken ve Writing Task 2'de sanat derslerinin gerekliliğini savunurken kullanılır.",
+      "usageNote": "Sanat eğitimi, müze ziyareti ve estetik değerlendirme bağlamlarında kullanılan akademik bir ifadedir; «art appreciation classes», «develop art appreciation» ve «a deeper art appreciation» kalıplarıyla geçer. Genellikle sayılamaz isim olarak tekil kullanılır.",
+      "usageExamples": [
+        "art appreciation classes",
+        "develop art appreciation",
+        "a deeper art appreciation"
+      ],
+      "synonyms": [
+        {
+          "word": "artistic understanding",
+          "tr": "sanatsal kavrayış"
+        },
+        {
+          "word": "aesthetic awareness",
+          "tr": "estetik farkındalık"
+        },
+        {
+          "word": "visual literacy",
+          "tr": "görsel okuryazarlık"
+        },
+        {
+          "word": "appreciation of art",
+          "tr": "sanatı takdir etme"
+        },
+        {
+          "word": "art criticism",
+          "tr": "sanat eleştirisi"
+        }
+      ],
+      "caution": "«Art appreciation» bir eserin değerini ve niteliklerini anlama yeteneğini belirtir; «art criticism» eserleri sistemli biçimde değerlendirip yargıya varma etkinliğidir. «Visual literacy» görsel imgeleri okuma becerisini daha geniş bir çerçevede anlatır; müzelerin ve sanat derslerinin izleyicide geliştirmeyi amaçladığı beğeniyi ifade etmek için «art appreciation» en doğru ifadedir.",
+      "ieltsExample": "Visiting museums regularly helps young people develop a lasting sense of art appreciation."
+    },
+    {
+      "id": "appealing",
+      "word": "appealing",
+      "pos": "SIFAT",
+      "trMeaning": "çekici, ilgi çekici",
+      "trExplanation": "Bir şeyin insanda ilgi veya beğeni uyandıran, hoş ve cazip gelen bir niteliği olduğunu ifade eder.",
+      "enDefinition": "attractive or interesting in a way that makes people want to see or experience it",
+      "example": {
+        "en": "The idea of studying abroad sounds very appealing to many young people.",
+        "tr": "Yurt dışında okuma fikri birçok gence çok çekici geliyor.",
+        "highlight": "appealing"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Tercihleri ve nedenlerini açıklarken 'nice' gibi basit sıfatların yerine daha güçlü bir kelime sunar.",
+      "ieltsHow": "Speaking Part 3'te bir seçeneğin neden popüler olduğunu açıklarken ve Writing Task 2'de tercihleri değerlendirirken kullanılır.",
+      "usageNote": "Bir şeyin ilgi çekici, cazip ya da hoş gelmesini anlatan sıfattır; genellikle «sound appealing», «appealing to young people» ve «an appealing option» kalıplarıyla geçer. Bir isimden önce gelerek «an appealing idea/prospect» gibi tamlamalar kurar.",
+      "usageExamples": [
+        "sound appealing",
+        "appealing to young people",
+        "an appealing option"
+      ],
+      "synonyms": [
+        {
+          "word": "attractive",
+          "tr": "çekici, cazip"
+        },
+        {
+          "word": "enticing",
+          "tr": "cazip, cezbedici"
+        },
+        {
+          "word": "engaging",
+          "tr": "ilgi çekici, etkileyici"
+        },
+        {
+          "word": "inviting",
+          "tr": "davetkâr, çekici"
+        },
+        {
+          "word": "alluring",
+          "tr": "baştan çıkarıcı, çekici"
+        }
+      ],
+      "caution": "«Appealing» bir şeyin insanın ilgisini ve beğenisini uyandırdığını, cazip göründüğünü belirtir; «attractive» hem fiziksel güzelliği hem de cazibeyi kapsar. «Enticing» daha çok bir teklifin ya da fırsatın cezbedici olmasını vurgular; bir fikrin ya da seçeneğin neden çekici geldiğini açıklarken «appealing» en nötr ve doğal seçenektir.",
+      "ieltsExample": "Flexible working hours are particularly appealing to young parents who are balancing family and career."
+    },
+    {
+      "id": "aesthetics",
+      "word": "aesthetics",
+      "pos": "İSİM",
+      "trMeaning": "estetik, güzellik anlayışı",
+      "trExplanation": "Sanat ve güzelliğin ilkelerini inceleyen alanı ya da bir eserin görsel güzellik anlayışını ifade eder.",
+      "enDefinition": "the study of beauty and art, or the set of principles that guide how something looks",
+      "example": {
+        "en": "The film is admired for its striking visual aesthetics as much as for its story.",
+        "tr": "Film, hikâyesi kadar çarpıcı görsel estetiğiyle de beğeniliyor.",
+        "highlight": "aesthetics"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Sanat eleştirisi ve tasarım üzerine konuşurken kullanılan bu kelime, ileri düzey bir sanat sözcüğü olarak puanını artırır.",
+      "ieltsHow": "Reading'de sanat ve mimarlık metinlerinde ve Speaking Part 3'te güzellik algısını tartışırken geçer.",
+      "usageNote": "Sanat felsefesi, tasarım ve görsel eleştiri metinlerinde güzelliğin ilkelerini ve görsel anlayışı anlatan akademik bir isimdir; «visual aesthetics», «the aesthetics of a building» ve «modern aesthetics» kalıplarıyla geçer. Amerikan İngilizcesinde «esthetics» yazımı da görülür.",
+      "usageExamples": [
+        "visual aesthetics",
+        "the aesthetics of a building",
+        "modern aesthetics"
+      ],
+      "synonyms": [
+        {
+          "word": "visual style",
+          "tr": "görsel üslup"
+        },
+        {
+          "word": "artistic taste",
+          "tr": "sanatsal beğeni"
+        },
+        {
+          "word": "sense of beauty",
+          "tr": "güzellik anlayışı"
+        },
+        {
+          "word": "design principles",
+          "tr": "tasarım ilkeleri"
+        },
+        {
+          "word": "visual sensibility",
+          "tr": "görsel duyarlılık"
+        }
+      ],
+      "caution": "«Aesthetics» sanattaki güzellik ilkelerini ve bir eserin görsel anlayışını inceleyen ya da betimleyen teknik bir terimdir; «beauty» gündelik dilde güzel olma niteliğini anlatır, kuramsal bir boyut taşımaz. «Visual style» yalnızca görünüşün üslubunu belirtir; bir filmi ya da yapıyı güzellik anlayışı üzerinden değerlendirirken «aesthetics» daha akademik ve derindir.",
+      "ieltsExample": "Many architects now pay as much attention to the aesthetics of a building as to its practical function."
+    },
+    {
+      "id": "artefact-2",
+      "word": "artefact",
+      "pos": "İSİM",
+      "trMeaning": "tarihi eser, yapıt",
+      "trExplanation": "İnsan eliyle yapılmış, özellikle tarihi önemi olan alet, süs eşyası ya da sanat nesnesini ifade eder.",
+      "enDefinition": "an object made by human hands, such as a tool or ornament, often of historical value",
+      "example": {
+        "en": "The exhibition features ceramic artefacts more than three thousand years old.",
+        "tr": "Sergide üç binden fazla yıllık seramik eserler yer alıyor.",
+        "highlight": "artefacts"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Müze ve kültürel miras konulu metinlerde sıkça geçen bu kelime, okuma sorularını hızlandırır.",
+      "ieltsHow": "Reading'de müzecilik ve arkeoloji metinlerinde ve Speaking Part 2'de bir sergi ziyaretini anlatırken kullanılır.",
+      "usageNote": "Müze, arkeoloji ve kültürel miras metinlerinde insan eliyle yapılmış tarihi nesneleri anlatan akademik bir isimdir; «ancient artefacts», «ceramic artefacts» ve «historical artefacts» kalıplarıyla geçer. Sanat bağlamında zanaat ürünlerini ve süs eşyalarını da kapsar.",
+      "usageExamples": [
+        "ancient artefacts",
+        "ceramic artefacts",
+        "historical artefacts"
+      ],
+      "synonyms": [
+        {
+          "word": "relic",
+          "tr": "kalıntı, tarihi eser"
+        },
+        {
+          "word": "antiquity",
+          "tr": "antik eser"
+        },
+        {
+          "word": "heirloom",
+          "tr": "yadigâr, aile mirası"
+        },
+        {
+          "word": "vestige",
+          "tr": "iz, kalıntı"
+        },
+        {
+          "word": "cultural object",
+          "tr": "kültürel nesne"
+        }
+      ],
+      "caution": "«Artefact» insan eliyle üretilmiş taşınabilir nesneleri belirtir; «relic» çoğunlukla kutsal sayılan ya da geçmişten kalan saygıdeğer bir kalıntıyı anlatır. «Antiquity» daha çok antik döneme ait eserlerin genel adıdır; sergilenen alet, süs eşyası ya da seramik gibi tarihi nesneleri betimlerken «artefact» en kesin terimdir.",
+      "ieltsExample": "The exhibition brings together artefacts from ancient Egypt, including jewellery, tools and painted pottery."
+    },
+    {
+      "id": "ballerina",
+      "word": "ballerina",
+      "pos": "İSİM",
+      "trMeaning": "balerin, kadın bale dansçısı",
+      "trExplanation": "Bale yapan kadın dansçıyı ifade eden isimdir.",
+      "enDefinition": "a woman who performs ballet professionally or as a trained dancer",
+      "example": {
+        "en": "She dreamed of becoming a ballerina after watching a performance of Swan Lake.",
+        "tr": "Kuğu Gölü gösterisini izledikten sonra balerin olmayı hayal etti.",
+        "highlight": "ballerina"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir kişinin çocukluk hayallerini ya da sanat kariyerini anlatırken kullanılan spesifik bir kelimedir.",
+      "ieltsHow": "Speaking Part 2'de bir sanatçıyı ya da çocukluk hayalini anlatırken ve Reading'de sanat öykülerinde geçer.",
+      "usageNote": "Bale yapan kadın dansçıyı anlatan somut bir isimdir; «become a ballerina», «a prima ballerina» ve «professional ballerina» kalıplarıyla geçer. Genellikle hayaller, kariyer ve sahne sanatları bağlamlarında kullanılır; resmi bir terim olmaktan çok günlük bir sözcüktür.",
+      "usageExamples": [
+        "become a ballerina",
+        "a prima ballerina",
+        "professional ballerina"
+      ],
+      "synonyms": [
+        {
+          "word": "female dancer",
+          "tr": "kadın dansçı"
+        },
+        {
+          "word": "ballet dancer",
+          "tr": "bale dansçısı"
+        },
+        {
+          "word": "prima ballerina",
+          "tr": "baş balerin"
+        },
+        {
+          "word": "danseuse",
+          "tr": "kadın bale dansçısı"
+        },
+        {
+          "word": "dancer",
+          "tr": "dansçı"
+        }
+      ],
+      "caution": "«Ballerina» yalnızca bale yapan kadın dansçıyı belirtir; «ballet dancer» hem kadın hem erkek dansçılar için kullanılabilen nötr ve daha resmi terimdir. «Prima ballerina» bir topluluğun baş balerinini anlatır; genel olarak bale eğitimi alan ya da sahneye çıkan kadın dansçıdan söz ederken «ballerina» en doğal sözcüktür.",
+      "ieltsExample": "She trained for more than a decade before becoming a professional ballerina with a national company."
+    },
+    {
+      "id": "ballet",
+      "word": "ballet",
+      "pos": "İSİM",
+      "trMeaning": "bale, bale dansı",
+      "trExplanation": "Dikkatle düzenlenmiş hareketlerle bir hikâye anlatılan ya da bir fikir ifade edilen dans türünü ifade eder.",
+      "enDefinition": "a form of dance in which carefully arranged movements tell a story or convey an idea",
+      "example": {
+        "en": "The theatre stages a classic ballet every winter, attracting audiences from across the country.",
+        "tr": "Tiyatro her kış klasik bir bale sahneleyerek ülkenin dört bir yanından seyirci çekiyor.",
+        "highlight": "ballet"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Hobiler ve sanat etkinliklerinden bahsederken kullanılabilecek kültürel bir kelime bilgisi gösterir.",
+      "ieltsHow": "Speaking Part 1'de sanat ve dans ilgisinden bahsederken ve Listening'de etkinlik tanıtımlarında geçer.",
+      "usageNote": "Müzik eşliğinde düzenlenmiş hareketlerle hikâye anlatılan sahne dansı türünü anlatan isimdir; «a ballet performance», «classical ballet» ve «watch ballet» kalıplarıyla geçer. Hem sanat dalını hem de tek bir bale eserini belirtebilir.",
+      "usageExamples": [
+        "a ballet performance",
+        "classical ballet",
+        "watch ballet"
+      ],
+      "synonyms": [
+        {
+          "word": "classical dance",
+          "tr": "klasik dans"
+        },
+        {
+          "word": "dance drama",
+          "tr": "dans draması"
+        },
+        {
+          "word": "choreography",
+          "tr": "koreografi"
+        },
+        {
+          "word": "dance",
+          "tr": "dans"
+        },
+        {
+          "word": "toe dancing",
+          "tr": "parmak ucunda dans"
+        }
+      ],
+      "caution": "«Ballet» belirli bir teknik ve sahne geleneğine dayanan dans türünü belirtir; «dance» her türlü dansı kapsayan genel bir sözcüktür. «Choreography» bir gösterinin hareket düzeni ya da koreografisidir, dans türünün adı değildir; klasik sahne dansından söz ederken «ballet» açık ve yerinde bir terimdir.",
+      "ieltsExample": "Attending a ballet performance can introduce young audiences to classical music and disciplined movement."
+    },
+    {
+      "id": "carving",
+      "word": "carving",
+      "pos": "İSİM",
+      "trMeaning": "oyma, oymacılık; oyulmuş eser",
+      "trExplanation": "Ahşap veya taşa şekil ya da desen oyma işini veya bu şekilde oyulmuş nesneyi ifade eder.",
+      "enDefinition": "a shape or design cut into wood or stone, or the craft of making such objects",
+      "example": {
+        "en": "The temple walls are decorated with detailed stone carvings of animals and gods.",
+        "tr": "Tapınak duvarları hayvan ve tanrı tasvirlerinin ayrıntılı taş oymalarıyla süslüdür.",
+        "highlight": "carvings"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Geleneksel sanatlar ve el işçiliği konulu metinlerde betimlemeyi zenginleştiren somut bir isimdir.",
+      "ieltsHow": "Reading'de kültürel miras metinlerinde ve Speaking Part 2'de bir sanat eserini betimlerken kullanılır.",
+      "usageNote": "Ahşap ya da taşa şekil oyma işini ya da bu şekilde ortaya çıkan oyulmuş eseri anlatan isimdir; «stone carvings», «wood carvings» ve «the art of carving» kalıplarıyla geçer. Nesne anlamında genellikle çoğul («carvings») kullanılır.",
+      "usageExamples": [
+        "stone carvings",
+        "wood carvings",
+        "the art of carving"
+      ],
+      "synonyms": [
+        {
+          "word": "engraving",
+          "tr": "oyma, gravür"
+        },
+        {
+          "word": "sculpture",
+          "tr": "heykel, yontu"
+        },
+        {
+          "word": "woodwork",
+          "tr": "ahşap işçiliği"
+        },
+        {
+          "word": "relief",
+          "tr": "kabartma"
+        },
+        {
+          "word": "whittling",
+          "tr": "ağaç yontma"
+        }
+      ],
+      "caution": "«Carving» bir yüzeyin oyularak şekillendirilmesini ya da bu şekilde yapılmış süslemeyi belirtir; «sculpture» heykel gibi bağımsız, üç boyutlu sanat eserlerini anlatır. «Engraving» daha çok metal ya da taş yüzeye çizgi kazımayı vurgular; tapınak duvarındaki taş oymalarından söz ederken «carving» en doğru terimdir.",
+      "ieltsExample": "The temple walls are covered with stone carvings depicting scenes from ancient mythology."
+    },
+    {
+      "id": "conception",
+      "word": "conception",
+      "pos": "İSİM",
+      "trMeaning": "kavrayış, algı; tasarım",
+      "trExplanation": "Bir şeyin ne olduğuna dair genel anlayışı veya zihindeki düşünceyi ya da tasarımı ifade eder.",
+      "enDefinition": "an idea or general understanding of what something is like, or the way it is imagined",
+      "example": {
+        "en": "The artist's conception of beauty challenges traditional ideas about symmetry.",
+        "tr": "Sanatçının güzellik anlayışı simetriye dair geleneksel fikirleri zorluyor.",
+        "highlight": "conception"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "'Idea' kelimesinin yerine kullanılan bu isim, sanat ve felsefe tartışmalarında akademik ifadeyi yükseltir.",
+      "ieltsHow": "Reading'de sanat kuramı metinlerinde ve Writing Task 2'de güzellik algısını tartışırken geçer.",
+      "usageNote": "Bir şeyin ne olduğuna dair zihindeki anlayışı ya da tasarımı anlatan resmi ve akademik bir isimdir; «the artist's conception», «a traditional conception of beauty» ve «one's conception of art» kalıplarıyla geçer. Sanat ve felsefe metinlerinde kişisel ve yoruma dayalı bir anlayışı vurgular.",
+      "usageExamples": [
+        "a traditional conception of beauty",
+        "one's conception of art",
+        "the artist's conception"
+      ],
+      "synonyms": [
+        {
+          "word": "notion",
+          "tr": "kavrayış, fikir"
+        },
+        {
+          "word": "concept",
+          "tr": "kavram"
+        },
+        {
+          "word": "perception",
+          "tr": "algı"
+        },
+        {
+          "word": "understanding",
+          "tr": "anlayış, kavrayış"
+        },
+        {
+          "word": "interpretation",
+          "tr": "yorum"
+        }
+      ],
+      "caution": "«Conception» bir kişinin ya da dönemin bir şeyi nasıl anladığını ve zihninde nasıl tasarladığını vurgular; «concept» daha nesnel ve tanımlanabilir bir fikirdir. «Perception» duyulara dayalı algıyı öne çıkarır; sanatçının güzellik ya da sanat hakkındaki kendine özgü anlayışını anlatırken «conception» daha isabetli bir seçimdir.",
+      "ieltsExample": "Modern artists often challenge the traditional conception of beauty as perfect symmetry and harmony."
+    },
+    {
+      "id": "concert",
+      "word": "concert",
+      "pos": "İSİM",
+      "trMeaning": "konser, canlı müzik gösterisi",
+      "trExplanation": "Bir ya da daha fazla müzisyenin seyirciler önünde müzik icra ettiği gösteriyi ifade eder.",
+      "enDefinition": "a public performance in which one or more musicians play or sing music for an audience",
+      "example": {
+        "en": "The school choir performed at a charity concert to raise money for new instruments.",
+        "tr": "Okul korosu yeni enstrümanlar için para toplamak amacıyla bir yardım konserinde sahne aldı.",
+        "highlight": "concert"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Boş zaman etkinlikleri ve anılar anlatılırken en sık başvurulan kelimelerden biridir.",
+      "ieltsHow": "Speaking Part 1'de müzik ve etkinlikler hakkında konuşurken ve Part 2'de katıldığın bir etkinliği anlatırken kullanılır.",
+      "usageNote": "Müzisyenlerin seyirciler önünde canlı müzik icra ettiği gösteriyi anlatan sayılabilir isimdir; «go to a concert», «a live concert» ve «a charity concert» kalıplarıyla geçer. Hem tek bir gösteriyi hem de etkinliği belirtir.",
+      "usageExamples": [
+        "go to a concert",
+        "a live concert",
+        "a charity concert"
+      ],
+      "synonyms": [
+        {
+          "word": "recital",
+          "tr": "dinleti, resital"
+        },
+        {
+          "word": "gig",
+          "tr": "canlı müzik gösterisi"
+        },
+        {
+          "word": "show",
+          "tr": "gösteri"
+        },
+        {
+          "word": "live performance",
+          "tr": "canlı performans"
+        },
+        {
+          "word": "musicale",
+          "tr": "müzikli toplantı"
+        }
+      ],
+      "caution": "«Concert» genellikle daha büyük ölçekli, resmi ve çoğunlukla orkestra, koro ya da ünlü sanatçıların verdiği müzikli gösteriyi belirtir; «gig» daha samimi ve gündelik tonda rock ya da pop gösterisini anlatır. «Recital» çoğunlukla tek bir sanatçının ya da küçük bir topluluğun dinletisidir; okul korosunun ya da bir orkestranın gösterisi için «concert» en uygun terimdir.",
+      "ieltsExample": "The city's annual jazz concert attracts thousands of visitors and supports local musicians."
+    },
+    {
+      "id": "crafts",
+      "word": "crafts",
+      "pos": "İSİM",
+      "trMeaning": "el sanatları, zanaatlar",
+      "trExplanation": "Özellikle elle nesneler yapma becerisini ve bu beceriyle ortaya konan sanatları ifade eder.",
+      "enDefinition": "skills and activities involving making objects by hand, or the objects made this way",
+      "example": {
+        "en": "Local crafts such as pottery and weaving attract many visitors to the annual fair.",
+        "tr": "Çömlekçilik ve dokumacılık gibi yerel el sanatları yıllık fuara birçok ziyaretçi çekiyor.",
+        "highlight": "crafts"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Geleneksel beceriler ve el emeği ürünlerden bahsederken kullanılan temel kültürel kelimelerden biridir.",
+      "ieltsHow": "Speaking Part 1'de el sanatlarıyla ilgilenip ilgilenmediğin sorulduğunda ve Reading'de kültür metinlerinde geçer.",
+      "usageNote": "Elle nesne yapma becerilerini ve bu şekilde üretilen el sanatlarını anlatan çoğul isimdir; «local crafts», «traditional crafts» ve «arts and crafts» kalıplarıyla geçer. Tekil «craft» zanaat anlamının yanı sıra bir işte ustalık anlamına da gelir.",
+      "usageExamples": [
+        "local crafts",
+        "traditional crafts",
+        "arts and crafts"
+      ],
+      "synonyms": [
+        {
+          "word": "handicrafts",
+          "tr": "el sanatları"
+        },
+        {
+          "word": "handiwork",
+          "tr": "el işi"
+        },
+        {
+          "word": "artisanry",
+          "tr": "zanaatkârlık"
+        },
+        {
+          "word": "manual arts",
+          "tr": "el sanatları"
+        },
+        {
+          "word": "folk arts",
+          "tr": "halk sanatları"
+        }
+      ],
+      "caution": "«Crafts» geleneksel ya da hobi amaçlı el emeğine dayalı üretimi belirtir; «handicrafts» neredeyse eş anlamlıdır ve özellikle kültürel miras metinlerinde yaygındır. «Arts and crafts» sanatla el sanatlarını birleştiren akımı ya da okul dersini anlatır; çömlekçilik, dokumacılık gibi yerel ürünlerden söz ederken «crafts» yeterli ve doğaldır.",
+      "ieltsExample": "Local crafts such as carpet weaving are an important part of the region's cultural heritage."
+    },
+    {
+      "id": "emotion",
+      "word": "emotion",
+      "pos": "İSİM",
+      "trMeaning": "duygu, his",
+      "trExplanation": "Sevgi, öfke, sevinç veya korku gibi güçlü ve yoğun içsel duyguları ifade eder.",
+      "enDefinition": "a strong feeling such as love, anger, joy, or fear",
+      "example": {
+        "en": "Music has a remarkable power to express emotion without using a single word.",
+        "tr": "Müzik, tek bir kelime kullanmadan duyguyu ifade etme konusunda olağanüstü bir güce sahiptir.",
+        "highlight": "emotion"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Sanat ve insan davranışını tartışırken duyguları ifade eden temel ve çok yönlü bir isimdir.",
+      "ieltsHow": "Writing Task 2'de sanatın toplumsal etkisini tartışırken ve Speaking Part 3'te müziğin rolünü anlatırken kullanılır.",
+      "usageNote": "Sevgi, öfke, sevinç, korku gibi güçlü içsel duyguları anlatan hem gündelik hem akademik kullanıma uygun isimdir; «express emotion», «convey strong emotion» ve «control one's emotions» kalıplarıyla geçer. Hem sayılabilir hem sayılamaz olarak kullanılabilir.",
+      "usageExamples": [
+        "express emotion",
+        "convey strong emotion",
+        "control one's emotions"
+      ],
+      "synonyms": [
+        {
+          "word": "feeling",
+          "tr": "duygu, his"
+        },
+        {
+          "word": "sentiment",
+          "tr": "his, duygu"
+        },
+        {
+          "word": "passion",
+          "tr": "tutku, ihtiras"
+        },
+        {
+          "word": "affection",
+          "tr": "sevgi, şefkat"
+        },
+        {
+          "word": "fervour",
+          "tr": "coşku, hararet"
+        }
+      ],
+      "caution": "«Emotion» sevinç, öfke, korku gibi yoğun ve çoğunlukla uyarıcılara verilen güçlü tepkileri belirtir; «feeling» çok daha geniş ve gündelik bir sözcüktür ve hafif izlenimleri de kapsar. «Sentiment» genellikle daha yumuşak, bilinçli ve çoğu zaman nostaljik ya da ahlaki bir duyguyu anlatır; müziğin ya da resmin uyandırdığı güçlü duygulardan söz ederken «emotion» en doğal terimdir.",
+      "ieltsExample": "Unlike words, music can convey complex emotions such as grief, hope and longing without translation."
+    },
+    {
+      "id": "exhibition",
+      "word": "exhibition",
+      "pos": "İSİM",
+      "trMeaning": "sergi, teşhir",
+      "trExplanation": "Nesnelerin ya da sanat eserlerinin halkın görmesi için bir araya getirilip sergilendiği etkinliği ifade eder.",
+      "enDefinition": "a public display where a collection of artworks or objects is shown to visitors",
+      "example": {
+        "en": "The photography exhibition at the city museum attracted thousands of visitors.",
+        "tr": "Şehir müzesindeki fotoğraf sergisi binlerce ziyaretçi çekti.",
+        "highlight": "exhibition"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Müze, galeri ve kültürel etkinlikleri anlatırken kullanılan vazgeçilmez bir kelimedir.",
+      "ieltsHow": "Speaking Part 2'de ziyaret ettiğin bir sergiyi anlatırken ve Listening'de kültürel duyurularda geçer.",
+      "usageNote": "Sanat eserlerinin ya da nesnelerin halkın görmesi için bir araya getirilip sergilendiği etkinliği anlatan isimdir; «hold an exhibition», «a photography exhibition» ve «visit an exhibition» kalıplarıyla geçer. Resmi ve kültürel metinlerde «show»un daha kurumsal karşılığıdır.",
+      "usageExamples": [
+        "hold an exhibition",
+        "a photography exhibition",
+        "visit an exhibition"
+      ],
+      "synonyms": [
+        {
+          "word": "display",
+          "tr": "teşhir, sergileme"
+        },
+        {
+          "word": "showcase",
+          "tr": "vitrin, tanıtım sergisi"
+        },
+        {
+          "word": "exposition",
+          "tr": "büyük sergi"
+        },
+        {
+          "word": "show",
+          "tr": "gösteri, sergi"
+        },
+        {
+          "word": "retrospective",
+          "tr": "retrospektif sergi"
+        }
+      ],
+      "caution": "«Exhibition» sanat eserlerinin ya da tarihi nesnelerin bir galeride veya müzede düzenli biçimde sergilenmesini belirtir; «show» gündelik dilde her türlü gösteriyi ya da ticari sunumu kapsayacak kadar geniştir. «Exposition» daha çok büyük ölçekli, uluslararası ticaret ya da sanayi sergileri için kullanılır; bir ressamın ya da müzenin sergisinden söz ederken «exhibition» en doğru terimdir.",
+      "ieltsExample": "The museum is hosting an exhibition of contemporary sculpture by artists from across Africa."
+    },
+    {
+      "id": "expression",
+      "word": "expression",
+      "pos": "İSİM",
+      "trMeaning": "ifade, anlatım",
+      "trExplanation": "Duyguların veya düşüncelerin söz, hareket ya da sanat yoluyla dışa vurulmasını ifade eder.",
+      "enDefinition": "the act of showing thoughts or feelings through words, actions, or art",
+      "example": {
+        "en": "Painting gives young children a powerful means of creative expression.",
+        "tr": "Resim yapmak küçük çocuklara güçlü bir yaratıcı ifade aracı sunar.",
+        "highlight": "expression"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Sanatın işlevini ve bireysel özgürlüğü anlatırken kullanılan bu kelime, yazıya soyut bir derinlik katar.",
+      "ieltsHow": "Writing Task 2'de sanatın duyguları ifade etmedeki rolünü savunurken ve Speaking Part 3'te sanat eğitimini tartışırken kullanılır.",
+      "usageNote": "Duygu ve düşüncelerin söz, hareket ya da sanat yoluyla dışa vurulmasını anlatan isimdir; «freedom of expression», «artistic expression» ve «a means of expression» kalıplarıyla geçer. Ayrıca yüzdeki ifade ya da bir deyim anlamına da gelir.",
+      "usageExamples": [
+        "freedom of expression",
+        "artistic expression",
+        "a means of expression"
+      ],
+      "synonyms": [
+        {
+          "word": "articulation",
+          "tr": "ifade etme, dile getirme"
+        },
+        {
+          "word": "manifestation",
+          "tr": "beliriş, dışa vurum"
+        },
+        {
+          "word": "communication",
+          "tr": "iletişim, aktarma"
+        },
+        {
+          "word": "utterance",
+          "tr": "sözlü ifade"
+        },
+        {
+          "word": "portrayal",
+          "tr": "betimleme, canlandırma"
+        }
+      ],
+      "caution": "«Expression» duygu ve düşüncelerin dışa vurulmasını, özellikle yaratıcı ve sanatsal biçimde ifade edilmesini vurgular; «communication» daha geniş bir bilgi alışverişini kapsar. «Utterance» yalnızca sözlü ifadeler için teknik bir tondadır; resmin ya da müziğin duyguları dışa vurma işlevinden söz ederken «expression» en isabetli sözcüktür.",
+      "ieltsExample": "Art lessons give children a safe outlet for creative expression and emotional release."
+    },
+    {
+      "id": "festival",
+      "word": "festival",
+      "pos": "İSİM",
+      "trMeaning": "festival, şenlik",
+      "trExplanation": "Müzik gösterileri veya oyunlar gibi özel etkinliklerden oluşan düzenli bir kutlama dizisini ifade eder.",
+      "enDefinition": "an organized series of special events, such as concerts, performances, or celebrations",
+      "example": {
+        "en": "The annual arts festival transforms the small town into a lively centre of music and theatre.",
+        "tr": "Yıllık sanat festivali küçük kasabayı canlı bir müzik ve tiyatro merkezine dönüştürür.",
+        "highlight": "festival"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kültürel etkinlikler ve yerel geleneklerden bahsederken konuşmaya renk katan bir kelimedir.",
+      "ieltsHow": "Speaking Part 1'de festivallere katılıp katılmadığın sorulduğunda ve Part 2'de bir kutlamayı anlatırken kullanılır.",
+      "usageNote": "Müzik, tiyatro ya da geleneksel kutlamalar gibi etkinliklerden oluşan düzenli bir kutlama dizisini anlatan isimdir; «an arts festival», «attend a festival» ve «the annual festival» kalıplarıyla geçer. Yerel gelenekleri ve kültürel etkinlikleri anlatırken sık tercih edilir.",
+      "usageExamples": [
+        "an arts festival",
+        "attend a festival",
+        "the annual festival"
+      ],
+      "synonyms": [
+        {
+          "word": "celebration",
+          "tr": "kutlama"
+        },
+        {
+          "word": "gala",
+          "tr": "gala, şenlik"
+        },
+        {
+          "word": "carnival",
+          "tr": "karnaval"
+        },
+        {
+          "word": "fiesta",
+          "tr": "şenlik, festival"
+        },
+        {
+          "word": "fete",
+          "tr": "açık hava şenliği"
+        }
+      ],
+      "caution": "«Festival» genellikle belirli bir tema etrafında (müzik, film, sanat, gelenek) düzenli olarak tekrarlanan ve çok günlü etkinlikler bütününü belirtir; «celebration» tek bir kutlama eylemini ya da partiyi anlatır. «Carnival» sokak geçitleri, maskeler ve coşkulu kalabalığı çağrıştırır; bir şehirde düzenlenen kapsamlı sanat etkinlikleri için «festival» en doğru terimdir.",
+      "ieltsExample": "The annual music festival brings together local bands and attracts visitors from neighbouring towns."
+    },
+    {
+      "id": "inspiration",
+      "word": "inspiration",
+      "pos": "İSİM",
+      "trMeaning": "ilham, esin kaynağı",
+      "trExplanation": "Bir kişiye yeni fikirler veren ya da onu bir şey yapmaya yönlendiren kişiyi veya şeyi ifade eder.",
+      "enDefinition": "a person or thing that gives someone new ideas or encourages them to create something",
+      "example": {
+        "en": "Nature has always been a rich source of inspiration for painters and poets.",
+        "tr": "Doğa her zaman ressamlar ve şairler için zengin bir ilham kaynağı olmuştur.",
+        "highlight": "inspiration"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Yaratıcılık ve başarıyı anlatırken kullanılan bu isim, fikirlerini etkileyici biçimde ifade etmeni sağlar.",
+      "ieltsHow": "Speaking Part 2'de hayatında iz bırakan bir kişiyi ya da şeyi anlatırken ve Part 3'te yaratıcılığın kaynaklarını tartışırken kullanılır.",
+      "usageNote": "Yeni fikirler veren ya da yaratmaya yönlendiren kişiyi, şeyi ya da bu süreci anlatan isimdir; «a source of inspiration», «draw inspiration from» ve «find inspiration» kalıplarıyla geçer. Genellikle sayılamaz isim olarak kullanılır.",
+      "usageExamples": [
+        "a source of inspiration",
+        "draw inspiration from",
+        "find inspiration"
+      ],
+      "synonyms": [
+        {
+          "word": "stimulus",
+          "tr": "uyarıcı, teşvik"
+        },
+        {
+          "word": "motivation",
+          "tr": "motivasyon, güdü"
+        },
+        {
+          "word": "influence",
+          "tr": "etki"
+        },
+        {
+          "word": "muse",
+          "tr": "ilham perisi"
+        },
+        {
+          "word": "spark",
+          "tr": "kıvılcım, ilham kaynağı"
+        }
+      ],
+      "caution": "«Inspiration» çoğunlukla sanatsal ya da yaratıcı bir fikrin aniden veya bir kaynaktan doğmasını belirtir; «motivation» bir hedefe ulaşmak için kişiyi harekete geçiren içsel gücü anlatır. «Stimulus» daha çok bir tepki ya da gelişme başlatan dış uyarıcıdır; bir sanatçının eserini besleyen yaratıcı kaynağı anlatırken «inspiration» en doğru sözcüktür.",
+      "ieltsExample": "For many young designers, traditional textiles serve as a rich source of inspiration."
+    },
+    {
+      "id": "intimacy",
+      "word": "intimacy",
+      "pos": "İSİM",
+      "trMeaning": "yakınlık, samimiyet",
+      "trExplanation": "Birisiyle kurulan çok yakın arkadaşlık veya duygusal bağı ya da mahrem bir yakınlığı ifade eder.",
+      "enDefinition": "a close personal friendship or emotional bond, or a deeply private relationship with someone",
+      "example": {
+        "en": "The small concert hall creates a sense of intimacy between the musicians and the audience.",
+        "tr": "Küçük konser salonu müzisyenlerle seyirciler arasında bir yakınlık duygusu yaratıyor.",
+        "highlight": "intimacy"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "İlişkileri ve sanatın duygusal etkisini betimlerken kullanılan bu kelime, ifadeye incelik katar.",
+      "ieltsHow": "Reading'de edebiyat ve psikoloji metinlerinde ve Speaking Part 3'te sanatın duygusal gücünü tartışırken geçer.",
+      "usageNote": "İki kişi arasındaki çok yakın duygusal bağı ya da samimi, özel bir atmosferi anlatan isimdir; «a sense of intimacy», «emotional intimacy» ve «create intimacy» kalıplarıyla geçer. Sanat eleştirisinde küçük mekânların izleyicide yarattığı yakınlık duygusunu betimlerken de kullanılır.",
+      "usageExamples": [
+        "a sense of intimacy",
+        "emotional intimacy",
+        "create intimacy"
+      ],
+      "synonyms": [
+        {
+          "word": "closeness",
+          "tr": "yakınlık"
+        },
+        {
+          "word": "familiarity",
+          "tr": "samimiyet, aşinalık"
+        },
+        {
+          "word": "affinity",
+          "tr": "yakınlık, yakın ilgi"
+        },
+        {
+          "word": "warmth",
+          "tr": "sıcaklık, içtenlik"
+        },
+        {
+          "word": "togetherness",
+          "tr": "birliktelik, beraberlik"
+        }
+      ],
+      "caution": "«Intimacy» derin ve özel bir duygusal yakınlığı vurgular; «closeness» daha genel ve ölçülebilir bir yakınlığı belirtir. «Familiarity» aşinalık ve tanıdıklık anlamında daha yüzeysel bir bağı anlatır; küçük bir konser salonunun sanatçıyla seyirci arasında kurduğu sıcak ve özel bağdan söz ederken «intimacy» en isabetli sözcüktür.",
+      "ieltsExample": "The small theatre creates a sense of intimacy that large concert halls can never reproduce."
+    },
+    {
+      "id": "literature",
+      "word": "literature",
+      "pos": "İSİM",
+      "trMeaning": "edebiyat, yazın",
+      "trExplanation": "Sanatsal değeri olan ve kalıcı nitelik taşıyan yazılı eserleri ifade eder.",
+      "enDefinition": "written works such as novels, poems, and plays that have lasting artistic value",
+      "example": {
+        "en": "Classical literature still offers young readers valuable lessons about human nature.",
+        "tr": "Klasik edebiyat hâlâ genç okuyuculara insan doğası hakkında değerli dersler sunuyor.",
+        "highlight": "literature"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Okuma alışkanlıkları ve sanat eğitimi gibi konularda temel bir akademik kelime olarak öne çıkar.",
+      "ieltsHow": "Speaking Part 1'de okuma tercihlerinden bahsederken ve Reading'de sanat metinlerinde sıklıkla geçer.",
+      "usageNote": "Roman, şiir, tiyatro gibi kalıcı sanatsal değeri olan yazılı eserleri anlatan isimdir; «classical literature», «a work of literature» ve «modern literature» kalıplarıyla geçer. Akademik bağlamda bir konu hakkında yayımlanmış tüm çalışmaları belirtmek için de kullanılır.",
+      "usageExamples": [
+        "classical literature",
+        "a work of literature",
+        "modern literature"
+      ],
+      "synonyms": [
+        {
+          "word": "written works",
+          "tr": "yazılı eserler"
+        },
+        {
+          "word": "literary works",
+          "tr": "edebi eserler"
+        },
+        {
+          "word": "writings",
+          "tr": "yazın, yazılar"
+        },
+        {
+          "word": "belles-lettres",
+          "tr": "edebiyat, güzel yazılar"
+        },
+        {
+          "word": "prose and poetry",
+          "tr": "düzyazı ve şiir"
+        }
+      ],
+      "caution": "«Literature» sanatsal niteliği olan yazılı eserlerin bütününü belirtir; «writings» bir yazarın ya da dönemin tüm yazdıklarını kapsar ve sanatsal değer vurgusu taşımaz. «Books» her türlü kitabı anlatan gündelik sözcüktür; roman, şiir ve oyun gibi kalıcı sanatsal değeri olan eserlerden söz ederken «literature» en uygun terimdir.",
+      "ieltsExample": "Reading classical literature can help students understand the values of earlier generations."
+    },
+    {
+      "id": "performing-arts",
+      "word": "performing arts",
+      "pos": "İFADE",
+      "trMeaning": "sahne sanatları, gösteri sanatları",
+      "trExplanation": "Tiyatro, müzik, dans gibi seyirci önünde sergilenen sanat dallarının tümünü ifade eder.",
+      "enDefinition": "art forms such as theatre, music, and dance that are performed in front of an audience",
+      "example": {
+        "en": "The city invests heavily in the performing arts because they enrich cultural life.",
+        "tr": "Şehir kültürel yaşamı zenginleştirdiği için sahne sanatlarına büyük yatırım yapıyor.",
+        "highlight": "performing arts"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Sanatın farklı dallarını sınıflandırırken kullanılan bu terim, akademik yazıda kapsamı netleştirir.",
+      "ieltsHow": "Writing Task 2'de devletin sanata yatırım yapması gerektiğini savunurken ve Speaking Part 3'te sanat türlerini tartışırken kullanılır.",
+      "usageNote": "Tiyatro, müzik, dans gibi seyirci önünde sergilenen sanat dallarının tümünü anlatan resmi bir terimdir; «the performing arts», «performing arts centre» ve «performing arts education» kalıplarıyla geçer. Genellikle çoğul ve çoğu zaman «the» tanımlığıyla kullanılır.",
+      "usageExamples": [
+        "the performing arts",
+        "performing arts centre",
+        "performing arts education"
+      ],
+      "synonyms": [
+        {
+          "word": "stage arts",
+          "tr": "sahne sanatları"
+        },
+        {
+          "word": "live arts",
+          "tr": "canlı gösteri sanatları"
+        },
+        {
+          "word": "theatre and dance",
+          "tr": "tiyatro ve dans"
+        },
+        {
+          "word": "dramatic arts",
+          "tr": "dramatik sanatlar"
+        },
+        {
+          "word": "show arts",
+          "tr": "gösteri sanatları"
+        }
+      ],
+      "caution": "«Performing arts» seyirci önünde canlı olarak icra edilen sanat dallarını belirtir; «visual arts» resim, heykel ve fotoğraf gibi görsel eser üreten sanatları kapsar. «Theatre and dance» yalnızca iki dalı saymakla sınırlıdır; müzik, opera ve dansı birlikte kapsayan şemsiye bir terim gerektiğinde «performing arts» en doğru ifadedir.",
+      "ieltsExample": "Public funding for the performing arts helps keep theatre and dance accessible to ordinary families."
+    },
+    {
+      "id": "portrait",
+      "word": "portrait",
+      "pos": "İSİM",
+      "trMeaning": "portre, vesikalık fotoğraf",
+      "trExplanation": "Bir kişinin görünüşünü betimleyen resim, fotoğraf veya çizimi ifade eder.",
+      "enDefinition": "a painting, drawing, or photograph that shows the face or upper body of a person",
+      "example": {
+        "en": "The gallery contains a famous portrait of a young woman wearing a pearl earring.",
+        "tr": "Galeride inci küpeli genç bir kadının ünlü portresi bulunuyor.",
+        "highlight": "portrait"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Görsel sanat eserlerini betimlerken kullanılan bu isim, konuşmada somut ve doğru bir ifade sağlar.",
+      "ieltsHow": "Speaking Part 2'de bir sanat eserini anlatırken ve Reading'de sanat tarihi metinlerinde geçer.",
+      "usageNote": "Bir kişinin yüzünü ya da üst bedenini gösteren resim, çizim ya da fotoğrafı anlatan sayılabilir isimdir; «paint a portrait», «a self-portrait» ve «a portrait of a woman» kalıplarıyla geçer. Mecazen bir kişinin ya da dönemin ayrıntılı betimlemesi anlamına da gelir.",
+      "usageExamples": [
+        "paint a portrait",
+        "a self-portrait",
+        "a portrait of a woman"
+      ],
+      "synonyms": [
+        {
+          "word": "likeness",
+          "tr": "benzerlik, tasvir"
+        },
+        {
+          "word": "picture",
+          "tr": "resim"
+        },
+        {
+          "word": "depiction",
+          "tr": "betimleme, tasvir"
+        },
+        {
+          "word": "image",
+          "tr": "görüntü, imge"
+        },
+        {
+          "word": "portrayal",
+          "tr": "portre, betimleme"
+        }
+      ],
+      "caution": "«Portrait» belirli bir kişinin yüzünü ya da üst bedenini öne çıkaran eseri belirtir; «picture» her türlü resim ve fotoğrafı kapsayan genel bir sözcüktür. «Likeness» özellikle kişinin görünüşüne benzeme derecesini vurgular; sanat galerisindeki bir kişi tasvirinden söz ederken «portrait» en kesin terimdir.",
+      "ieltsExample": "The gallery's most famous portrait shows a young merchant dressed in a velvet coat."
+    },
+    {
+      "id": "venue",
+      "word": "venue",
+      "pos": "İSİM",
+      "trMeaning": "mekân, etkinlik alanı",
+      "trExplanation": "Halka açık bir etkinliğin veya toplantının düzenlendiği yeri ifade eder.",
+      "enDefinition": "the place where a public event, performance, or meeting takes place",
+      "example": {
+        "en": "Organizers chose an outdoor venue by the river for the summer jazz festival.",
+        "tr": "Düzenleyiciler yaz caz festivali için nehir kenarında açık havada bir mekân seçti.",
+        "highlight": "venue"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 2",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Etkinlik planlama ve mekân tartışmalarında kullanılan bu kelime, dinleme sorularında ayırt edici rol oynar.",
+      "ieltsHow": "Listening'de etkinlik duyurularında ve Speaking Part 2'de katıldığın bir gösteriyi anlatırken kullanılır.",
+      "usageNote": "Etkinlik, gösteri ya da toplantı gibi halka açık bir olayın düzenlendiği yeri anlatan resmi isimdir; «a concert venue», «book a venue» ve «an outdoor venue» kalıplarıyla geçer. Etkinlik planlama ve duyuru metinlerinde sık görülür.",
+      "usageExamples": [
+        "a concert venue",
+        "book a venue",
+        "an outdoor venue"
+      ],
+      "synonyms": [
+        {
+          "word": "location",
+          "tr": "konum, yer"
+        },
+        {
+          "word": "site",
+          "tr": "alan, yer"
+        },
+        {
+          "word": "setting",
+          "tr": "ortam, mekân"
+        },
+        {
+          "word": "locale",
+          "tr": "mahal, yer"
+        },
+        {
+          "word": "place",
+          "tr": "yer"
+        }
+      ],
+      "caution": "«Venue» belirli bir etkinliğin ya da gösterinin düzenlendiği yeri belirtir ve resmi bir tondadır; «place» her türlü yeri anlatan gündelik sözcüktür. «Setting» daha çok bir sahnenin ya da olayın içinde geçtiği ortamı vurgular; festival, konser ya da konferans gibi bir olayın yapılacağı yeri belirtmek istediğinde «venue» en doğru terimdir.",
+      "ieltsExample": "Organisers had to find a larger venue after tickets for the concert sold out within hours."
+    },
+    {
+      "id": "abstract",
+      "word": "abstract",
+      "pos": "SIFAT",
+      "trMeaning": "soyut, mücerret",
+      "trExplanation": "Gerçek insanları veya nesneleri andırmayan, şekil ve desenlerden oluşan sanatı ya da bu tarzı ifade eder.",
+      "enDefinition": "describing art made of shapes and patterns rather than realistic images of people or objects",
+      "example": {
+        "en": "At first, many visitors find abstract paintings difficult to understand and appreciate.",
+        "tr": "İlk başta birçok ziyaretçi soyut resimleri anlamakta ve takdir etmekte zorlanır.",
+        "highlight": "abstract"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Sanat türlerini ayırt ederken kullanılan bu sıfat, sanat hakkında ileri düzeyde konuşabildiğini gösterir.",
+      "ieltsHow": "Speaking Part 2'de bir tabloyu anlatırken ve Speaking Part 3'te modern sanatın anlaşılırlığını tartışırken kullanılır.",
+      "usageNote": "Gerçek nesneleri ya da insanları betimlemek yerine şekil, renk ve çizgilerle oluşturulan sanatı anlatan sıfattır; «abstract art», «an abstract painting» ve «abstract shapes» kalıplarıyla geçer. Sanat dışında 'soyut, kuramsal' anlamında da akademik metinlerde kullanılır.",
+      "usageExamples": [
+        "abstract art",
+        "an abstract painting",
+        "abstract shapes"
+      ],
+      "synonyms": [
+        {
+          "word": "non-representational",
+          "tr": "nesnel olmayan, soyut"
+        },
+        {
+          "word": "conceptual",
+          "tr": "kavramsal"
+        },
+        {
+          "word": "non-figurative",
+          "tr": "figürsüz"
+        },
+        {
+          "word": "theoretical",
+          "tr": "kuramsal"
+        },
+        {
+          "word": "symbolic",
+          "tr": "sembolik, simgesel"
+        }
+      ],
+      "caution": "«Abstract» sanatta gerçekçi nesne tasvirinden uzaklaşan biçimleri belirtir; «conceptual» ise sanatın fikri öne çıkardığı yapıtları anlatır ve görsel biçimden bağımsızdır. «Theoretical» gündelik dilde 'soyut, pratik olmayan' anlamına gelir ve sanat terimi değildir; şekil ve renklerle gerçekliği yeniden kurmayan resimleri betimlerken «abstract» en isabetli sıfattır.",
+      "ieltsExample": "Many visitors find abstract paintings challenging because there is no recognisable subject to guide them."
+    },
+    {
+      "id": "accomplished",
+      "word": "accomplished",
+      "pos": "SIFAT",
+      "trMeaning": "usta, başarılı, yetenekli",
+      "trExplanation": "Bir alanda yüksek beceri kazanmış, yetenekli ve saygı duyulan bir kimseyi ya da şeyi ifade eder.",
+      "enDefinition": "highly skilled and successful in a particular activity or field, usually after much practice",
+      "example": {
+        "en": "She is an accomplished pianist who has performed with leading orchestras around the world.",
+        "tr": "Dünyanın önde gelen orkestralarıyla sahne almış usta bir piyanisttir.",
+        "highlight": "accomplished"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "'Good' veya 'talented' kelimelerinin yerine kullanılan bu sıfat, bir sanatçıyı betimlerken puanını yükseltir.",
+      "ieltsHow": "Speaking Part 2'de hayran olduğun bir sanatçıyı tanıtırken ve Reading'de biyografi metinlerinde geçer.",
+      "usageNote": "Bir alanda yüksek beceri kazanmış, deneyimli ve saygı duyulan kişileri anlatan resmi ve olumlu sıfattır; «an accomplished pianist», «highly accomplished» ve «an accomplished artist» kalıplarıyla geçer. Genellikle kişilerden önce kullanılır.",
+      "usageExamples": [
+        "an accomplished pianist",
+        "highly accomplished",
+        "an accomplished artist"
+      ],
+      "synonyms": [
+        {
+          "word": "skilled",
+          "tr": "yetenekli, becerikli"
+        },
+        {
+          "word": "proficient",
+          "tr": "yetkin, ehli"
+        },
+        {
+          "word": "adept",
+          "tr": "usta, mahir"
+        },
+        {
+          "word": "polished",
+          "tr": "cilalı, kusursuz"
+        },
+        {
+          "word": "expert",
+          "tr": "uzman"
+        }
+      ],
+      "caution": "«Accomplished» bir kişinin uzun uygulama sonunda hem yüksek beceri hem de tanınmış başarılar kazandığını vurgular; «talented» doğuştan gelen yeteneği belirtir ve henüz kanıtlanmış başarıyı garanti etmez. «Skilled» yalnızca teknik yeterliliği anlatır; sahnede defalarca kendini kanıtlamış bir sanatçıyı betimlerken «accomplished» daha güçlü ve itibarlı bir sözcüktür.",
+      "ieltsExample": "She is an accomplished violinist who has performed with leading orchestras on three continents."
+    },
+    {
+      "id": "burgeoning",
+      "word": "burgeoning",
+      "pos": "SIFAT",
+      "trMeaning": "hızla gelişen, filizlenen",
+      "trExplanation": "Hızla büyüyen, gelişen ve giderek güçlenen bir şeyi ya da kimseyi ifade eden sıfattır.",
+      "enDefinition": "growing or developing quickly and showing great potential for the future",
+      "example": {
+        "en": "The city has a burgeoning arts scene, with new galleries opening every month.",
+        "tr": "Şehirde her ay yeni galeriler açılan, hızla gelişen bir sanat ortamı var.",
+        "highlight": "burgeoning"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Gelişme ve büyümeyi anlatırken kullanılan bu ileri düzey sıfat, yazıda etkileyici bir izlenim bırakır.",
+      "ieltsHow": "Writing Task 2'de kültürel gelişimi tartışırken ve Reading'de ekonomi ya da sanat metinlerinde geçer.",
+      "usageNote": "Hızla büyüyen, gelişen ve gelecek vaat eden bir şeyi anlatan ileri düzey ve resmi bir sıfattır; «a burgeoning arts scene», «burgeoning demand» ve «a burgeoning industry» kalıplarıyla geçer. Genellikle olumlu ve dinamik bir gelişmeyi vurgular.",
+      "usageExamples": [
+        "a burgeoning arts scene",
+        "burgeoning demand",
+        "a burgeoning industry"
+      ],
+      "synonyms": [
+        {
+          "word": "flourishing",
+          "tr": "gelişen, serpilen"
+        },
+        {
+          "word": "thriving",
+          "tr": "canlı, gelişkin"
+        },
+        {
+          "word": "nascent",
+          "tr": "yeni doğan, filizlenen"
+        },
+        {
+          "word": "expanding",
+          "tr": "genişleyen"
+        },
+        {
+          "word": "booming",
+          "tr": "hızla büyüyen, patlama yaşayan"
+        }
+      ],
+      "caution": "«Burgeoning» bir şeyin henüz erken ama hızla büyüyen ve potansiyeli yüksek bir aşamada olduğunu belirtir; «thriving» zaten gelişmiş, canlı ve başarılı bir durumu anlatır. «Booming» ekonomik ya da ticari patlamayı vurgular; yeni açılan galerilerle canlanan bir sanat ortamını betimlerken «burgeoning» daha taze ve umut verici bir ton taşır.",
+      "ieltsExample": "The city's burgeoning film industry has created thousands of jobs for young creative professionals."
+    },
+    {
+      "id": "classical",
+      "word": "classical",
+      "pos": "SIFAT",
+      "trMeaning": "klasik, geleneksel",
+      "trExplanation": "Uzun bir geçmişi olan, geleneksel biçim ve üslubu koruyan sanatı ya da müziği ifade eder.",
+      "enDefinition": "relating to traditional styles or forms that have been admired for a long time",
+      "example": {
+        "en": "She enjoys both classical music and modern pop, depending on her mood.",
+        "tr": "Ruh haline göre hem klasik müzikten hem de modern poptan hoşlanıyor.",
+        "highlight": "classical"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Müzik ve sanat tercihlerini anlatırken kullanılan bu sıfat, konuşmaya kültürel bir derinlik katar.",
+      "ieltsHow": "Speaking Part 1'de müzik zevkinden bahsederken ve Reading'de sanat tarihi metinlerinde geçer.",
+      "usageNote": "Uzun bir geçmişi olan, geleneksel biçim ve üslubu koruyan sanatı ya da müziği anlatan sıfattır; «classical music», «classical architecture» ve «classical ballet» kalıplarıyla geçer. Ayrıca Antik Yunan ve Roma uygarlığıyla ilgili anlamına da gelir.",
+      "usageExamples": [
+        "classical music",
+        "classical architecture",
+        "classical ballet"
+      ],
+      "synonyms": [
+        {
+          "word": "traditional",
+          "tr": "geleneksel"
+        },
+        {
+          "word": "classic",
+          "tr": "klasik, tipik"
+        },
+        {
+          "word": "time-honoured",
+          "tr": "köklü, kadim"
+        },
+        {
+          "word": "canonical",
+          "tr": "kanonik, temel kabul edilen"
+        },
+        {
+          "word": "ancient",
+          "tr": "antik, kadim"
+        }
+      ],
+      "caution": "«Classical» belirli bir tarihsel geleneğe ve üsluba bağlı kalıcı sanatı belirtir; «classic» bir türün en tipik ya da çok beğenilen örneğini anlatır («a classic film»). «Traditional» yerel ve halk kültürüne ait gelenekleri de kapsar; Mozart, Bach gibi bestecilerin müziğinden söz ederken «classical» en kesin terimdir.",
+      "ieltsExample": "Exposing children to classical music at an early age can deepen their appreciation of complex compositions."
+    },
+    {
+      "id": "distracting",
+      "word": "distracting",
+      "pos": "SIFAT",
+      "trMeaning": "dikkat dağıtan, oyalayan",
+      "trExplanation": "Bir kişinin konsantrasyonunu bozan veya dikkatini başka yöne çeken bir şeyi ifade eder.",
+      "enDefinition": "taking someone's attention away from what they are trying to concentrate on",
+      "example": {
+        "en": "Bright lights and loud background music in a gallery can be distracting for visitors.",
+        "tr": "Bir galerideki parlak ışıklar ve yüksek sesli fon müziği ziyaretçiler için dikkat dağıtıcı olabilir.",
+        "highlight": "distracting"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Dikkat ve odaklanma üzerine yapılan değerlendirmelerde kullanılan etkili bir sıfattır.",
+      "ieltsHow": "Writing Task 2'de sanat mekânlarının tasarımını tartışırken ve Speaking Part 3'te çalışma ortamını değerlendirirken kullanılır.",
+      "usageNote": "Bir kişinin dikkatini ya da konsantrasyonunu bozan şeyleri anlatan sıfattır; «a distracting noise», «find it distracting» ve «distracting for visitors» kalıplarıyla geçer. Genellikle ortam koşullarını ya da teknolojik uyaranları değerlendirirken kullanılır.",
+      "usageExamples": [
+        "a distracting noise",
+        "find it distracting",
+        "distracting for visitors"
+      ],
+      "synonyms": [
+        {
+          "word": "off-putting",
+          "tr": "dikkat dağıtan, itici"
+        },
+        {
+          "word": "disturbing",
+          "tr": "rahatsız edici"
+        },
+        {
+          "word": "intrusive",
+          "tr": "müdahaleci, rahatsız edici"
+        },
+        {
+          "word": "disruptive",
+          "tr": "aksatıcı, düzen bozucu"
+        },
+        {
+          "word": "unsettling",
+          "tr": "huzursuz edici"
+        }
+      ],
+      "caution": "«Distracting» dikkati asıl odaklanılması gereken şeyden uzaklaştıran bir uyaranı belirtir; «disruptive» bir etkinliğin ya da düzenin akışını bozan, aksatan davranışı ya da kişiyi anlatır. «Disturbing» rahatsız edici ve üzücü bir içeriği vurgular; sergi ortamındaki ışık ya da ses gibi dikkat çekici unsurları betimlerken «distracting» en doğru sıfattır.",
+      "ieltsExample": "Loud background music in galleries can be distracting and may prevent visitors from concentrating on the art."
+    },
+    {
+      "id": "eclectic",
+      "word": "eclectic",
+      "pos": "SIFAT",
+      "trMeaning": "eklektik, farklı tarzları birleştiren",
+      "trExplanation": "Farklı tür, yöntem veya üsluplardan seçilmiş unsurların bir araya gelmesiyle oluşan anlamına gelir.",
+      "enDefinition": "combining a wide variety of styles, ideas, or methods from different sources",
+      "example": {
+        "en": "The museum's collection is eclectic, mixing ancient sculpture with contemporary digital art.",
+        "tr": "Müzenin koleksiyonu eklektik; antik heykellerle çağdaş dijital sanatı bir araya getiriyor.",
+        "highlight": "eclectic"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Çeşitliliği ve farklı tarzların birleşimini anlatırken kullanılan bu ileri düzey sıfat, kelime puanını belirgin biçimde artırır.",
+      "ieltsHow": "Reading'de sanat ve tasarım metinlerinde ve Speaking Part 2'de bir mekânı ya da koleksiyonu anlatırken geçer.",
+      "usageNote": "Farklı tarz, yöntem ya da kaynaklardan seçilen unsurların bir araya gelmesiyle oluşan şeyleri anlatan ileri düzey bir sıfattır; «an eclectic mix», «an eclectic collection» ve «an eclectic style» kalıplarıyla geçer. Genellikle olumlu ya da nötr bir çeşitlilik vurgusu taşır.",
+      "usageExamples": [
+        "an eclectic mix",
+        "an eclectic collection",
+        "an eclectic style"
+      ],
+      "synonyms": [
+        {
+          "word": "wide-ranging",
+          "tr": "geniş kapsamlı"
+        },
+        {
+          "word": "diverse",
+          "tr": "çeşitli, farklı"
+        },
+        {
+          "word": "varied",
+          "tr": "çeşitlilik gösteren"
+        },
+        {
+          "word": "heterogeneous",
+          "tr": "heterojen, ayrı türden"
+        },
+        {
+          "word": "broad",
+          "tr": "geniş, kapsamlı"
+        }
+      ],
+      "caution": "«Eclectic» yalnızca çeşitlilik değil, farklı kaynaklardan bilinçli biçimde seçilip bir araya getirilmiş bir derlemeyi vurgular; «diverse» yalnızca farklı türlerin bir arada bulunmasını belirtir. «Varied» daha genel bir çeşitliliği anlatır; antik heykellerle dijital sanatın aynı koleksiyonda buluşması gibi beklenmedik bir bileşimi betimlerken «eclectic» en isabetli sözcüktür.",
+      "ieltsExample": "The museum's eclectic collection ranges from ancient pottery to experimental video installations."
+    },
+    {
+      "id": "electric",
+      "word": "electric",
+      "pos": "SIFAT",
+      "trMeaning": "çok heyecan verici, elektrikli",
+      "trExplanation": "Bir atmosferin veya gösterinin çok heyecanlı, coşkulu ve enerji dolu olduğunu ifade eder.",
+      "enDefinition": "filled with a thrilling, excited atmosphere that makes people feel eager and energized",
+      "example": {
+        "en": "The atmosphere in the stadium was electric as the band played its final song.",
+        "tr": "Grup son şarkısını çalarken stadyumdaki atmosfer çok heyecan vericiydi.",
+        "highlight": "electric"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir gösterinin yarattığı coşkuyu betimlerken mecaz anlamlı bu sıfat ifadeyi canlandırır ve güçlendirir.",
+      "ieltsHow": "Speaking Part 2'de katıldığın bir konseri anlatırken ve Reading'de etkinlik yorumlarında geçer.",
+      "usageNote": "Bir atmosferin ya da gösterinin coşkulu, heyecan verici ve enerji dolu olduğunu anlatan mecaz anlamlı sıfattır; «an electric atmosphere», «the crowd was electric» ve «an electric performance» kalıplarıyla geçer. Canlı gösteri betimlemelerinde çok etkileyici bir tondadır; gerçek elektrik anlamından bağlamla ayrılır.",
+      "usageExamples": [
+        "an electric atmosphere",
+        "the crowd was electric",
+        "an electric performance"
+      ],
+      "synonyms": [
+        {
+          "word": "electrifying",
+          "tr": "coşku verici, sarsıcı"
+        },
+        {
+          "word": "charged",
+          "tr": "gergin, heyecan yüklü"
+        },
+        {
+          "word": "thrilling",
+          "tr": "heyecan verici"
+        },
+        {
+          "word": "rousing",
+          "tr": "coşku uyandıran"
+        },
+        {
+          "word": "vibrant",
+          "tr": "canlı, enerjik"
+        }
+      ],
+      "caution": "«Electric» bir ortamın ya da kalabalığın gergin ve coşkulu enerjisini tek bir sıfatla, çok canlı biçimde anlatır; «exciting» daha genel ve ölçülüdür. «Charged» çoğu zaman gerginlik ya da çatışma potansiyeli de içerir; bir konserdeki coşkulu havayı vurgulamak istediğinde «electric» daha olumlu ve güçlü bir seçimdir.",
+      "ieltsExample": "The atmosphere in the concert hall became electric as soon as the orchestra played its first notes."
+    },
+    {
+      "id": "fundamental",
+      "word": "fundamental",
+      "pos": "SIFAT",
+      "trMeaning": "temel, esaslı",
+      "trExplanation": "Bir şeyin en önemli, temel ve vazgeçilmez parçasını ya da niteliğini ifade eder.",
+      "enDefinition": "forming the basic, most important, or necessary part of something",
+      "example": {
+        "en": "Freedom of expression is fundamental to the health of any artistic community.",
+        "tr": "İfade özgürlüğü herhangi bir sanat topluluğunun sağlığı için temel bir unsurdur.",
+        "highlight": "fundamental"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir fikrin vazgeçilmez önemini vurgularken kullanılan bu sıfat, akademik yazıda argümanı güçlendirir.",
+      "ieltsHow": "Writing Task 2'de sanat özgürlüğünün önemini savunurken ve Reading'de bilimsel metinlerde sıkça geçer.",
+      "usageNote": "Bir şeyin en temel, vazgeçilmez ve belirleyici parçasını anlatan resmi ve akademik sıfattır; «fundamental to art», «a fundamental principle» ve «play a fundamental role» kalıplarıyla geçer. Genellikle «to» edatıyla kullanılır.",
+      "usageExamples": [
+        "fundamental to art",
+        "a fundamental principle",
+        "play a fundamental role"
+      ],
+      "synonyms": [
+        {
+          "word": "essential",
+          "tr": "temel, zorunlu"
+        },
+        {
+          "word": "indispensable",
+          "tr": "vazgeçilmez"
+        },
+        {
+          "word": "foundational",
+          "tr": "kurucu, temel"
+        },
+        {
+          "word": "core",
+          "tr": "öz, temel"
+        },
+        {
+          "word": "crucial",
+          "tr": "hayati, çok önemli"
+        }
+      ],
+      "caution": "«Fundamental» bir şeyin varlığının ya da işleyişinin dayandığı en temel unsuru belirtir; «crucial» çok önemli ve belirleyici olanı vurgular ama her zaman yapısal bir temel oluşturmaz. «Essential» zorunluluğa odaklanır; bir hakkın ya da ilkenin sanatın var olabilmesi için taşıdığı kurucu önemi anlatırken «fundamental» daha derin bir anlam taşır.",
+      "ieltsExample": "Freedom of expression is fundamental to any society that values artistic innovation."
+    },
+    {
+      "id": "literary",
+      "word": "literary",
+      "pos": "SIFAT",
+      "trMeaning": "edebi, edebiyatla ilgili",
+      "trExplanation": "Edebiyatla doğrudan bağlantılı olan ya da edebi nitelik taşıyan anlamına gelir.",
+      "enDefinition": "connected with literature or possessing the artistic qualities typical of good writing",
+      "example": {
+        "en": "The novel is praised for its literary style and its vivid descriptions of village life.",
+        "tr": "Roman, edebi üslubu ve köy yaşamına dair canlı tasvirleriyle övülüyor.",
+        "highlight": "literary"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kitap ve yazın konulu tartışmalarda kullanılan bu sıfat, konuya hâkim olduğunu gösterir.",
+      "ieltsHow": "Reading'de kitap eleştirilerinde ve Writing Task 2'de edebiyatın toplumdaki yeri üzerine yazarken kullanılır.",
+      "usageNote": "Edebiyatla ilgili ya da edebi nitelik taşıyan şeyleri anlatan resmi sıfattır; «literary style», «literary works» ve «a literary prize» kalıplarıyla geçer. «Literature» isminden türemiştir ve genellikle kitaplar, yazarlar ve yazın dünyasıyla ilgili bağlamlarda kullanılır.",
+      "usageExamples": [
+        "literary style",
+        "literary works",
+        "a literary prize"
+      ],
+      "synonyms": [
+        {
+          "word": "belletristic",
+          "tr": "edebi, güzel yazıya özgü"
+        },
+        {
+          "word": "scholarly",
+          "tr": "akademik, bilimsel"
+        },
+        {
+          "word": "bookish",
+          "tr": "kitabi, kitap kurdu"
+        },
+        {
+          "word": "erudite",
+          "tr": "çok bilgili, derin"
+        },
+        {
+          "word": "well-read",
+          "tr": "çok okumuş"
+        }
+      ],
+      "caution": "«Literary» doğrudan edebiyatla ya da edebi değerle ilgili olanı belirtir; «scholarly» akademik ve bilimsel çalışmaya uygun olanı anlatır. «Bookish» kitap okumaya aşırı düşkün, içe kapanık gibi hafif olumsuz bir çağrışım taşıyabilir; bir romanın edebi üslubundan ya da niteliğinden söz ederken «literary» en doğru sıfattır.",
+      "ieltsExample": "Some critics argue that graphic novels deserve the same literary recognition as traditional novels."
+    },
+    {
+      "id": "mundane",
+      "word": "mundane",
+      "pos": "SIFAT",
+      "trMeaning": "sıradan, banal",
+      "trExplanation": "Çok sıradan olduğu için ilgi çekmeyen ve heyecan uyandırmayan anlamına gelir.",
+      "enDefinition": "very ordinary and therefore dull, lacking excitement or interest",
+      "example": {
+        "en": "Art can help us notice beauty in the most mundane objects of daily life.",
+        "tr": "Sanat, günlük yaşamın en sıradan nesnelerinde güzelliği fark etmemize yardımcı olabilir.",
+        "highlight": "mundane"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Sıradanlığı güçlü biçimde vurgulayan bu sıfat, yazıda ileri düzey kelime kullanımının göstergesidir.",
+      "ieltsHow": "Writing Task 2'de sanatın günlük hayata etkisini tartışırken ve Reading'de deneme türü metinlerde geçer.",
+      "usageNote": "Çok sıradan olduğu için ilgi çekmeyen, tekdüze ve heyecan vermeyen şeyleri anlatan resmi ve hafif olumsuz bir sıfattır; «mundane tasks», «mundane details» ve «the mundane routine» kalıplarıyla geçer. Günlük hayatın sıradanlığını vurgulamak için edebi ve akademik metinlerde sık kullanılır.",
+      "usageExamples": [
+        "mundane tasks",
+        "mundane details",
+        "the mundane routine"
+      ],
+      "synonyms": [
+        {
+          "word": "humdrum",
+          "tr": "tekdüze, sıradan"
+        },
+        {
+          "word": "banal",
+          "tr": "bayat, banal"
+        },
+        {
+          "word": "ordinary",
+          "tr": "sıradan, olağan"
+        },
+        {
+          "word": "workaday",
+          "tr": "gündelik, sıradan"
+        },
+        {
+          "word": "prosaic",
+          "tr": "kurudan kuru, sıradan"
+        }
+      ],
+      "caution": "«Mundane» sıradanlığın yanında can sıkıcı bir tekdüzeliği de ima eder; «ordinary» tamamen nötrdür ve olumsuz bir yargı taşımaz. «Banal» aşırı bayat ve sığ bir sıradanlığı gösterir; günlük hayatın sıradan ama gerçek nesnelerinden söz ederken «mundane» daha kontrollü ve edebi bir tondadır.",
+      "ieltsExample": "Photographers like to show that beauty can be found even in the most mundane objects of daily life."
+    },
+    {
+      "id": "passionate",
+      "word": "passionate",
+      "pos": "SIFAT",
+      "trMeaning": "tutkulu, coşkulu",
+      "trExplanation": "Bir konuya ya da etkinliğe karşı çok güçlü duygular besleyen, onu tutkuyla seven anlamına gelir.",
+      "enDefinition": "having or showing very strong feelings of enthusiasm, love, or belief about something",
+      "example": {
+        "en": "She is passionate about traditional dance and teaches it to children in her free time.",
+        "tr": "Geleneksel dansa tutkuyla bağlı ve boş zamanlarında bunu çocuklara öğretiyor.",
+        "highlight": "passionate"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "İlgi alanlarını ve duygularını anlatırken kullanılan bu sıfat, konuşmaya samimiyet ve güç katar.",
+      "ieltsHow": "Speaking Part 1'de hobilerinden bahsederken ve Part 2'de tutkuyla bağlı olduğun bir etkinliği anlatırken kullanılır.",
+      "usageNote": "Bir konuya, etkinliğe ya da inanca karşı çok güçlü bir sevgi ve coşku duyan kişiyi anlatan sıfattır; en sık «passionate about music», «a passionate artist» ve «passionate about art» kalıplarıyla geçer. Bir isimden önce «a passionate supporter» gibi tamlamalar da kurar.",
+      "usageExamples": [
+        "passionate about music",
+        "a passionate artist",
+        "passionate about art"
+      ],
+      "synonyms": [
+        {
+          "word": "ardent",
+          "tr": "ateşli, coşkulu"
+        },
+        {
+          "word": "enthusiastic",
+          "tr": "hevesli, istekli"
+        },
+        {
+          "word": "fervent",
+          "tr": "hararetli, ateşli"
+        },
+        {
+          "word": "dedicated",
+          "tr": "kendini adamış, bağlı"
+        },
+        {
+          "word": "impassioned",
+          "tr": "tutkulu, coşkulu"
+        }
+      ],
+      "caution": "«Passionate» bir şeye duyulan yoğun sevgi ve bağlılığı, duygusal bir güçle birlikte belirtir; «enthusiastic» daha çok anlık bir heves ve olumlu ilgiyi anlatır. «Dedicated» süreklilik, özveri ve bağlılık vurgusu taşır ama duygusal yoğunluk içermeyebilir; hobisine gönülden bağlı bir kişiyi betimlerken «passionate» en canlı sözcüktür.",
+      "ieltsExample": "She is passionate about traditional dance and has spent years teaching it to children in her village."
+    },
+    {
+      "id": "vivid",
+      "word": "vivid",
+      "pos": "SIFAT",
+      "trMeaning": "canlı, parlak; akılda kalıcı",
+      "trExplanation": "Renklerin canlı ve parlak olduğunu ya da tasvirlerin ve anıların zihinde net ve güçlü görüntüler oluşturduğunu ifade eder.",
+      "enDefinition": "producing clear, powerful images in the mind, or extremely bright and intense in colour",
+      "example": {
+        "en": "The poet's vivid descriptions make the reader feel as if they are standing in the landscape.",
+        "tr": "Şairin canlı betimlemeleri okuyucuya kendini manzaranın tam ortasında hissettirir.",
+        "highlight": "vivid"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Bir eseri ya da anıyı betimlerken kullanılan bu sıfat, hem konuşmada hem yazıda anlatımı güçlendirir.",
+      "ieltsHow": "Speaking Part 2'de bir anıyı ya da eseri anlatırken ve Writing Task 2'de sanatın etkisini tartışırken kullanılır.",
+      "usageNote": "Renklerin canlı ve parlak olduğunu ya da tasvirlerin, anıların zihinde net ve güçlü görüntüler oluşturduğunu anlatan sıfattır; «vivid colours», «a vivid description» ve «vivid memories» kalıplarıyla geçer. Hem görsel hem de düşsel canlılık için kullanılır.",
+      "usageExamples": [
+        "vivid colours",
+        "a vivid description",
+        "vivid memories"
+      ],
+      "synonyms": [
+        {
+          "word": "vibrant",
+          "tr": "canlı, parlak"
+        },
+        {
+          "word": "lifelike",
+          "tr": "gerçeğe yakın, canlı"
+        },
+        {
+          "word": "graphic",
+          "tr": "çarpıcı, ayrıntılı"
+        },
+        {
+          "word": "striking",
+          "tr": "göze çarpan, etkileyici"
+        },
+        {
+          "word": "intense",
+          "tr": "yoğun"
+        }
+      ],
+      "caution": "«Vivid» hem renklerin parlaklığını hem de tasvirlerin zihinde net ve etkileyici biçimde canlanmasını belirtir; «bright» yalnızca ışık ve renk için kullanılır. «Graphic» ayrıntılı ve bazen rahatsız edici biçimde canlı betimlemeyi ima eder; sanatsal ya da anlatısal canlılığı olumlu bir dille vurgulamak istediğinde «vivid» en uygun sözcüktür.",
+      "ieltsExample": "The novelist's vivid descriptions of the sea make readers feel the salt in the air."
+    },
+    {
+      "id": "choreograph",
+      "word": "choreograph",
+      "pos": "FİİL",
+      "trMeaning": "koreografisini yapmak, dans düzenlemek",
+      "trExplanation": "Bir gösteride dansçıların nasıl hareket edeceğini planlamak ve düzenlemek demektir.",
+      "enDefinition": "to plan and arrange the movements that dancers will perform in a show",
+      "example": {
+        "en": "She was invited to choreograph a modern dance piece for the school's annual performance.",
+        "tr": "Okulun yıllık gösterisi için modern bir dans eserinin koreografisini yapmaya davet edildi.",
+        "highlight": "choreograph"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Dans ve gösteri sanatlarından bahsederken kullanılan bu özel fiil, alan bilgisini ve kelime çeşitliliğini gösterir.",
+      "ieltsHow": "Speaking Part 2'de bir gösteriyi anlatırken ve Listening'de sanat dersleriyle ilgili konuşmalarda geçer.",
+      "usageNote": "Bir gösteride dansçıların hareketlerini planlayıp düzenlemeyi anlatan özel bir fiildir; «choreograph a dance», «choreograph a performance» ve «choreograph a show» kalıplarıyla geçer. Mecazen bir olayın ya da sürecin ayrıntılı biçimde planlanmasını anlatmak için de kullanılır.",
+      "usageExamples": [
+        "choreograph a dance",
+        "choreograph a performance",
+        "choreograph a show"
+      ],
+      "synonyms": [
+        {
+          "word": "arrange",
+          "tr": "düzenlemek"
+        },
+        {
+          "word": "design movements",
+          "tr": "hareketleri tasarlamak"
+        },
+        {
+          "word": "stage",
+          "tr": "sahnelemek"
+        },
+        {
+          "word": "direct",
+          "tr": "yönetmek"
+        },
+        {
+          "word": "orchestrate",
+          "tr": "düzenlemek, uyumlu hale getirmek"
+        }
+      ],
+      "caution": "«Choreograph» yalnızca dans hareketlerinin tasarlanıp düzenlenmesini belirtir; «direct» bir gösterinin ya da filmin tüm yönlerini yönetmeyi anlatır. «Stage» gösteriyi sahneye koymayı vurgular; dansçıların adım ve hareketlerinin sanatsal düzeninden söz ederken «choreograph» en özel ve doğru fiildir.",
+      "ieltsExample": "The choreographer was invited to choreograph a new piece for the national ballet company."
+    },
+    {
+      "id": "depict-2",
+      "word": "depict",
+      "pos": "FİİL",
+      "trMeaning": "betimlemek, tasvir etmek",
+      "trExplanation": "Bir şeyi resim, hikâye veya film gibi bir araçla görsel ya da sözlü olarak göstermek demektir.",
+      "enDefinition": "to show or represent someone or something in a picture, story, film, or other work",
+      "example": {
+        "en": "The mural depicts a busy market scene from the city's nineteenth-century history.",
+        "tr": "Duvar resmi, şehrin on dokuzuncu yüzyıl tarihinden hareketli bir pazar sahnesini betimliyor.",
+        "highlight": "depicts"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Sanat eserlerinin içeriğini anlatırken kullanılan bu akademik fiil, ifadeyi daha incelikli kılar.",
+      "ieltsHow": "Speaking Part 2'de bir tabloyu ya da filmi anlatırken ve Writing Task 2'de medyanın bir konuyu nasıl yansıttığını tartışırken kullanılır.",
+      "usageNote": "Bir şeyi resim, hikâye, film ya da metin aracılığıyla göstermeyi ya da betimlemeyi anlatan resmi ve akademik fiildir; «depict a scene», «depict daily life» ve «be depicted in the painting» kalıplarıyla geçer. Özellikle sanat eserlerinin ve medyanın içeriğini anlatırken kullanılır.",
+      "usageExamples": [
+        "depict a scene",
+        "depict daily life",
+        "be depicted in the painting"
+      ],
+      "synonyms": [
+        {
+          "word": "portray",
+          "tr": "betimlemek, canlandırmak"
+        },
+        {
+          "word": "represent",
+          "tr": "temsil etmek, göstermek"
+        },
+        {
+          "word": "illustrate",
+          "tr": "resimlemek, örneklemek"
+        },
+        {
+          "word": "render",
+          "tr": "sunmak, betimlemek"
+        },
+        {
+          "word": "delineate",
+          "tr": "ana hatlarıyla betimlemek"
+        }
+      ],
+      "caution": "«Depict» bir eserin ya da metnin neyi nasıl gösterdiğini nesnel biçimde belirtir; «describe» sözcüklerle anlatmayı vurgular ve görsel sanatlar için daha az kullanılır. «Portray» bir kişiyi ya da durumu belirli bir yorumla, bazen taraflı biçimde sunmayı ima eder; bir tablonun ya da duvar resminin içeriğini betimlerken «depict» en isabetli fiildir.",
+      "ieltsExample": "The mural depicts ordinary workers building the bridge that transformed the city's economy."
+    },
+    {
+      "id": "provoke",
+      "word": "provoke",
+      "pos": "FİİL",
+      "trMeaning": "tepki uyandırmak, kışkırtmak",
+      "trExplanation": "Özellikle öfke gibi güçlü bir tepkiye ya da düşünmeye yol açacak bir duygu uyandırmak demektir.",
+      "enDefinition": "to cause a strong reaction, especially anger, disagreement, or deep thought",
+      "example": {
+        "en": "The controversial sculpture was designed to provoke a lively debate about public art.",
+        "tr": "Tartışmalı heykel, kamusal sanat hakkında canlı bir tartışma başlatmak amacıyla tasarlandı.",
+        "highlight": "provoke"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Sanatın ve medyanın etkisini tartışırken kullanılan bu fiil, akademik anlatımı güçlendirir.",
+      "ieltsHow": "Writing Task 2'de sanat özgürlüğünü tartışırken ve Reading'de çağdaş sanat metinlerinde geçer.",
+      "usageNote": "Güçlü bir tepki, özellikle öfke, tartışma ya da derin düşünme uyandırmayı anlatan resmi fiildir; «provoke a debate», «provoke strong reactions» ve «provoke discussion» kalıplarıyla geçer. Sanat ve medyanın etkisini tartışırken akademik yazıda sık kullanılır.",
+      "usageExamples": [
+        "provoke a debate",
+        "provoke strong reactions",
+        "provoke discussion"
+      ],
+      "synonyms": [
+        {
+          "word": "elicit",
+          "tr": "uyandırmak, ortaya çıkarmak"
+        },
+        {
+          "word": "spark",
+          "tr": "başlatmak, kıvılcım çıkarmak"
+        },
+        {
+          "word": "trigger",
+          "tr": "tetiklemek"
+        },
+        {
+          "word": "evoke",
+          "tr": "çağrıştırmak, uyandırmak"
+        },
+        {
+          "word": "arouse",
+          "tr": "uyandırmak, harekete geçirmek"
+        }
+      ],
+      "caution": "«Provoke» kasıtlı olarak ya da doğal biçimde güçlü, çoğu zaman tartışmalı bir tepki uyandırmayı vurgular; «evoke» daha yumuşak bir duygu ya da anıyı çağrıştırmayı anlatır. «Spark» bir sürecin başlamasına öncülük etmeyi belirtir; bir sanat eserinin hararetli bir tartışma ya da güçlü bir tepki doğurmasından söz ederken «provoke» en güçlü ve isabetli fiildir.",
+      "ieltsExample": "Controversial public artworks are often designed to provoke debate about national identity and memory."
+    },
+    {
+      "id": "transcendent",
+      "word": "transcendent",
+      "pos": "SIFAT",
+      "trMeaning": "olağanüstü, sıradanlığı aşan",
+      "trExplanation": "Olağan sınırların ötesine geçen, çok üstün ve insanı derinden etkileyen anlamına gelir.",
+      "enDefinition": "going far beyond ordinary limits or experience, often in a deeply moving or spiritual way",
+      "example": {
+        "en": "Listeners described the performance as a transcendent experience that moved them to tears.",
+        "tr": "Dinleyiciler gösterimi onları gözyaşlarına boğan olağanüstü bir deneyim olarak tanımladı.",
+        "highlight": "transcendent"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Sanatın insanı nasıl etkilediğini anlatırken kullanılan bu ileri düzey sıfat, ifadeyi çok daha etkileyici kılar.",
+      "ieltsHow": "Reading'de sanat eleştirilerinde ve Speaking Part 2'de unutulmaz bir gösteriyi anlatırken geçer.",
+      "usageNote": "Olağan sınırları aşan, insanı derinden etkileyen ya da manevi bir boyut taşıyan deneyimleri anlatan ileri düzey ve edebi bir sıfattır; «a transcendent experience», «transcendent beauty» ve «transcendent art» kalıplarıyla geçer. Sanat eleştirisi ve felsefi metinlerde güçlü bir etki bırakır.",
+      "usageExamples": [
+        "a transcendent experience",
+        "transcendent beauty",
+        "transcendent art"
+      ],
+      "synonyms": [
+        {
+          "word": "sublime",
+          "tr": "yüce, ulvi"
+        },
+        {
+          "word": "otherworldly",
+          "tr": "başka dünyaya ait"
+        },
+        {
+          "word": "extraordinary",
+          "tr": "olağanüstü"
+        },
+        {
+          "word": "spiritual",
+          "tr": "manevi, ruhani"
+        },
+        {
+          "word": "ethereal",
+          "tr": "uhrevi, ince"
+        }
+      ],
+      "caution": "«Transcendent» bir deneyimin ya da eserin sıradan gerçekliği aşıp insanı manevi ya da estetik açıdan dönüştürmesini vurgular; «extraordinary» yalnızca olağanın üzerinde bir üstünlüğü belirtir. «Sublime» estetik felsefede hayranlık ve huşu uyandıran yüceliği anlatır; bir konserin dinleyiciyi kendinden geçiren, sıradanlığı aşan etkisinden söz ederken «transcendent» çok güçlü ve isabetlidir.",
+      "ieltsExample": "Many listeners describe the final movement of the symphony as a transcendent experience."
+    },
+    {
+      "id": "impulse",
+      "word": "impulse",
+      "pos": "İSİM",
+      "trMeaning": "dürtü, ani istek",
+      "trExplanation": "Bir şeyi yapmak için aniden duyulan güçlü ve genellikle kontrolsüz isteği ifade eder.",
+      "enDefinition": "a sudden strong urge or wish to do something without thinking it through",
+      "example": {
+        "en": "On a sudden impulse, he bought a painting that reminded him of his childhood home.",
+        "tr": "Ani bir dürtüyle ona çocukluk evini hatırlatan bir tablo satın aldı.",
+        "highlight": "impulse"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "İnsan davranışlarını ve sanatla ilgili tepkileri açıklarken kullanılan bu isim, psikolojik bir bakış açısı sağlar.",
+      "ieltsHow": "Speaking Part 3'te sanatın duygusal etkisini tartışırken ve Reading'de psikoloji metinlerinde geçer.",
+      "usageNote": "Bir şeyi yapmak için aniden duyulan güçlü ve genellikle düşünülmeden harekete geçiren isteği anlatan isimdir; «on impulse», «a sudden impulse» ve «act on impulse» kalıplarıyla geçer. Hem gündelik hem akademik psikoloji metinlerinde kullanılır.",
+      "usageExamples": [
+        "on impulse",
+        "a sudden impulse",
+        "act on impulse"
+      ],
+      "synonyms": [
+        {
+          "word": "urge",
+          "tr": "dürtü, şiddetli istek"
+        },
+        {
+          "word": "whim",
+          "tr": "anlık heves, kapris"
+        },
+        {
+          "word": "inclination",
+          "tr": "eğilim, meyil"
+        },
+        {
+          "word": "caprice",
+          "tr": "kapris, anlık heves"
+        },
+        {
+          "word": "drive",
+          "tr": "dürtü, güdü"
+        }
+      ],
+      "caution": "«Impulse» aniden beliren ve düşünmeden davranmaya yönelten güçlü bir isteği belirtir; «whim» daha hafif, geçici ve kaprisli bir hevesi anlatır. «Inclination» daha yumuşak ve kalıcı bir eğilimi ifade eder; ani bir hevesle tablo satın almak gibi düşünülmeden yapılan davranışlardan söz ederken «impulse» en isabetli sözcüktür.",
+      "ieltsExample": "Buying a piece of art on impulse often leads to regret once the excitement fades."
+    },
+    {
+      "id": "neurological",
+      "word": "neurological",
+      "pos": "SIFAT",
+      "trMeaning": "nörolojik, sinir sistemine ait",
+      "trExplanation": "Beyin ve sinir sistemiyle ilgili olan ya da onlara bağlı olan anlamına gelir.",
+      "enDefinition": "relating to the nervous system, including the brain and nerves, and how they work",
+      "example": {
+        "en": "Studies suggest that listening to music can have a positive neurological effect.",
+        "tr": "Araştırmalar müzik dinlemenin olumlu bir nörolojik etki yaratabileceğini gösteriyor.",
+        "highlight": "neurological"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Sanatın beyin üzerindeki etkisini tartışırken kullanılan bu akademik sıfat, yazıya bilimsel bir güç kazandırır.",
+      "ieltsHow": "Reading'de bilim ve sanat kesişimini ele alan metinlerde ve Writing Task 2'de müzik eğitiminin faydalarını savunurken geçer.",
+      "usageNote": "Beyin ve sinir sistemiyle ilgili olanı anlatan tıbbi ve bilimsel sıfattır; «a neurological effect», «neurological research» ve «neurological disorders» kalıplarıyla geçer. Sanatın, özellikle müziğin beyin üzerindeki etkisini tartışan metinlerde sık görülür.",
+      "usageExamples": [
+        "a neurological effect",
+        "neurological research",
+        "neurological disorders"
+      ],
+      "synonyms": [
+        {
+          "word": "neural",
+          "tr": "sinirsel, sinir sistemine ait"
+        },
+        {
+          "word": "neurobiological",
+          "tr": "nörobiyolojik"
+        },
+        {
+          "word": "cerebral",
+          "tr": "beyinsel"
+        },
+        {
+          "word": "cognitive",
+          "tr": "bilişsel"
+        },
+        {
+          "word": "physiological",
+          "tr": "fizyolojik"
+        }
+      ],
+      "caution": "«Neurological» doğrudan sinir sistemi ve beyinle ilgili yapısal ya da işlevsel süreçleri belirtir; «cognitive» öğrenme, bellek ve dikkat gibi zihinsel işlevleri anlatır. «Physiological» bedenin genel işleyişini kapsar; müziğin beyin üzerindeki fizyolojik etkisinden söz ederken «neurological» en teknik ve kesin sıfattır.",
+      "ieltsExample": "Recent neurological research suggests that regular music practice can strengthen memory pathways in children."
+    },
+    {
+      "id": "hardwired",
+      "word": "hardwired",
+      "pos": "SIFAT",
+      "trMeaning": "doğuştan programlanmış, içgüdüsel",
+      "trExplanation": "Bir davranışın veya özelliğin bir kişinin doğasının doğal ve değişmez bir parçası olduğunu ifade eder.",
+      "enDefinition": "naturally built into a person's character or brain rather than learned from experience",
+      "example": {
+        "en": "Some scientists believe our love of rhythm is hardwired rather than culturally learned.",
+        "tr": "Bazı bilim insanları ritme olan sevgimizin kültürel olarak öğrenilmiş değil doğuştan programlanmış olduğuna inanıyor.",
+        "highlight": "hardwired"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Doğuştan gelen özellikleri anlatırken kullanılan bu ileri düzey sıfat, bilimsel konuşmalarda puanını yükseltir.",
+      "ieltsHow": "Reading'de beyin ve davranış metinlerinde ve Speaking Part 3'te sanatsal yeteneğin doğuştan mı olduğunu tartışırken geçer.",
+      "usageNote": "Bir davranışın ya da özelliğin doğuştan geldiğini, öğrenilmediğini anlatan modern ve teknik bir sıfattır; «hardwired into the brain», «hardwired for rhythm» ve «be hardwired to appreciate music» kalıplarıyla geçer. Evrim ve nörobilim tartışmalarında tercih edilir.",
+      "usageExamples": [
+        "hardwired into the brain",
+        "hardwired for rhythm",
+        "be hardwired to appreciate music"
+      ],
+      "synonyms": [
+        {
+          "word": "innate",
+          "tr": "doğuştan gelen"
+        },
+        {
+          "word": "inborn",
+          "tr": "doğuştan, fıtri"
+        },
+        {
+          "word": "instinctive",
+          "tr": "içgüdüsel"
+        },
+        {
+          "word": "built-in",
+          "tr": "doğuştan mevcut"
+        },
+        {
+          "word": "inherent",
+          "tr": "doğasında olan"
+        }
+      ],
+      "caution": "«Hardwired» bir özelliğin beynimize ya da doğamıza âdeta devre gibi işlenmiş olduğunu, dışarıdan öğrenilmediğini vurgular ve teknik bir tondadır; «instinctive» içgüdüsel tepkileri anlatır. «Inborn» yalnızca doğuştan olmayı belirtir; bir davranışın evrimsel olarak insan doğasına kodlandığını söylemek istediğinde «hardwired» daha güçlü ve çağdaş bir terimdir.",
+      "ieltsExample": "Some scientists argue that our response to rhythm is hardwired rather than learned through culture."
+    },
+    {
+      "id": "push-through",
+      "word": "push through",
+      "pos": "İFADE",
+      "trMeaning": "kabul ettirmek, zorla geçirmek",
+      "trExplanation": "Bir planı, öneriyi veya yasayı itirazlara rağmen onaylatıp yürürlüğe koymak anlamına gelir.",
+      "enDefinition": "to succeed in getting a plan, proposal, or law officially accepted despite opposition",
+      "example": {
+        "en": "The mayor managed to push through an ambitious plan to build a new arts centre.",
+        "tr": "Belediye başkanı yeni bir sanat merkezi inşa etme yönündeki iddialı planı kabul ettirmeyi başardı.",
+        "highlight": "push through"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir fikri veya planı zorluklara rağmen hayata geçirmeyi anlatan bu deyimsel fiil, ifadeyi akıcı ve doğal kılar.",
+      "ieltsHow": "Reading'de siyaset ve yönetim metinlerinde ve Listening'de proje toplantılarında geçebilir.",
+      "usageNote": "Bir planı, öneriyi ya da yasayı itirazlara rağmen resmi olarak kabul ettirip yürürlüğe koymayı anlatan deyimsel fiildir; «push through a plan», «push through a proposal» ve «push through legislation» biçiminde geçer. Resmi ve siyasi metinlerde güçlü bir iradeyi vurgular.",
+      "usageExamples": [
+        "push through a plan",
+        "push through a proposal",
+        "push through legislation"
+      ],
+      "synonyms": [
+        {
+          "word": "force through",
+          "tr": "zorla kabul ettirmek"
+        },
+        {
+          "word": "drive through",
+          "tr": "kabul ettirip geçirmek"
+        },
+        {
+          "word": "secure approval for",
+          "tr": "onayını sağlamak"
+        },
+        {
+          "word": "steamroll",
+          "tr": "zorla yürütmek"
+        },
+        {
+          "word": "railroad",
+          "tr": "hızla ve zorla geçirmek"
+        }
+      ],
+      "caution": "«Push through» bir önerinin muhalefete rağmen kararlılıkla kabul ettirilmesini vurgular; «force through» daha sert bir zorlama ve tartışmayı bastırma çağrışımı taşır. «Drive through» daha nötr ve kurumsal bir tondadır; bir belediye başkanının tartışmalı bir projeyi muhalefete rağmen onaylatmasını anlatırken «push through» en doğal ifadedir.",
+      "ieltsExample": "The council managed to push through the plan for a new theatre despite strong local opposition."
+    },
+    {
+      "id": "throng",
+      "word": "throng",
+      "pos": "İSİM",
+      "trMeaning": "kalabalık, insan yığını",
+      "trExplanation": "Bir yerde toplanmış büyük ve kalabalık bir insan grubunu ifade eder.",
+      "enDefinition": "a large, densely packed crowd or group of people gathered in one place",
+      "example": {
+        "en": "A throng of excited visitors gathered outside the gallery before the exhibition opened.",
+        "tr": "Sergi açılmadan önce galerinin dışında heyecanlı ziyaretçilerden oluşan bir kalabalık toplandı.",
+        "highlight": "throng"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "'Crowd' kelimesinin yerine kullanılan bu edebi isim, betimlemeyi güçlendirir ve kelime çeşitliliğini artırır.",
+      "ieltsHow": "Reading'de edebi metinlerde ve Speaking Part 2'de kalabalık bir etkinliği anlatırken kullanılabilir.",
+      "usageNote": "Bir yerde toplanmış büyük ve sıkışık insan kalabalığını anlatan edebi ve resmi bir isimdir; «a throng of visitors», «a vast throng» ve «join the throng» kalıplarıyla geçer. Haber ve edebi metinlerde «crowd»a göre daha etkileyici bir seçenektir.",
+      "usageExamples": [
+        "a throng of visitors",
+        "a vast throng",
+        "join the throng"
+      ],
+      "synonyms": [
+        {
+          "word": "crowd",
+          "tr": "kalabalık"
+        },
+        {
+          "word": "multitude",
+          "tr": "büyük kalabalık"
+        },
+        {
+          "word": "horde",
+          "tr": "büyük güruh, akın"
+        },
+        {
+          "word": "crush",
+          "tr": "izdiham"
+        },
+        {
+          "word": "swarm",
+          "tr": "yığın, sürü"
+        }
+      ],
+      "caution": "«Throng» bir araya gelmiş kalabalığı edebi ve yoğun bir tonda anlatır; «crowd» nötr ve genel sözcüktür. «Crush» kalabalığın sıkışıklığını ve izdihamı vurgular, «horde» ise çoğu zaman düzensiz ve akın eden bir kalabalık çağrışımı taşır; bir serginin açılışındaki büyük ve coşkulu ziyaretçi kalabalığını betimlerken «throng» en etkileyici seçimdir.",
+      "ieltsExample": "A throng of excited visitors waited outside the gallery long before the doors opened."
+    },
+    {
+      "id": "behold",
+      "word": "behold",
+      "pos": "FİİL",
+      "trMeaning": "seyretmek, görmek, temaşa etmek",
+      "trExplanation": "Bir şeyi veya kimseyi özellikle etkilenerek ya da hayranlıkla görmek, bakmak anlamına gelir.",
+      "enDefinition": "to look at or see someone or something, especially in surprise or admiration",
+      "example": {
+        "en": "Visitors stood silent to behold the enormous painting for the first time.",
+        "tr": "Ziyaretçiler devasa tabloyu ilk kez görmek için sessizce durdu.",
+        "highlight": "behold"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Edebî ve etkileyici bir üslup yaratmak için kullanılabilecek bu eski fiil, okuma ve konuşmada güçlü bir izlenim bırakır.",
+      "ieltsHow": "Reading'de edebiyat ve sanat metinlerinde ve Speaking Part 2'de etkileyici bir manzarayı anlatırken geçebilir.",
+      "usageNote": "Bir şeyi özellikle hayranlıkla, şaşkınlıkla görmeyi anlatan edebi ve eski tonda bir fiildir; «behold the view», «behold a sight» ve «stand and behold» kalıplarıyla geçer. Gündelik konuşmada kullanılmaz; yazılı ve edebi metinlerde, sanat betimlemelerinde etkileyici bir üslup yaratır.",
+      "usageExamples": [
+        "behold the view",
+        "behold a sight",
+        "stand and behold"
+      ],
+      "synonyms": [
+        {
+          "word": "gaze at",
+          "tr": "hayranlıkla bakmak"
+        },
+        {
+          "word": "contemplate",
+          "tr": "temaşa etmek, seyretmek"
+        },
+        {
+          "word": "witness",
+          "tr": "tanık olmak, görmek"
+        },
+        {
+          "word": "view",
+          "tr": "seyretmek, görüntülemek"
+        },
+        {
+          "word": "observe",
+          "tr": "gözlemlemek"
+        }
+      ],
+      "caution": "«Behold» bir şeyi şaşkınlık ya da hayranlık içinde görmeyi anlatan edebi bir fiildir; «see» gündelik ve nötr bir algı fiilidir. «Gaze at» yalnızca uzun süre bakmayı vurgular, «witness» bir olaya tanık olmayı belirtir; devasa bir eser karşısında duyulan hayranlığı etkileyici bir dille yansıtmak istediğinde «behold» en güçlü seçimdir.",
+      "ieltsExample": "Visitors paused in silence to behold the vast ceiling painting for the first time."
+    },
+    {
+      "id": "enigmatic",
+      "word": "enigmatic",
+      "pos": "SIFAT",
+      "trMeaning": "gizemli, anlaşılması güç",
+      "trExplanation": "Gizemli olan ve tam olarak anlaşılması veya çözülmesi mümkün olmayan anlamına gelir.",
+      "enDefinition": "mysterious and difficult to understand or interpret completely",
+      "example": {
+        "en": "Critics still argue about the enigmatic smile of the woman in the famous portrait.",
+        "tr": "Eleştirmenler ünlü portredeki kadının gizemli gülümsemesi hakkında hâlâ tartışıyor.",
+        "highlight": "enigmatic"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Sanat eserlerini ve kişileri betimlerken gizemi vurgulayan bu sıfat, ifadeye edebi bir derinlik katar.",
+      "ieltsHow": "Reading'de sanat ve edebiyat metinlerinde ve Speaking Part 2'de etkileyici bir eseri anlatırken geçer.",
+      "usageNote": "Gizemli ve tam olarak anlaşılması ya da yorumlanması güç olan kişi ya da şeyleri anlatan edebi ve resmi sıfattır; «an enigmatic smile», «an enigmatic figure» ve «an enigmatic expression» kalıplarıyla geçer. Sanat eleştirisi ve edebi betimlemelerde gizemi vurgulamak için tercih edilir.",
+      "usageExamples": [
+        "an enigmatic smile",
+        "an enigmatic figure",
+        "an enigmatic expression"
+      ],
+      "synonyms": [
+        {
+          "word": "cryptic",
+          "tr": "şifreli, gizemli"
+        },
+        {
+          "word": "mysterious",
+          "tr": "gizemli"
+        },
+        {
+          "word": "inscrutable",
+          "tr": "anlaşılmaz, sır dolu"
+        },
+        {
+          "word": "puzzling",
+          "tr": "şaşırtıcı, muammalı"
+        },
+        {
+          "word": "ambiguous",
+          "tr": "belirsiz, iki anlamlı"
+        }
+      ],
+      "caution": "«Enigmatic» bir kişinin ya da eserin kasıtlı ya da doğal bir gizem taşıdığını, çekici bir muamma olduğunu vurgular; «mysterious» daha genel bir gizemi anlatır. «Ambiguous» belirsizliği ve birden çok anlama gelebilmeyi belirtir, gizem çekiciliği taşımaz; Mona Lisa'nın gülümsemesi gibi sanatsal bir muammayı betimlerken «enigmatic» en isabetli sözcüktür.",
+      "ieltsExample": "The enigmatic expression on the subject's face has fascinated art historians for centuries."
+    },
+    {
+      "id": "tingle",
+      "word": "tingle",
+      "pos": "FİİL",
+      "trMeaning": "karıncalanmak, hafifçe sızlamak",
+      "trExplanation": "Bir vücut parçasında hafif bir batma, karıncalanma ya da ürperme hissi duymak demektir.",
+      "enDefinition": "to feel a slight stinging, prickling, or tingling sensation in part of the body",
+      "example": {
+        "en": "Her fingers began to tingle after holding the cold metal instrument for too long.",
+        "tr": "Soğuk metal aleti çok uzun süre tuttuktan sonra parmakları karıncalanmaya başladı.",
+        "highlight": "tingle"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Duyusal bir deneyimi betimlerken kullanılan bu fiil, anlatıma canlılık ve özgünlük kazandırır.",
+      "ieltsHow": "Reading'de edebi metinlerde ve Speaking Part 2'de duygusal ya da fiziksel bir tepkiyi anlatırken kullanılabilir.",
+      "usageNote": "Bir vücut parçasında hafif bir karıncalanma, batma ya da ürperme hissi duymayı anlatan fiildir; «skin began to tingle», «tingle with excitement» ve «fingers tingle» kalıplarıyla geçer. Genellikle «tingle with ...» biçiminde ya da bir zarfla kullanılır.",
+      "usageExamples": [
+        "skin began to tingle",
+        "tingle with excitement",
+        "fingers tingle"
+      ],
+      "synonyms": [
+        {
+          "word": "prickle",
+          "tr": "karıncalanmak, batmak"
+        },
+        {
+          "word": "sting",
+          "tr": "sızlamak, yanmak"
+        },
+        {
+          "word": "throb",
+          "tr": "zonklamak, sızlamak"
+        },
+        {
+          "word": "tremble",
+          "tr": "titremek"
+        },
+        {
+          "word": "quiver",
+          "tr": "ürpermek, titremek"
+        }
+      ],
+      "caution": "«Tingle» hafif ve genellikle hoş ya da nötr bir karıncalanma, ürperme hissini anlatır; «sting» daha keskin ve acı verici bir batma ya da yanma hissini belirtir. «Prickle» de karıncalanmaya yakındır ama daha çok batar gibi bir hissi vurgular; soğuktan ya da heyecandan kaynaklanan hafif ürperme ve karıncalanmayı anlatırken «tingle» en doğru fiildir.",
+      "ieltsExample": "The audience's skin began to tingle as the orchestra swelled into a powerful final chord."
+    },
+    {
+      "id": "thrill",
+      "word": "thrill",
+      "pos": "İSİM",
+      "trMeaning": "heyecan, coşku",
+      "trExplanation": "Ani ve yoğun bir heyecan veya kıvanç duygusunu ifade eder.",
+      "enDefinition": "a sudden, intense feeling of excitement and pleasure, often mixed with a little fear",
+      "example": {
+        "en": "Nothing compares to the thrill of seeing a live orchestra for the first time.",
+        "tr": "İlk kez canlı bir orkestra görmenin heyecanıyla hiçbir şey kıyaslanamaz.",
+        "highlight": "thrill"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Güçlü olumlu duyguları anlatırken kullanılan bu isim, konuşmayı daha etkileyici ve duygusal kılar.",
+      "ieltsHow": "Speaking Part 2'de unutulmaz bir deneyimini anlatırken ve Part 1'de heyecan veren etkinliklerden bahsederken kullanılır.",
+      "usageNote": "Ani ve yoğun bir heyecan, coşku ve kıvanç duygusunu anlatan isimdir; «the thrill of performing», «feel a thrill» ve «a sense of thrill» kalıplarıyla geçer. Genellikle biraz korku ya da belirsizlikle karışık olumlu bir coşkuyu belirtir.",
+      "usageExamples": [
+        "the thrill of performing",
+        "feel a thrill",
+        "a sense of thrill"
+      ],
+      "synonyms": [
+        {
+          "word": "excitement",
+          "tr": "heyecan"
+        },
+        {
+          "word": "rush",
+          "tr": "ani coşku, adrenalin dalgası"
+        },
+        {
+          "word": "charge",
+          "tr": "heyecan yükü"
+        },
+        {
+          "word": "tingle",
+          "tr": "ürperti, karıncalanma"
+        },
+        {
+          "word": "elation",
+          "tr": "sevinç, coşku"
+        }
+      ],
+      "caution": "«Thrill» ani, yoğun ve çoğu zaman kısa süreli bir heyecan dalgasını belirtir; «excitement» daha genel ve süreklilik taşıyabilen bir heyecanı anlatır. «Rush» çoğunlukla adrenalinden kaynaklanan güçlü bir coşku patlamasıdır; canlı bir gösterinin ya da ilk kez yaşanan bir deneyimin verdiği kıvancı anlatırken «thrill» en isabetli sözcüktür.",
+      "ieltsExample": "Nothing can match the thrill of hearing a symphony orchestra perform live for the first time."
+    },
+    {
+      "id": "glimpse",
+      "word": "glimpse",
+      "pos": "İSİM",
+      "trMeaning": "kısa bakış, anlık görüntü",
+      "trExplanation": "Bir şeye çok kısa bir süre boyunca hızlıca bakma veya onu anlık olarak görme anlamına gelir.",
+      "enDefinition": "a quick, brief look or a very short view of something or someone",
+      "example": {
+        "en": "The documentary offers a rare glimpse into the daily life of a professional sculptor.",
+        "tr": "Belgesel, profesyonel bir heykeltıraşın günlük yaşamına nadir bir bakış sunuyor.",
+        "highlight": "glimpse"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Kısa bir izlenim ya da deneyimi anlatırken kullanılan bu isim, ifadeyi incelikli ve akademik kılar.",
+      "ieltsHow": "Writing Task 2'de bir konuya kısaca değinirken ve Speaking Part 2'de bir yeri ya da olayı anlatırken kullanılır.",
+      "usageNote": "Bir şeye çok kısa bir süre bakmayı ya da onu anlık olarak görmeyi anlatan isimdir; «a glimpse into», «catch a glimpse of» ve «a rare glimpse» kalıplarıyla geçer. Mecazen bir konuya sağlanan kısa ve aydınlatıcı bakış için de kullanılır.",
+      "usageExamples": [
+        "a glimpse into",
+        "catch a glimpse of",
+        "a rare glimpse"
+      ],
+      "synonyms": [
+        {
+          "word": "glance",
+          "tr": "kısa bakış"
+        },
+        {
+          "word": "peek",
+          "tr": "gözatma, kısa bakış"
+        },
+        {
+          "word": "sighting",
+          "tr": "görülme, gözükme"
+        },
+        {
+          "word": "flash",
+          "tr": "anlık görüntü"
+        },
+        {
+          "word": "peep",
+          "tr": "kısa ve gizli bakış"
+        }
+      ],
+      "caution": "«Glimpse» bir şeyin kısa süreliğine ve çoğunlukla istemeden ya da fırsat eseri görülmesini belirtir; «glance» kişinin bilinçli olarak attığı hızlı bakışı anlatır. «Peek» gizlice ve dikkat çekmeden bakmayı vurgular; bir belgeselin bir sanatçının yaşamına sunduğu kısa ve değerli bakıştan söz ederken «glimpse» en isabetli sözcüktür.",
+      "ieltsExample": "The documentary offers a rare glimpse into the working methods of a master sculptor."
+    },
+    {
+      "id": "curvaceous",
+      "word": "curvaceous",
+      "pos": "SIFAT",
+      "trMeaning": "kıvrımlı, dolgun hatlı",
+      "trExplanation": "Bir kadının vücut biçiminin çekici ve yuvarlak hatlara sahip olduğunu ifade eden sıfattır.",
+      "enDefinition": "having an attractively curved body shape, typically used to describe a woman",
+      "example": {
+        "en": "The sculpture presents a curvaceous female figure in polished white marble.",
+        "tr": "Heykel, parlak beyaz mermerde kıvrımlı bir kadın figürü sunuyor.",
+        "highlight": "curvaceous"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir sanat eserini ya da insan figürünü betimlerken kullanılabilecek zengin bir sıfat bilgisi gösterir.",
+      "ieltsHow": "Reading'de sanat ve moda metinlerinde ve Speaking Part 2'de bir heykeli betimlerken geçebilir.",
+      "usageNote": "Bir kadın vücudunun çekici, yuvarlak hatlara sahip olduğunu anlatan sıfattır; «a curvaceous figure», «curvaceous silhouette» ve «curvaceous female figure» kalıplarıyla geçer. Günlük dilde çekici bir vücut biçimini belirtirken sanat ve moda betimlemelerinde heykel figürleri için de kullanılır.",
+      "usageExamples": [
+        "a curvaceous figure",
+        "curvaceous silhouette",
+        "curvaceous female figure"
+      ],
+      "synonyms": [
+        {
+          "word": "shapely",
+          "tr": "biçimli, hatlı"
+        },
+        {
+          "word": "curvy",
+          "tr": "kıvrımlı"
+        },
+        {
+          "word": "voluptuous",
+          "tr": "dolgun ve çekici"
+        },
+        {
+          "word": "buxom",
+          "tr": "dolgun göğüslü"
+        },
+        {
+          "word": "statuesque",
+          "tr": "heykel gibi, endamlı"
+        }
+      ],
+      "caution": "«Curvaceous» bir kadın figürünün yuvarlak ve çekici hatlarını vurgular; «curvy» aynı anlamın daha gündelik ve yumuşak ifadesidir. «Voluptuous» daha yoğun bir çekicilik ve duyusallık çağrışımı taşır; bir heykeldeki kadın figürünü biçimsel olarak betimlerken «curvaceous» daha kontrollü ve sanatsal bir tondadır.",
+      "ieltsExample": "The marble statue presents a curvaceous female figure with gracefully rounded shoulders and hips."
+    },
+    {
+      "id": "deft",
+      "word": "deft",
+      "pos": "SIFAT",
+      "trMeaning": "becerikli, eli çabuk",
+      "trExplanation": "Özellikle el becerisi gerektiren bir işi hızlı ve ustaca yapan anlamına gelir.",
+      "enDefinition": "skilful and quick in movement, especially when using one's hands",
+      "example": {
+        "en": "With a few deft strokes, the artist captured the shape of the dancer's body.",
+        "tr": "Sanatçı birkaç ustaca fırça darbesiyle dansçının vücut biçimini yakaladı.",
+        "highlight": "deft"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir sanatçının becerisini betimlerken kullanılan bu sıfat, ifadeyi hem kısa hem de etkileyici kılar.",
+      "ieltsHow": "Reading'de sanatçı biyografilerinde ve Speaking Part 2'de yetenekli bir kişiyi anlatırken geçer.",
+      "usageNote": "Özellikle el becerisi gerektiren bir işi hızlı, hafif ve ustaca yapanı anlatan olumlu sıfattır; genellikle «deft strokes», «a deft touch» ve «deft hands» kalıplarıyla geçer. Resmi ve edebi metinlerde bir sanatçının ustalığını betimlerken tercih edilir.",
+      "usageExamples": [
+        "deft strokes",
+        "a deft touch",
+        "deft hands"
+      ],
+      "synonyms": [
+        {
+          "word": "dexterous",
+          "tr": "eli çabuk, becerikli"
+        },
+        {
+          "word": "adroit",
+          "tr": "ustaca, mahir"
+        },
+        {
+          "word": "nimble",
+          "tr": "çevik, eli çabuk"
+        },
+        {
+          "word": "skilful",
+          "tr": "becerikli, ustaca"
+        },
+        {
+          "word": "proficient",
+          "tr": "yetkin, ehli"
+        }
+      ],
+      "caution": "«Deft» el hareketlerindeki hafifliği, hızı ve ustalığı birlikte vurgular; «skilful» daha genel bir beceriyi anlatır ve el becerisiyle sınırlı değildir. «Nimble» çevikliği öne çıkarır ama ustalık anlamı taşımaz; bir ressamın birkaç fırça darbesiyle gösterdiği kusursuz el hâkimiyetini betimlerken «deft» en isabetli sıfattır.",
+      "ieltsExample": "With a few deft strokes, the young artist captured the dancer's movement and expression."
+    },
+    {
+      "id": "showcase",
+      "word": "showcase",
+      "pos": "FİİL",
+      "trMeaning": "sergilemek, gözler önüne sermek",
+      "trExplanation": "Bir şeyin en iyi niteliklerini veya en güzel bölümlerini sergileyerek tanıtmak demektir.",
+      "enDefinition": "to display or present the best qualities or features of something to others",
+      "example": {
+        "en": "The museum uses its main hall to showcase works by young local artists.",
+        "tr": "Müze ana salonunu genç yerel sanatçıların eserlerini sergilemek için kullanıyor.",
+        "highlight": "showcase"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "'Show' fiilinin yerine kullanılan bu güçlü fiil, bir şeyin en iyi yönlerini vurgularken yazıya enerji katar.",
+      "ieltsHow": "Speaking Part 2'de bir etkinliği ya da mekânı anlatırken ve Writing Task 2'de kültür tanıtımını tartışırken kullanılır.",
+      "usageNote": "Bir şeyin en iyi niteliklerini ya da en güzel örneklerini sergileyerek tanıtmayı anlatan güncel ve enerjik bir fiildir; «showcase local talent», «showcase works by young artists» ve «showcase cultural heritage» kalıplarıyla geçer. «Show» ya da «display»e göre daha özenli ve tanıtım amaçlı bir sunumu vurgular.",
+      "usageExamples": [
+        "showcase local talent",
+        "showcase works by young artists",
+        "showcase cultural heritage"
+      ],
+      "synonyms": [
+        {
+          "word": "display",
+          "tr": "sergilemek"
+        },
+        {
+          "word": "exhibit",
+          "tr": "teşhir etmek, sergilemek"
+        },
+        {
+          "word": "highlight",
+          "tr": "öne çıkarmak"
+        },
+        {
+          "word": "present",
+          "tr": "sunmak"
+        },
+        {
+          "word": "feature",
+          "tr": "yer vermek, sergilemek"
+        }
+      ],
+      "caution": "«Showcase» bir şeyin en iyi yanlarını bilinçli biçimde öne çıkararak sunmayı belirtir; «display» yalnızca görünür kılmayı anlatır ve bu seçicilik vurgusunu taşımaz. «Highlight» belli bir noktayı vurgulamayı belirtir, bütün bir eseri ya da yeteneği tanıtmayı değil; bir müzenin genç sanatçıların en iyi işlerini sergilemesini anlatırken «showcase» en isabetli fiildir.",
+      "ieltsExample": "The new gallery was designed to showcase the work of emerging local artists."
+    },
+    {
+      "id": "dine",
+      "word": "dine",
+      "pos": "FİİL",
+      "trMeaning": "akşam yemeği yemek",
+      "trExplanation": "Genellikle akşam yemeği yemek, özellikle bir lokantada veya özel bir ortamda yemek yemek demektir.",
+      "enDefinition": "to eat dinner, especially in a formal or special setting such as a restaurant",
+      "example": {
+        "en": "Visitors can dine in a rooftop restaurant while enjoying a view of the ancient theatre.",
+        "tr": "Ziyaretçiler antik tiyatronun manzarasının keyfini çıkarırken çatıdaki restoranda akşam yemeği yiyebilir.",
+        "highlight": "dine"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "'Eat' fiilinden daha resmi olan bu kelime, yemek ve sosyal etkinlikleri anlatırken üslubu güçlendirir.",
+      "ieltsHow": "Speaking Part 1'de yeme alışkanlıklarından bahsederken ve Listening'de restoran ya da seyahat diyaloglarında geçer.",
+      "usageNote": "Akşam yemeği yemeyi, özellikle bir lokantada ya da özel bir ortamda yemek yemeyi anlatan resmi ve kibar bir fiildir; «dine at a restaurant», «dine outdoors» ve «dine by the river» kalıplarıyla geçer. Gündelik «eat» fiilinin daha resmi karşılığıdır.",
+      "usageExamples": [
+        "dine at a restaurant",
+        "dine outdoors",
+        "dine by the river"
+      ],
+      "synonyms": [
+        {
+          "word": "eat",
+          "tr": "yemek yemek"
+        },
+        {
+          "word": "sup",
+          "tr": "akşam yemeği yemek"
+        },
+        {
+          "word": "feast",
+          "tr": "şölen yapmak, doyasıya yemek"
+        },
+        {
+          "word": "have dinner",
+          "tr": "akşam yemeği yemek"
+        },
+        {
+          "word": "banquet",
+          "tr": "şölen düzenlemek"
+        }
+      ],
+      "caution": "«Dine» akşam yemeğini resmi ya da özel bir ortamda yemeyi vurgular; «eat» her öğün ve her ortam için gündelik dilde kullanılır. «Feast» genellikle bol ve şölen havasında yemek yemeyi anlatır; bir restoranın ya da otelin sunduğu kibar ve özel akşam yemeği deneyiminden söz ederken «dine» en uygun fiildir.",
+      "ieltsExample": "Visitors can dine on the terrace while enjoying a spectacular view of the ancient harbour."
+    },
+    {
+      "id": "scenery",
+      "word": "scenery",
+      "pos": "İSİM",
+      "trMeaning": "manzara, doğal görünüm",
+      "trExplanation": "Bir bölgenin doğal çevresinin genel görünüşünü, özellikle güzel doğal manzarasını ifade eder.",
+      "enDefinition": "the general appearance of natural surroundings, especially when it is beautiful",
+      "example": {
+        "en": "The painter spent the summer in the mountains, capturing the changing scenery on canvas.",
+        "tr": "Ressam yazı dağlarda geçirerek değişen manzarayı tuvale aktardı.",
+        "highlight": "scenery"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Bir yerin doğal güzelliğini anlatırken kullanılan bu isim, konuşmada betimlemeyi zenginleştirir.",
+      "ieltsHow": "Speaking Part 2'de güzel bir yeri anlatırken ve Part 1'de doğayla ilgili sorularda sıkça kullanılır.",
+      "usageNote": "Bir bölgenin özellikle güzel olan doğal çevresini ve manzarasını anlatan sayılamaz bir isimdir; «beautiful scenery», «enjoy the scenery» ve «mountain scenery» kalıplarıyla geçer. Tiyatroda sahne dekoru anlamına da gelir.",
+      "usageExamples": [
+        "beautiful scenery",
+        "enjoy the scenery",
+        "mountain scenery"
+      ],
+      "synonyms": [
+        {
+          "word": "landscape",
+          "tr": "manzara, arazi"
+        },
+        {
+          "word": "view",
+          "tr": "manzara, görünüm"
+        },
+        {
+          "word": "surroundings",
+          "tr": "çevre, muhit"
+        },
+        {
+          "word": "panorama",
+          "tr": "panorama, geniş manzara"
+        },
+        {
+          "word": "vistas",
+          "tr": "geniş manzaralar"
+        }
+      ],
+      "caution": "«Scenery» bir bölgenin doğal çevresinin genel ve bütüncül görünüşünü belirtir ve sayılamaz; «view» belirli bir noktadan görünen manzarayı anlatır ve sayılabilir. «Landscape» daha çok kara parçasının fiziksel biçimini ve bir resim türünü belirtir; dağların, göllerin ve ormanların oluşturduğu genel doğal güzelliği anlatırken «scenery» en doğal sözcüktür.",
+      "ieltsExample": "The painter spent the summer in the mountains, capturing the changing scenery in watercolour."
+    },
+    {
+      "id": "intricate",
+      "word": "intricate",
+      "pos": "SIFAT",
+      "trMeaning": "karmaşık, ince detaylı",
+      "trExplanation": "Birbiriyle uyum içinde çalışan veya bir araya gelen birçok küçük parça ya da ayrıntıdan oluşan anlamına gelir.",
+      "enDefinition": "very detailed and complicated, with many small parts or elements fitted together",
+      "example": {
+        "en": "The palace ceiling is covered with intricate patterns painted in blue and gold.",
+        "tr": "Sarayın tavanı mavi ve altın renginde boyanmış karmaşık desenlerle kaplıdır.",
+        "highlight": "intricate"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Görsel ayrıntıları ve sanat eserlerinin karmaşıklığını betimlerken kullanılan etkileyici bir sıfattır.",
+      "ieltsHow": "Reading'de mimari ve sanat metinlerinde ve Speaking Part 2'de bir eseri betimlerken geçer.",
+      "usageNote": "Birbiriyle uyum içinde bir araya gelen çok sayıda küçük parça ve ayrıntıdan oluşan şeyleri anlatan resmi sıfattır; «intricate patterns», «intricate details» ve «intricate carvings» kalıplarıyla geçer. Genellikle olumlu bir hayranlık tonu taşır.",
+      "usageExamples": [
+        "intricate patterns",
+        "intricate details",
+        "intricate carvings"
+      ],
+      "synonyms": [
+        {
+          "word": "elaborate",
+          "tr": "ayrıntılı, özenli"
+        },
+        {
+          "word": "complex",
+          "tr": "karmaşık"
+        },
+        {
+          "word": "detailed",
+          "tr": "ayrıntılı"
+        },
+        {
+          "word": "convoluted",
+          "tr": "dolambaçlı, girift"
+        },
+        {
+          "word": "ornate",
+          "tr": "süslü, bezemeli"
+        }
+      ],
+      "caution": "«Intricate» ayrıntıların çokluğunu ve ince işçiliğini bir hayranlıkla birlikte vurgular; «complex» anlaşılması zor bir karmaşıklığı belirtir ve olumsuz bir ton da taşıyabilir. «Convoluted» iç içe geçmiş, dolambaçlı bir yapıyı anlatır; bir halının ya da tavan süslemesinin ince ayrıntılı desenlerini betimlerken «intricate» en isabetli sıfattır.",
+      "ieltsExample": "The palace ceiling is decorated with intricate patterns painted in blue, gold and deep red."
+    },
+    {
+      "id": "justifiable",
+      "word": "justifiable",
+      "pos": "SIFAT",
+      "trMeaning": "haklı, mazur görülebilir",
+      "trExplanation": "Bir davranışın veya kararın makul bir nedeni olduğunu, bu yüzden anlaşılabilir olduğunu ifade eder.",
+      "enDefinition": "able to be explained or defended with good, reasonable reasons",
+      "example": {
+        "en": "Spending public money on museums is justifiable because culture benefits the whole society.",
+        "tr": "Kültür tüm topluma fayda sağladığı için müzeler için kamu parası harcamak haklı görülebilir.",
+        "highlight": "justifiable"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir görüşü savunurken nedenlerini makul göstermek için kullanılan bu sıfat, argümanını güçlendirir.",
+      "ieltsHow": "Writing Task 2'de kamu harcamalarını savunurken ve Speaking Part 3'te bir kararın haklılığını değerlendirirken kullanılır.",
+      "usageNote": "Bir davranışın ya da kararın makul nedenlerle savunulabileceğini anlatan resmi ve akademik sıfattır; «a justifiable decision», «justifiable reason» ve «morally justifiable» kalıplarıyla geçer. Argüman yazılarında bir harcamayı ya da politikayı savunurken kullanılır.",
+      "usageExamples": [
+        "a justifiable decision",
+        "justifiable reason",
+        "morally justifiable"
+      ],
+      "synonyms": [
+        {
+          "word": "defensible",
+          "tr": "savunulabilir"
+        },
+        {
+          "word": "justified",
+          "tr": "haklı, yerinde"
+        },
+        {
+          "word": "legitimate",
+          "tr": "meşru, haklı"
+        },
+        {
+          "word": "reasonable",
+          "tr": "makul, akla yatkın"
+        },
+        {
+          "word": "warranted",
+          "tr": "haklı, yerinde"
+        }
+      ],
+      "caution": "«Justifiable» bir kararın ya da eylemin dışarıdan bakıldığında makul gerekçelerle savunulabileceğini belirtir; «justified» bir kişinin gerçekten haklı olduğunu ve o eylemi yapmakta haklı çıktığını ima eder. «Legitimate» yasallık ve meşruluk vurgusu taşır; kamu harcamalarının ya da sanata ayrılan bütçenin makul gerekçeleri olduğunu tartışırken «justifiable» en doğru sözcüktür.",
+      "ieltsExample": "Spending public money on museums is justifiable because culture benefits society in many indirect ways."
+    },
+    {
+      "id": "consensus",
+      "word": "consensus",
+      "pos": "İSİM",
+      "trMeaning": "görüş birliği, mutabakat",
+      "trExplanation": "Bir grup içinde belirli bir konuda varılan genel anlaşmayı veya ortak görüşü ifade eder.",
+      "enDefinition": "a general agreement reached by a group of people about something",
+      "example": {
+        "en": "There is a growing consensus that schools should give equal importance to arts and sciences.",
+        "tr": "Okulların sanat ve bilime eşit önem vermesi gerektiğine dair büyüyen bir görüş birliği var.",
+        "highlight": "consensus"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Toplumsal uzlaşmayı ifade eden bu akademik isim, yazıda tartışmayı üst bir düzeye taşır.",
+      "ieltsHow": "Writing Task 2'de kamuoyu eğilimlerini aktarırken ve Reading'de bilimsel makalelerde sıkça geçer.",
+      "usageNote": "Bir grup içinde belirli bir konuda varılan genel anlaşmayı anlatan resmi ve akademik isimdir; «reach a consensus», «a growing consensus» ve «build consensus» kalıplarıyla geçer. Genellikle tekil kullanılır.",
+      "usageExamples": [
+        "reach a consensus",
+        "a growing consensus",
+        "build consensus"
+      ],
+      "synonyms": [
+        {
+          "word": "agreement",
+          "tr": "anlaşma, uzlaşma"
+        },
+        {
+          "word": "accord",
+          "tr": "uyuşma, mutabakat"
+        },
+        {
+          "word": "unanimity",
+          "tr": "oy birliği"
+        },
+        {
+          "word": "concurrence",
+          "tr": "hemfikir olma"
+        },
+        {
+          "word": "harmony",
+          "tr": "uyum, ahenk"
+        }
+      ],
+      "caution": "«Consensus» bir grubun çoğunluğunun ya da tamamının tartışma sonucunda vardığı ortak görüşü belirtir; «agreement» kişiler arası her türlü anlaşmayı kapsayan daha genel bir sözcüktür. «Unanimity» mutlaka oy birliğini, istisnasız herkesin aynı fikirde olmasını vurgular; bilim insanlarının ya da kamuoyunun giderek paylaştığı ortak kanaati anlatırken «consensus» en isabetli terimdir.",
+      "ieltsExample": "There is a growing consensus that arts education improves both creativity and academic performance."
+    },
+    {
+      "id": "explicit",
+      "word": "explicit",
+      "pos": "SIFAT",
+      "trMeaning": "açık, net, belirgin",
+      "trExplanation": "Bir şeyin tereddüde yer bırakmayacak kadar açık, kesin ve ayrıntılı biçimde ifade edilmiş olduğunu belirtir.",
+      "enDefinition": "stated clearly and in detail, leaving no confusion or doubt about the meaning",
+      "example": {
+        "en": "The museum's rules are explicit: photography is allowed, but flash must not be used.",
+        "tr": "Müzenin kuralları açıktır: fotoğraf çekilebilir, ancak flaş kullanılmamalıdır.",
+        "highlight": "explicit"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kuralları ve talimatları kesin biçimde aktarırken kullanılan bu sıfat, anlamın netleşmesini sağlar.",
+      "ieltsHow": "Reading'de yönetmelik ve sözleşme metinlerinde ve Listening'de müze ya da sınav talimatlarında geçer.",
+      "usageNote": "Bir şeyin tereddüde yer bırakmayacak kadar açık, kesin ve ayrıntılı biçimde ifade edildiğini anlatan resmi sıfattır; «explicit rules», «be explicit about» ve «explicit instructions» kalıplarıyla geçer. Zıt anlamlısı «implicit»tir (üstü kapalı).",
+      "usageExamples": [
+        "explicit rules",
+        "be explicit about",
+        "explicit instructions"
+      ],
+      "synonyms": [
+        {
+          "word": "clear",
+          "tr": "açık, net"
+        },
+        {
+          "word": "unambiguous",
+          "tr": "yanlış anlaşılmaya yer bırakmayan"
+        },
+        {
+          "word": "definite",
+          "tr": "kesin, belirli"
+        },
+        {
+          "word": "categorical",
+          "tr": "kategorik, kesin"
+        },
+        {
+          "word": "unequivocal",
+          "tr": "şüpheye yer bırakmayan"
+        }
+      ],
+      "caution": "«Explicit» bir kuralın ya da talimatın açıkça yazılıp söylendiğini, yoruma kapalı olduğunu vurgular; «clear» anlaşılır olmayı daha genel biçimde belirtir. «Definite» kesinliği vurgular ama açıkça ifade edilmiş olma anlamını taşımaz; bir müzenin kurallarının yazılı olarak net biçimde belirtildiğini söylerken «explicit» en kesin terimdir.",
+      "ieltsExample": "Museums should display explicit rules about photography so that visitors know what is permitted."
+    },
+    {
+      "id": "comparison",
+      "word": "comparison",
+      "pos": "İSİM",
+      "trMeaning": "karşılaştırma, kıyaslama",
+      "trExplanation": "İki ya da daha fazla kişiyi veya şeyi benzerlik ve farklılıkları açısından ele alma işini ifade eder.",
+      "enDefinition": "the act of examining two or more people or things to identify their similarities and differences",
+      "example": {
+        "en": "In comparison with photographs, paintings often reveal more about the artist's feelings.",
+        "tr": "Fotoğraflarla karşılaştırıldığında resimler sanatçının duyguları hakkında genellikle daha fazlasını ortaya koyar.",
+        "highlight": "comparison"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Akademik yazıda farklılık ve benzerlikleri ifade ederken en sık kullanılan temel isimlerden biridir.",
+      "ieltsHow": "Writing Task 1'de görselleri ya da verileri kıyaslarken ve Writing Task 2'de iki görüşü karşılaştırırken kullanılır.",
+      "usageNote": "İki ya da daha fazla kişiyi veya şeyi benzerlik ve farklılıkları açısından ele almayı anlatan temel akademik isimdir; «in comparison with», «make a comparison» ve «by comparison» kalıplarıyla geçer. Hem eylemi hem de karşılaştırma sonucunu belirtir.",
+      "usageExamples": [
+        "in comparison with",
+        "make a comparison",
+        "by comparison"
+      ],
+      "synonyms": [
+        {
+          "word": "contrast",
+          "tr": "karşıtlık, farklılık"
+        },
+        {
+          "word": "analogy",
+          "tr": "benzetme, kıyas"
+        },
+        {
+          "word": "juxtaposition",
+          "tr": "yan yana koyma"
+        },
+        {
+          "word": "evaluation",
+          "tr": "değerlendirme"
+        },
+        {
+          "word": "correlation",
+          "tr": "ilişki, bağıntı"
+        }
+      ],
+      "caution": "«Comparison» hem benzerlikleri hem farklılıkları birlikte ele almayı anlatır; «contrast» yalnızca farklılıkları öne çıkarır. «Analogy» iki şey arasındaki yapısal benzerliği açıklamak için kullanılır; resimlerle fotoğrafları ya da iki eseri benzerlik ve farklarıyla değerlendirirken «comparison» en doğru sözcüktür.",
+      "ieltsExample": "In comparison with photography, painting often reveals more about the artist's inner world."
+    },
+    {
+      "id": "institutionalize",
+      "word": "institutionalize",
+      "pos": "FİİL",
+      "trMeaning": "kuruma yerleştirmek, kurumsallaştırmak",
+      "trExplanation": "Özellikle tek başına yaşayamayan bir kişiyi bakım kurumuna yerleştirmek ya da bir şeyi kurumlaşmış hale getirmek demektir.",
+      "enDefinition": "to place someone who cannot live independently in an institution such as a care home",
+      "example": {
+        "en": "Families should receive support so that elderly artists do not need to be institutionalized.",
+        "tr": "Yaşlı sanatçıların bir kuruma yerleştirilmesine gerek kalmaması için ailelere destek verilmelidir.",
+        "highlight": "institutionalized"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Sosyal politika ve yaşlı bakımı gibi konularda kullanılan bu fiil, yazıda ileri düzey bir kelime bilgisi sergiler.",
+      "ieltsHow": "Reading'de sosyal hizmet metinlerinde ve Writing Task 2'de yaşlı bakımı politikalarını tartışırken geçer.",
+      "usageNote": "Tek başına yaşayamayan bir kişiyi bakım kurumuna yerleştirmeyi ya da bir uygulamayı kurumsal bir yapıya kavuşturmayı anlatan resmi ve sosyal politika terimidir; «be institutionalized in a care home», «institutionalize elderly people» ve «institutionalized care» kalıplarıyla geçer. Kişinin kurum ortamında bağımsızlığını yitirmesi gibi olumsuz bir çağrışım da taşıyabilir.",
+      "usageExamples": [
+        "be institutionalized in a care home",
+        "institutionalize elderly people",
+        "institutionalized care"
+      ],
+      "synonyms": [
+        {
+          "word": "commit",
+          "tr": "kuruma yatırmak"
+        },
+        {
+          "word": "place in care",
+          "tr": "bakımevine yerleştirmek"
+        },
+        {
+          "word": "hospitalize",
+          "tr": "hastaneye yatırmak"
+        },
+        {
+          "word": "formalize",
+          "tr": "resmileştirmek, kurumsallaştırmak"
+        },
+        {
+          "word": "standardize",
+          "tr": "standart hale getirmek"
+        }
+      ],
+      "caution": "«Institutionalize» bir kişinin bakımevine ya da hastaneye yerleştirilmesini anlatırken çoğunlukla olumsuz, kişinin bağımsızlığını yitirmesiyle ilgili bir ton taşır; «hospitalize» tıbbi tedavi amacıyla hastaneye yatırmayı belirtir ve nötrdür. «Place in care» daha yumuşak bir ifadedir; yaşlıların kurumlara yerleştirilmesi politikasını eleştirel bir dille tartışırken «institutionalize» en isabetli terimdir.",
+      "ieltsExample": "Providing home-based support is often preferable to institutionalizing elderly people in large care homes."
+    },
+    {
+      "id": "rote-learning",
+      "word": "rote learning",
+      "pos": "İFADE",
+      "trMeaning": "ezbere dayalı öğrenme, ezbercilik",
+      "trExplanation": "Bir şeyi anlamaya çalışmak yerine yalnızca tekrar ederek ezberlemeye dayanan öğrenme yöntemini ifade eder.",
+      "enDefinition": "learning by repetition so you can recall facts, without really understanding them",
+      "example": {
+        "en": "Critics argue that rote learning discourages creativity and independent thinking in the classroom.",
+        "tr": "Eleştirmenler ezbere dayalı öğrenmenin sınıfta yaratıcılığı ve bağımsız düşünmeyi engellediğini savunuyor.",
+        "highlight": "rote learning"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Eğitim yöntemlerini eleştirirken kullanılan bu ifade, akademik bir yazıda güçlü ve net bir kavram sunar.",
+      "ieltsHow": "Writing Task 2'de ezberci eğitimi eleştirirken ve Speaking Part 3'te öğrenme yöntemlerini karşılaştırırken kullanılır.",
+      "usageNote": "Bir şeyi anlamadan yalnızca tekrar ederek ezberlemeye dayanan öğrenme yöntemini anlatan resmi ve eleştirel bir terimdir; «rely on rote learning», «rote learning methods» ve «encourage rote learning» kalıplarıyla geçer. Eğitim tartışmalarında genellikle yaratıcılığın karşıtı olarak sunulur.",
+      "usageExamples": [
+        "rely on rote learning",
+        "rote learning methods",
+        "encourage rote learning"
+      ],
+      "synonyms": [
+        {
+          "word": "memorisation",
+          "tr": "ezberleme"
+        },
+        {
+          "word": "learning by repetition",
+          "tr": "tekrarla öğrenme"
+        },
+        {
+          "word": "mechanical learning",
+          "tr": "mekanik öğrenme"
+        },
+        {
+          "word": "rote memorisation",
+          "tr": "ezbere dayalı ezberleme"
+        },
+        {
+          "word": "drilling",
+          "tr": "tekrarlı alıştırma"
+        }
+      ],
+      "caution": "«Rote learning» tekrar yoluyla bilgiyi ezberlemeyi, anlamadan hatırlamayı vurgular ve eleştirel bir ton taşır; «memorisation» ezberlemeyi nötr bir süreç olarak belirtir. «Drilling» bilgiyi pekiştirmek için yapılan tekrarlı alıştırmaları anlatır ve olumlu bir bağlamda da kullanılabilir; anlamadan ezberlemeye dayalı öğretim yöntemini eleştirmek istediğinde «rote learning» en isabetli terimdir.",
+      "ieltsExample": "Critics claim that rote learning prepares students for examinations rather than for real-life problem solving."
+    }
+  ]
+}

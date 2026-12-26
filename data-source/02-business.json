@@ -1,0 +1,2039 @@
+{
+  "lesson": 2,
+  "id": "business",
+  "title": "Business",
+  "description": "Vocabulary about jobs, workplaces, business operations and employment conditions.",
+  "words": [
+    {
+      "id": "boss",
+      "word": "boss",
+      "pos": "İSİM",
+      "trMeaning": "patron, yönetici",
+      "trExplanation": "Bir kurumda çalışanları yöneten ve onlara ne yapılacağını söyleyen kişidir.",
+      "enDefinition": "a person who leads a team or organization and directs other workers",
+      "example": {
+        "en": "My boss allowed me to leave early on Friday.",
+        "tr": "Patronum cuma günü erken çıkmama izin verdi.",
+        "highlight": "boss"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "İş hayatı ve mesleklerle ilgili sorularda temel bir kelime olarak akıcı ve doğal konuşmayı sağlar.",
+      "ieltsHow": "Speaking'de çalışma hayatınızı anlatırken ve Listening'de iş yeri diyaloglarını dinlerken karşınıza çıkar.",
+      "usageNote": "Günlük konuşmada ve iş yeri sohbetlerinde kullanılan, genellikle doğrudan bir üstü anlatan gayriresmî bir isimdir. Resmî metinlerde «manager», «supervisor» ya da «employer» tercih edilir; «boss» çoğunlukla tanımlıkla («my boss») kullanılır.",
+      "usageExamples": [
+        "my boss at work",
+        "a strict boss",
+        "ask your boss for permission"
+      ],
+      "synonyms": [
+        {
+          "word": "manager",
+          "tr": "yönetici, müdür"
+        },
+        {
+          "word": "employer",
+          "tr": "işveren"
+        },
+        {
+          "word": "supervisor",
+          "tr": "gözetmen, denetçi"
+        },
+        {
+          "word": "director",
+          "tr": "müdür, direktör"
+        },
+        {
+          "word": "chief",
+          "tr": "şef, amir"
+        }
+      ],
+      "caution": "«Boss» gayriresmî ve biraz da otorite vurgusu taşıyan bir kelimedir; «manager» daha nötr ve resmî, «supervisor» ise günlük iş akışını denetleyen daha alt kademe bir yetkiliyi anlatır. «Employer» hukukî işvereni belirtir, kişisel üstü değil; resmî bir belgede üst kademeden söz ediyorsan «manager» ya da «director», günlük sohbette ise «boss» daha doğaldır.",
+      "ieltsExample": "A supportive boss can considerably improve employee morale and reduce staff turnover."
+    },
+    {
+      "id": "campaign",
+      "word": "campaign",
+      "pos": "İSİM",
+      "trMeaning": "kampanya, planlı çalışma",
+      "trExplanation": "Belirli bir amaca ulaşmak için düzenlenen faaliyetler bütünüdür.",
+      "enDefinition": "an organized series of actions intended to achieve a particular goal",
+      "example": {
+        "en": "The company launched an advertising campaign to attract younger customers.",
+        "tr": "Şirket, daha genç müşterileri çekmek için bir reklam kampanyası başlattı.",
+        "highlight": "campaign"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Pazarlama ve tanıtım temalı metinlerde sık geçen bu kelime, okuma ve dinleme sorularını hızlandırır.",
+      "ieltsHow": "Reading'de şirket haberlerinde, Writing Task 2'de reklam ve tüketim tartışmalarında kullanılabilir.",
+      "usageNote": "Pazarlama, siyaset ve sosyal farkındalık gibi planlı faaliyetleri anlatırken hem haber dilinde hem akademik metinlerde kullanılır. Genellikle «launch/run a campaign» ya da «advertising campaign» gibi kalıplarla gelir.",
+      "usageExamples": [
+        "launch an advertising campaign",
+        "run a political campaign",
+        "an awareness campaign"
+      ],
+      "synonyms": [
+        {
+          "word": "drive",
+          "tr": "kampanya, seferberlik"
+        },
+        {
+          "word": "initiative",
+          "tr": "girişim, inisiyatif"
+        },
+        {
+          "word": "operation",
+          "tr": "operasyon, harekat"
+        },
+        {
+          "word": "push",
+          "tr": "yoğun çaba, atılım"
+        },
+        {
+          "word": "crusade",
+          "tr": "mücadele, seferberlik"
+        }
+      ],
+      "caution": "«Campaign» belirli bir amaca yönelik, önceden planlanmış ve genellikle süreli bir eylem dizisini anlatır. «Drive» de benzer bir çabayı belirtir ama daha çok kaynak toplama gibi tek odaklı çabalarda kullanılır; «initiative» ise yeni başlatılan bir program ya da girişimdir. Reklam, seçim ya da farkındalık gibi çok aşamalı, tanıtım ağırlıklı çalışmalar için «campaign» en isabetli terimdir.",
+      "ieltsExample": "Charities often run awareness campaigns to encourage people to recycle household waste."
+    },
+    {
+      "id": "career",
+      "word": "career",
+      "pos": "İSİM",
+      "trMeaning": "kariyer, meslek hayatı",
+      "trExplanation": "Bir kişinin çalışma hayatı boyunca yaptığı işlerin tümüdür.",
+      "enDefinition": "the series of jobs a person does throughout their working life",
+      "example": {
+        "en": "She built a successful career in international finance.",
+        "tr": "Uluslararası finans alanında başarılı bir kariyer kurdu.",
+        "highlight": "career"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Gelecek planları ve iş seçimi hakkındaki sorularda fikrinizi net biçimde anlatmanızı sağlar.",
+      "ieltsHow": "Speaking Part 1'de hedefleriniz sorulduğunda ve Part 2'de bir başarıyı anlatırken kullanılır.",
+      "usageNote": "Bir kişinin çalışma hayatı boyunca izlediği yol ve iş dizisini anlatırken Speaking'de ve iş/eğitim metinlerinde sık kullanılır. «Build/pursue a career in» ve «career prospects» gibi kalıplarla gelir.",
+      "usageExamples": [
+        "pursue a career in law",
+        "a successful career",
+        "career prospects"
+      ],
+      "synonyms": [
+        {
+          "word": "profession",
+          "tr": "meslek, uzmanlık mesleği"
+        },
+        {
+          "word": "occupation",
+          "tr": "meslek, uğraş"
+        },
+        {
+          "word": "vocation",
+          "tr": "ideal meslek, uğraş"
+        },
+        {
+          "word": "professional life",
+          "tr": "meslek hayatı"
+        },
+        {
+          "word": "calling",
+          "tr": "yaşam amacı olan meslek"
+        }
+      ],
+      "caution": "«Career» bir kişinin zaman içinde ilerleyerek kurduğu meslek yolculuğunu anlatır; «profession» ise eğitim ve uzmanlık gerektiren belirli bir meslek dalıdır. «Job» yalnızca belirli bir işi ya da pozisyonu belirtir, gelişim boyutu yoktur. Bir kişinin uzun vadeli ilerleyişini, terfilerini veya hedeflerini anlatırken «career», sadece ne iş yaptığını söylerken «profession» ya da «job» daha uygundur.",
+      "ieltsExample": "Many graduates choose a career in technology because of the attractive salaries and prospects."
+    },
+    {
+      "id": "clerk",
+      "word": "clerk",
+      "pos": "İSİM",
+      "trMeaning": "memur, ofis görevlisi",
+      "trExplanation": "Ofiste kayıt tutma ve genel büro işlerini yapan görevlidir.",
+      "enDefinition": "an office worker who handles records and routine administrative tasks",
+      "example": {
+        "en": "The clerk checked my documents and stamped the form.",
+        "tr": "Görevli belgelerimi kontrol etti ve formu kaşeledi.",
+        "highlight": "clerk"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Resmî işlemler ve iş yerleriyle ilgili diyalogları anlamada kolaylık sağlar.",
+      "ieltsHow": "Listening'de banka, otel ya da ofis konuşmalarında ve Reading'de iş tanımlarında geçebilir.",
+      "usageNote": "Banka, otel, mahkeme ya da devlet dairesi gibi kurumlarda kayıt ve büro işlerini yapan görevliyi anlatır. Genellikle «bank clerk», «hotel clerk» gibi bir isimle tamlanarak kullanılır; olay anlatan geçmiş zamanlı cümlelerde sık görülür.",
+      "usageExamples": [
+        "a bank clerk",
+        "hotel reception clerk",
+        "the clerk stamped the form"
+      ],
+      "synonyms": [
+        {
+          "word": "office worker",
+          "tr": "büro çalışanı"
+        },
+        {
+          "word": "administrative assistant",
+          "tr": "idari asistan"
+        },
+        {
+          "word": "receptionist",
+          "tr": "resepsiyonist, karşılama görevlisi"
+        },
+        {
+          "word": "bookkeeper",
+          "tr": "muhasebe memuru"
+        },
+        {
+          "word": "teller",
+          "tr": "banka gişe görevlisi"
+        }
+      ],
+      "caution": "«Clerk» kayıt tutma, form doldurma gibi rutin büro işleri yapan görevliyi belirtir; «receptionist» karşılama ve yönlendirmeden sorumludur, «bookkeeper» ise özellikle muhasebe kayıtlarını tutar. «Administrative assistant» günümüzde daha kapsamlı ve modern bir unvandır; banka gişesindeki görevli için ise «teller» daha özeldir. Genel bir devlet ya da otel görevlisinden söz ederken «clerk» doğru seçimdir.",
+      "ieltsExample": "The hotel clerk kindly explained the check-out procedure and arranged a taxi for us."
+    },
+    {
+      "id": "colleague",
+      "word": "colleague",
+      "pos": "İSİM",
+      "trMeaning": "iş arkadaşı",
+      "trExplanation": "Aynı iş yerinde birlikte çalıştığınız kişidir.",
+      "enDefinition": "a person who works with you in the same organization",
+      "example": {
+        "en": "I discussed the new project with a colleague from the marketing team.",
+        "tr": "Pazarlama ekibinden bir iş arkadaşımla yeni projeyi konuştum.",
+        "highlight": "colleague"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "İnsan ilişkileri ve iş ortamı anlatılırken doğal bir kelime çeşitliliği sunar.",
+      "ieltsHow": "Speaking'de birlikte çalıştığınız kişileri anlatırken ve Listening'de iş yeri sohbetlerinde kullanılır.",
+      "usageNote": "Aynı kurumda, genellikle benzer konumda çalışan kişiyi anlatır; iş ortamı ve kariyer konuşmalarında nötr ve resmî bir seçenektir. «A colleague of mine», «colleagues at work» ve «close colleague» gibi kalıplarla kullanılır.",
+      "usageExamples": [
+        "a close colleague",
+        "colleagues at work",
+        "a former colleague of mine"
+      ],
+      "synonyms": [
+        {
+          "word": "co-worker",
+          "tr": "iş arkadaşı"
+        },
+        {
+          "word": "associate",
+          "tr": "iş arkadaşı, meslektaş"
+        },
+        {
+          "word": "teammate",
+          "tr": "takım arkadaşı"
+        },
+        {
+          "word": "peer",
+          "tr": "akran, benzer konumdaki kişi"
+        },
+        {
+          "word": "fellow worker",
+          "tr": "iş arkadaşı"
+        }
+      ],
+      "caution": "«Colleague» özellikle aynı meslekten ya da kurumdan, çoğunlukla benzer düzeydeki profesyoneller için kullanılan resmî bir kelimedir. «Co-worker» daha genel ve günlük bir terimdir, fabrika ya da mağaza çalışanları için de doğaldır; «teammate» ise ortak bir görevi birlikte yürüten takım üyesini vurgular. Beyaz yakalı ve mesleki bağlamda «colleague», sıradan iş arkadaşlığında «co-worker» daha uygundur.",
+      "ieltsExample": "Discussing difficult cases with colleagues helped the young teachers improve their classroom strategies."
+    },
+    {
+      "id": "credibility",
+      "word": "credibility",
+      "pos": "İSİM",
+      "trMeaning": "güvenilirlik, inandırıcılık",
+      "trExplanation": "Bir kişinin ya da kurumun inanılır ve güvenilir olarak görülme durumudur.",
+      "enDefinition": "the quality of being believed and trusted by other people",
+      "example": {
+        "en": "The scandal seriously damaged the company's credibility.",
+        "tr": "Skandal, şirketin güvenilirliğine ciddi zarar verdi.",
+        "highlight": "credibility"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Tartışma yazılarında güven ve itibar kavramlarını akademik bir dille anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de medya, reklam ya da liderlik konularında ve Reading'de iş dünyası metinlerinde geçer.",
+      "usageNote": "Bir kişi ya da kurumun inanılırlığını, güvenilirliğini anlatan soyut bir isimdir; medya, reklam, liderlik ve bilim tartışmalarında akademik yazıda kullanılır. «Lose/gain/undermine credibility» kalıplarıyla sık gelir.",
+      "usageExamples": [
+        "lose credibility",
+        "undermine the company's credibility",
+        "gain credibility with voters"
+      ],
+      "synonyms": [
+        {
+          "word": "trustworthiness",
+          "tr": "güvenilirlik"
+        },
+        {
+          "word": "believability",
+          "tr": "inandırıcılık"
+        },
+        {
+          "word": "reliability",
+          "tr": "güvenilirlik, tutarlılık"
+        },
+        {
+          "word": "integrity",
+          "tr": "dürüstlük, ilkelilik"
+        },
+        {
+          "word": "plausibility",
+          "tr": "akla yatkınlık"
+        }
+      ],
+      "caution": "«Credibility» bir kişi ya da kurumun başkaları tarafından inanılır ve güvenilir bulunması durumudur; «trustworthiness» daha çok ahlaki güvenilirliği, «reliability» ise tutarlı ve güvenilir iş çıkarmayı vurgular. «Integrity» dürüstlük ve ilkeli davranmayı anlatır, inandırıcılık algısını değil. Bir iddianın veya kurumun inandırıcılığının zedelenmesinden söz ederken «credibility» en isabetli kelimedir.",
+      "ieltsExample": "Publishing false statistics can seriously damage a newspaper's credibility with the public."
+    },
+    {
+      "id": "employee",
+      "word": "employee",
+      "pos": "İSİM",
+      "trMeaning": "çalışan, işçi",
+      "trExplanation": "Başka biri için ücret karşılığında çalışan kişidir.",
+      "enDefinition": "someone who receives payment for working for an employer",
+      "example": {
+        "en": "Every employee must attend the safety training session.",
+        "tr": "Her çalışan güvenlik eğitimi oturumuna katılmak zorundadır.",
+        "highlight": "employee"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Çalışma hakları ve iş yeri koşulları tartışmalarında vazgeçilmez bir terimdir.",
+      "ieltsHow": "Writing Task 2'de çalışan hakları konusunda, Listening'de şirket duyurularında karşınıza çıkar.",
+      "usageNote": "Bir işveren için ücret karşılığı çalışan kişiyi anlatan resmî ve hukukî bir terimdir; şirket duyuruları, iş hukuku ve istihdam yazılarında kullanılır. «Full-time/permanent employee» ve «employee rights» gibi kalıplarla gelir.",
+      "usageExamples": [
+        "a full-time employee",
+        "employee rights",
+        "hire a new employee"
+      ],
+      "synonyms": [
+        {
+          "word": "worker",
+          "tr": "çalışan, işçi"
+        },
+        {
+          "word": "staff member",
+          "tr": "personel üyesi"
+        },
+        {
+          "word": "personnel",
+          "tr": "personel, çalışanlar"
+        },
+        {
+          "word": "labourer",
+          "tr": "işçi, el işçisi"
+        },
+        {
+          "word": "wage earner",
+          "tr": "ücretli çalışan"
+        }
+      ],
+      "caution": "«Employee» işverenle ücret karşılığı çalışma ilişkisi olan kişiyi hukukî yönüyle belirtir; «worker» daha genel ve gündelik bir kelimedir ve kayıt dışı ya da serbest çalışanları da kapsayabilir. «Staff» bir kurumun tüm çalışanlarını topluluk olarak anlatır, tek kişi için «a staff» denmez. Haklar, sözleşme ve maaş gibi resmî bağlamlarda «employee», genel işgücünden söz ederken «worker» tercih edilir.",
+      "ieltsExample": "Flexible working arrangements often increase employee loyalty and reduce the number of resignations."
+    },
+    {
+      "id": "goods",
+      "word": "goods",
+      "pos": "İSİM",
+      "trMeaning": "mal, ürün",
+      "trExplanation": "Satılmak üzere üretilen ya da birinin sahip olduğu eşyalardır.",
+      "enDefinition": "items that are made to be sold or that belong to someone",
+      "example": {
+        "en": "The factory transports goods across the country by rail.",
+        "tr": "Fabrika, malları ülke genelinde demiryoluyla taşıyor.",
+        "highlight": "goods"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Ticaret ve ekonomi temalı metinlerde sık görülen bu kelime, okuma hızını artırır.",
+      "ieltsHow": "Reading'de ticaret ve ulaşım pasajlarında, Listening'de lojistik konuşmalarında geçer.",
+      "usageNote": "Satılmak üzere üretilen ürünleri, ticarete konu malları anlatan çoğul biçimli bir isimdir; ekonomi, lojistik ve ticaret metinlerinde kullanılır. «Consumer goods», «transport goods» ve «goods and services» kalıplarıyla sık geçer; tekil «good» bu anlamda kullanılmaz.",
+      "usageExamples": [
+        "consumer goods",
+        "transport goods by rail",
+        "goods and services"
+      ],
+      "synonyms": [
+        {
+          "word": "merchandise",
+          "tr": "ticari mallar"
+        },
+        {
+          "word": "commodities",
+          "tr": "emtia, temel mallar"
+        },
+        {
+          "word": "products",
+          "tr": "ürünler"
+        },
+        {
+          "word": "wares",
+          "tr": "satılık mallar"
+        },
+        {
+          "word": "freight",
+          "tr": "yük, taşınan mal"
+        }
+      ],
+      "caution": "«Goods» ticarete konu, satılmak üzere üretilmiş fiziksel malları anlatır ve her zaman çoğul biçimde kullanılır. «Products» daha genel olup hizmet dışındaki her şeyi kapsayabilir; «commodities» ise buğday, petrol gibi borsada işlem gören standart temel malları belirtir. «Freight» taşınan yükü, malların kendisinden çok taşıma sürecini vurgular. Ekonomik ticaretten ve satılacak ürünlerden söz ederken «goods» en doğru terimdir.",
+      "ieltsExample": "Better rail networks would allow companies to transport goods more cheaply and sustainably."
+    },
+    {
+      "id": "job-satisfaction",
+      "word": "job satisfaction",
+      "pos": "İFADE",
+      "trMeaning": "iş tatmini",
+      "trExplanation": "Yaptığınız işin değerli olduğunu bilmenin verdiği memnuniyet duygusudur.",
+      "enDefinition": "the pleasure you feel when you know your work is worthwhile",
+      "example": {
+        "en": "Flexible hours have increased job satisfaction among young staff.",
+        "tr": "Esnek çalışma saatleri, genç personel arasında iş tatminini artırdı.",
+        "highlight": "job satisfaction"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "İş hayatı memnuniyeti üzerine fikir yürütürken ileri düzey bir ifade kullanmanızı sağlar.",
+      "ieltsHow": "Writing Task 2'de çalışma koşulları ve motivasyon konularında, Speaking Part 3'te iş tatmini tartışılırken kullanılır.",
+      "usageNote": "Çalışanın işinden duyduğu memnuniyeti anlatan soyut bir ifadedir; iş koşulları, motivasyon ve iş-yaşam dengesi tartışmalarında kullanılır. «High/low job satisfaction», «improve job satisfaction» ve «a sense of job satisfaction» kalıplarıyla gelir.",
+      "usageExamples": [
+        "high job satisfaction",
+        "improve job satisfaction",
+        "a sense of job satisfaction"
+      ],
+      "synonyms": [
+        {
+          "word": "work satisfaction",
+          "tr": "iş tatmini"
+        },
+        {
+          "word": "professional fulfilment",
+          "tr": "mesleki tatmin"
+        },
+        {
+          "word": "contentment at work",
+          "tr": "işte memnuniyet"
+        },
+        {
+          "word": "morale",
+          "tr": "moral, çalışma isteği"
+        },
+        {
+          "word": "motivation",
+          "tr": "motivasyon, güdülenme"
+        }
+      ],
+      "caution": "«Job satisfaction» kişinin işinden duyduğu genel hoşnutluğu anlatır; «morale» ise bir çalışan grubunun ortak ruh hâli ve istekliliğidir. «Motivation» kişiyi harekete geçiren güçtür, memnuniyetin kendisi değil. «Professional fulfilment» daha çok anlam ve kendini gerçekleştirme boyutunu vurgular. «Job satisfaction» ise ücret, saatler, yönetici gibi somut koşulların çalışanda yarattığı memnuniyet düzeyini ölçmek için kullanılan standart terimdir.",
+      "ieltsExample": "Surveys suggest that autonomy and recognition contribute more to job satisfaction than salary alone."
+    },
+    {
+      "id": "labourer",
+      "word": "labourer",
+      "pos": "İSİM",
+      "trMeaning": "işçi, el işçisi",
+      "trExplanation": "Özellikle dışarıda bedensel iş yapan kimsedir.",
+      "enDefinition": "a worker who performs physical work, often outdoors",
+      "example": {
+        "en": "A labourer carried the heavy bricks to the building site.",
+        "tr": "Bir işçi ağır tuğlaları inşaat alanına taşıdı.",
+        "highlight": "labourer"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "İş türlerini tanımlayan metinlerde anlamayı kolaylaştırır ve kelime çeşitliliğini artırır.",
+      "ieltsHow": "Reading'de tarihî ya da ekonomik pasajlarda ve Listening'de iş tanımlarında geçebilir.",
+      "usageNote": "Özellikle inşaat, tarım ya da madencilik gibi alanlarda ağır bedensel iş yapan işçiyi anlatır; genellikle tarihî ya da betimleyici metinlerde geçer. «A farm labourer», «construction labourer» gibi tamlamalarla ve İngiliz yazımıyla («labourer») kullanılır.",
+      "usageExamples": [
+        "a construction labourer",
+        "farm labourers",
+        "hire a labourer"
+      ],
+      "synonyms": [
+        {
+          "word": "manual worker",
+          "tr": "beden işçisi"
+        },
+        {
+          "word": "blue-collar worker",
+          "tr": "mavi yakalı işçi"
+        },
+        {
+          "word": "unskilled worker",
+          "tr": "vasıfsız işçi"
+        },
+        {
+          "word": "day labourer",
+          "tr": "gündelikçi işçi"
+        },
+        {
+          "word": "worker",
+          "tr": "işçi, çalışan"
+        }
+      ],
+      "caution": "«Labourer» bedensel güç gerektiren, çoğunlukla dışarıda yapılan ve genellikle vasıf gerektirmeyen ağır işi yapan kişiyi anlatır. «Worker» çok daha genel bir terimdir, ofis çalışanını da kapsayabilir; «manual worker» ise ofis işine karşıt olarak el emeğiyle çalışan herkesi belirtir ve daha nötrdür. Tarihî ya da edebî bir metinde inşaat veya tarlada ağır iş yapan emekçiden söz ediyorsan «labourer» daha canlı ve isabetli bir seçimdir.",
+      "ieltsExample": "In the nineteenth century, many rural labourers moved to cities in search of factory work."
+    },
+    {
+      "id": "manual-worker",
+      "word": "manual worker",
+      "pos": "İFADE",
+      "trMeaning": "beden işçisi",
+      "trExplanation": "Bedensel güç kullanarak çalışan kişidir.",
+      "enDefinition": "an employee whose job involves physical rather than mental work",
+      "example": {
+        "en": "Many manual workers worry that machines will replace them.",
+        "tr": "Birçok beden işçisi, makinelerin kendilerinin yerini alacağından endişeleniyor.",
+        "highlight": "manual workers"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Otomasyon ve istihdam tartışmalarında toplulukları doğru adlandırmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de teknolojinin işgücüne etkisini yazarken ve Reading'de ekonomi metinlerinde kullanılır.",
+      "usageNote": "Beden gücüyle çalışan, ofis dışında el emeğiyle geçimini sağlayan çalışanları topluluk olarak anlatan bir ifadedir. Genellikle çoğul «manual workers» biçiminde ve otomasyon, ücret adaleti gibi tartışmalarda kullanılır.",
+      "usageExamples": [
+        "manual workers in factories",
+        "skilled manual workers",
+        "protect manual workers' rights"
+      ],
+      "synonyms": [
+        {
+          "word": "blue-collar worker",
+          "tr": "mavi yakalı işçi"
+        },
+        {
+          "word": "labourer",
+          "tr": "el işçisi"
+        },
+        {
+          "word": "physical labourer",
+          "tr": "beden işçisi"
+        },
+        {
+          "word": "unskilled worker",
+          "tr": "vasıfsız işçi"
+        },
+        {
+          "word": "tradesman",
+          "tr": "zanaatkâr, nitelikli işçi"
+        }
+      ],
+      "caution": "«Manual worker» el emeğiyle çalışan çalışanı ofis çalışanıyla karşılaştırırken kullanılan nötr bir terimdir; «labourer» ise genellikle daha ağır ve vasıfsız işleri çağrıştırır. «Blue-collar worker» sosyolojik ve ekonomi metinlerinde daha resmî bir sınıf tanımıdır ve giyim koduna gönderme yapar. «Tradesman» ise elektrikçi, marangoz gibi nitelikli zanaatkârları belirtir. Tek bir ağır işçiden çok, genel olarak beden işçisi grubunu anlatırken «manual worker» daha kapsayıcıdır.",
+      "ieltsExample": "Automation may displace many manual workers, so governments should offer retraining programmes."
+    },
+    {
+      "id": "manual-work",
+      "word": "manual work",
+      "pos": "İFADE",
+      "trMeaning": "bedensel iş, el emeği",
+      "trExplanation": "Ofis işinin aksine elleri kullanarak yapılan iştir.",
+      "enDefinition": "work that involves using your hands rather than working in an office",
+      "example": {
+        "en": "He prefers manual work to sitting at a desk all day.",
+        "tr": "Bütün gün masada oturmaktansa bedensel iş yapmayı tercih ediyor.",
+        "highlight": "manual work"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Zıt iş türlerini karşılaştırırken doğal ve isabetli bir ifade sunar.",
+      "ieltsHow": "Speaking Part 1'de iş tercihlerinizi anlatırken ve Reading'de meslek tanımlarında kullanılır.",
+      "usageNote": "Ellerin ve bedensel gücün kullanıldığı işleri masa başı işlerin karşıtı olarak anlatan bir ifadedir. «Do manual work», «prefer manual work» gibi kalıplarla konuşma dilinde ve iş tanımlarında geçer.",
+      "usageExamples": [
+        "do manual work",
+        "prefer manual work",
+        "heavy manual work"
+      ],
+      "synonyms": [
+        {
+          "word": "physical work",
+          "tr": "bedensel iş"
+        },
+        {
+          "word": "manual labour",
+          "tr": "el emeği"
+        },
+        {
+          "word": "handiwork",
+          "tr": "el işi"
+        },
+        {
+          "word": "blue-collar work",
+          "tr": "mavi yakalı işi"
+        },
+        {
+          "word": "unskilled labour",
+          "tr": "vasıfsız emek"
+        }
+      ],
+      "caution": "«Manual work» ofis işine karşıt olarak bedenle yapılan işi anlatır ve sayılamaz bir isim gibi davranır («manual works» denmez). «Manual labour» daha ağır, güç ve ter gerektiren emeği vurgular; «handiwork» ise el becerisiyle yapılan el işlerini ve ürünleri belirtir. «Physical work» daha geneldir ve spor gibi bedensel çabayı da kapsayabilir. Bir kişinin masa başı yerine bedenle çalışmayı tercih ettiğini söylerken «manual work» en doğal seçimdir.",
+      "ieltsExample": "Some young people prefer manual work because they find office jobs repetitive."
+    },
+    {
+      "id": "niche",
+      "word": "niche",
+      "pos": "İSİM",
+      "trMeaning": "uygun yer, niş",
+      "trExplanation": "Bir kişiye çok uygun gelen iş, konum ya da alandır.",
+      "enDefinition": "a job or position that suits a particular person very well",
+      "example": {
+        "en": "After trying different roles, she finally found her niche in design.",
+        "tr": "Farklı görevleri denedikten sonra sonunda tasarımda kendine uygun alanı buldu.",
+        "highlight": "niche"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Kariyer uyumu ve uzmanlaşma konularında üst düzey bir kelime kullanımı sağlar.",
+      "ieltsHow": "Speaking Part 3'te kariyer seçimi tartışılırken ve Reading'de iş dünyası metinlerinde geçer.",
+      "usageNote": "Bir kişiye çok uygun gelen işi, rolü ya da pazarda küçük ve özelleşmiş bir alanı anlatır. «Find/carve out a niche» ve «a niche market» gibi kalıplarla iş ve kariyer bağlamında kullanılır.",
+      "usageExamples": [
+        "find your niche",
+        "carve out a niche",
+        "a niche market"
+      ],
+      "synonyms": [
+        {
+          "word": "calling",
+          "tr": "uygun meslek, yaşam amacı"
+        },
+        {
+          "word": "forte",
+          "tr": "güçlü yön, uzmanlık"
+        },
+        {
+          "word": "specialization",
+          "tr": "uzmanlık alanı"
+        },
+        {
+          "word": "slot",
+          "tr": "uygun konum, yer"
+        },
+        {
+          "word": "market corner",
+          "tr": "pazarın özel dilimi"
+        }
+      ],
+      "caution": "«Niche» bir kişinin yeteneklerine tam oturan rolü ya da bir işletmenin büyüklerin ihmal ettiği küçük, özelleşmiş pazar dilimini anlatır. «Specialization» yalnızca uzmanlaşılan bilgi alanını belirtir, kişisel uygunluk vurgusu taşımaz; «calling» ise işin ötesinde bir yaşam amacı ve içsel çağrı anlamı içerir. «Forte» daha çok bir kişinin güçlü becerisini anlatır. Bir kişinin kendini yerinde hissettiği rolü ya da küçük bir pazar boşluğunu vurgularken «niche» en isabetli kelimedir.",
+      "ieltsExample": "Small bookshops can survive by serving a niche market of readers interested in rare editions."
+    },
+    {
+      "id": "occupation",
+      "word": "occupation",
+      "pos": "İSİM",
+      "trMeaning": "meslek, uğraş",
+      "trExplanation": "Bir kişinin geçimini sağlamak için yaptığı iştir.",
+      "enDefinition": "the job that a person does to earn a living",
+      "example": {
+        "en": "Please state your name, age and occupation on the form.",
+        "tr": "Lütfen formda adınızı, yaşınızı ve mesleğinizi belirtin.",
+        "highlight": "occupation"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Resmî form ve mülakat bağlamlarında mesleği doğru biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Listening'de kayıt formları doldurulurken ve Speaking Part 1'de kendinizi tanıtırken kullanılır.",
+      "usageNote": "Resmî formlarda, anketlerde ve hukukî metinlerde bir kişinin geçimini sağladığı işi sormak ya da belirtmek için kullanılan resmî bir isimdir. «State your occupation» ve «current occupation» gibi kalıplarla gelir; «job»tan daha resmîdir.",
+      "usageExamples": [
+        "state your occupation",
+        "current occupation",
+        "occupation and income"
+      ],
+      "synonyms": [
+        {
+          "word": "job",
+          "tr": "iş, meslek"
+        },
+        {
+          "word": "profession",
+          "tr": "uzmanlık mesleği"
+        },
+        {
+          "word": "trade",
+          "tr": "zanaat, meslek"
+        },
+        {
+          "word": "employment",
+          "tr": "istihdam, iş"
+        },
+        {
+          "word": "line of work",
+          "tr": "iş kolu"
+        }
+      ],
+      "caution": "«Occupation» form ve istatistik gibi resmî bağlamlarda kişinin yaptığı işi belirten en nötr terimdir. «Profession» yüksek eğitim ve özel yetki gerektiren meslekleri (doktorluk, hukukçuluk gibi) anlatır; «trade» ise el becerisine dayalı zanaatları belirtir. «Job» daha gündelik ve belirli bir pozisyonu anlatır. Bir formda ya da nüfus sayımında meslek bilgisi istenirken «occupation», bir arkadaşınla sohbette «job» daha uygundur.",
+      "ieltsExample": "The census asks every adult to record their current occupation and place of work."
+    },
+    {
+      "id": "overtime",
+      "word": "overtime",
+      "pos": "İSİM",
+      "trMeaning": "fazla mesai",
+      "trExplanation": "Normal çalışma saatlerine ek olarak yapılan çalışmadır.",
+      "enDefinition": "extra hours worked beyond your normal working schedule",
+      "example": {
+        "en": "He worked overtime all week to finish the report on time.",
+        "tr": "Raporu zamanında bitirmek için bütün hafta fazla mesai yaptı.",
+        "highlight": "overtime"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Çalışma saatleri ve iş-yaşam dengesi konularında günlük hayattan örnekler vermeyi kolaylaştırır.",
+      "ieltsHow": "Speaking'de iş yükünüzü anlatırken, Listening'de iş görüşmelerinde ve Writing'de çalışma koşullarını yazarken geçer.",
+      "usageNote": "Normal çalışma saatlerinin dışında yapılan ek çalışmayı anlatır; genellikle «work overtime» fiiliyle ya da «overtime pay» gibi tamlamalarla kullanılır. Çalışma koşulları ve iş-yaşam dengesi konuşmalarında sık geçer.",
+      "usageExamples": [
+        "work overtime",
+        "overtime pay",
+        "do unpaid overtime"
+      ],
+      "synonyms": [
+        {
+          "word": "extra hours",
+          "tr": "fazla saatler"
+        },
+        {
+          "word": "after-hours work",
+          "tr": "mesai dışı çalışma"
+        },
+        {
+          "word": "extra shift",
+          "tr": "ek vardiya"
+        },
+        {
+          "word": "additional work",
+          "tr": "ek çalışma"
+        },
+        {
+          "word": "overwork",
+          "tr": "aşırı çalışma"
+        }
+      ],
+      "caution": "«Overtime» normal saatlerin ötesinde yapılan ve genellikle ek ücret alınan çalışmayı anlatır; «overwork» ise sağlığa zarar verecek ölçüde aşırı çalışmayı ve bunun olumsuz sonuçlarını vurgular. «Extra hours» gündelik bir ifadedir, resmî ücret boyutunu belirtmez. Ücretli ya da zorunlu fazla mesai düzeninden söz ederken «overtime» doğru terimdir; tükenmişliği anlatırken «overwork» tercih edilir.",
+      "ieltsExample": "Many office workers regularly do unpaid overtime and therefore suffer from chronic stress."
+    },
+    {
+      "id": "perk",
+      "word": "perk",
+      "pos": "İSİM",
+      "trMeaning": "yan hak, avantaj",
+      "trExplanation": "İşin maaş dışında sağladığı ek bir avantajdır.",
+      "enDefinition": "an extra benefit you receive from a job beyond your salary",
+      "example": {
+        "en": "A free gym membership is one of the perks of working here.",
+        "tr": "Ücretsiz spor salonu üyeliği, burada çalışmanın avantajlarından biridir.",
+        "highlight": "perks"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir işin olumlu yönlerini anlatırken güncel ve doğal bir kelime kullanmanızı sağlar.",
+      "ieltsHow": "Speaking Part 2'de hayalinizdeki işi anlatırken ve Listening'de çalışan avantajlarından söz edilirken geçer.",
+      "usageNote": "Maaş dışında işin sağladığı ek avantajları anlatan, çoğunlukla çoğul «perks» biçiminde kullanılan gayriresmî bir isimdir. «Perks of the job», «employee perks» ve «generous perks» gibi kalıplarla gelir.",
+      "usageExamples": [
+        "perks of the job",
+        "employee perks",
+        "generous perks"
+      ],
+      "synonyms": [
+        {
+          "word": "fringe benefit",
+          "tr": "yan hak, ek ödenek"
+        },
+        {
+          "word": "bonus",
+          "tr": "ikramiye, prim"
+        },
+        {
+          "word": "perquisite",
+          "tr": "yan ödenek, ek hak"
+        },
+        {
+          "word": "extra",
+          "tr": "ek kazanç, ilave"
+        },
+        {
+          "word": "company benefit",
+          "tr": "şirket yan hakkı"
+        }
+      ],
+      "caution": "«Perk» işin sunduğu küçük ya da eğlenceli ek avantajları (ücretsiz yemek, indirim, esnek saatler) anlatan gündelik bir kelimedir. «Fringe benefit» ve «perquisite» aynı anlamın resmî ve hukukî terimleridir; sözleşmede «perk» yerine bunlar kullanılır. «Bonus» ise genellikle performansa bağlı ek para ödemesidir. Şirket ilanında resmî dille «benefits», günlük sohbette cazip yan haklardan söz ederken «perks» daha doğal ve çekicidir.",
+      "ieltsExample": "Competitive salaries and attractive perks such as free meals help firms retain talented employees."
+    },
+    {
+      "id": "profession",
+      "word": "profession",
+      "pos": "İSİM",
+      "trMeaning": "meslek, uzmanlık mesleği",
+      "trExplanation": "Yüksek eğitim ya da özel beceri gerektiren iştir.",
+      "enDefinition": "a career that requires advanced education or specialized skills",
+      "example": {
+        "en": "Teaching is a profession that demands patience and dedication.",
+        "tr": "Öğretmenlik, sabır ve özveri gerektiren bir meslektir.",
+        "highlight": "profession"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Meslekleri tanımlarken 'job'dan daha resmî ve akademik bir seçenek sunar.",
+      "ieltsHow": "Speaking'de kendi mesleğinizi anlatırken ve Writing Task 2'de uzmanlık gerektiren işleri tartışırken kullanılır.",
+      "usageNote": "Yüksek eğitim, lisans ya da özel uzmanlık gerektiren meslekleri (doktorluk, mühendislik, avukatlık) anlatan resmî bir isimdir. «The medical/legal profession», «enter a profession» ve «a member of the profession» kalıplarıyla gelir.",
+      "usageExamples": [
+        "the medical profession",
+        "enter a profession",
+        "a respected profession"
+      ],
+      "synonyms": [
+        {
+          "word": "occupation",
+          "tr": "meslek, uğraş"
+        },
+        {
+          "word": "career",
+          "tr": "kariyer, meslek hayatı"
+        },
+        {
+          "word": "vocation",
+          "tr": "ideal meslek, yaşam amacı"
+        },
+        {
+          "word": "calling",
+          "tr": "içsel çağrı, ideal iş"
+        },
+        {
+          "word": "line of work",
+          "tr": "iş kolu"
+        }
+      ],
+      "caution": "«Profession» yüksek eğitim, lisans ve meslek etiği gerektiren saygın meslekler için kullanılır; her iş bir «profession» değildir. «Occupation» form ve istatistiklerdeki en nötr üst terimdir; «career» ise kişinin bu meslek içindeki uzun vadeli gelişimini anlatır. «Vocation» ve «calling» kişinin içinden gelen, güçlü bir adanmışlık hissiyle yaptığı işi vurgular. Tıp, hukuk, öğretmenlik gibi uzmanlık mesleklerinden söz ederken «profession» en kesin terimdir.",
+      "ieltsExample": "Nursing is a demanding profession that deserves greater recognition and financial support."
+    },
+    {
+      "id": "prospects",
+      "word": "prospects",
+      "pos": "İSİM",
+      "trMeaning": "gelecek beklentisi, başarı şansı",
+      "trExplanation": "Özellikle iş hayatında başarılı olma olasılığıdır.",
+      "enDefinition": "the chances of succeeding or doing well, especially in your career",
+      "example": {
+        "en": "Graduates in engineering enjoy excellent job prospects.",
+        "tr": "Mühendislik mezunları mükemmel iş imkânlarına sahiptir.",
+        "highlight": "prospects"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Eğitimin istihdama etkisini tartışırken ileri düzey bir ifade kullanmayı sağlar.",
+      "ieltsHow": "Reading'de eğitim ve işgücü metinlerinde, Speaking Part 3'te üniversite eğitimi tartışılırken geçer.",
+      "usageNote": "Özellikle iş bulma, kariyerde yükselme ve gelecekte başarılı olma şansını anlatan çoğul bir isimdir. «Job/career prospects», «excellent prospects» ve «prospects for growth» kalıplarıyla gelir; tekil «prospect» ise daha çok olasılık ya da aday anlamındadır.",
+      "usageExamples": [
+        "excellent job prospects",
+        "career prospects",
+        "prospects for promotion"
+      ],
+      "synonyms": [
+        {
+          "word": "opportunities",
+          "tr": "fırsatlar, imkânlar"
+        },
+        {
+          "word": "chances",
+          "tr": "şanslar, olanaklar"
+        },
+        {
+          "word": "outlook",
+          "tr": "gelecek görünümü"
+        },
+        {
+          "word": "future prospects",
+          "tr": "gelecek beklentileri"
+        },
+        {
+          "word": "potential",
+          "tr": "potansiyel, gizil güç"
+        }
+      ],
+      "caution": "«Prospects» bir kişinin ya da girişimin gelecekte başarılı olma ve ilerleme şansını anlatır; «opportunities» somut ve şu anda erişilebilir fırsatları belirtir. «Outlook» daha geniş bir alanın ya da ekonominin gelecek görünümüdür, kişisel kariyeri değil. «Chances» gündelik dildedir ve olasılık vurgusu yapar. Eğitimin ya da bir sektörün istihdam olanaklarına etkisini akademik dille tartışırken «prospects» en isabetli kelimedir.",
+      "ieltsExample": "Vocational training can significantly improve the job prospects of young people without degrees."
+    },
+    {
+      "id": "qualification",
+      "word": "qualification",
+      "pos": "İSİM",
+      "trMeaning": "nitelik, yeterlilik",
+      "trExplanation": "Bir işe uygun olmanızı sağlayan beceri, özellik ya da deneyimdir.",
+      "enDefinition": "a skill, quality or experience that makes you suitable for a job",
+      "example": {
+        "en": "The job requires a qualification in child care.",
+        "tr": "İş, çocuk bakımı alanında bir yeterlilik gerektiriyor.",
+        "highlight": "qualification"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "İş başvurusu ve eğitim temalı metinlerde aranan nitelikleri anlamayı kolaylaştırır.",
+      "ieltsHow": "Reading'de iş ilanlarında, Listening'de kurs ve iş görüşmelerinde karşınıza çıkar.",
+      "usageNote": "Bir işe uygun olmayı sağlayan resmî belge, diploma ya da beceriyi anlatan bir isimdir; iş ilanları, başvurular ve eğitim metinlerinde kullanılır. «A qualification in», «academic/professional qualifications» ve «require a qualification» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a qualification in engineering",
+        "professional qualifications",
+        "require a qualification"
+      ],
+      "synonyms": [
+        {
+          "word": "credential",
+          "tr": "resmî yeterlilik belgesi"
+        },
+        {
+          "word": "certificate",
+          "tr": "sertifika, belge"
+        },
+        {
+          "word": "certification",
+          "tr": "belgelendirme, sertifika"
+        },
+        {
+          "word": "skill",
+          "tr": "beceri"
+        },
+        {
+          "word": "competence",
+          "tr": "yetkinlik, yeterlik"
+        }
+      ],
+      "caution": "«Qualification» hem resmî diploma/belge hem de bir iş için gereken nitelik anlamına gelir ve iş ilanlarında en sık kullanılan terimdir. «Certificate» genellikle belirli bir kursun sonunda verilen belgeyi anlatır; «credential» ise daha çok mezuniyet, lisans gibi resmî yeterliliklerin genel adıdır (çoğul hâlde). «Skill» doğrudan yapabilme becerisidir, belge gerektirmez. Bir pozisyon için aranan diploma ya da belgeyi belirtirken «qualification», uygulamalı beceriyi vurgularken «skill» tercih edilir.",
+      "ieltsExample": "Employers usually prefer candidates who hold a recognised qualification in their chosen field."
+    },
+    {
+      "id": "retirement",
+      "word": "retirement",
+      "pos": "İSİM",
+      "trMeaning": "emeklilik, işten ayrılma",
+      "trExplanation": "Genellikle yaş nedeniyle çalışmayı bırakma durumudur.",
+      "enDefinition": "the point when a person stops working, usually because of age",
+      "example": {
+        "en": "Many people plan to travel after retirement.",
+        "tr": "Birçok insan emeklilikten sonra seyahat etmeyi planlıyor.",
+        "highlight": "retirement"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yaşlanan nüfus ve emeklilik yaşı gibi sık işlenen IELTS konularında kullanılır.",
+      "ieltsHow": "Writing Task 2'de emeklilik yaşının yükseltilmesi tartışmalarında ve Speaking Part 3'te yaşlı çalışanlar konuşulurken geçer.",
+      "usageNote": "Genellikle yaş nedeniyle çalışma hayatının sona ermesini ve sonrasındaki dönemi anlatır; yaşlanan nüfus, emeklilik yaşı ve tasarruf tartışmalarında kullanılır. «After retirement», «early retirement» ve «retirement age» kalıplarıyla gelir.",
+      "usageExamples": [
+        "retirement age",
+        "early retirement",
+        "save for retirement"
+      ],
+      "synonyms": [
+        {
+          "word": "pension age",
+          "tr": "emeklilik yaşı"
+        },
+        {
+          "word": "withdrawal from work",
+          "tr": "işten çekilme"
+        },
+        {
+          "word": "career end",
+          "tr": "kariyerin sonu"
+        },
+        {
+          "word": "retiring",
+          "tr": "emekliye ayrılma"
+        },
+        {
+          "word": "superannuation",
+          "tr": "emeklilik, emekli aylığı"
+        }
+      ],
+      "caution": "«Retirement» yaş ya da sağlık gibi nedenlerle çalışmayı kalıcı olarak bırakma ve sonraki dönemi anlatır. «Pension age» yalnızca emeklilik maaşına hak kazanılan yaş sınırını belirtir; «withdrawal» ise bir işten, kurumdan veya yarışmadan çekilmeyi anlatır ve emeklilikle ilgisi olmayabilir. «Career break» geçici bir ara olduğu için «retirement» ile karıştırılmamalıdır. Çalışma hayatının sona ermesi ve sonrasındaki yaşam evresinden söz ederken «retirement» doğru kelimedir.",
+      "ieltsExample": "Raising the official retirement age could help governments cope with an ageing population."
+    },
+    {
+      "id": "share",
+      "word": "share",
+      "pos": "İSİM",
+      "trMeaning": "hisse, pay",
+      "trExplanation": "Bir şirketin sahipliğinin bölündüğü ve halkın satın alabildiği eşit parçalardan her biridir.",
+      "enDefinition": "one of the equal parts of a company's ownership that people can buy",
+      "example": {
+        "en": "He bought shares in a technology firm before its profits rose.",
+        "tr": "Kârları artmadan önce bir teknoloji şirketinden hisse satın aldı.",
+        "highlight": "shares"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Ekonomi ve yatırım temalı metinlerde sık geçer ve cümledeki işlevini tanımak gerekir.",
+      "ieltsHow": "Reading'de şirket ve borsa haberlerinde, Listening'de ekonomi derslerinde geçebilir.",
+      "usageNote": "Bir şirketin sahipliğinin bölündüğü ve borsada alınıp satılabilen paylardan her birini anlatır; ekonomi ve finans metinlerinde genellikle çoğul «shares» biçiminde geçer. «Buy/sell shares in a company», «hold shares» ve «share price» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "buy shares in a company",
+        "hold shares",
+        "share price"
+      ],
+      "synonyms": [
+        {
+          "word": "stock",
+          "tr": "hisse senedi"
+        },
+        {
+          "word": "equity",
+          "tr": "özsermaye payı"
+        },
+        {
+          "word": "stake",
+          "tr": "pay, hisse"
+        },
+        {
+          "word": "holding",
+          "tr": "hisse, sahiplik payı"
+        },
+        {
+          "word": "portion",
+          "tr": "pay, hisse"
+        }
+      ],
+      "caution": "«Share» bir şirketin sahipliğinin satılabilir birimini belirtir ve İngilizcede tercih edilen iş terimidir; «stock» ise ABD kullanımında aynı anlama gelir ama Birleşik Krallık'ta daha çok devlet tahvili anlamı da taşır. «Stake» bir şirketteki toplam pay oranını (örneğin yüzde yirmi) anlatır, tek birim değil. «Equity» ise sahiplik payının muhasebesel ve finansal karşılığıdır. Borsada işlem gören birim paylardan söz ederken «shares» en doğal terimdir.",
+      "ieltsExample": "Investors rushed to sell their shares after the company announced unexpected losses."
+    },
+    {
+      "id": "shift-work",
+      "word": "shift work",
+      "pos": "İFADE",
+      "trMeaning": "vardiyalı çalışma",
+      "trExplanation": "Farklı işçi gruplarının günün değişik saatlerinde çalıştığı sistemdir.",
+      "enDefinition": "a work system where different groups of staff work at different times",
+      "example": {
+        "en": "Nurses often do shift work, including nights and weekends.",
+        "tr": "Hemşireler genellikle geceler ve hafta sonları da dâhil olmak üzere vardiyalı çalışır.",
+        "highlight": "shift work"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 1",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Çalışma düzenleri ve sağlık üzerine tartışmalarda isabetli bir terim kullanmayı sağlar.",
+      "ieltsHow": "Reading'de sağlık ve istihdam metinlerinde, Speaking'de çalışma saatlerinizi anlatırken kullanılır.",
+      "usageNote": "Farklı çalışan gruplarının günün değişik saatlerinde görev aldığı vardiya sistemini anlatan bir ifadedir; sağlık, üretim ve istihdam metinlerinde kullanılır. Genellikle «do shift work» kalıbıyla ve sayılamaz isim gibi kullanılır.",
+      "usageExamples": [
+        "do shift work",
+        "shift work and health",
+        "shift work patterns"
+      ],
+      "synonyms": [
+        {
+          "word": "rotating shifts",
+          "tr": "dönüşümlü vardiya"
+        },
+        {
+          "word": "working in shifts",
+          "tr": "vardiyalı çalışma"
+        },
+        {
+          "word": "shift system",
+          "tr": "vardiya sistemi"
+        },
+        {
+          "word": "round-the-clock work",
+          "tr": "kesintisiz çalışma"
+        },
+        {
+          "word": "night work",
+          "tr": "gece çalışması"
+        }
+      ],
+      "caution": "«Shift work» bir işin yapılış biçimini, yani çalışma sistemini anlatır; «shift» ise günün belirli bir zaman dilimini («the night shift») belirtir. «Rotating shifts» vardiyaların düzenli olarak değiştiği durumu vurgular; «night work» yalnızca gece yapılan çalışmadır. Sağlık üzerindeki etkileri ya da çalışma düzeni türünü tartışırken «shift work» daha kapsamlı ve doğru terimdir.",
+      "ieltsExample": "Research shows that long-term shift work can disrupt sleep patterns and harm physical health."
+    },
+    {
+      "id": "supervisor",
+      "word": "supervisor",
+      "pos": "İSİM",
+      "trMeaning": "gözetmen, yönetici",
+      "trExplanation": "Başkalarının işini denetleyen kişidir.",
+      "enDefinition": "someone whose role is to oversee and direct other workers",
+      "example": {
+        "en": "Report any problems to your supervisor immediately.",
+        "tr": "Herhangi bir sorunu derhal gözetmeninize bildirin.",
+        "highlight": "supervisor"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "İş yeri hiyerarşisi ve görev dağılımını anlatan konuşmaları anlamayı kolaylaştırır.",
+      "ieltsHow": "Listening'de işyeri kuralları ve staj konuşmalarında, Speaking'de iş ortamınızı anlatırken geçer.",
+      "usageNote": "Başka çalışanların işini denetleyen ve yönlendiren, genellikle orta kademedeki yetkiliyi anlatan bir isimdir; iş yeri kuralları ve staj metinlerinde geçer. «Report to your supervisor», «shift supervisor» ve «supervisor's approval» kalıplarıyla gelir.",
+      "usageExamples": [
+        "report to your supervisor",
+        "shift supervisor",
+        "supervisor's approval"
+      ],
+      "synonyms": [
+        {
+          "word": "overseer",
+          "tr": "gözetmen, denetçi"
+        },
+        {
+          "word": "team leader",
+          "tr": "takım lideri"
+        },
+        {
+          "word": "manager",
+          "tr": "yönetici, müdür"
+        },
+        {
+          "word": "foreman",
+          "tr": "ustabaşı"
+        },
+        {
+          "word": "line manager",
+          "tr": "bağlı olduğun yönetici"
+        }
+      ],
+      "caution": "«Supervisor» günlük işin yapılışını denetleyen, genellikle daha alt ya da orta kademedeki yetkiliyi anlatır; «manager» ise bütçe, planlama ve karar verme sorumluluğu taşıyan daha üst bir yöneticidir. «Foreman» özellikle inşaat ve atölye gibi bedensel işlerdeki ustabaşını belirtir. «Overseer» daha resmî ve bazen olumsuz bir denetleme tonu taşır. İş akışını denetleyen ve izin veren kişiden söz ederken «supervisor» en nötr ve yaygın terimdir.",
+      "ieltsExample": "Before making any changes, employees should discuss the proposal with their immediate supervisor."
+    },
+    {
+      "id": "takeover",
+      "word": "takeover",
+      "pos": "İSİM",
+      "trMeaning": "devralma, ele geçirme",
+      "trExplanation": "Bir şirketin hisselerini satın alarak başka bir şirketin kontrolünü ele geçirmesidir.",
+      "enDefinition": "a situation in which one company gains control of another by buying its shares",
+      "example": {
+        "en": "The takeover created the largest supermarket chain in the region.",
+        "tr": "Bu devralma, bölgenin en büyük süpermarket zincirini oluşturdu.",
+        "highlight": "takeover"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "İş dünyası ve ekonomi metinlerinde nedensel ilişkileri doğru kurmayı sağlar.",
+      "ieltsHow": "Reading'de şirket birleşmeleriyle ilgili pasajlarda ve Listening'de iş haberlerinde geçebilir.",
+      "usageNote": "Bir şirketin başka bir şirketin hisselerini satın alarak yönetimini ele geçirmesini anlatan iş dünyası terimidir. «A hostile takeover», «a takeover bid» ve «the takeover of X by Y» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a hostile takeover",
+        "a takeover bid",
+        "the takeover of the rival firm"
+      ],
+      "synonyms": [
+        {
+          "word": "acquisition",
+          "tr": "satın alma, iktisap"
+        },
+        {
+          "word": "buyout",
+          "tr": "şirket satın alımı"
+        },
+        {
+          "word": "merger",
+          "tr": "birleşme"
+        },
+        {
+          "word": "purchase",
+          "tr": "satın alma"
+        },
+        {
+          "word": "absorption",
+          "tr": "bütünüyle içine katma"
+        }
+      ],
+      "caution": "«Takeover» bir şirketin diğerinin kontrolünü satın alarak ele geçirmesi durumudur; «merger» ise iki şirketin eşit ortaklıkla tek bir yapıda birleşmesini anlatır ve genellikle daha dostane bir tondadır. «Acquisition» hukukî ve finansal işlemi belirten daha resmî üst terimdir; «buyout» çoğunlukla şirketin kendi yöneticileri ya da bir yatırım fonu tarafından satın alınmasıdır. Yönetimin zorla ya da istenmeden el değiştirmesi vurgusunu taşıyan haber ve analizlerde «takeover» daha çarpıcı ve isabetlidir.",
+      "ieltsExample": "The hostile takeover of the family business led to widespread job cuts and protests."
+    },
+    {
+      "id": "wages",
+      "word": "wages",
+      "pos": "İSİM",
+      "trMeaning": "ücret, yevmiye",
+      "trExplanation": "Çalışanın özellikle çalıştığı saatler karşılığında kazandığı paradır.",
+      "enDefinition": "the money paid to workers, usually based on hours worked",
+      "example": {
+        "en": "The miners demanded higher wages and safer conditions.",
+        "tr": "Madenciler daha yüksek ücret ve daha güvenli koşullar talep etti.",
+        "highlight": "wages"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Ücret adaleti ve çalışma koşulları tartışmalarında 'salary'den farklı, isabetli bir terimdir.",
+      "ieltsHow": "Writing Task 2'de gelir eşitsizliği konusunda ve Reading'de emek tarihi metinlerinde geçer.",
+      "usageNote": "Çalışanlara genellikle çalışılan saat ya da gün karşılığında ödenen parayı anlatan çoğul bir isimdir; emek, gelir eşitsizliği ve çalışma koşulları metinlerinde kullanılır. «Low/minimum wages», «wage increase» ve «wages and conditions» kalıplarıyla gelir.",
+      "usageExamples": [
+        "low wages",
+        "demand higher wages",
+        "wages and working conditions"
+      ],
+      "synonyms": [
+        {
+          "word": "pay",
+          "tr": "ücret, ödeme"
+        },
+        {
+          "word": "earnings",
+          "tr": "kazanç, gelir"
+        },
+        {
+          "word": "salary",
+          "tr": "maaş"
+        },
+        {
+          "word": "income",
+          "tr": "gelir"
+        },
+        {
+          "word": "remuneration",
+          "tr": "ücretlendirme, ödeme"
+        }
+      ],
+      "caution": "«Wages» genellikle saatlik ya da günlük olarak ödenen ve bedensel işlerde yaygın olan ücreti anlatır; «salary» ise aylık ya da yıllık olarak ödenen, genellikle beyaz yakalı çalışanlara ait sabit maaştır. «Pay» ve «earnings» daha genel terimlerdir; «income» maaşın yanı sıra kira ve yatırım gelirlerini de kapsar. İşçilerin saatlik ücretleri, asgari ücret ve ücret adaletsizliğinden söz ederken «wages» en doğru kelimedir.",
+      "ieltsExample": "Higher wages for low-paid workers could reduce poverty and stimulate consumer spending in cities."
+    },
+    {
+      "id": "casual",
+      "word": "casual",
+      "pos": "SIFAT",
+      "trMeaning": "geçici, düzensiz",
+      "trExplanation": "Düzenli ya da sabit olmayan bir iş veya çalışma biçimini anlatır.",
+      "enDefinition": "temporary and irregular rather than permanent or fixed",
+      "example": {
+        "en": "He took a casual job at a café during the summer.",
+        "tr": "Yaz boyunca bir kafede geçici bir iş aldı.",
+        "highlight": "casual"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "İş türlerini ayırt ederken doğru sıfat kullanımıyla kelime kaynağınızı genişletir.",
+      "ieltsHow": "Reading'de iş tanımlarında, Speaking'de yarı zamanlı iş deneyiminizi anlatırken geçer.",
+      "usageNote": "Düzenli ve sürekli olmayan, geçici ya da mevsimlik işleri anlatan bir sıfattır; genellikle «a casual job», «casual work/employment» ve «casual workers» kalıplarıyla gelir. Bu anlamda olumsuz bir değer yargısı taşımaz.",
+      "usageExamples": [
+        "a casual job",
+        "casual work",
+        "casual workers"
+      ],
+      "synonyms": [
+        {
+          "word": "temporary",
+          "tr": "geçici"
+        },
+        {
+          "word": "irregular",
+          "tr": "düzensiz"
+        },
+        {
+          "word": "short-term",
+          "tr": "kısa süreli"
+        },
+        {
+          "word": "seasonal",
+          "tr": "mevsimlik"
+        },
+        {
+          "word": "part-time",
+          "tr": "yarı zamanlı"
+        }
+      ],
+      "caution": "«Casual» iş bağlamında hem geçici hem de düzensiz, garantisiz çalışmayı belirtir; «temporary» yalnızca süreli olduğunu, «part-time» ise haftalık saatlerin az olduğunu anlatır. «Short-term» süre vurgusu yapar ama düzensizlik içermez. «Casual» ayrıca gündelik, rahat anlamına da geldiği için «casual clothes» gibi bağlamlarla karıştırılmamalıdır. Düzenli sözleşmesi olmayan, iş garantisi düşük işleri anlatırken «casual» en kapsamlı kelimedir.",
+      "ieltsExample": "Many students take casual jobs in cafés to cover their living costs during term time."
+    },
+    {
+      "id": "demanding",
+      "word": "demanding",
+      "pos": "SIFAT",
+      "trMeaning": "zorlu, çok emek isteyen",
+      "trExplanation": "Çok fazla zaman, dikkat ya da enerji gerektiren bir şeyi anlatır.",
+      "enDefinition": "requiring a great deal of time, attention or energy",
+      "example": {
+        "en": "Being a surgeon is a demanding but rewarding job.",
+        "tr": "Cerrah olmak zorlu ama tatmin edici bir iştir.",
+        "highlight": "demanding"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir işin zorluklarını anlatırken 'hard'dan daha etkili ve akademik bir sıfat sunar.",
+      "ieltsHow": "Speaking Part 2'de zor bir deneyimi anlatırken ve Writing'de çalışma yükü tartışılırken kullanılır.",
+      "usageNote": "Çok fazla zaman, dikkat, enerji ya da beceri gerektiren işleri ve durumları anlatan bir sıfattır. «A demanding job», «physically/mentally demanding» ve «highly demanding» kalıplarıyla gelir; kişiden çok göreve yöneliktir.",
+      "usageExamples": [
+        "a demanding job",
+        "mentally demanding work",
+        "a demanding schedule"
+      ],
+      "synonyms": [
+        {
+          "word": "exacting",
+          "tr": "çok titizlik isteyen"
+        },
+        {
+          "word": "taxing",
+          "tr": "yorucu, zorlayıcı"
+        },
+        {
+          "word": "challenging",
+          "tr": "zorlayıcı, geliştirici"
+        },
+        {
+          "word": "exhausting",
+          "tr": "tüketen, çok yoran"
+        },
+        {
+          "word": "tough",
+          "tr": "çetin, zor"
+        }
+      ],
+      "caution": "«Demanding» bir işin ya da görevin yüksek standartlar ve yoğun çaba gerektirdiğini anlatır; «challenging» ise zorluğun yanında geliştirici ve ilgi çekici bir yön de çağrıştırır. «Exhausting» fiziksel ya da zihinsel tükenmişlik vurgusu yapar; «exacting» ise titizlik ve yüksek standart isteyen kişiler ya da görevler için kullanılır. Bir mesleğin zorluğunu ama aynı zamanda değerini vurgulamak istediğinde «demanding» nötr ve isabetli bir seçimdir.",
+      "ieltsExample": "Although teaching is an extremely demanding job, it offers a strong sense of purpose."
+    },
+    {
+      "id": "hospitality",
+      "word": "hospitality",
+      "pos": "İSİM",
+      "trMeaning": "konukseverlik, misafirperverlik",
+      "trExplanation": "Konuklara ve ziyaretçilere sıcak ve dostça davranma durumudur.",
+      "enDefinition": "friendly and welcoming behaviour toward guests or visitors",
+      "example": {
+        "en": "The local people are known for their warm hospitality.",
+        "tr": "Yerel halk sıcak misafirperverliğiyle tanınır.",
+        "highlight": "hospitality"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Kültür ve turizm anlatılarında akıcı, olumlu bir kelime kullanımı sağlar.",
+      "ieltsHow": "Speaking Part 2'de ziyaret ettiğiniz bir yeri anlatırken ve Reading'de turizm metinlerinde geçer.",
+      "usageNote": "Bir kişinin konuklara içten ve cömertçe davranma özelliğini anlatır; turizm ve kültür anlatılarında «warm hospitality» kalıbıyla sık geçer. Ayrıca «the hospitality industry» biçiminde otel, restoran gibi sektörleri belirtmek için de kullanılır.",
+      "usageExamples": [
+        "warm hospitality",
+        "the hospitality industry",
+        "show great hospitality"
+      ],
+      "synonyms": [
+        {
+          "word": "warmth",
+          "tr": "sıcaklık, içtenlik"
+        },
+        {
+          "word": "friendliness",
+          "tr": "dostluk, cana yakınlık"
+        },
+        {
+          "word": "generosity",
+          "tr": "cömertlik"
+        },
+        {
+          "word": "cordiality",
+          "tr": "içtenlik, samimiyet"
+        },
+        {
+          "word": "welcome",
+          "tr": "karşılama, kabul"
+        }
+      ],
+      "caution": "«Hospitality» konuklara yönelik sıcak karşılama, cömertlik ve ağırlama emeğini birlikte kapsar; «friendliness» genel bir cana yakınlıktır, konuk ağırlama boyutu yoktur. «Generosity» maddi ya da manevi cömertliği anlatır, her zaman misafirle ilgili değildir. «Welcome» ise daha çok ilk karşılaşmadaki kabulü belirtir. Bir kültürün ya da ev sahibinin misafire gösterdiği sıcak ilgiyi anlatırken «hospitality» en kapsamlı kelimedir.",
+      "ieltsExample": "Visitors to the region often remember the warmth and hospitality of local families."
+    },
+    {
+      "id": "monotonous",
+      "word": "monotonous",
+      "pos": "SIFAT",
+      "trMeaning": "tekdüze, sıkıcı",
+      "trExplanation": "Hiç değişmediği için sıkıcı gelen bir şeyi anlatır.",
+      "enDefinition": "unchanging and therefore dull or boring",
+      "example": {
+        "en": "Packing boxes all day is monotonous work.",
+        "tr": "Bütün gün koli paketlemek tekdüze bir iştir.",
+        "highlight": "monotonous"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "İşin niteliğini değerlendirirken ileri düzey ve betimleyici bir sıfat sunar.",
+      "ieltsHow": "Speaking Part 1'de işinizi anlatırken, Writing Task 2'de iş tatmini tartışılırken kullanılır.",
+      "usageNote": "Değişmeden tekrarlandığı için sıkıcı gelen işleri, sesleri ya da durumları anlatan bir sıfattır. Genellikle «monotonous work», «a monotonous voice/routine» kalıplarıyla gelir ve olumsuz bir değerlendirme taşır.",
+      "usageExamples": [
+        "monotonous work",
+        "a monotonous routine",
+        "monotonous voice"
+      ],
+      "synonyms": [
+        {
+          "word": "repetitive",
+          "tr": "tekrarlayan, tekdüze"
+        },
+        {
+          "word": "tedious",
+          "tr": "sıkıcı, usandırıcı"
+        },
+        {
+          "word": "dull",
+          "tr": "donuk, sıkıcı"
+        },
+        {
+          "word": "humdrum",
+          "tr": "sıradan, tekdüze"
+        },
+        {
+          "word": "dreary",
+          "tr": "kasvetli, sıkıcı"
+        }
+      ],
+      "caution": "«Monotonous» sıkıcılığın nedenini özellikle değişmeyen, tekrarlanan olmasında görür; «repetitive» aynı hareketin tekrarlanmasını belirtir ama mutlaka sıkıcı olması gerekmez. «Tedious» uzun ve yorucu biçimde sıkıcı olanı, «dull» ise heyecan vermeyeni anlatır. «Humdrum» gündelik ve sıradan olanı vurgular. Bir işin hep aynı şekilde tekrarlandığı için bunaltıcı olduğunu özellikle belirtmek istediğinde «monotonous» en isabetli seçimdir.",
+      "ieltsExample": "Factory workers often complain that monotonous tasks reduce their motivation over time."
+    },
+    {
+      "id": "retail",
+      "word": "retail",
+      "pos": "İSİM",
+      "trMeaning": "perakende, perakendecilik",
+      "trExplanation": "Malları genellikle dükkânlarda halka satma faaliyetidir.",
+      "enDefinition": "the business of selling products directly to consumers in shops",
+      "example": {
+        "en": "She has worked in retail since she left school.",
+        "tr": "Okuldan ayrıldığından beri perakendecilik alanında çalışıyor.",
+        "highlight": "retail"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Ticaret ve alışveriş alışkanlıkları konularında doğru sektör adını kullanmayı sağlar.",
+      "ieltsHow": "Speaking'de iş deneyiminizi anlatırken ve Reading'de ekonomi haberlerinde karşınıza çıkar.",
+      "usageNote": "Malların dükkân, mağaza ya da online kanallar aracılığıyla doğrudan tüketiciye satılması sektörünü anlatan bir isimdir; genellikle «work in retail», «retail sector» ve «retail prices» kalıplarıyla gelir.",
+      "usageExamples": [
+        "work in retail",
+        "the retail sector",
+        "retail prices"
+      ],
+      "synonyms": [
+        {
+          "word": "retail trade",
+          "tr": "perakende ticareti"
+        },
+        {
+          "word": "consumer sales",
+          "tr": "tüketici satışları"
+        },
+        {
+          "word": "merchandising",
+          "tr": "ürün satış ve teşhiri"
+        },
+        {
+          "word": "shopkeeping",
+          "tr": "dükkân işletmeciliği"
+        },
+        {
+          "word": "direct selling",
+          "tr": "doğrudan satış"
+        }
+      ],
+      "caution": "«Retail» ürünleri doğrudan son tüketiciye satma faaliyetini ve sektörü anlatır; «wholesale» ise ürünlerin mağazalara ya da aracılara toptan satışıdır ve karşıtıdır. «Sales» daha genel bir terimdir, her türlü satışı kapsar. «Merchandising» ürünlerin nasıl sergilendiği ve tanıtıldığı pazarlama etkinliğidir, sektörün adı değil. Mağazacılık sektöründen ya da perakende iş deneyiminden söz ederken «retail» doğru ve yaygın terimdir.",
+      "ieltsExample": "Online shopping has forced many traditional retail businesses to rethink their strategies."
+    },
+    {
+      "id": "endorse",
+      "word": "endorse",
+      "pos": "FİİL",
+      "trMeaning": "onaylamak, desteklemek",
+      "trExplanation": "Bir kişiyi ya da şeyi açıkça onayladığını veya desteklediğini söylemektir.",
+      "enDefinition": "to say publicly that you support or approve of someone or something",
+      "example": {
+        "en": "The famous athlete was paid to endorse the sportswear brand.",
+        "tr": "Ünlü atlet, spor giyim markasını desteklemek için para aldı.",
+        "highlight": "endorse"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Reklam ve ünlü etkisi tartışmalarında fikirleri akademik biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Reading'de pazarlama metinlerinde ve Writing Task 2'de reklamlarda ünlü kullanımı üzerine yazarken kullanılır.",
+      "usageNote": "Bir kişiyi, ürünü ya da fikri açıkça ve genellikle kamu önünde desteklediğini söylemek anlamına gelen bir fiildir; reklam, siyaset ve spor metinlerinde kullanılır. «Endorse a product/brand/candidate» kalıbıyla geçer; ürünlerde genellikle para karşılığı yapılan tanıtım desteğidir.",
+      "usageExamples": [
+        "endorse a product",
+        "endorse a political candidate",
+        "publicly endorse a brand"
+      ],
+      "synonyms": [
+        {
+          "word": "back",
+          "tr": "desteklemek, arka çıkmak"
+        },
+        {
+          "word": "support",
+          "tr": "desteklemek"
+        },
+        {
+          "word": "advocate",
+          "tr": "savunmak, desteklemek"
+        },
+        {
+          "word": "approve",
+          "tr": "onaylamak, uygun bulmak"
+        },
+        {
+          "word": "sanction",
+          "tr": "resmen onaylamak"
+        }
+      ],
+      "caution": "«Endorse» kamuya açık, genellikle resmî ya da ticari bir onay ve destek beyanını anlatır; «support» daha genel olup özel hayatta da kullanılır. «Advocate» bir fikri ya da politikayı savunmak anlamına gelir, ürün ya da aday tanıtımında kullanılmaz. «Approve» resmî bir izin ya da onay vermeyi belirtir; «sanction» ise çoğunlukla yaptırım anlamıyla karıştığı için dikkat ister. Ünlülerin marka tanıtımı ya da önemli birinin bir adayı açıkça desteklemesi söz konusuysa «endorse» en isabetli fiildir.",
+      "ieltsExample": "Celebrities who endorse unhealthy snacks may encourage teenagers to develop poor eating habits."
+    },
+    {
+      "id": "invest-in",
+      "word": "invest (in)",
+      "pos": "FİİL",
+      "trMeaning": "yatırım yapmak",
+      "trExplanation": "Kâr getireceğine inandığınız bir şeye para harcamaktır.",
+      "enDefinition": "to put money into something that you expect to earn a profit from",
+      "example": {
+        "en": "The government plans to invest in renewable energy.",
+        "tr": "Hükümet yenilenebilir enerjiye yatırım yapmayı planlıyor.",
+        "highlight": "invest"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kamu harcamaları ve ekonomi konularında nedensel öneriler kurmayı kolaylaştırır.",
+      "ieltsHow": "Writing Task 2'de devlet yatırımları tartışılırken ve Speaking Part 3'te ekonomi sorularında kullanılır.",
+      "usageNote": "Kâr, getiri ya da fayda beklenen bir alana para, zaman veya kaynak ayırmak anlamına gelen bir fiildir. Genellikle «invest in» edatıyla kullanılır: «invest in education/renewable energy»; «invest heavily» zarfıyla sık görülür.",
+      "usageExamples": [
+        "invest in renewable energy",
+        "invest heavily in research",
+        "invest in education"
+      ],
+      "synonyms": [
+        {
+          "word": "put money into",
+          "tr": "parasını yatırmak"
+        },
+        {
+          "word": "fund",
+          "tr": "finanse etmek, fon sağlamak"
+        },
+        {
+          "word": "finance",
+          "tr": "finansman sağlamak"
+        },
+        {
+          "word": "back",
+          "tr": "mali destek vermek"
+        },
+        {
+          "word": "allocate resources to",
+          "tr": "kaynak ayırmak"
+        }
+      ],
+      "caution": "«Invest in» bir şeyden ileride getiri ya da fayda beklentisiyle kaynak ayırmayı anlatır; «fund» ve «finance» yalnızca bir projenin bir kısmını ya da tamamını ödeme anlamına gelir, kâr beklentisi zorunlu değildir. «Back» daha çok bir kişiye ya da girişime destek olmayı belirtir. «Spend on» ise tüketim vurgusu yapar, getiri beklentisi taşımaz. Gelecekte kazanç ya da yarar sağlayacak alanlara kaynak ayırmaktan söz ederken «invest in» en doğru ifadedir.",
+      "ieltsExample": "Governments should invest more in public transport to reduce urban air pollution."
+    },
+    {
+      "id": "shelf-stacker",
+      "word": "shelf stacker",
+      "pos": "İFADE",
+      "trMeaning": "raf görevlisi",
+      "trExplanation": "Süpermarkette ürünleri raflara yerleştirme işini yapan kişidir.",
+      "enDefinition": "a supermarket worker whose job is to fill shelves with products",
+      "example": {
+        "en": "As a student, he worked as a shelf stacker at the local supermarket.",
+        "tr": "Öğrenciyken yerel süpermarkette raf görevlisi olarak çalıştı.",
+        "highlight": "shelf stacker"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Yarı zamanlı iş ve ilk iş deneyimleri anlatılırken kullanışlı, somut bir ifade sunar.",
+      "ieltsHow": "Speaking Part 1'de ilk işinizi anlatırken ve Listening'de iş konuşmalarında geçebilir.",
+      "usageNote": "Süpermarketlerde ürünleri raflara yerleştiren çalışanı anlatan, daha çok Birleşik Krallık'ta kullanılan somut bir ifadedir. «Work as a shelf stacker» kalıbıyla ilk iş ve yarı zamanlı iş deneyimleri anlatılırken geçer; Amerikan İngilizcesinde «stock clerk» daha yaygındır.",
+      "usageExamples": [
+        "work as a shelf stacker",
+        "a supermarket shelf stacker",
+        "a Saturday shelf stacker"
+      ],
+      "synonyms": [
+        {
+          "word": "stock clerk",
+          "tr": "stok görevlisi"
+        },
+        {
+          "word": "shelf filler",
+          "tr": "raf doldurma görevlisi"
+        },
+        {
+          "word": "retail assistant",
+          "tr": "mağaza satış görevlisi"
+        },
+        {
+          "word": "store worker",
+          "tr": "mağaza çalışanı"
+        },
+        {
+          "word": "grocery assistant",
+          "tr": "market görevlisi"
+        }
+      ],
+      "caution": "«Shelf stacker» yalnızca rafları doldurma işini yapan kişiyi belirtir ve oldukça somut, gündelik bir terimdir. «Retail assistant» ise müşteriye yardım, kasa gibi işleri de kapsayan daha geniş bir mağaza görevlisidir. «Stock clerk» ABD'de aynı işi anlatan daha resmî terimdir. Bir özgeçmişte ya da resmî iş tanımında «retail assistant» veya «stock clerk» daha uygun olabilir; günlük konuşmada ya da konuşma sınavında sade bir işi anlatırken «shelf stacker» canlı ve doğal bir seçimdir.",
+      "ieltsExample": "My first job was as a shelf stacker in a busy supermarket during the summer holidays."
+    },
+    {
+      "id": "redundant",
+      "word": "redundant",
+      "pos": "SIFAT",
+      "trMeaning": "işine son verilmiş, fazlalık",
+      "trExplanation": "İşveren artık ona ihtiyaç duymadığı için işini kaybetmiş olan kişiyi anlatır.",
+      "enDefinition": "having lost a job because the employer no longer needs that worker",
+      "example": {
+        "en": "Hundreds of workers were made redundant when the factory closed.",
+        "tr": "Fabrika kapanınca yüzlerce işçinin işine son verildi.",
+        "highlight": "redundant"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "İşsizlik ve ekonomik kriz metinlerinde sebep-sonuç ilişkisini doğru anlamayı sağlar.",
+      "ieltsHow": "Reading'de ekonomi haberlerinde, Listening'de iş görüşmelerinde ve Writing'de işsizlik yazarken geçer.",
+      "usageNote": "İşverenin artık ihtiyaç duymadığı için işine son verilmiş kişiyi anlatan bir sıfattır; en yaygın kalıp «be made redundant» ve «made redundant»dır. Genellikle «redundant workers/staff» ya da «be made redundant» biçiminde ekonomi haberlerinde geçer.",
+      "usageExamples": [
+        "be made redundant",
+        "redundant workers",
+        "made redundant after the merger"
+      ],
+      "synonyms": [
+        {
+          "word": "laid off",
+          "tr": "işten çıkarılmış"
+        },
+        {
+          "word": "dismissed",
+          "tr": "işine son verilmiş"
+        },
+        {
+          "word": "unemployed",
+          "tr": "işsiz"
+        },
+        {
+          "word": "jobless",
+          "tr": "işsiz"
+        },
+        {
+          "word": "excess to requirements",
+          "tr": "kadro fazlası"
+        }
+      ],
+      "caution": "«Redundant» işine son verilme nedeninin kişinin performansı değil, pozisyonun ya da işin ortadan kalkması olduğunu ima eder; bu yüzden İngilizcede daha az suçlayıcıdır. «Laid off» geçici ya da ekonomik nedenli işten çıkarmayı anlatır; «dismissed» ise genellikle disiplin ya da performans gibi gerekçeleri çağrıştırır. «Unemployed» yalnızca şu anda işsiz olma durumunu belirtir, işine neden son verildiğini söylemez. Bir pozisyonun kapatılması yüzünden işini kaybeden kişiden söz ederken «made redundant» en isabetli ve kibar ifadedir.",
+      "ieltsExample": "Hundreds of employees were made redundant after the company moved its factory overseas."
+    },
+    {
+      "id": "next-to-nothing",
+      "word": "next to nothing",
+      "pos": "İFADE",
+      "trMeaning": "yok denecek kadar az",
+      "trExplanation": "Neredeyse hiçbir şey, çok az miktar anlamına gelir.",
+      "enDefinition": "a very small amount, almost none at all",
+      "example": {
+        "en": "Seasonal pickers are sometimes paid next to nothing for long hours.",
+        "tr": "Mevsimlik toplayıcılara bazen uzun saatler için yok denecek kadar az ücret ödenir.",
+        "highlight": "next to nothing"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Azlık vurgusunu güçlendiren doğal bir deyimsel ifadeyle anlatımı akıcı hâle getirir.",
+      "ieltsHow": "Writing Task 2'de düşük ücretleri anlatırken ve Speaking Part 3'te çalışma koşulları konuşulurken kullanılır.",
+      "usageNote": "Neredeyse hiç, yok denecek kadar az anlamına gelen, vurgu güçlendiren konuşma diline yakın bir ifadedir. Genellikle «pay/charge/cost next to nothing» ya da «know/earn next to nothing» gibi eylemlerden sonra zarf olarak kullanılır.",
+      "usageExamples": [
+        "pay next to nothing",
+        "charge next to nothing",
+        "know next to nothing about"
+      ],
+      "synonyms": [
+        {
+          "word": "almost nothing",
+          "tr": "neredeyse hiçbir şey"
+        },
+        {
+          "word": "hardly anything",
+          "tr": "neredeyse hiçbir şey"
+        },
+        {
+          "word": "very little",
+          "tr": "çok az, pek az"
+        },
+        {
+          "word": "a pittance",
+          "tr": "küçücük bir ücret"
+        },
+        {
+          "word": "scarcely anything",
+          "tr": "neredeyse hiçbir şey"
+        }
+      ],
+      "caution": "«Next to nothing» bir miktarın neredeyse sıfır düzeyinde olduğunu çarpıcı ve gündelik bir dille vurgular; resmî akademik metinlerde «very little» ya da «negligible» daha uygun olur. «A pittance» özellikle çok düşük bir ücret anlamına gelen isimdir ve yalnızca para bağlamında kullanılır. «Almost nothing» anlamca çok yakındır ama «next to nothing» daha deyimsel ve güçlü bir vurgu taşır. Konuşma sınavında ya da dikkat çekici bir yazıda ücretlerin düşüklüğünü vurgulamak için «next to nothing» etkili bir seçimdir.",
+      "ieltsExample": "Seasonal farm workers are sometimes paid next to nothing despite working extremely long hours."
+    },
+    {
+      "id": "workplace",
+      "word": "workplace",
+      "pos": "İSİM",
+      "trMeaning": "iş yeri, çalışma ortamı",
+      "trExplanation": "İnsanların işlerini yaptığı bina, oda ya da genel çalışma ortamıdır.",
+      "enDefinition": "the place or environment where people carry out their jobs",
+      "example": {
+        "en": "Safety must be a priority in every workplace.",
+        "tr": "Her iş yerinde güvenlik öncelik olmalıdır.",
+        "highlight": "workplace"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "İş yeri kuralları ve çalışan hakları yazılarında tekrar eden temel bir kavramdır.",
+      "ieltsHow": "Writing Task 2'de iş yeri eşitliği ve güvenliği konularında, Speaking Part 3'te iş ortamı sorularında kullanılır.",
+      "usageNote": "İnsanların işlerini yaptığı fiziksel mekânı ya da genel çalışma ortamını anlatan bir isimdir; iş güvenliği, ayrımcılık ve kurum kültürü tartışmalarında kullanılır. «In the workplace», «a safe/healthy workplace» ve «workplace culture» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a safe workplace",
+        "in the workplace",
+        "workplace culture"
+      ],
+      "synonyms": [
+        {
+          "word": "work environment",
+          "tr": "çalışma ortamı"
+        },
+        {
+          "word": "office",
+          "tr": "ofis, büro"
+        },
+        {
+          "word": "place of work",
+          "tr": "iş yeri"
+        },
+        {
+          "word": "working environment",
+          "tr": "çalışma ortamı"
+        },
+        {
+          "word": "premises",
+          "tr": "iş yeri binası, tesis"
+        }
+      ],
+      "caution": "«Workplace» hem fiziksel mekânı hem de çalışma ortamının sosyal ve kültürel yapısını kapsayabilir; «office» yalnızca büro türü mekânı belirtir ve fabrika gibi yerleri kapsamaz. «Premises» daha çok hukukî ve ticari metinlerde bina ve arazinin tamamını anlatır. «Work environment» ise ortamın koşullarına ve atmosferine odaklanır. Kurallar, eşitlik, güvenlik ve kültür gibi konulardan genel olarak söz ederken «workplace» en yaygın ve akademik terimdir.",
+      "ieltsExample": "Strict rules against discrimination are essential for creating a fair and inclusive workplace."
+    },
+    {
+      "id": "cosmetics",
+      "word": "cosmetics",
+      "pos": "İSİM",
+      "trMeaning": "kozmetik ürünler",
+      "trExplanation": "Görünümü güzelleştirmek için yüze veya vücuda sürülen maddelerdir.",
+      "enDefinition": "products applied to the face or body to improve appearance",
+      "example": {
+        "en": "The store sells luxury cosmetics and perfume.",
+        "tr": "Mağaza lüks kozmetik ürünler ve parfüm satıyor.",
+        "highlight": "cosmetics"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Alışveriş ve tüketim alışkanlıkları konularında somut örnekler vermeyi sağlar.",
+      "ieltsHow": "Listening'de mağaza diyaloglarında, Reading'de reklam metinlerinde ve Speaking Part 1'de alışveriş sorularında geçer.",
+      "usageNote": "Yüze ve vücuda uygulanan makyaj, cilt bakımı ve güzellik ürünlerini topluluk olarak anlatan çoğul biçimli bir isimdir. Genellikle «buy/sell cosmetics», «the cosmetics industry» ve «luxury cosmetics» kalıplarıyla gelir; tekil «cosmetic» sıfat olarak görünüşü düzelten anlamına da gelir.",
+      "usageExamples": [
+        "luxury cosmetics",
+        "the cosmetics industry",
+        "sell cosmetics online"
+      ],
+      "synonyms": [
+        {
+          "word": "makeup",
+          "tr": "makyaj, makyaj malzemeleri"
+        },
+        {
+          "word": "beauty products",
+          "tr": "güzellik ürünleri"
+        },
+        {
+          "word": "toiletries",
+          "tr": "tuvalet ve bakım ürünleri"
+        },
+        {
+          "word": "skincare products",
+          "tr": "cilt bakım ürünleri"
+        },
+        {
+          "word": "beauty aids",
+          "tr": "güzellik yardımcıları"
+        }
+      ],
+      "caution": "«Cosmetics» görünümü güzelleştirmek için kullanılan makyaj ve güzellik ürünlerini kapsar; «makeup» daha çok yüz makyajını, yani renkli kozmetikleri belirtir ve cilt bakım kremlerini kapsamaz. «Toiletries» ise sabun, şampuan, diş macunu gibi günlük hijyen ürünleridir ve kozmetikten farklıdır. «Skincare products» yalnızca cilt bakımına yönelik alt kümeyi anlatır. Genel olarak kozmetik sektöründen ya da makyaj ve bakım ürünlerinin bütününden söz ederken «cosmetics» doğru terimdir.",
+      "ieltsExample": "The cosmetics industry spends enormous sums on advertising to persuade consumers to buy new products."
+    },
+    {
+      "id": "skincare",
+      "word": "skincare",
+      "pos": "İSİM",
+      "trMeaning": "cilt bakımı",
+      "trExplanation": "Cildi sağlıklı ve güzel tutmak için yapılan şeyler ve kullanılan ürünlerdir.",
+      "enDefinition": "the products and routines used to keep skin healthy and attractive",
+      "example": {
+        "en": "She spends a lot of money on natural skincare products.",
+        "tr": "Doğal cilt bakım ürünlerine çok para harcıyor.",
+        "highlight": "skincare"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Sağlık, güzellik ve tüketim sorularında güncel bir konu kelimesi olarak işe yarar.",
+      "ieltsHow": "Speaking Part 1'de sağlıklı yaşam alışkanlıklarınızı anlatırken ve Listening'de reklamlarda geçer.",
+      "usageNote": "Cildi sağlıklı ve güzel tutmak için uygulanan bakım rutinlerini ve kullanılan ürünleri anlatan bir isimdir; günlük konuşmada «skincare routine», «skincare products» ve «natural skincare» kalıplarıyla sık geçer. Bitişik («skincare») ya da ayrı («skin care») yazımı yaygındır.",
+      "usageExamples": [
+        "a daily skincare routine",
+        "skincare products",
+        "natural skincare"
+      ],
+      "synonyms": [
+        {
+          "word": "skin care",
+          "tr": "cilt bakımı"
+        },
+        {
+          "word": "dermatological care",
+          "tr": "dermatolojik bakım"
+        },
+        {
+          "word": "complexion care",
+          "tr": "cilt sağlığı bakımı"
+        },
+        {
+          "word": "beauty routine",
+          "tr": "güzellik rutini"
+        },
+        {
+          "word": "facial care",
+          "tr": "yüz bakımı"
+        }
+      ],
+      "caution": "«Skincare» cildi korumaya ve iyileştirmeye yönelik düzenli bakım ve ürünlerin bütününü anlatır; «cosmetics» ise daha çok görünümü güzelleştiren makyaj ürünlerini kapsar ve bakım amacı taşımak zorunda değildir. «Facial care» yalnızca yüz bakımını belirtir, vücut bakımını dışarıda bırakır. «Beauty routine» daha genel bir güzellik alışkanlığıdır. Cilt sağlığına yönelik ürün ve alışkanlıklardan söz ederken «skincare» en kesin terimdir.",
+      "ieltsExample": "Influencers often promote expensive skincare routines that young teenagers do not actually need."
+    },
+    {
+      "id": "dermatologist",
+      "word": "dermatologist",
+      "pos": "İSİM",
+      "trMeaning": "cilt doktoru, dermatolog",
+      "trExplanation": "Deri hastalıklarını inceleyen ve tedavi eden doktordur.",
+      "enDefinition": "a doctor who specializes in diagnosing and treating skin problems",
+      "example": {
+        "en": "My dermatologist advised me to use sunscreen every day.",
+        "tr": "Cilt doktorum bana her gün güneş kremi kullanmamı tavsiye etti.",
+        "highlight": "dermatologist"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Sağlık uzmanlarını tanımlayan dinleme ve okuma sorularında ayrıntıyı yakalamayı kolaylaştırır.",
+      "ieltsHow": "Listening'de sağlık randevusu diyaloglarında ve Reading'de sağlık metinlerinde geçebilir.",
+      "usageNote": "Deri, saç ve tırnak hastalıklarını teşhis edip tedavi eden uzman doktoru anlatan tıbbi bir isimdir; sağlık randevuları ve bilim metinlerinde geçer. «See a dermatologist», «consult a dermatologist» ve «a dermatologist's advice» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "see a dermatologist",
+        "consult a dermatologist",
+        "a dermatologist's advice"
+      ],
+      "synonyms": [
+        {
+          "word": "skin specialist",
+          "tr": "cilt uzmanı"
+        },
+        {
+          "word": "skin doctor",
+          "tr": "cilt doktoru"
+        },
+        {
+          "word": "dermatology specialist",
+          "tr": "dermatoloji uzmanı"
+        },
+        {
+          "word": "cosmetologist",
+          "tr": "güzellik uzmanı"
+        },
+        {
+          "word": "beautician",
+          "tr": "güzellik bakım uzmanı"
+        }
+      ],
+      "caution": "«Dermatologist» tıp eğitimi almış, deri hastalıklarını teşhis ve tedavi eden uzman doktordur. «Beautician» ve «cosmetologist» ise tıbbi yetkisi olmayan güzellik bakım uzmanlarıdır; cilt hastalıklarını tedavi edemez, yalnızca kozmetik bakım yapar. «Skin specialist» gündelik ve daha az resmî bir ifadedir. Bir cilt sorunu için tıbbi tedavi ya da reçete söz konusuysa «dermatologist» en doğru ve resmî terimdir.",
+      "ieltsExample": "People with persistent skin problems should consult a dermatologist rather than try unproven remedies."
+    },
+    {
+      "id": "invaluable",
+      "word": "invaluable",
+      "pos": "SIFAT",
+      "trMeaning": "çok değerli, paha biçilmez",
+      "trExplanation": "Son derece yararlı olan bir şeyi anlatır.",
+      "enDefinition": "extremely helpful and worth a great deal to someone",
+      "example": {
+        "en": "Her advice was invaluable during my first week at work.",
+        "tr": "İşteki ilk haftamda onun tavsiyeleri çok değerliydi.",
+        "highlight": "invaluable"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "'Çok faydalı' anlamını tek ve güçlü bir kelimeyle ifade ederek okuyucuyu etkiler.",
+      "ieltsHow": "Writing Task 2'de bir politikanın faydasını değerlendirirken ve Speaking Part 3'te deneyimleri anlatırken kullanılır.",
+      "usageNote": "Son derece yararlı, yerine başka bir şey konamayacak kadar değerli anlamına gelen güçlü bir sıfattır. Genellikle «invaluable advice/experience/help/support» kalıplarıyla gelir ve çoğunlukla bir isimden önce kullanılır.",
+      "usageExamples": [
+        "invaluable advice",
+        "invaluable experience",
+        "invaluable support"
+      ],
+      "synonyms": [
+        {
+          "word": "priceless",
+          "tr": "paha biçilmez"
+        },
+        {
+          "word": "indispensable",
+          "tr": "vazgeçilmez"
+        },
+        {
+          "word": "extremely valuable",
+          "tr": "son derece değerli"
+        },
+        {
+          "word": "irreplaceable",
+          "tr": "yeri doldurulamaz"
+        },
+        {
+          "word": "precious",
+          "tr": "çok kıymetli"
+        }
+      ],
+      "caution": "«Invaluable» değersiz anlamına gelmez; tam tersine, değeri ölçülemeyecek kadar büyük, son derece faydalı demektir. «Valuable» yalnızca değerli, yararlı anlamına gelir ve daha zayıf bir övgüdür; «priceless» ise daha çok maddi değeri olmayan eşsiz şeyler (bir anı, bir tablo) için kullanılır. «Indispensable» bir şeyin onsuz olunamaz olduğunu belirtir. Bir tavsiyenin, deneyimin ya da yardımın olağanüstü yararını vurgulamak istediğinde «invaluable» çok güçlü ve akademik bir seçimdir.",
+      "ieltsExample": "Volunteering abroad gave me invaluable experience of working with people from different cultures."
+    },
+    {
+      "id": "work-ethic",
+      "word": "work ethic",
+      "pos": "İFADE",
+      "trMeaning": "çalışma ahlakı",
+      "trExplanation": "Çalışmanın ahlaki olarak iyi olduğuna inanma ve işine bağlılıktır.",
+      "enDefinition": "the belief that hard work is valuable, shown through dedication and discipline",
+      "example": {
+        "en": "Employers admire candidates with a strong work ethic.",
+        "tr": "İşverenler güçlü bir çalışma ahlakına sahip adaylara hayranlık duyar.",
+        "highlight": "work ethic"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Değerler ve başarı konularında soyut fikirleri ileri düzeyde anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de eğitim ve başarı tartışmalarında, Speaking Part 3'te işveren beklentileri konuşulurken kullanılır.",
+      "usageNote": "Çalışmanın değerli olduğuna inanma ve bunu disiplin, bağlılık ve özenle gösterme tutumunu anlatan bir ifadedir; işveren beklentileri, karakter ve başarı tartışmalarında kullanılır. «A strong/good work ethic» ve «develop a work ethic» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a strong work ethic",
+        "develop a good work ethic",
+        "praise someone's work ethic"
+      ],
+      "synonyms": [
+        {
+          "word": "diligence",
+          "tr": "çalışkanlık, özen"
+        },
+        {
+          "word": "dedication",
+          "tr": "adanmışlık, kendini verme"
+        },
+        {
+          "word": "commitment",
+          "tr": "bağlılık, sorumluluk"
+        },
+        {
+          "word": "industriousness",
+          "tr": "çalışkanlık, gayret"
+        },
+        {
+          "word": "conscientiousness",
+          "tr": "vicdanlılık, titizlik"
+        }
+      ],
+      "caution": "«Work ethic» kişinin çalışmaya yönelik genel tutumunu ve değerini anlatır; «diligence» ise belirli bir görevde gösterilen özenli çabayı belirtir. «Dedication» bir işe ya da amaca adanmışlık duygusunu vurgular, «commitment» ise bir sorumluluğa bağlılığı. «Industriousness» daha resmî ve seyrek kullanılan bir sözcüktür. Bir adayın disiplinli ve özverili çalışma tutumunu tek bir ifadeyle değerlendirmek istediğinde «work ethic» en doğal ve etkili terimdir.",
+      "ieltsExample": "Employers value a strong work ethic as much as academic qualifications and technical skills."
+    }
+  ]
+}

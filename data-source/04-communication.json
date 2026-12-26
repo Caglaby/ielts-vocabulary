@@ -1,0 +1,3550 @@
+{
+  "lesson": 4,
+  "id": "communication",
+  "title": "Communication",
+  "description": "Vocabulary about language, communication, gestures and the evolution of human speech.",
+  "words": [
+    {
+      "id": "accuracy",
+      "word": "accuracy",
+      "pos": "İSİM",
+      "trMeaning": "doğruluk, kesinlik, isabet",
+      "trExplanation": "Bir bilginin, ölçümün veya kullanımın tam ve hatasız olma durumudur.",
+      "enDefinition": "the quality of being correct, exact and free from mistakes",
+      "example": {
+        "en": "The accuracy of the translation depends on the translator's knowledge of local idioms.",
+        "tr": "Çevirinin doğruluğu, çevirmenin yerel deyimler hakkındaki bilgisine bağlıdır.",
+        "highlight": "accuracy"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Akademik doğruluk ve veri güvenilirliği gibi konularda hassas anlam taşıyan bir isimdir.",
+      "ieltsHow": "Writing'de bilgi güvenilirliğini tartışırken ve Reading'de bilimsel metinlerde karşına çıkar.",
+      "usageNote": "Doğruluk ve kesinlik anlamıyla akademik, teknik ve bilimsel metinlerde kullanılan resmi bir isimdir. Sıkça «the accuracy of ...», «high accuracy» ve «with great accuracy» kalıplarıyla geçer.",
+      "usageExamples": [
+        "the accuracy of the data",
+        "high accuracy",
+        "measure with great accuracy"
+      ],
+      "synonyms": [
+        {
+          "word": "exactness",
+          "tr": "tam kesinlik, hatasızlık"
+        },
+        {
+          "word": "precision",
+          "tr": "hassaslık, ölçüm kesinliği"
+        },
+        {
+          "word": "correctness",
+          "tr": "doğruluk, hatasızlık"
+        },
+        {
+          "word": "fidelity",
+          "tr": "aslına sadakat"
+        },
+        {
+          "word": "veracity",
+          "tr": "hakikat, doğruluk"
+        }
+      ],
+      "caution": "«Accuracy» bilginin gerçeğe uygun ve hatasız olmasını vurgular; «precision» ise ölçümün ne kadar ince ayrıntılı ve tutarlı yapıldığını anlatır. «Correctness» daha genel bir doğruluk ifadesidir, «veracity» ise çoğunlukla insanın sözü ya da bir iddianın dürüstlüğü için kullanılır. Veri, çeviri veya ölçümün hatasızlığından söz ederken «accuracy» en isabetli seçimdir.",
+      "ieltsExample": "Researchers must check the accuracy of their data before drawing any firm conclusions."
+    },
+    {
+      "id": "communication",
+      "word": "communication",
+      "pos": "İSİM",
+      "trMeaning": "iletişim, haberleşme",
+      "trExplanation": "Bilginin konuşma, yazma veya başka bir araçla paylaşılması ya da karşılıklı aktarılmasıdır.",
+      "enDefinition": "the process of sharing or exchanging information by speaking, writing or other media",
+      "example": {
+        "en": "Clear communication between team members is essential for the success of any project.",
+        "tr": "Ekip üyeleri arasındaki açık iletişim, herhangi bir projenin başarısı için temel önemdedir.",
+        "highlight": "communication"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Neredeyse her IELTS konusunda tartışılan temel kavramlardan biri olduğu için sık kullanılır.",
+      "ieltsHow": "Speaking Part 3'te teknoloji ve insan ilişkilerini tartışırken, Writing'de iş ve eğitim konularında geçer.",
+      "usageNote": "İletişim, haberleşme anlamında hem günlük hem akademik metinlerde en sık geçen isimdir; genellikle sayılamaz olarak «effective/clear/open communication» ve «communication skills» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "effective communication skills",
+        "open communication",
+        "means of communication"
+      ],
+      "synonyms": [
+        {
+          "word": "interaction",
+          "tr": "karşılıklı etkileşim"
+        },
+        {
+          "word": "correspondence",
+          "tr": "yazışma, haberleşme"
+        },
+        {
+          "word": "dialogue",
+          "tr": "karşılıklı diyalog"
+        },
+        {
+          "word": "dissemination",
+          "tr": "bilgi yayma"
+        },
+        {
+          "word": "exchange",
+          "tr": "bilgi alışverişi"
+        }
+      ],
+      "caution": "«Communication» bilgi paylaşımının bütün biçimlerini kapsayan genel şemsiye terimdir. «Dialogue» daha çok karşılıklı ve yapıcı konuşmayı, «correspondence» ise özellikle mektup veya yazışmayı anlatır; «dissemination» bilginin tek yönlü yayılmasına odaklanır. Genel olarak iletişim becerisi veya sürecinden söz ederken «communication» daha geniş ve doğal kalır.",
+      "ieltsExample": "Modern technology has transformed the way people communicate, but has it really improved communication?"
+    },
+    {
+      "id": "conjecture",
+      "word": "conjecture",
+      "pos": "İSİM",
+      "trMeaning": "varsayım, tahmin, zan",
+      "trExplanation": "Kesin kanıtlara dayanmayan, tahmine dayalı fikir veya yargıdır.",
+      "enDefinition": "an opinion or conclusion formed without firm evidence or proof",
+      "example": {
+        "en": "Historians sometimes rely on conjecture when written records of an event are missing.",
+        "tr": "Tarihçiler bazen bir olaya dair yazılı kayıtlar eksik olduğunda varsayımlara dayanır.",
+        "highlight": "conjecture"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bilimsel ve akademik metinlerde kanıt ile tahmin arasındaki farkı anlatan ileri düzey bir kelimedir.",
+      "ieltsHow": "Reading'de tarih ve bilim pasajlarında, Writing'de spekülasyona dayalı iddiaları eleştirirken kullanılır.",
+      "usageNote": "Kesin kanıta dayanmayan görüş anlamında akademik, tarih ve bilim metinlerinde kullanılan resmi bir isimdir. Genellikle «rely on conjecture», «be open to conjecture» ve «pure conjecture» kalıplarıyla geçer.",
+      "usageExamples": [
+        "rely on conjecture",
+        "pure conjecture",
+        "open to conjecture"
+      ],
+      "synonyms": [
+        {
+          "word": "speculation",
+          "tr": "kanıtsız tahmin, spekülasyon"
+        },
+        {
+          "word": "supposition",
+          "tr": "varsayım, sanı"
+        },
+        {
+          "word": "guesswork",
+          "tr": "kafadan tahmin yürütme"
+        },
+        {
+          "word": "hypothesis",
+          "tr": "bilimsel hipotez, varsayım"
+        },
+        {
+          "word": "surmise",
+          "tr": "sezgiye dayalı tahmin"
+        }
+      ],
+      "caution": "«Conjecture» sağlam kanıt olmadan varılan yargıyı anlatır ve «hypothesis» gibi test edilmek üzere kurulan bilimsel bir öneri değildir. «Guesswork» daha gündelik ve olumsuz bir ton taşır, «supposition» ise daha çok doğru varsayılan bir inancı belirtir. Akademik metinde kanıttan yoksun bir görüşü ciddi biçimde eleştirmek için «conjecture» daha ağırbaşlı ve isabetli bir seçimdir.",
+      "ieltsExample": "Any claim about the earliest spoken language remains largely a matter of conjecture."
+    },
+    {
+      "id": "dialect",
+      "word": "dialect",
+      "pos": "İSİM",
+      "trMeaning": "lehçe, diyalekt, ağız",
+      "trExplanation": "Bir dilin belirli bir yörede konuşulan, kendine özgü kelime ve telaffuzları olan biçimidir.",
+      "enDefinition": "a regional variety of a language with its own vocabulary and pronunciation",
+      "example": {
+        "en": "Elderly people in the village still speak a local dialect that young people hardly understand.",
+        "tr": "Köydeki yaşlı insanlar hâlâ gençlerin pek anlamadığı yerel bir lehçe konuşuyor.",
+        "highlight": "dialect"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 1",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Dil çeşitliliği ve kültürel miras konularında daha isabetli ifade kurmayı sağlar.",
+      "ieltsHow": "Reading'de dilbilim metinlerinde, Speaking'de memleketindeki konuşma biçimlerini anlatırken geçer.",
+      "usageNote": "Bir dilin yöresel çeşidi anlamında dilbilim ve kültür metinlerinde kullanılan isimdir. «Local/regional dialect», «speak a dialect» ve «dialect of ...» kalıplarıyla geçer.",
+      "usageExamples": [
+        "speak a local dialect",
+        "regional dialect",
+        "a dialect of Arabic"
+      ],
+      "synonyms": [
+        {
+          "word": "vernacular",
+          "tr": "yerel konuşma dili"
+        },
+        {
+          "word": "patois",
+          "tr": "yöresel ağız"
+        },
+        {
+          "word": "idiom",
+          "tr": "lehçe, özel deyim"
+        },
+        {
+          "word": "regional variety",
+          "tr": "bölgesel dil çeşidi"
+        },
+        {
+          "word": "tongue",
+          "tr": "dil, lisan"
+        }
+      ],
+      "caution": "«Dialect» hem kelime dağarcığı hem dil bilgisi hem de telaffuz farklılıklarını içeren yöresel bir dil çeşididir. «Accent» yalnızca telaffuz farkını anlatır, «vernacular» ise daha çok resmi olmayan günlük konuşma dilini vurgular. Bir yörenin kendine özgü sözcükleri ve dil yapısından söz ediyorsan «dialect» doğru terimdir.",
+      "ieltsExample": "Some linguists fear that globalisation may cause many local dialects to disappear within a few generations."
+    },
+    {
+      "id": "fluent",
+      "word": "fluent",
+      "pos": "SIFAT",
+      "trMeaning": "akıcı, akıcı konuşan",
+      "trExplanation": "Bir yabancı dili kolayca, duraksamadan ve doğru biçimde konuşabilen ya da yazabilen kişidir.",
+      "enDefinition": "able to speak or write a language easily, smoothly and accurately",
+      "example": {
+        "en": "After two years in Madrid, she became fluent in Spanish.",
+        "tr": "Madrid'te geçirdiği iki yılın ardından İspanyolcada akıcı hâle geldi.",
+        "highlight": "fluent"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Dil öğrenme deneyimlerini ve becerilerini anlatırken başvurulan temel sıfatlardan biridir.",
+      "ieltsHow": "Speaking Part 1'de bildiğin dilleri anlatırken ve Writing'de dil eğitimini tartışırken kullanılır.",
+      "usageNote": "Bir dili kolaylıkla ve duraksamadan konuşabilen kişiyi anlatır; genellikle «be/become fluent in + dil» kalıbıyla ve «fluent speaker» tamlamasıyla kullanılır.",
+      "usageExamples": [
+        "become fluent in Spanish",
+        "a fluent speaker",
+        "fluent in English"
+      ],
+      "synonyms": [
+        {
+          "word": "articulate",
+          "tr": "akıcı ve düzgün konuşan"
+        },
+        {
+          "word": "proficient",
+          "tr": "yetkin, usta"
+        },
+        {
+          "word": "eloquent",
+          "tr": "belagatli, etkili konuşan"
+        },
+        {
+          "word": "polished",
+          "tr": "cilalı, düzgün (dil)"
+        },
+        {
+          "word": "smooth",
+          "tr": "akıcı, pürüzsüz"
+        }
+      ],
+      "caution": "«Fluent» bir dilde akıcılığı ve rahatlığı anlatır; «proficient» ise sınav veya iş bağlamında ölçülebilir yeterliliği vurgular, akıcılık bu yeterliliğin yalnızca bir parçasıdır. «Eloquent» daha çok etkileyici ve sanatsal konuşma becerisine işaret eder. Günlük bir dilde akıcı konuşmayı belirtmek için «fluent» en doğal ve yaygın sıfattır.",
+      "ieltsExample": "Living abroad for a year helped her become fluent in both English and French."
+    },
+    {
+      "id": "hesitation",
+      "word": "hesitation",
+      "pos": "İSİM",
+      "trMeaning": "tereddüt, duraksama",
+      "trExplanation": "Bir şeyi söylemeden ya da yapmadan önce kısa bir süre durma veya çekinme durumudur.",
+      "enDefinition": "a pause before speaking or acting, often caused by doubt or uncertainty",
+      "example": {
+        "en": "She answered the question without hesitation, which impressed the interviewer.",
+        "tr": "Soruyu tereddüt etmeden yanıtladı ve bu, mülakatı yapan kişiyi etkiledi.",
+        "highlight": "hesitation"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Akıcı konuşmayı anlatan ifadelerde ve karakter betimlemelerinde doğal bir isim olarak kullanılır.",
+      "ieltsHow": "Speaking'de 'without hesitation' kalıbıyla akıcılığı vurgularken, Listening'de konuşma analizlerinde geçer.",
+      "usageNote": "Konuşmadan ya da harekete geçmeden önceki duraksama veya çekinme anlamındadır; en sık «without hesitation», «after some hesitation» ve «have no hesitation in» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "without hesitation",
+        "after a moment's hesitation",
+        "show no hesitation"
+      ],
+      "synonyms": [
+        {
+          "word": "pause",
+          "tr": "kısa duraklama"
+        },
+        {
+          "word": "reluctance",
+          "tr": "isteksizlik, gönülsüzlük"
+        },
+        {
+          "word": "hesitancy",
+          "tr": "tereddüt, çekingenlik"
+        },
+        {
+          "word": "indecision",
+          "tr": "kararsızlık, ikircik"
+        },
+        {
+          "word": "uncertainty",
+          "tr": "belirsizlik, kuşku"
+        }
+      ],
+      "caution": "«Hesitation» konuşma sırasında kısa bir duraksamayı ya da anlık çekinmeyi anlatır. «Reluctance» isteksizliği, «indecision» ise uzun süren kararsızlığı vurgular. Kısa bir duraksama veya «without hesitation» gibi akıcılığı öven kalıplar için «hesitation» en uygun kelimedir.",
+      "ieltsExample": "She accepted the job offer without hesitation because it matched her long-term career goals."
+    },
+    {
+      "id": "language-barrier",
+      "word": "language barrier",
+      "pos": "İFADE",
+      "trMeaning": "dil engeli",
+      "trExplanation": "Farklı diller konuşan insanlar arasında iletişim kurulamamasına yol açan engeldir.",
+      "enDefinition": "a difficulty in communicating with others caused by not sharing a common language",
+      "example": {
+        "en": "Despite the language barrier, the two families managed to become close friends.",
+        "tr": "Dil engeline rağmen iki aile yakın arkadaş olmayı başardı.",
+        "highlight": "language barrier"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kültürler arası iletişim ve seyahat sorunlarını anlatan güçlü bir kalıp ifadedir.",
+      "ieltsHow": "Speaking'de yurt dışı deneyimlerini anlatırken, Writing'de göç ve uyum konularını tartışırken kullanılır.",
+      "usageNote": "Farklı diller konuşan kişiler arasındaki iletişim güçlüğünü anlatır; genellikle «face/overcome/break down a language barrier» fiilleriyle ve «despite the language barrier» kalıbıyla kullanılır.",
+      "usageExamples": [
+        "overcome the language barrier",
+        "face a language barrier",
+        "despite the language barrier"
+      ],
+      "synonyms": [
+        {
+          "word": "communication gap",
+          "tr": "iletişim boşluğu"
+        },
+        {
+          "word": "linguistic divide",
+          "tr": "dilsel ayrılık"
+        },
+        {
+          "word": "language gap",
+          "tr": "dil farkı"
+        },
+        {
+          "word": "mutual incomprehension",
+          "tr": "karşılıklı anlaşamama"
+        },
+        {
+          "word": "linguistic obstacle",
+          "tr": "dilsel engel"
+        }
+      ],
+      "caution": "«Language barrier» yalnızca ortak dil eksikliğinden doğan iletişim engelini anlatır; «communication gap» ise aynı dili konuşan kişiler arasındaki anlayış veya bilgi eksikliğini de kapsayabilir. «Linguistic divide» daha çok toplumsal ya da siyasi bir ayrışmayı çağrıştırır. Günlük iletişim zorluğu için «language barrier» daha yalın ve yerleşik ifadedir.",
+      "ieltsExample": "Many immigrants struggle with the language barrier during their first year in a new country."
+    },
+    {
+      "id": "linguist",
+      "word": "linguist",
+      "pos": "İSİM",
+      "trMeaning": "dilbilimci; birden çok dil bilen",
+      "trExplanation": "Dilleri bilimsel olarak inceleyen kişi ya da yabancı dilleri çok iyi konuşan kimsedir.",
+      "enDefinition": "a person who studies languages scientifically or speaks several languages very well",
+      "example": {
+        "en": "As a gifted linguist, he can hold conversations in six different languages.",
+        "tr": "Yetenekli bir dilbilimci olarak altı farklı dilde sohbet edebiliyor.",
+        "highlight": "linguist"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Dil öğrenme ve dil bilimi temalı metinlerde anahtar niteliğinde bir isimdir.",
+      "ieltsHow": "Reading'de dil üzerine makalelerde ve Listening'de üniversite derslerinde karşına çıkar.",
+      "usageNote": "Dili bilimsel olarak inceleyen uzman ya da birçok yabancı dil bilen kişi için kullanılır; bağlama göre bu iki anlamdan birini kazanır.",
+      "usageExamples": [
+        "a gifted linguist",
+        "a leading linguist",
+        "an accomplished linguist"
+      ],
+      "synonyms": [
+        {
+          "word": "polyglot",
+          "tr": "çok dil bilen kimse"
+        },
+        {
+          "word": "philologist",
+          "tr": "filolog, dil tarihçisi"
+        },
+        {
+          "word": "lexicographer",
+          "tr": "sözlükbilimci, sözlük yazarı"
+        },
+        {
+          "word": "language specialist",
+          "tr": "dil uzmanı"
+        },
+        {
+          "word": "grammarian",
+          "tr": "dilbilgisi uzmanı"
+        }
+      ],
+      "caution": "«Linguist» hem bilim insanı hem de çok dil bilen kişi anlamına gelebilir; «polyglot» ise yalnızca birçok dil konuşan kişiyi belirtir ve bilimsel inceleme yapmayı gerektirmez. «Philologist» dillerin tarihsel gelişimini inceleyen uzmanı anlatır. Akademik bir dilbilimciyi kastederken «linguist» en genel terimdir.",
+      "ieltsExample": "As a linguist, she studies how children acquire their first language in multilingual families."
+    },
+    {
+      "id": "linguistics",
+      "word": "linguistics",
+      "pos": "İSİM",
+      "trMeaning": "dilbilim, dil bilimi",
+      "trExplanation": "Dillerin yapısını, gelişimini ve işleyişini bilimsel olarak inceleyen akademik alandır.",
+      "enDefinition": "the scientific study of language, including its structure and development",
+      "example": {
+        "en": "She decided to study linguistics because she was fascinated by how children learn to speak.",
+        "tr": "Çocukların konuşmayı nasıl öğrendiğine hayran kaldığı için dilbilim okumaya karar verdi.",
+        "highlight": "linguistics"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Akademik bölüm ve bilim dalı adlarını tanımak Reading ve Listening sorularında zaman kazandırır.",
+      "ieltsHow": "Reading'de üniversite tanıtımlarında, Listening'de ders kayıtları ve akademik sohbetlerde geçer.",
+      "usageNote": "Dilin yapısını ve gelişimini inceleyen bilim dalının adıdır; tekil fiille kullanılır ve «study/apply linguistics», «applied linguistics» gibi kalıplarla geçer.",
+      "usageExamples": [
+        "study linguistics",
+        "applied linguistics",
+        "a degree in linguistics"
+      ],
+      "synonyms": [
+        {
+          "word": "language science",
+          "tr": "dil bilimi"
+        },
+        {
+          "word": "philology",
+          "tr": "filoloji, metin incelemesi"
+        },
+        {
+          "word": "language studies",
+          "tr": "dil incelemeleri"
+        },
+        {
+          "word": "linguistic theory",
+          "tr": "dilbilim kuramı"
+        },
+        {
+          "word": "linguistic studies",
+          "tr": "dilbilimsel çalışmalar"
+        }
+      ],
+      "caution": "«Linguistics» dilin yapısını, sesini ve gelişimini bilimsel olarak inceleyen geniş alanı adlandırır. «Philology» daha çok yazılı metinlerin tarihsel incelenmesine odaklanır, «sociolinguistics» ise dilin toplumla ilişkisini inceleyen alt dalıdır. Genel bilim dalından söz ederken «linguistics» şemsiye terimdir.",
+      "ieltsExample": "Students who study linguistics often learn to analyse sentence structure and sound patterns systematically."
+    },
+    {
+      "id": "means",
+      "word": "means",
+      "pos": "İSİM",
+      "trMeaning": "araç, yol, yöntem",
+      "trExplanation": "Bir amaca ulaşmak için kullanılan yöntem, araç veya yoldur.",
+      "enDefinition": "a way, method or tool used to achieve a particular aim",
+      "example": {
+        "en": "Body language is an important means of expressing emotions without words.",
+        "tr": "Beden dili, duyguları sözsüz ifade etmenin önemli bir aracıdır.",
+        "highlight": "means"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Akademik cümlelerde 'way' yerine kullanılabilecek çok yönlü ve resmi bir isimdir.",
+      "ieltsHow": "Writing Task 2'de çözüm önerileri sunarken ve Reading'de 'by means of' gibi kalıplarda geçer.",
+      "usageNote": "Bir amaca ulaşmak için kullanılan araç veya yöntemi anlatır; tekil ve çoğul biçimi aynıdır, sıkça «a means of», «by means of» ve «the means to» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a means of communication",
+        "by means of",
+        "the means to succeed"
+      ],
+      "synonyms": [
+        {
+          "word": "method",
+          "tr": "yöntem, usul"
+        },
+        {
+          "word": "instrument",
+          "tr": "araç, alet"
+        },
+        {
+          "word": "medium",
+          "tr": "araç, ortam"
+        },
+        {
+          "word": "mechanism",
+          "tr": "işleyiş mekanizması"
+        },
+        {
+          "word": "channel",
+          "tr": "kanal, yol"
+        }
+      ],
+      "caution": "«Means» çoğul gibi görünse de tekil fiille de kullanılabilen çok yönlü bir isimdir ve genellikle «a means of + isim» kalıbıyla gelir. «Instrument» somut bir aleti, «medium» ise bilgi aktarımını sağlayan ortamı vurgular. Soyut bir yöntem ya da araçtan söz ederken ve özellikle «by means of» gibi resmi kalıplarda «means» tercih edilir.",
+      "ieltsExample": "Education is widely regarded as the most effective means of reducing poverty."
+    },
+    {
+      "id": "sign-language",
+      "word": "sign language",
+      "pos": "İFADE",
+      "trMeaning": "işaret dili",
+      "trExplanation": "İşitme engellilerin el, parmak ve mimik hareketleriyle iletişim kurduğu dil sistemidir.",
+      "enDefinition": "a communication system using hand movements and facial expressions, used especially by deaf people",
+      "example": {
+        "en": "Volunteers learned basic sign language so they could communicate with deaf visitors.",
+        "tr": "Gönüllüler, sağır ziyaretçilerle iletişim kurabilmek için temel işaret dilini öğrendi.",
+        "highlight": "sign language"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kapsayıcılık ve iletişim biçimleri üzerine konuşurken kullanılabilecek önemli bir terimdir.",
+      "ieltsHow": "Reading'de eğitim ve engellilik temalı metinlerde, Speaking'de iletişim yöntemlerini anlatırken geçer.",
+      "usageNote": "Sağır ve işitme engellilerin el hareketleri ve yüz ifadeleriyle iletişim kurduğu dili anlatır; «use/learn sign language» ve «sign language interpreter» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "learn sign language",
+        "sign language interpreter",
+        "communicate using sign language"
+      ],
+      "synonyms": [
+        {
+          "word": "signing",
+          "tr": "işaret dili kullanımı"
+        },
+        {
+          "word": "manual communication",
+          "tr": "el hareketiyle iletişim"
+        },
+        {
+          "word": "visual-gestural language",
+          "tr": "görsel-jestsel dil"
+        },
+        {
+          "word": "ASL",
+          "tr": "Amerikan İşaret Dili"
+        },
+        {
+          "word": "finger spelling",
+          "tr": "parmak alfabesi"
+        }
+      ],
+      "caution": "«Sign language» kendine özgü dil bilgisi olan tam bir dildir; «signing» ise bu dili kullanma eylemini ya da daha gevşek işaretleşmeyi anlatır. «ASL» yalnızca Amerikan İşaret Dili'ne özgüdür ve her ülkenin kendi işaret dili vardır. Genel kavramdan söz ederken «sign language» en kapsayıcı terimdir.",
+      "ieltsExample": "Public services should provide sign language interpreters so that deaf citizens can access information equally."
+    },
+    {
+      "id": "vocabulary",
+      "word": "vocabulary",
+      "pos": "İSİM",
+      "trMeaning": "kelime dağarcığı, sözcük hazinesi",
+      "trExplanation": "Bir dilde ya da belirli bir konuda var olan veya bilinen tüm kelimelerin bütünüdür.",
+      "enDefinition": "all the words known by a person or used in a particular language or subject",
+      "example": {
+        "en": "Reading widely is the best way to build a rich vocabulary.",
+        "tr": "Bol bol okumak, zengin bir kelime dağarcığı oluşturmanın en iyi yoludur.",
+        "highlight": "vocabulary"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Dil öğrenme ve eğitim konularında temel bir kelimedir; doğru telaffuzu ve kullanımı puan getirir.",
+      "ieltsHow": "Speaking Part 1'de dil öğrenme yöntemlerini anlatırken ve Writing'de eğitim sistemini tartışırken kullanılır.",
+      "usageNote": "Bir kişinin bildiği ya da bir dilin içerdiği tüm kelimeleri anlatır; genellikle «build/expand a vocabulary», «rich/wide vocabulary» ve «vocabulary size» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "build a rich vocabulary",
+        "expand your vocabulary",
+        "basic vocabulary"
+      ],
+      "synonyms": [
+        {
+          "word": "lexicon",
+          "tr": "sözcük dağarcığı, sözlük"
+        },
+        {
+          "word": "word stock",
+          "tr": "sözcük hazinesi"
+        },
+        {
+          "word": "terminology",
+          "tr": "uzmanlık terimleri"
+        },
+        {
+          "word": "word list",
+          "tr": "kelime listesi"
+        },
+        {
+          "word": "phraseology",
+          "tr": "deyim ve kalıp bilgisi"
+        }
+      ],
+      "caution": "«Vocabulary» bir kişinin ya da bir dilin sahip olduğu tüm sözcüklerin bütününü anlatır. «Lexicon» daha teknik ve dilbilimsel bir tondur, «terminology» ise belirli bir uzmanlık alanının terimlerini belirtir. Günlük ve eğitim bağlamında kelime dağarcığından söz ederken «vocabulary» en doğal ve anlaşılır kelimedir.",
+      "ieltsExample": "Children who are read to regularly tend to develop a much wider vocabulary by primary school."
+    },
+    {
+      "id": "incoherent",
+      "word": "incoherent",
+      "pos": "SIFAT",
+      "trMeaning": "tutarsız, anlaşılmaz, dağınık",
+      "trExplanation": "Kendini net olmayan, düzensiz veya bağlantısız biçimde ifade eden söz ya da kişidir.",
+      "enDefinition": "not clear, logical or connected, and therefore difficult to understand",
+      "example": {
+        "en": "His argument was so incoherent that nobody in the audience could follow it.",
+        "tr": "Argümanı o kadar tutarsızdı ki dinleyicilerin hiçbiri onu takip edemedi.",
+        "highlight": "incoherent"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kötü iletişimi ve düzensiz düşünceyi eleştirirken kullanılan ileri seviye bir sıfattır.",
+      "ieltsHow": "Writing'de zayıf bir fikri eleştirirken ve Reading'de konuşma analizlerinde karşına çıkar.",
+      "usageNote": "Konuşma, yazı ya da düşüncenin bağlantısız ve anlaşılmaz olduğunu anlatır; akademik ve resmi eleştiri dilinde «incoherent argument/explanation» gibi tamlamalarla kullanılır.",
+      "usageExamples": [
+        "an incoherent argument",
+        "incoherent speech",
+        "largely incoherent"
+      ],
+      "synonyms": [
+        {
+          "word": "disjointed",
+          "tr": "kopuk, bağlantısız"
+        },
+        {
+          "word": "muddled",
+          "tr": "karmakarışık, dağınık"
+        },
+        {
+          "word": "rambling",
+          "tr": "konudan kopan, dağınık"
+        },
+        {
+          "word": "unintelligible",
+          "tr": "anlaşılmaz, muğlak"
+        },
+        {
+          "word": "disconnected",
+          "tr": "birbirinden kopuk"
+        }
+      ],
+      "caution": "«Incoherent» düşüncelerin birbirine bağlanamaması yüzünden anlaşılmaz olmayı vurgular. «Unintelligible» sesin ya da yazının fiziksel olarak anlaşılamamasını anlatırken «disjointed» ise daha çok parçalar arasındaki kopukluğa işaret eder. Bir argümanın mantıksal bütünlükten yoksun olduğunu eleştirirken «incoherent» en isabetli kelimedir.",
+      "ieltsExample": "An essay that jumps between unrelated ideas will seem incoherent to even a sympathetic examiner."
+    },
+    {
+      "id": "inherent",
+      "word": "inherent",
+      "pos": "SIFAT",
+      "trMeaning": "doğasında olan, içkin",
+      "trExplanation": "Bir şeyin ayrılmaz, doğal veya temel bir parçası olarak var olan özelliğidir.",
+      "enDefinition": "existing as a natural and permanent part of something",
+      "example": {
+        "en": "There is an inherent risk in relying on online translation tools for important documents.",
+        "tr": "Önemli belgeler için çevrimiçi çeviri araçlarına güvenmenin doğasında bir risk vardır.",
+        "highlight": "inherent"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Akademik yazıda doğal ve ayrılmaz özellikleri anlatan güçlü bir sıfattır.",
+      "ieltsHow": "Writing Task 2'de risk ve avantajları tartışırken, Reading'de bilimsel metinlerde kullanılır.",
+      "usageNote": "Bir şeyin doğasında bulunan ve ayrılmaz nitelikteki özelliği anlatır; resmi ve akademik dilde sıkça «inherent risk», «inherent in» ve «inherently» biçimleriyle geçer.",
+      "usageExamples": [
+        "an inherent risk",
+        "inherent in the system",
+        "inherent weakness"
+      ],
+      "synonyms": [
+        {
+          "word": "intrinsic",
+          "tr": "özünde bulunan, içsel"
+        },
+        {
+          "word": "innate",
+          "tr": "doğuştan gelen"
+        },
+        {
+          "word": "built-in",
+          "tr": "yapısında olan"
+        },
+        {
+          "word": "ingrained",
+          "tr": "kökleşmiş, yerleşik"
+        },
+        {
+          "word": "fundamental",
+          "tr": "temel, esaslı"
+        }
+      ],
+      "caution": "«Inherent» bir özelliğin şeyin doğasına ait olduğunu söyler ve çoğunlukla «inherent in» ile bir nesneye bağlanır. «Innate» genellikle doğuştan gelen insan özellikleri için kullanılır, «intrinsic» ise bir şeyin kendi değerini veya doğasını vurgular. Bir sistemin, sürecin ya da riskin doğasında var olan niteliği anlatırken «inherent» çok daha yaygın ve resmidir.",
+      "ieltsExample": "There are inherent dangers in giving young children unrestricted access to the internet."
+    },
+    {
+      "id": "clarify",
+      "word": "clarify",
+      "pos": "FİİL",
+      "trMeaning": "açıklığa kavuşturmak, netleştirmek",
+      "trExplanation": "Bir konuyu daha fazla ayrıntı vererek anlaşılır ve açık hâle getirmektir.",
+      "enDefinition": "to make something easier to understand by explaining it in more detail",
+      "example": {
+        "en": "Could you please clarify what you meant by 'effective communication'?",
+        "tr": "'Etkili iletişim' ile ne kastettiğinizi biraz açıklar mısınız?",
+        "highlight": "clarify"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Konuşmada açıklama istemek ve yazıda fikirleri netleştirmek için akademik bir fiildir.",
+      "ieltsHow": "Speaking'de anlamadığında soru sormak için, Writing'de cümleleri netleştirmek için kullanılır.",
+      "usageNote": "Bir konuyu daha anlaşılır hâle getirmek, açıklığa kavuşturmak anlamında resmi ve akademik dilde kullanılır; «clarify a point/position» ve «Could you clarify...?» kalıpları yaygındır.",
+      "usageExamples": [
+        "clarify a point",
+        "clarify the meaning",
+        "clarify that statement"
+      ],
+      "synonyms": [
+        {
+          "word": "elucidate",
+          "tr": "aydınlatmak, açıklamak"
+        },
+        {
+          "word": "spell out",
+          "tr": "açıkça belirtmek"
+        },
+        {
+          "word": "clear up",
+          "tr": "netleştirmek, gidermek"
+        },
+        {
+          "word": "explicate",
+          "tr": "ayrıntılı açıklamak"
+        },
+        {
+          "word": "make clear",
+          "tr": "açık kılmak"
+        }
+      ],
+      "caution": "«Clarify» var olan bir ifadeyi ya da belirsizliği daha anlaşılır kılmayı anlatır. «Elucidate» çok daha resmi ve edebi bir tondur, «spell out» ise genellikle bir şeyin tüm ayrıntılarını tek tek ve vurgulu biçimde açıklamayı içerir. Günlük resmi yazışmalarda ve sınav konuşmasında «clarify» daha doğal ve yaygındır.",
+      "ieltsExample": "The spokesperson refused to clarify whether the new policy would apply to private schools."
+    },
+    {
+      "id": "comprehend",
+      "word": "comprehend",
+      "pos": "FİİL",
+      "trMeaning": "kavramak, tam olarak anlamak",
+      "trExplanation": "Bir şeyin anlamını bütünüyle ve derinlemesine kavramaktır.",
+      "enDefinition": "to understand something fully and completely",
+      "example": {
+        "en": "Young children cannot always comprehend complex jokes or irony.",
+        "tr": "Küçük çocuklar karmaşık şakaları veya ironiyi her zaman tam olarak kavrayamaz.",
+        "highlight": "comprehend"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "'Understand' fiilinin daha resmi ve akademik karşılığı olarak kelime çeşitliliği sağlar.",
+      "ieltsHow": "Reading ve Listening'de anlama sorularında, Writing'de dil ve öğrenme konularında geçer.",
+      "usageNote": "Bir şeyi tam anlamıyla kavramak anlamında 'understand'dan daha resmi ve akademik bir fiildir; genellikle karmaşık fikirler, metinler ya da durumlarla kullanılır.",
+      "usageExamples": [
+        "fully comprehend",
+        "hard to comprehend",
+        "comprehend complex ideas"
+      ],
+      "synonyms": [
+        {
+          "word": "grasp",
+          "tr": "kavramak, idrak etmek"
+        },
+        {
+          "word": "fathom",
+          "tr": "akıl erdirmek"
+        },
+        {
+          "word": "apprehend",
+          "tr": "anlamak, kavramak"
+        },
+        {
+          "word": "make sense of",
+          "tr": "anlamını kavramak"
+        },
+        {
+          "word": "assimilate",
+          "tr": "özümsemek, sindirmek"
+        }
+      ],
+      "caution": "«Comprehend» bir şeyin anlamını bütünüyle kavramayı vurgular ve 'understand'a göre daha resmidir. «Grasp» çoğunlukla bir fikri ya da fırsatı çabucak yakalamayı anlatır, «fathom» ise genellikle gizemli veya anlaşılması güç bir şeyi akıl erdirerek çözmeyi çağrıştırır. Akademik metinde anlama sürecinden söz ederken «comprehend» ciddi ve kesin bir seçimdir.",
+      "ieltsExample": "Many readers cannot fully comprehend a legal document without expert guidance."
+    },
+    {
+      "id": "converse",
+      "word": "converse",
+      "pos": "FİİL",
+      "trMeaning": "sohbet etmek, karşılıklı konuşmak",
+      "trExplanation": "Birisiyle karşılıklı olarak konuşmak ve fikir alışverişinde bulunmaktır.",
+      "enDefinition": "to have a conversation with another person",
+      "example": {
+        "en": "The ability to converse politely with strangers is a valuable social skill.",
+        "tr": "Yabancılarla nazikçe sohbet edebilmek değerli bir sosyal beceridir.",
+        "highlight": "converse"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "'Talk' fiilinden daha resmi ve edebi bir seçenek sunarak konuşma ve yazmada çeşitlilik katar.",
+      "ieltsHow": "Reading'de kültür metinlerinde ve Writing'de sosyal becerileri tartışırken kullanılabilir.",
+      "usageNote": "Birisiyle karşılıklı ve genellikle nazik bir sohbet etmek anlamındadır; 'talk' ya da 'chat'ten daha resmi bir fiildir ve çoğunlukla «converse with someone» kalıbıyla kullanılır.",
+      "usageExamples": [
+        "converse with strangers",
+        "converse fluently",
+        "converse in English"
+      ],
+      "synonyms": [
+        {
+          "word": "talk",
+          "tr": "konuşmak, sohbet etmek"
+        },
+        {
+          "word": "chat",
+          "tr": "sohbet etmek, çene çalmak"
+        },
+        {
+          "word": "discourse",
+          "tr": "ciddi sohbet etmek"
+        },
+        {
+          "word": "exchange views",
+          "tr": "görüş alışverişi yapmak"
+        },
+        {
+          "word": "commune",
+          "tr": "derin sohbet etmek"
+        }
+      ],
+      "caution": "«Converse» karşılıklı, çoğunlukla ölçülü ve resmi bir sohbeti anlatır. «Chat» gündelik ve samimi bir ton taşır, «discourse» ise daha çok ciddi ve uzun bir konuşma ya da söylem için kullanılır. Sosyal becerilerden veya yabancılarla nazikçe sohbet etmekten söz ederken «converse» daha kibar ve ağırbaşlıdır.",
+      "ieltsExample": "Language learners need opportunities to converse with native speakers in realistic situations."
+    },
+    {
+      "id": "define",
+      "word": "define",
+      "pos": "FİİL",
+      "trMeaning": "tanımlamak, açıklamak",
+      "trExplanation": "Bir kelimenin, kavramın ya da durumun ne anlama geldiğini açıkça söylemektir.",
+      "enDefinition": "to state clearly what a word, phrase or idea means",
+      "example": {
+        "en": "It is difficult to define culture in a single sentence.",
+        "tr": "Kültürü tek bir cümleyle tanımlamak zordur.",
+        "highlight": "define"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Essaylerde ve tartışmalarda kavramları netleştirmek için kullanılan temel akademik fiildir.",
+      "ieltsHow": "Writing Task 2'de giriş paragrafında kavramı tanımlarken, Speaking Part 3'te fikirleri açıklarken kullanılır.",
+      "usageNote": "Bir kelime, kavram ya da durumun anlamını açıkça belirlemek anlamında akademik yazının temel fiillerindendir; sıkça «define X as Y», «clearly define» ve «hard to define» kalıplarıyla geçer.",
+      "usageExamples": [
+        "define a concept",
+        "define success as",
+        "clearly define the terms"
+      ],
+      "synonyms": [
+        {
+          "word": "characterize",
+          "tr": "nitelendirmek, tanımlamak"
+        },
+        {
+          "word": "describe",
+          "tr": "betimlemek, tarif etmek"
+        },
+        {
+          "word": "delineate",
+          "tr": "sınırlarını çizmek"
+        },
+        {
+          "word": "specify",
+          "tr": "açıkça belirtmek"
+        },
+        {
+          "word": "explain",
+          "tr": "açıklamak, izah etmek"
+        }
+      ],
+      "caution": "«Define» bir kavramın sınırlarını ve tam anlamını belirlemeyi anlatır; «describe» ise bir şeyin özelliklerini sıralamakla yetinir. «Delineate» sınırları ayrıntılı biçimde çizmeyi vurgular ve daha resmidir. Bir terimi net biçimde tanımlamak ya da «define X as Y» kalıbını kurmak için «define» yerinde seçimdir.",
+      "ieltsExample": "It is important to define the term 'globalisation' before discussing its effects on culture."
+    },
+    {
+      "id": "demonstrate",
+      "word": "demonstrate",
+      "pos": "FİİL",
+      "trMeaning": "göstermek, kanıtlamak, sergilemek",
+      "trExplanation": "Bir şeyi açıkça ortaya koymak, örnekle göstermek veya kanıt sunmaktır.",
+      "enDefinition": "to show something clearly through evidence, examples or actions",
+      "example": {
+        "en": "The study demonstrates that regular reading improves children's writing skills.",
+        "tr": "Araştırma, düzenli okumanın çocukların yazma becerilerini geliştirdiğini göstermektedir.",
+        "highlight": "demonstrates"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "WRITING TASK 1",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Akademik yazıda kanıt sunmak ve fikri desteklemek için güçlü bir fiildir.",
+      "ieltsHow": "Writing Task 2'de örnek ve kanıt verirken, Writing Task 1'de grafikteki eğilimi göstermek için kullanılır.",
+      "usageNote": "Kanıt, örnek ya da eylemle bir şeyi açıkça göstermek anlamındadır; akademik yazıda «demonstrate that ...», «clearly demonstrate» ve «demonstrate a skill» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "demonstrate a clear benefit",
+        "clearly demonstrate that",
+        "demonstrate practical skills"
+      ],
+      "synonyms": [
+        {
+          "word": "show",
+          "tr": "göstermek, ortaya koymak"
+        },
+        {
+          "word": "prove",
+          "tr": "kanıtlamak, ispat etmek"
+        },
+        {
+          "word": "establish",
+          "tr": "ortaya koymak, saptamak"
+        },
+        {
+          "word": "illustrate",
+          "tr": "örnekle göstermek"
+        },
+        {
+          "word": "exhibit",
+          "tr": "sergilemek, göstermek"
+        }
+      ],
+      "caution": "«Demonstrate» bir şeyi kanıt, örnek veya davranış yoluyla ikna edici biçimde göstermeyi anlatır. «Prove» kesin matematiksel veya deneysel kanıtı vurgular, «illustrate» ise örneklerle anlaşılır kılmayı öne çıkarır. Bir araştırmanın bulgusunu ya da bir kişinin becerisini akademik bir tonda sunmak için «demonstrate» en dengeli seçimdir.",
+      "ieltsExample": "Recent surveys demonstrate that young people increasingly rely on social media for news."
+    },
+    {
+      "id": "emerge",
+      "word": "emerge",
+      "pos": "FİİL",
+      "trMeaning": "ortaya çıkmak, belirmek",
+      "trExplanation": "Bir şeyin bir sonucun ardından bilinir, görünür veya belirgin hâle gelmesidir.",
+      "enDefinition": "to become known, visible or important as a result of something",
+      "example": {
+        "en": "New forms of slang emerge as young people create their own ways of speaking.",
+        "tr": "Gençler kendi konuşma biçimlerini yarattıkça yeni argo biçimleri ortaya çıkar.",
+        "highlight": "emerge"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Değişim ve gelişim süreçlerini anlatan akademik yazılarda sık kullanılan bir fiildir.",
+      "ieltsHow": "Writing'de yeni eğilimlerin oluşumunu anlatırken, Reading'de bilimsel metinlerde karşına çıkar.",
+      "usageNote": "Bir şeyin görünür, bilinir ya da önemli hâle gelmesini anlatır; genellikle «emerge from», «emerge as» ve «newly emerging» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "emerge as a leader",
+        "emerge from the data",
+        "newly emerging trends"
+      ],
+      "synonyms": [
+        {
+          "word": "appear",
+          "tr": "belirmek, görünmek"
+        },
+        {
+          "word": "surface",
+          "tr": "yüzeye çıkmak"
+        },
+        {
+          "word": "arise",
+          "tr": "ortaya çıkmak"
+        },
+        {
+          "word": "come to light",
+          "tr": "gün ışığına çıkmak"
+        },
+        {
+          "word": "materialize",
+          "tr": "gerçekleşmek, belirmek"
+        }
+      ],
+      "caution": "«Emerge» bir sürecin ya da araştırmanın içinden yavaşça ortaya çıkmayı vurgular. «Appear» aniden görünür olmayı anlatabilir, «arise» ise daha çok bir sorun ya da fırsatın ortaya çıkması için kullanılır. Bir eğilimin, kanıtın ya da yeni bir grubun oluşarak belirginleşmesini anlatırken «emerge» daha güçlü ve akademik bir fiildir.",
+      "ieltsExample": "A clear pattern began to emerge after the researchers analysed five years of survey data."
+    },
+    {
+      "id": "evolve",
+      "word": "evolve",
+      "pos": "FİİL",
+      "trMeaning": "evrilmek, zamanla gelişmek",
+      "trExplanation": "Bir şeyin uzun bir süreç içinde kademeli olarak değişip gelişmesidir.",
+      "enDefinition": "to develop gradually over time into a different or more advanced form",
+      "example": {
+        "en": "Human language has evolved over thousands of years from simple sounds.",
+        "tr": "İnsan dili binlerce yıl boyunca basit seslerden bugünkü hâline evrilmiştir.",
+        "highlight": "evolved"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Dil, türler ve kültürlerin gelişimini anlatan metinlerde anahtar fiildir.",
+      "ieltsHow": "Reading'de evrim ve tarih pasajlarında, Writing'de teknolojinin gelişimini anlatırken geçer.",
+      "usageNote": "Uzun bir süreç içinde kademeli olarak gelişip değişmeyi anlatır; genellikle «evolve into», «gradually evolve» ve «constantly evolving» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "evolve over time",
+        "evolve into a new form",
+        "constantly evolving technology"
+      ],
+      "synonyms": [
+        {
+          "word": "develop",
+          "tr": "gelişmek, ilerlemek"
+        },
+        {
+          "word": "progress",
+          "tr": "ilerleme kaydetmek"
+        },
+        {
+          "word": "mature",
+          "tr": "olgunlaşmak, gelişmek"
+        },
+        {
+          "word": "adapt",
+          "tr": "uyum sağlamak"
+        },
+        {
+          "word": "transform",
+          "tr": "dönüşmek, değişmek"
+        }
+      ],
+      "caution": "«Evolve» yavaş, kademeli ve çoğunlukla daha gelişmiş bir biçime doğru değişimi vurgular. «Transform» daha ani ve köklü bir dönüşümü anlatır, «develop» ise genel bir ilerlemeyi ifade eder ama biçim değişikliğini zorunlu kılmaz. Dil, tür ya da teknolojinin uzun süreçte geçirdiği aşamalı değişimi anlatırken «evolve» en isabetli fiildir.",
+      "ieltsExample": "Written languages evolved gradually from simple pictograms into highly complex systems of symbols."
+    },
+    {
+      "id": "gesture",
+      "word": "gesture",
+      "pos": "FİİL",
+      "trMeaning": "el kol hareketi yapmak, işaret etmek",
+      "trExplanation": "Bir düşünceyi ya da duyguyu el, kol veya baş hareketleriyle ifade etmektir.",
+      "enDefinition": "to express an idea or feeling using movements of the hands, arms or head",
+      "example": {
+        "en": "The speaker gestured towards the screen to draw attention to the chart.",
+        "tr": "Konuşmacı, grafiğe dikkat çekmek için ekranı işaret etti.",
+        "highlight": "gestured"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Sözsüz iletişimi anlatırken kullanılan bu fiil, konuşmaya hareket ve canlılık katar.",
+      "ieltsHow": "Speaking Part 2'de bir kişinin davranışını anlatırken, Listening'de sunum betimlemelerinde geçer.",
+      "usageNote": "El, kol ya da baş hareketiyle bir şeyi ifade etmek ya da işaret etmek anlamındadır; en sık «gesture towards/at» ve «gesture for someone to do» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "gesture towards the door",
+        "gesture with one's hands",
+        "gesture for silence"
+      ],
+      "synonyms": [
+        {
+          "word": "signal",
+          "tr": "işaret etmek, bildirmek"
+        },
+        {
+          "word": "motion",
+          "tr": "el işaretiyle yönlendirmek"
+        },
+        {
+          "word": "beckon",
+          "tr": "eliyle çağırmak"
+        },
+        {
+          "word": "indicate",
+          "tr": "belirtmek, göstermek"
+        },
+        {
+          "word": "gesticulate",
+          "tr": "el kol hareketi yapmak"
+        }
+      ],
+      "caution": "«Gesture» fiili bir duygu ya da düşünceyi el kol hareketiyle anlatmayı içerir. «Signal» daha çok dikkat çekmek için verilen belirli bir işareti anlatır, «beckon» ise yalnızca birini yanına çağırmak anlamına gelir. «Gesticulate» abartılı ve sürekli el kol hareketlerini vurgular; tek bir anlamlı hareketi anlatırken «gesture» çok daha nötr ve doğaldır.",
+      "ieltsExample": "The tour guide gestured towards the ancient ruins while explaining their history to the group."
+    },
+    {
+      "id": "illustrate",
+      "word": "illustrate",
+      "pos": "FİİL",
+      "trMeaning": "örneklerle açıklamak, göstermek",
+      "trExplanation": "Bir konuyu hikâye, örnek, karşılaştırma veya görsel yoluyla anlaşılır kılmaktır.",
+      "enDefinition": "to make an idea clear by using examples, stories, comparisons or pictures",
+      "example": {
+        "en": "The teacher used everyday situations to illustrate the difference between formal and informal language.",
+        "tr": "Öğretmen, resmi ve günlük dil arasındaki farkı açıklamak için günlük hayattan durumlar kullandı.",
+        "highlight": "illustrate"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Essayde fikri örnekle desteklemek için kullanılan üst düzey akademik bir fiildir.",
+      "ieltsHow": "Writing Task 2'de örnek verirken ve Writing Task 1'de bir süreci görselle açıklarken kullanılır.",
+      "usageNote": "Bir fikri örnek, karşılaştırma, hikâye veya görselle anlaşılır kılmak anlamındadır; yazıda «illustrate this point», «to illustrate» ve «illustrate how» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "illustrate a point",
+        "illustrate the difference",
+        "clearly illustrate how"
+      ],
+      "synonyms": [
+        {
+          "word": "exemplify",
+          "tr": "tipik örnek olmak"
+        },
+        {
+          "word": "demonstrate",
+          "tr": "göstermek, kanıtlamak"
+        },
+        {
+          "word": "depict",
+          "tr": "betimlemek, resmetmek"
+        },
+        {
+          "word": "clarify",
+          "tr": "netleştirmek, açıklamak"
+        },
+        {
+          "word": "illuminate",
+          "tr": "aydınlatmak, açıklamak"
+        }
+      ],
+      "caution": "«Illustrate» bir fikri örnek, görsel ya da benzetmeyle açıklamayı vurgular. «Exemplify» bir şeyin tipik örneği olmak anlamına gelir, «depict» ise daha çok resmetmek veya betimlemek için kullanılır. Bir argümanı örnekle destekleyerek okurun zihninde canlandırmak istediğinde «illustrate» en uygun fiildir.",
+      "ieltsExample": "The diagram illustrates how rainwater is collected and recycled in the new building."
+    },
+    {
+      "id": "imply",
+      "word": "imply",
+      "pos": "FİİL",
+      "trMeaning": "ima etmek, dolaylı anlatmak",
+      "trExplanation": "Bir şeyi doğrudan söylemeden dolaylı yoldan hissettirmek veya anlatmaktır.",
+      "enDefinition": "to suggest something indirectly without stating it openly",
+      "example": {
+        "en": "Her silence seemed to imply that she disagreed with the plan.",
+        "tr": "Sessizliği, plana katılmadığını dolaylı yoldan ima ediyor gibiydi.",
+        "highlight": "imply"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Yazarın veya konuşmacının gerçek mesajını sezmek için okuma ve dinlemede kilit bir fiildir.",
+      "ieltsHow": "Reading'de çıkarım sorularında, Listening'de konuşmacının tavrını anlamada ve Writing'de fikirleri dolaylı ifade etmede kullanılır.",
+      "usageNote": "Bir şeyi doğrudan söylemeden dolaylı olarak hissettirmek anlamındadır; sıkça «imply that», «seem to imply» ve «strongly imply» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "imply that something is wrong",
+        "seem to imply",
+        "strongly imply"
+      ],
+      "synonyms": [
+        {
+          "word": "suggest",
+          "tr": "ima etmek, sezdirmek"
+        },
+        {
+          "word": "insinuate",
+          "tr": "üstü kapalı ima etmek"
+        },
+        {
+          "word": "hint",
+          "tr": "hafifçe ima etmek"
+        },
+        {
+          "word": "intimate",
+          "tr": "dolaylı sezdirmek"
+        },
+        {
+          "word": "connote",
+          "tr": "çağrıştırmak, andırmak"
+        }
+      ],
+      "caution": "«Imply» konuşmacının ya da yazarın doğrudan söylemeden anlatmak istediği anlamı belirtir; «infer» ise dinleyicinin ya da okurun bu anlamı çıkarmasıdır ve sıkça karıştırılır. «Insinuate» olumsuz ve sinsi bir ima tonu taşır, «hint» ise daha hafif ve üstü kapalı bir sezdirmedir. Nötr ve akademik bir dolaylı anlatım için «imply» en doğru seçimdir.",
+      "ieltsExample": "The minister's vague answer seemed to imply that taxes would rise after the election."
+    },
+    {
+      "id": "signify",
+      "word": "signify",
+      "pos": "FİİL",
+      "trMeaning": "göstermek, anlamına gelmek, işaret etmek",
+      "trExplanation": "Bir şeyin başka bir şeyin işareti olması ya da onu ifade etmesidir.",
+      "enDefinition": "to be a sign of something or to represent a particular meaning",
+      "example": {
+        "en": "A nod can signify agreement in many cultures, but not in every country.",
+        "tr": "Baş sallamak birçok kültürde anlaşmayı gösterebilir, ancak her ülkede değil.",
+        "highlight": "signify"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Sembol ve işaretlerin anlamını yorumlarken kullanılan ileri seviye bir fiildir.",
+      "ieltsHow": "Reading'de kültürel sembollerden bahseden metinlerde ve Speaking'de işaretlerin anlamını tartışırken geçer.",
+      "usageNote": "Bir şeyin başka bir şeyin işareti olması ya da belirli bir anlamı temsil etmesi anlamındadır; yazılı ve akademik metinlerde «signify that», «signify acceptance» gibi kalıplarla kullanılır.",
+      "usageExamples": [
+        "signify agreement",
+        "signify a change",
+        "signify that something has ended"
+      ],
+      "synonyms": [
+        {
+          "word": "symbolize",
+          "tr": "sembolize etmek"
+        },
+        {
+          "word": "represent",
+          "tr": "temsil etmek, simgelemek"
+        },
+        {
+          "word": "denote",
+          "tr": "göstermek, ifade etmek"
+        },
+        {
+          "word": "stand for",
+          "tr": "anlamına gelmek"
+        },
+        {
+          "word": "indicate",
+          "tr": "işaret etmek, göstermek"
+        }
+      ],
+      "caution": "«Signify» bir işaretin, hareketin ya da durumun ne anlama geldiğini belirtir. «Symbolize» özellikle soyut bir kavramın simgesi olmayı vurgular, «indicate» ise daha genel bir gösterge sunmayı anlatır. Jest, sembol veya davranışın taşıdığı anlamı açıklarken «signify» daha kesin ve akademiktir.",
+      "ieltsExample": "In many Asian cultures, presenting a gift with both hands signifies respect and gratitude."
+    },
+    {
+      "id": "stutter",
+      "word": "stutter",
+      "pos": "FİİL",
+      "trMeaning": "kekelemek, kekeleme yapmak",
+      "trExplanation": "Bir kelimeyi söylerken zorlanıp sesleri tekrarlayarak veya duraksayarak konuşmaktır.",
+      "enDefinition": "to speak with difficulty by repeating sounds or pausing before words",
+      "example": {
+        "en": "The excited boy began to stutter when he tried to tell the story.",
+        "tr": "Heyecanlı çocuk hikâyeyi anlatmaya çalışırken kekelemeye başladı.",
+        "highlight": "stutter"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Konuşma güçlüklerini ve utangaçlığı betimlerken kullanılan özgün bir fiildir.",
+      "ieltsHow": "Reading'de bir karakterin psikolojisini anlatan metinlerde ve Speaking'de konuşma sorunlarını anlatırken geçer.",
+      "usageNote": "Sesleri tekrarlayarak veya duraksayarak güçlükle konuşmak anlamındadır; çoğunlukla heyecan, korku ya da konuşma bozukluğu bağlamında «begin to stutter» ve «stutter through» kalıplarıyla geçer.",
+      "usageExamples": [
+        "begin to stutter",
+        "stutter nervously",
+        "stutter out an apology"
+      ],
+      "synonyms": [
+        {
+          "word": "stammer",
+          "tr": "kekemek, kekeleme yapmak"
+        },
+        {
+          "word": "falter",
+          "tr": "duraksayıp kekemek"
+        },
+        {
+          "word": "stumble over words",
+          "tr": "kelimelerde takılmak"
+        },
+        {
+          "word": "splutter",
+          "tr": "öfkeyle kekemek"
+        },
+        {
+          "word": "hesitate",
+          "tr": "duraksamak, çekinmek"
+        }
+      ],
+      "caution": "«Stutter» sesleri istemsizce tekrarlama veya bloklama biçimindeki konuşma güçlüğünü anlatır; «stammer» ise İngiliz İngilizcesinde çok benzer bir anlam taşır ve sıklıkla birbirinin yerine geçer. «Falter» daha genel bir duraksama ve güven kaybını belirtir, «hesitate» ise söze başlamadan önce kısa süre durmayı anlatır. Kalıcı ya da belirgin bir kekeleme bozukluğunu vurgulamak istediğinde «stutter» daha teknik ve isabetlidir.",
+      "ieltsExample": "Nervous candidates sometimes stutter during the interview even when they know the answer."
+    },
+    {
+      "id": "theres-something-to-be-said-for",
+      "word": "there's something to be said for",
+      "pos": "İFADE",
+      "trMeaning": "bir şeyin de avantajları var",
+      "trExplanation": "Bir fikrin veya seçeneğin de haklı ve avantajlı yanları olduğunu belirtmek için kullanılır.",
+      "enDefinition": "used to admit that a particular idea or choice has real advantages",
+      "example": {
+        "en": "There's something to be said for face-to-face meetings, even in the age of video calls.",
+        "tr": "Video görüşmeleri çağında bile yüz yüze toplantıların avantajları olduğu inkâr edilemez.",
+        "highlight": "There's something to be said for"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Dengeli bir tartışma yaparak Speaking'de fikirleri karmaşık biçimde ifade etmeyi gösterir.",
+      "ieltsHow": "Speaking Part 3'te iki görüşü karşılaştırırken ve Writing'de karşıt fikri kabul ederken kullanılır.",
+      "usageNote": "Bir fikrin ya da seçeneğin de haklı ve avantajlı yanları olduğunu kabul ederken kullanılan yarı resmi bir ifadedir; genellikle cümle başında gelir ve ardından bir isim ya da -ing biçimi alır.",
+      "usageExamples": [
+        "something to be said for tradition",
+        "something to be said for caution",
+        "something to be said for routine"
+      ],
+      "synonyms": [
+        {
+          "word": "it has its merits",
+          "tr": "avantajları var"
+        },
+        {
+          "word": "it has advantages",
+          "tr": "yararlı yanları var"
+        },
+        {
+          "word": "there are benefits to",
+          "tr": "faydaları bulunuyor"
+        },
+        {
+          "word": "it is worth considering",
+          "tr": "dikkate değer"
+        },
+        {
+          "word": "a case can be made for",
+          "tr": "lehine savunulabilir"
+        }
+      ],
+      "caution": "Bu ifade bir seçeneği tamamen onaylamadan onun makul yanlarını kabul eden dengeli bir ton taşır. «It has its merits» daha kısa ve nötrdür; «a case can be made for» ise daha resmi ve tartışma diline yakındır. Konuşmada ve yazıda karşıt görüşe incelikli bir geçiş yapmak istediğinde «there's something to be said for» doğal ve etkileyici bir seçimdir.",
+      "ieltsExample": "There's something to be said for learning a trade instead of going straight to university."
+    },
+    {
+      "id": "needless-to-say",
+      "word": "needless to say",
+      "pos": "İFADE",
+      "trMeaning": "söylemeye gerek yok, tabii ki",
+      "trExplanation": "Zaten bilinen veya açık olan bir durumu vurgulamak için kullanılan ifadedir.",
+      "enDefinition": "used to emphasize something that is already obvious or well known",
+      "example": {
+        "en": "Needless to say, good communication skills are essential in almost every job.",
+        "tr": "Söylemeye gerek yok, iyi iletişim becerileri neredeyse her işte zorunludur.",
+        "highlight": "Needless to say"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Cümle akışını doğal biçimde bağlayan ve konuşmaya akıcılık katan bir geçiş ifadesidir.",
+      "ieltsHow": "Speaking'de bir görüşü pekiştirirken, Writing'de açık bir gerçeği vurgularken kullanılır.",
+      "usageNote": "Zaten açık ya da bilinen bir gerçeği vurgulamak için cümle başında, genellikle virgülle ayrılarak kullanılan resmi-yarı resmi bir ifadedir.",
+      "usageExamples": [
+        "needless to say, prices rose",
+        "needless to say, she agreed",
+        "needless to say, it failed"
+      ],
+      "synonyms": [
+        {
+          "word": "obviously",
+          "tr": "açıkça, besbelli"
+        },
+        {
+          "word": "as expected",
+          "tr": "beklendiği gibi"
+        },
+        {
+          "word": "it goes without saying",
+          "tr": "söylemeye gerek yok"
+        },
+        {
+          "word": "of course",
+          "tr": "elbette, tabii ki"
+        },
+        {
+          "word": "unsurprisingly",
+          "tr": "şaşırtıcı olmayan biçimde"
+        }
+      ],
+      "caution": "«Needless to say» söylenen şeyin dinleyici için zaten aşikâr olduğunu ima ederek cümleye vurgu katar. «Obviously» daha gündelik ve doğrudan bir tondadır, «it goes without saying» ise daha çok genel bir gerçeği belirtirken kullanılır. Bir sonucun kaçınılmazlığını incelikli ve akıcı bir geçişle vurgulamak için «needless to say» uygundur.",
+      "ieltsExample": "Needless to say, a country that invests heavily in education is likely to enjoy long-term economic benefits."
+    },
+    {
+      "id": "have-the-say",
+      "word": "have the say",
+      "pos": "İFADE",
+      "trMeaning": "söz sahibi olmak, son sözü söylemek",
+      "trExplanation": "Bir konuda karar verme yetkisine sahip olmak veya sürece dâhil edilmek anlamındadır.",
+      "enDefinition": "to have the authority or the right to make the final decision",
+      "example": {
+        "en": "In many families, grandparents still have the say in important matters.",
+        "tr": "Birçok ailede önemli konularda hâlâ son sözü büyükanne ve büyükbabalar söyler.",
+        "highlight": "have the say"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Yetki ve karar verme konularını anlatan güçlü ve doğal bir kalıp ifadedir.",
+      "ieltsHow": "Speaking'de aile içi kararları tartışırken ve Reading'de iş yeri metinlerinde karşına çıkar.",
+      "usageNote": "Bir konuda son kararı verme yetkisine sahip olmak anlamında kullanılan bir kalıptır; genellikle «have the final say» biçiminde ya da «have a say in» (söz sahibi olmak) ile karıştırılmadan kullanılır.",
+      "usageExamples": [
+        "have the final say",
+        "have the say in matters",
+        "have the say over spending"
+      ],
+      "synonyms": [
+        {
+          "word": "have the final word",
+          "tr": "son sözü söylemek"
+        },
+        {
+          "word": "have the authority",
+          "tr": "karar yetkisine sahip olmak"
+        },
+        {
+          "word": "decide",
+          "tr": "karar vermek, belirlemek"
+        },
+        {
+          "word": "hold sway",
+          "tr": "etkili olmak, hâkim olmak"
+        },
+        {
+          "word": "call the shots",
+          "tr": "gündelik: son sözü söylemek"
+        }
+      ],
+      "caution": "«Have the say» karar verme yetkisine sahip olmayı anlatır; «have a say in» ise yalnızca karar sürecinde fikir belirtme hakkını belirtir ve ikisi sıkça karıştırılır. «Call the shots» gündelik ve mecazi bir tondur, «hold sway» ise daha çok etki ve hâkimiyet alanını vurgular. Resmi ya da yarı resmi bir bağlamda son karar merciini belirtmek için «have the say» (ya da «have the final say») daha açık ve yerleşiktir.",
+      "ieltsExample": "In most households, parents still have the say in major financial decisions."
+    },
+    {
+      "id": "when-all-is-said-and-done",
+      "word": "when all is said and done",
+      "pos": "İFADE",
+      "trMeaning": "her şey düşünüldüğünde, sonuçta",
+      "trExplanation": "Tüm görüşler ve ayrıntılar değerlendirildikten sonra nihai sonucu belirtmek için kullanılır.",
+      "enDefinition": "used to introduce a final judgment after everything has been considered",
+      "example": {
+        "en": "When all is said and done, communicating honestly matters more than speaking perfectly.",
+        "tr": "Her şey düşünüldüğünde, dürüstçe iletişim kurmak kusursuz konuşmaktan daha önemlidir.",
+        "highlight": "When all is said and done"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Konuşmanın sonunda güçlü bir sonuç cümlesi kurmayı sağlayan uzun ve doğal bir ifadedir.",
+      "ieltsHow": "Speaking Part 3'te bir tartışmayı toparlarken ve Writing'de sonuç paragrafında görüş belirtirken kullanılır.",
+      "usageNote": "Tüm görüşler ve ayrıntılar değerlendirildikten sonra nihai yargıyı sunmak için genellikle cümle başında kullanılan, konuşma dili ağırlıklı bir ifadedir.",
+      "usageExamples": [
+        "when all's said and done",
+        "when all is said and done",
+        "once all is said and done"
+      ],
+      "synonyms": [
+        {
+          "word": "ultimately",
+          "tr": "sonuçta, nihayetinde"
+        },
+        {
+          "word": "in the end",
+          "tr": "sonunda, neticede"
+        },
+        {
+          "word": "at the end of the day",
+          "tr": "günün sonunda, sonuçta"
+        },
+        {
+          "word": "on balance",
+          "tr": "her şey tartıldığında"
+        },
+        {
+          "word": "after all",
+          "tr": "sonuçta, hepsinden öte"
+        }
+      ],
+      "caution": "«When all is said and done» tüm artıları ve eksileri değerlendirdikten sonra varılan nihai yargıyı vurgular ve genellikle konuşma dilinde cümle başında kullanılır. «Ultimately» daha resmi ve yazılı bir tondadır, «in the end» ise sadece sonucu belirtir. Konuşmada bir tartışmayı toparlarken «when all is said and done» daha vurgulu ve doğal bir kapanış sağlar.",
+      "ieltsExample": "When all is said and done, a balanced lifestyle matters more than a prestigious job."
+    },
+    {
+      "id": "having-said-that",
+      "word": "having said that",
+      "pos": "İFADE",
+      "trMeaning": "bununla birlikte, yine de",
+      "trExplanation": "Az önce söylenen şeyin tam tersi veya karşıtı olan bir görüşü sunmak için kullanılır.",
+      "enDefinition": "used to introduce an opposing point despite what has just been said",
+      "example": {
+        "en": "The hotel was rather expensive; having said that, the service was excellent.",
+        "tr": "Otel oldukça pahalıydı; bununla birlikte hizmet mükemmeldi.",
+        "highlight": "having said that"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Fikirler arasında akıcı geçiş yapıp karşıt görüşü doğal biçimde eklemeyi sağlar.",
+      "ieltsHow": "Speaking Part 3'te denge kurarken ve Writing Task 2'de karşıt fikri tanıtırken kullanılır.",
+      "usageNote": "Az önce söylenenle çelişen ya da onu dengeleyen karşıt bir görüşe geçiş yapmak için kullanılır; genellikle noktalı virgül veya virgülden sonra gelir.",
+      "usageExamples": [
+        "having said that, I agree",
+        "having said that, prices remain high",
+        "having said that, standards vary"
+      ],
+      "synonyms": [
+        {
+          "word": "nevertheless",
+          "tr": "bununla birlikte, yine de"
+        },
+        {
+          "word": "however",
+          "tr": "ancak, bununla birlikte"
+        },
+        {
+          "word": "that said",
+          "tr": "bununla birlikte, öte yandan"
+        },
+        {
+          "word": "on the other hand",
+          "tr": "öte yandan, diğer taraftan"
+        },
+        {
+          "word": "even so",
+          "tr": "buna rağmen, yine de"
+        }
+      ],
+      "caution": "«Having said that» önceki cümleyi kabul edip hemen ardından karşıt ya da sınırlayıcı bir nokta ekleyen konuşma odaklı bir bağlaçtır. «However» daha resmi ve yazılıdır, «nevertheless» ise güçlü bir resmi karşıtlık taşır. Konuşmada ve yarı resmi yazıda doğal bir geçiş için «having said that» ya da kısaca «that said» tercih edilir.",
+      "ieltsExample": "Having said that, the benefits of remote work do not outweigh its social costs for everyone."
+    },
+    {
+      "id": "to-say-the-least",
+      "word": "to say the least",
+      "pos": "İFADE",
+      "trMeaning": "en hafif deyimle, en azından öyle diyelim",
+      "trExplanation": "Bir şeyi olduğundan daha güçlü biçimde anlatmaktan kaçınarak nazikçe abartılı bir değerlendirme yapmaktır.",
+      "enDefinition": "used to suggest that the real situation is even stronger than your words",
+      "example": {
+        "en": "The new receptionist's first week was confusing, to say the least.",
+        "tr": "Yeni resepsiyonistin ilk haftası en hafif deyimle kafa karıştırıcıydı.",
+        "highlight": "to say the least"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Konuşmaya incelik ve vurgu katarak etkileyici bir anlatım sağlar.",
+      "ieltsHow": "Speaking'de güçlü bir duyguyu nazikçe vurgulamak için ve Reading'de edebi metinlerde geçer.",
+      "usageNote": "Bir değerlendirmeyi olduğundan daha güçlü biçimde nazikçe vurgulamak için genellikle cümle sonunda kullanılan konuşma dili ifadesidir.",
+      "usageExamples": [
+        "confusing, to say the least",
+        "unusual, to say the least",
+        "disappointing, to say the least"
+      ],
+      "synonyms": [
+        {
+          "word": "to put it mildly",
+          "tr": "en hafif deyimle"
+        },
+        {
+          "word": "as an understatement",
+          "tr": "az söyleyerek"
+        },
+        {
+          "word": "without exaggeration",
+          "tr": "abartmadan, mübalağasız"
+        },
+        {
+          "word": "at the very least",
+          "tr": "en azından, asgari olarak"
+        },
+        {
+          "word": "mildly speaking",
+          "tr": "yumuşakça söylersek"
+        }
+      ],
+      "caution": "«To say the least» söylenen sıfatın gerçek durumu tam yansıtmadığını, durumun aslında daha güçlü olduğunu ima eder. «To put it mildly» neredeyse aynı işlevi görür ve sıklıkla onun yerine geçer; «at the very least» ise bir alt sınırı belirtir ve abartılı bir değerlendirme yapmaz. Konuşmada bir sıfatın ardından hafif bir alaycılıkla vurgu katmak için «to say the least» çok doğaldır.",
+      "ieltsExample": "The council's response to the housing crisis has been slow, to say the least."
+    },
+    {
+      "id": "you-can-say-that-again",
+      "word": "you can say that again",
+      "pos": "İFADE",
+      "trMeaning": "aynen öyle, tamamen katılıyorum",
+      "trExplanation": "Karşındaki kişinin söylediği şeyi tamamen onayladığını göstermek için kullanılan ifadedir.",
+      "enDefinition": "used informally to show strong agreement with what someone has just said",
+      "example": {
+        "en": "You can say that again — learning a new language really takes patience.",
+        "tr": "Aynen öyle — yeni bir dil öğrenmek gerçekten sabır istiyor.",
+        "highlight": "You can say that again"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Günlük ve samimi konuşmada katılımı doğal biçimde göstermeyi sağlar.",
+      "ieltsHow": "Listening'de günlük diyaloglarda ve Speaking'de arkadaşça sohbetlerde duyabilir veya kullanabilirsin.",
+      "usageNote": "Karşıdaki kişinin söylediğini güçlü biçimde onayladığını göstermek için kullanılan son derece gündelik ve samimi bir konuşma ifadesidir; resmi yazıda yer almaz.",
+      "usageExamples": [
+        "you can say that again",
+        "can say that again",
+        "say that again"
+      ],
+      "synonyms": [
+        {
+          "word": "I completely agree",
+          "tr": "tamamen katılıyorum"
+        },
+        {
+          "word": "absolutely",
+          "tr": "kesinlikle öyle"
+        },
+        {
+          "word": "exactly",
+          "tr": "aynen öyle, tamamen"
+        },
+        {
+          "word": "couldn't agree more",
+          "tr": "sonuna kadar katılıyorum"
+        },
+        {
+          "word": "tell me about it",
+          "tr": "gündelik: aynen öyle"
+        }
+      ],
+      "caution": "«You can say that again» yalnızca günlük ve samimi konuşmada, güçlü bir onay ve bazen hafif bir şaşkınlık tonuyla kullanılır. «I completely agree» daha nötr ve resmi bir onaydır, «tell me about it» ise ortak bir sıkıntıyı paylaşma çağrışımı taşır. Sınavda resmi bir görüş belirtirken «I completely agree» daha güvenli olsa da, samimi bir sohbette doğal katılım göstermek için bu ifade uygundur.",
+      "ieltsExample": "You can say that again — living in a noisy city really tests your patience."
+    },
+    {
+      "id": "that-is-to-say",
+      "word": "that is to say",
+      "pos": "İFADE",
+      "trMeaning": "yani, başka bir deyişle",
+      "trExplanation": "Az önce söyleneni daha açık ve net biçimde yeniden ifade etmek için kullanılır.",
+      "enDefinition": "used to explain or restate what has just been said more clearly",
+      "example": {
+        "en": "The course focuses on soft skills — that is to say, teamwork, empathy and communication.",
+        "tr": "Kurs yumuşak becerilere odaklanıyor — yani takım çalışması, empati ve iletişime.",
+        "highlight": "that is to say"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Fikirleri netleştirerek akademik yazıda açıklık ve tutarlılık kazandıran bir geçiş ifadesidir.",
+      "ieltsHow": "Writing Task 2'de bir kavramı yeniden tanımlarken ve Speaking Part 3'te fikri açarken kullanılır.",
+      "usageNote": "Az önce söyleneni daha açık ve net biçimde yeniden ifade etmek için kullanılan resmi-yarı resmi bir açıklama ifadesidir; genellikle virgül ya da tireyle ayrılır.",
+      "usageExamples": [
+        "that is to say, in practice",
+        "that is to say, a delay",
+        "that is to say, higher costs"
+      ],
+      "synonyms": [
+        {
+          "word": "in other words",
+          "tr": "başka bir deyişle"
+        },
+        {
+          "word": "namely",
+          "tr": "yani, özellikle"
+        },
+        {
+          "word": "i.e.",
+          "tr": "yani, şu demek"
+        },
+        {
+          "word": "put differently",
+          "tr": "başka biçimde söylersek"
+        },
+        {
+          "word": "more precisely",
+          "tr": "daha kesin ifadeyle"
+        }
+      ],
+      "caution": "«That is to say» önceki ifadeyi daha anlaşılır biçimde yeniden açıklamak için kullanılır ve genellikle virgül veya tireyle ayrılan bir ek cümle başlatır. «Namely» somut örnekleri ya da tam adları sıralamak için daha uygundur, «in other words» ise daha gündelik ve esnektir. Akademik yazıda bir kavramı yeniden tanımlayarak açıklık kazandırmak için «that is to say» incelikli bir seçimdir.",
+      "ieltsExample": "The policy favours local producers — that is to say, small businesses rather than large corporations."
+    },
+    {
+      "id": "marine",
+      "word": "marine",
+      "pos": "SIFAT",
+      "trMeaning": "denizle ilgili, deniz",
+      "trExplanation": "Deniz, okyanus veya deniz taşımacılığıyla ilgili olan şeydir.",
+      "enDefinition": "relating to the sea, the ocean or sea transport",
+      "example": {
+        "en": "Pollution from plastic waste poses a serious threat to marine life.",
+        "tr": "Plastik atıklardan kaynaklanan kirlilik, deniz yaşamı için ciddi bir tehdit oluşturuyor.",
+        "highlight": "marine"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Çevre ve deniz konulu akademik metinlerde sık geçen güçlü bir sıfattır.",
+      "ieltsHow": "Reading'de çevre pasajlarında, Writing Task 2'de deniz kirliliğini tartışırken geçer.",
+      "usageNote": "Deniz, okyanus veya deniz taşımacılığıyla ilgili anlamında yalnızca isimden önce gelen resmi ve akademik bir sıfattır; «marine life», «marine pollution» ve «marine ecosystem» gibi tamlamalarda sık geçer.",
+      "usageExamples": [
+        "marine life",
+        "marine pollution",
+        "marine ecosystem"
+      ],
+      "synonyms": [
+        {
+          "word": "oceanic",
+          "tr": "okyanusla ilgili"
+        },
+        {
+          "word": "maritime",
+          "tr": "denizcilikle ilgili"
+        },
+        {
+          "word": "saltwater",
+          "tr": "tuzlu su, deniz suyu"
+        },
+        {
+          "word": "nautical",
+          "tr": "gemicilikle ilgili"
+        },
+        {
+          "word": "aquatic",
+          "tr": "suda yaşayan"
+        }
+      ],
+      "caution": "«Marine» deniz çevresi ve denizde yaşayan canlılarla ilgili geniş kavramları anlatır. «Maritime» daha çok denizcilik, gemi taşımacılığı ve hukukla ilgilidir; «nautical» ise gemiler ve denizcilik teknikleriyle sınırlıdır. «Aquatic» tatlı su ve deniz dahil tüm su ortamlarını kapsadığı için deniz yaşamına özgü bir anlatımda «marine» daha kesindir.",
+      "ieltsExample": "Overfishing and plastic waste together pose a serious threat to marine ecosystems."
+    },
+    {
+      "id": "odd",
+      "word": "odd",
+      "pos": "SIFAT",
+      "trMeaning": "tuhaf, garip, alışılmadık",
+      "trExplanation": "Beklenmedik, sıra dışı veya normalden farklı olan durum veya kişidir.",
+      "enDefinition": "unusual, strange or different from what is normal or expected",
+      "example": {
+        "en": "It seemed odd that he sent a long email instead of simply calling.",
+        "tr": "Basitçe telefon etmek yerine uzun bir e-posta göndermesi tuhaf görünüyordu.",
+        "highlight": "odd"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "'Strange' kelimesinin doğal eş anlamlısı olarak üslup çeşitliliği kazandırır.",
+      "ieltsHow": "Speaking'de ilginç bir olayı anlatırken ve Reading'de karakter betimlemelerinde geçer.",
+      "usageNote": "Beklenmedik, alışılmadık ya da tuhaf olanı anlatan günlük ve nötr bir sıfattır; «it seems/seemed odd that» ve «an odd choice» gibi kalıplarla kullanılır.",
+      "usageExamples": [
+        "seem odd",
+        "an odd choice",
+        "a bit odd"
+      ],
+      "synonyms": [
+        {
+          "word": "strange",
+          "tr": "tuhaf, garip"
+        },
+        {
+          "word": "unusual",
+          "tr": "alışılmadık, sıra dışı"
+        },
+        {
+          "word": "peculiar",
+          "tr": "tuhaf, kendine özgü"
+        },
+        {
+          "word": "curious",
+          "tr": "tuhaf, merak uyandıran"
+        },
+        {
+          "word": "weird",
+          "tr": "gündelik: garip, acayip"
+        }
+      ],
+      "caution": "«Odd» hafif bir şaşkınlık ve yadırgama tonu taşır ve 'garip ama ilgi çekici' anlamına yakındır. «Strange» daha güçlü bir tuhaflık ve yabancılık hissi verir, «weird» ise gündelik ve olumsuz bir tona sahiptir. Resmi bir metinde ya da ölçülü bir konuşmada «weird» yerine «odd» kullanmak daha kibar ve nötr kalır.",
+      "ieltsExample": "It seems odd that so many people still prefer paper bills to instant online banking."
+    },
+    {
+      "id": "devastating",
+      "word": "devastating",
+      "pos": "SIFAT",
+      "trMeaning": "yıkıcı, yıkıma yol açan",
+      "trExplanation": "Büyük hasara, yıkıma veya derin üzüntüye neden olan şeydir.",
+      "enDefinition": "causing severe damage, destruction or deep sadness",
+      "example": {
+        "en": "The devastating effect of the flood on local communication networks lasted for weeks.",
+        "tr": "Sel felaketinin yerel iletişim ağları üzerindeki yıkıcı etkisi haftalarca sürdü.",
+        "highlight": "devastating"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Felaket ve sonuçlarını anlatan akademik cümlelerde etkileyici bir sıfattır.",
+      "ieltsHow": "Writing Task 2'de doğal afetlerin etkilerini tartışırken ve Reading'de haber metinlerinde geçer.",
+      "usageNote": "Büyük hasara, yıkıma ya da derin üzüntüye yol açan bir şeyi anlatan güçlü ve resmi bir sıfattır; «devastating effect/impact/consequences» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a devastating effect",
+        "devastating consequences",
+        "absolutely devastating"
+      ],
+      "synonyms": [
+        {
+          "word": "destructive",
+          "tr": "yıkıcı, tahrip edici"
+        },
+        {
+          "word": "disastrous",
+          "tr": "felaket getiren, vahim"
+        },
+        {
+          "word": "catastrophic",
+          "tr": "felaket boyutunda, yıkıcı"
+        },
+        {
+          "word": "ruinous",
+          "tr": "mahvedici, yıkıma yol açan"
+        },
+        {
+          "word": "overwhelming",
+          "tr": "ezici, bunaltıcı"
+        }
+      ],
+      "caution": "«Devastating» sadece büyük zararı değil, aynı zamanda derin duygusal sarsıntıyı da anlatabilir. «Destructive» doğrudan tahrip etme eylemine odaklanır, «catastrophic» ise daha çok felaket ölçeğindeki olaylar için kullanılır. Bir afetin ya da kaybın yarattığı geniş çaplı yıkımı ve duygusal etkiyi birlikte vurgulamak istediğinde «devastating» güçlü bir seçimdir.",
+      "ieltsExample": "The devastating impact of the earthquake left thousands of families without shelter for months."
+    },
+    {
+      "id": "recap",
+      "word": "recap",
+      "pos": "FİİL",
+      "trMeaning": "özetlemek, ana noktaları tekrarlamak",
+      "trExplanation": "Bir açıklamanın veya anlatının en önemli noktalarını kısaca tekrar etmektir.",
+      "enDefinition": "to repeat the main points of something that was explained before",
+      "example": {
+        "en": "At the end of the lecture, the professor recapped the key ideas in five minutes.",
+        "tr": "Dersin sonunda profesör temel fikirleri beş dakikada özetledi.",
+        "highlight": "recapped"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Ders ve sunum dilini takip etmeyi kolaylaştıran pratik bir fiildir.",
+      "ieltsHow": "Listening'de ders sonlarında ve Speaking'de bir konuşmayı toparlarken kullanılır.",
+      "usageNote": "Daha önce anlatılanların ana noktalarını kısaca tekrar etmek anlamında konuşma ve sunum dilinde kullanılan yarı resmi bir fiildir; «recap the main points» ve «to recap» kalıpları yaygındır.",
+      "usageExamples": [
+        "recap the main points",
+        "recap briefly",
+        "to recap"
+      ],
+      "synonyms": [
+        {
+          "word": "summarize",
+          "tr": "özetlemek, kısaltmak"
+        },
+        {
+          "word": "sum up",
+          "tr": "özetlemek, toparlamak"
+        },
+        {
+          "word": "recapitulate",
+          "tr": "ana hatlarıyla tekrarlamak"
+        },
+        {
+          "word": "review",
+          "tr": "gözden geçirmek"
+        },
+        {
+          "word": "run through",
+          "tr": "kısaca gözden geçirmek"
+        }
+      ],
+      "caution": "«Recap» bir konuşmanın veya dersin sonunda ana noktaları kısaca hatırlatmayı anlatır ve sunum dilinde sık kullanılır. «Summarize» daha nötr ve genel bir özetlemeyi belirtir, «recapitulate» ise çok daha resmi ve teknik bir tondadır. Sözlü anlatımda ve ders/sunum bağlamında «recap» doğal ve pratik bir fiildir.",
+      "ieltsExample": "At the end of each lesson, the teacher recapped the main points before setting homework."
+    },
+    {
+      "id": "connotation",
+      "word": "connotation",
+      "pos": "İSİM",
+      "trMeaning": "çağrışım, yan anlam",
+      "trExplanation": "Bir kelimenin sözlük anlamının yanında insanda uyandırdığı duygu ve düşüncelerdir.",
+      "enDefinition": "an additional feeling or idea that a word suggests beyond its literal meaning",
+      "example": {
+        "en": "The word 'cheap' has a negative connotation, so advertisers prefer 'affordable'.",
+        "tr": "'Cheap' kelimesinin olumsuz bir çağrışımı vardır, bu yüzden reklamcılar 'affordable' kelimesini tercih eder.",
+        "highlight": "connotation"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Kelime seçiminin anlam ve ton üzerindeki etkisini açıklayan ileri düzey akademik bir terimdir.",
+      "ieltsHow": "Reading'de dil ve reklam metinlerinde, Speaking Part 3'te dilin gücünü tartışırken geçer.",
+      "usageNote": "Bir kelimenin sözlük anlamının ötesinde uyandırdığı duygu ve çağrışımları anlatan teknik bir isimdir; genellikle «positive/negative connotation» ve «carry a connotation of» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a negative connotation",
+        "positive connotation",
+        "carry a connotation of luxury"
+      ],
+      "synonyms": [
+        {
+          "word": "association",
+          "tr": "çağrışım, yan anlam"
+        },
+        {
+          "word": "nuance",
+          "tr": "ince anlam farkı"
+        },
+        {
+          "word": "implication",
+          "tr": "ima, dolaylı anlam"
+        },
+        {
+          "word": "overtone",
+          "tr": "yan ton, çağrışım"
+        },
+        {
+          "word": "undertone",
+          "tr": "alt ton, gizli anlam"
+        }
+      ],
+      "caution": "«Connotation» bir kelimenin duygusal ve kültürel yan anlamını belirtir; «denotation» ise sözlükteki düz anlamıdır ve bu ikisi sıkça karıştırılır. «Nuance» daha genel bir anlam inceliğini anlatır, «implication» ise bir sözün dolaylı sonucunu veya imasını vurgular. Bir sözcüğün olumlu ya da olumsuz duygu yükünden söz ederken «connotation» en kesin terimdir.",
+      "ieltsExample": "Advertisers carefully choose words with positive connotations to make their products appear more desirable."
+    },
+    {
+      "id": "intimate",
+      "word": "intimate",
+      "pos": "FİİL",
+      "trMeaning": "dolaylı yoldan ima etmek, sezdirmek",
+      "trExplanation": "Bir düşünceyi ya da isteği doğrudan söylemeden dolaylı biçimde hissettirmektir.",
+      "enDefinition": "to make something known indirectly rather than stating it clearly",
+      "example": {
+        "en": "His careful choice of words intimated that the company was planning major changes.",
+        "tr": "Dikkatli kelime seçimi, şirketin büyük değişiklikler planladığını dolaylı yoldan sezdirdi.",
+        "highlight": "intimated"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Yazılı ve sözlü ipuçlarından çıkarım yapmayı gerektiren sorularda kritik bir kelimedir.",
+      "ieltsHow": "Reading'de edebi metinlerde ve Listening'de konuşmacının ima ettiği anlamı yakalarken geçer.",
+      "usageNote": "Bir şeyi doğrudan söylemeden dolaylı olarak sezdirmek anlamında resmi ve edebi bir fiildir; genellikle «intimate that» ya da «intimate a wish» kalıplarıyla kullanılır. Sıfat olarak okunduğunda anlamı tamamen değişir ve fiil hâlinde son hece vurgulanır.",
+      "usageExamples": [
+        "intimate that something changed",
+        "intimate a wish",
+        "intimate indirectly"
+      ],
+      "synonyms": [
+        {
+          "word": "imply",
+          "tr": "ima etmek, sezdirmek"
+        },
+        {
+          "word": "hint",
+          "tr": "hafifçe sezdirmek"
+        },
+        {
+          "word": "insinuate",
+          "tr": "üstü kapalı ima etmek"
+        },
+        {
+          "word": "suggest",
+          "tr": "sezdirmek, düşündürmek"
+        },
+        {
+          "word": "signal",
+          "tr": "işaret etmek, bildirmek"
+        }
+      ],
+      "caution": "«Intimate» fiili bir düşünceyi ya da isteği üstü kapalı ama bilinçli biçimde sezdirmeyi anlatır ve «imply» ile yakın anlamlıdır; ancak daha resmi ve edebi bir tona sahiptir. «Insinuate» genellikle olumsuz ve sinsi bir ima taşır, «hint» ise daha hafif ve gündelik bir sezdirmedir. Edebi metinlerde ya da ince bir dolaylı anlatımı vurgulamak istediğinde «intimate» ölçülü bir seçimdir.",
+      "ieltsExample": "The manager intimated that the company might relocate its headquarters within the next year."
+    },
+    {
+      "id": "narrate",
+      "word": "narrate",
+      "pos": "FİİL",
+      "trMeaning": "anlatmak, hikâye etmek",
+      "trExplanation": "Bir hikâyeyi ya da olayları genellikle sesli okuyarak veya sırasıyla anlatarak aktarmaktır.",
+      "enDefinition": "to tell a story or describe a series of events, often aloud",
+      "example": {
+        "en": "The documentary is narrated by a famous actor with a calm, deep voice.",
+        "tr": "Belgesel, sakin ve derin bir sese sahip ünlü bir oyuncu tarafından anlatılıyor.",
+        "highlight": "narrated"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Hikâye anlatma becerisini geliştirir ve Speaking Part 2'de güçlü bir fiil sunar.",
+      "ieltsHow": "Speaking Part 2'de kişisel bir hikâyeyi anlatırken ve Listening'de belgesel tanıtımlarında geçer.",
+      "usageNote": "Bir hikâyeyi ya da olaylar dizisini genellikle sesli olarak veya düzenli bir sırayla anlatmak anlamındadır; belgesel ve film bağlamında «narrated by» kalıbıyla sık geçer.",
+      "usageExamples": [
+        "narrate a story",
+        "narrated by a famous actor",
+        "narrate the events"
+      ],
+      "synonyms": [
+        {
+          "word": "recount",
+          "tr": "ayrıntılı anlatmak"
+        },
+        {
+          "word": "tell",
+          "tr": "anlatmak, hikâye etmek"
+        },
+        {
+          "word": "relate",
+          "tr": "hikâye etmek, aktarmak"
+        },
+        {
+          "word": "describe",
+          "tr": "betimlemek, anlatmak"
+        },
+        {
+          "word": "chronicle",
+          "tr": "kronolojik anlatmak"
+        }
+      ],
+      "caution": "«Narrate» bir hikâyeyi ya da olaylar zincirini sesli veya yazılı olarak düzenli biçimde aktarmayı vurgular ve belgesel anlatıcılığında sık kullanılır. «Recount» bir olayı ayrıntılı ve genellikle kişisel bir tanık olarak anlatmayı belirtir, «chronicle» ise tarihsel sırayla kaydetmeyi anlatır. Bir hikâyeyi planlı ve edebi bir biçimde sunmaktan söz ederken «narrate» en uygun fiildir.",
+      "ieltsExample": "The documentary is narrated by a local historian who brings the town's past to life."
+    },
+    {
+      "id": "profound",
+      "word": "profound",
+      "pos": "SIFAT",
+      "trMeaning": "derin, çok büyük, köklü",
+      "trExplanation": "Çok güçlü, yoğun ya da derin bir etki veya anlam taşıyan şeydir.",
+      "enDefinition": "very great, intense or deeply felt",
+      "example": {
+        "en": "The invention of writing had a profound impact on human communication.",
+        "tr": "Yazının icadı, insan iletişimi üzerinde derin bir etki yarattı.",
+        "highlight": "profound"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Akademik yazıda 'big' veya 'important' yerine kullanılabilecek güçlü bir sıfattır.",
+      "ieltsHow": "Writing Task 2'de tarihsel etkileri tartışırken ve Reading'de bilimsel metinlerde geçer.",
+      "usageNote": "Çok büyük, derin ya da köklü bir etki veya anlamı anlatan güçlü ve resmi bir sıfattır; en sık «profound impact/effect/influence» ve «profound change» tamlamalarıyla kullanılır.",
+      "usageExamples": [
+        "a profound impact",
+        "profound effect on society",
+        "profound changes"
+      ],
+      "synonyms": [
+        {
+          "word": "deep",
+          "tr": "derin, köklü"
+        },
+        {
+          "word": "far-reaching",
+          "tr": "geniş kapsamlı"
+        },
+        {
+          "word": "significant",
+          "tr": "önemli, anlamlı"
+        },
+        {
+          "word": "immense",
+          "tr": "muazzam, çok büyük"
+        },
+        {
+          "word": "intense",
+          "tr": "yoğun, şiddetli"
+        }
+      ],
+      "caution": "«Profound» bir etkinin hem büyüklüğünü hem de derinliğini ve kalıcılığını vurgular. «Significant» istatistiksel ya da genel bir önemliliği belirtir ama derinlik çağrışımı zayıftır, «far-reaching» ise etkinin geniş alana yayılmasına odaklanır. Tarihsel, toplumsal ya da duygusal açıdan köklü bir etkiyi anlatırken «profound» en güçlü ve akademik sıfattır.",
+      "ieltsExample": "Social media has had a profound influence on how teenagers form their personal identities."
+    },
+    {
+      "id": "youngster",
+      "word": "youngster",
+      "pos": "İSİM",
+      "trMeaning": "genç, çocuk, delikanlı",
+      "trExplanation": "Genç bir insanı veya çocuğu ifade eden, biraz resmi olmayan bir kelimedir.",
+      "enDefinition": "a child or a young person",
+      "example": {
+        "en": "Nowadays, youngsters spend far more time texting than talking face to face.",
+        "tr": "Günümüzde gençler yüz yüze konuşmaktan çok daha fazla zamanı mesajlaşmaya harcıyor.",
+        "highlight": "youngsters"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "'Young people' ifadesine doğal bir alternatif olarak metin ve yazıda çeşitlilik sağlar.",
+      "ieltsHow": "Writing'de gençlik ve teknoloji konularında ve Reading'de sosyal konulu makalelerde geçer.",
+      "usageNote": "Genç ya da çocuk anlamına gelen, resmi olmayan ama yazılı basın ve akademik metinlerde de kabul gören bir isimdir; genellikle çoğul biçimde «youngsters» olarak kullanılır.",
+      "usageExamples": [
+        "youngsters today",
+        "local youngsters",
+        "a group of youngsters"
+      ],
+      "synonyms": [
+        {
+          "word": "young people",
+          "tr": "gençler, genç kuşak"
+        },
+        {
+          "word": "youth",
+          "tr": "gençler, gençlik"
+        },
+        {
+          "word": "teenager",
+          "tr": "ergen, genç"
+        },
+        {
+          "word": "child",
+          "tr": "çocuk, küçük"
+        },
+        {
+          "word": "juvenile",
+          "tr": "resmi: çocuk, ergen"
+        }
+      ],
+      "caution": "«Youngster» çocuk ile genç yetişkin arasındaki kişileri anlatır ve biraz samimi, hafif bir ton taşır. «Young people» daha nötr ve toplu bir ifadedir, «juvenile» ise hukuki ve resmi metinlerde olumsuz bir çağrışımla kullanılır. Akademik yazıda «young people» yerine doğal bir çeşitlilik yaratmak için «youngsters» uygun olsa da çok resmi bir üslupta «youth» tercih edilmelidir.",
+      "ieltsExample": "Many youngsters today prefer online tutorials to traditional classroom teaching."
+    },
+    {
+      "id": "merely",
+      "word": "merely",
+      "pos": "ZARF",
+      "trMeaning": "sadece, yalnızca",
+      "trExplanation": "Bir şeyin başka bir şeyden öteye geçmediğini, yalnızca ondan ibaret olduğunu vurgular.",
+      "enDefinition": "only; used to emphasize that something is nothing more than what is stated",
+      "example": {
+        "en": "A polite gesture does not merely show good manners; it also builds trust.",
+        "tr": "Nazik bir davranış yalnızca görgü kurallarını göstermez; aynı zamanda güven de inşa eder.",
+        "highlight": "merely"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "İddiayı sınırlandırarak daha kesin ve akademik bir anlatım sağlayan önemli bir zarftır.",
+      "ieltsHow": "Writing Task 2'de vurgu yaparken ve Reading'de yazarın tavrını anlamada kullanılır.",
+      "usageNote": "Bir şeyin yalnızca ondan ibaret olduğunu, ötesine geçmediğini vurgulayan resmi bir zarftır; sıkça «not merely ... but also», «merely a» ve «merely because» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "not merely a dream",
+        "merely a formality",
+        "merely because of"
+      ],
+      "synonyms": [
+        {
+          "word": "only",
+          "tr": "sadece, yalnızca"
+        },
+        {
+          "word": "simply",
+          "tr": "yalnızca, basitçe"
+        },
+        {
+          "word": "solely",
+          "tr": "tek başına, salt"
+        },
+        {
+          "word": "just",
+          "tr": "gündelik: sadece"
+        },
+        {
+          "word": "purely",
+          "tr": "salt, tamamen"
+        }
+      ],
+      "caution": "«Merely» bir iddiayı sınırlandırarak küçümseme ya da yeterli olmadığını ima etme tonu taşır ve «not merely X but also Y» kalıbında çok etkilidir. «Only» daha nötr ve gündelik bir sınırlamadır, «solely» ise tek bir etken ya da kişiye özel vurgu yapar. Akademik yazıda bir şeyin yeterli olmadığını ya da yalnızca göründüğünden ibaret olduğunu belirtmek için «merely» daha keskin ve resmidir.",
+      "ieltsExample": "Financial rewards are not merely a matter of salary; job satisfaction also plays a key role."
+    },
+    {
+      "id": "intrigue",
+      "word": "intrigue",
+      "pos": "FİİL",
+      "trMeaning": "merak uyandırmak, cezbetmek",
+      "trExplanation": "Bir kişinin ilgisini çekmek ve merak etmesine yol açmaktır; genellikle olağandışı bir özellik nedeniyle olur.",
+      "enDefinition": "to make someone very interested or curious, especially because of something unusual",
+      "example": {
+        "en": "The strange symbols on the ancient stone intrigued researchers for decades.",
+        "tr": "Antik taştaki tuhaf semboller, araştırmacıların onlarca yıl boyunca merakını uyandırdı.",
+        "highlight": "intrigued"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "İlgi ve merak duygusunu ifade eden güçlü ve ileri seviye bir fiildir.",
+      "ieltsHow": "Speaking'de ilgi çekici bir konuyu anlatırken ve Reading'de bilimsel gizem metinlerinde geçer.",
+      "usageNote": "Bir kişinin ilgisini ve merakını güçlü biçimde uyandırmak anlamındadır; genellikle «intrigued by» ve «intrigue researchers» gibi kalıplarla kullanılır ve edilgen yapıda sıklıkla geçer.",
+      "usageExamples": [
+        "intrigued by the mystery",
+        "intrigue researchers",
+        "a question that intrigues"
+      ],
+      "synonyms": [
+        {
+          "word": "fascinate",
+          "tr": "büyülemek, hayran bırakmak"
+        },
+        {
+          "word": "captivate",
+          "tr": "cezbetmek, etkilemek"
+        },
+        {
+          "word": "absorb",
+          "tr": "kendine çekmek, sarmak"
+        },
+        {
+          "word": "puzzle",
+          "tr": "şaşırtmak, meraklandırmak"
+        },
+        {
+          "word": "arouse curiosity",
+          "tr": "merak uyandırmak"
+        }
+      ],
+      "caution": "«Intrigue» bir şeyin olağandışılığından doğan merak ve ilgiyi uyandırmayı vurgular. «Fascinate» daha güçlü ve hayranlık içeren bir etkiyi anlatır, «puzzle» ise anlaşılmadığı için kafa karışıklığı yaratmayı öne çıkarır. Bir gizem, bulmaca ya da sıra dışı davranışın uyandırdığı entelektüel merakı anlatırken «intrigue» en isabetli fiildir.",
+      "ieltsExample": "The unexpected results of the experiment intrigued scientists and prompted further investigation."
+    },
+    {
+      "id": "pinpoint",
+      "word": "pinpoint",
+      "pos": "FİİL",
+      "trMeaning": "tam olarak belirlemek, nokta atışı saptamak",
+      "trExplanation": "Bir şeyin tam yerini, zamanını veya nedenini kesin biçimde tespit etmektir.",
+      "enDefinition": "to identify or locate something with complete precision",
+      "example": {
+        "en": "Researchers have not yet been able to pinpoint the exact origin of the language.",
+        "tr": "Araştırmacılar, dilin kesin kökenini henüz tam olarak belirleyemedi.",
+        "highlight": "pinpoint"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Kesinlik ve kanıt vurgusu yapan akademik cümlelerde etkileyici bir fiildir.",
+      "ieltsHow": "Reading'de bilimsel metinlerde, Listening'de ders notlarında ve Writing'de sorunun nedenini belirlerken kullanılır.",
+      "usageNote": "Bir şeyin tam yerini, zamanını ya da nedenini büyük bir kesinlikle belirlemek anlamında akademik ve bilimsel metinlerde kullanılan güçlü bir fiildir; «pinpoint the cause/exact location» kalıplarıyla geçer.",
+      "usageExamples": [
+        "pinpoint the exact cause",
+        "pinpoint the location",
+        "difficult to pinpoint"
+      ],
+      "synonyms": [
+        {
+          "word": "identify",
+          "tr": "belirlemek, tespit etmek"
+        },
+        {
+          "word": "locate",
+          "tr": "yerini bulmak"
+        },
+        {
+          "word": "determine",
+          "tr": "saptamak, belirlemek"
+        },
+        {
+          "word": "narrow down",
+          "tr": "seçenekleri daraltmak"
+        },
+        {
+          "word": "single out",
+          "tr": "tek tek ayırmak"
+        }
+      ],
+      "caution": "«Pinpoint» bir şeyi tam bir hassasiyetle belirlemeyi vurgular ve «identify» ya da «locate»a göre kesinlik tonu çok daha güçlüdür. «Narrow down» olasılıkları daraltmayı anlatır ama kesin sonuca ulaşmayı gerektirmez, «determine» ise daha genel bir saptamayı belirtir. Nedenin ya da konumun tam olarak tespit edilmesinden söz ederken «pinpoint» en keskin seçimdir.",
+      "ieltsExample": "It is often difficult to pinpoint the exact moment when a language begins to die out."
+    },
+    {
+      "id": "idle-speculation",
+      "word": "idle speculation",
+      "pos": "İFADE",
+      "trMeaning": "boş tahmin, dayanaksız varsayım",
+      "trExplanation": "Sağlam bir kanıta dayanmayan, gerçek olma ihtimali düşük, boş yere yapılan tahminlerdir.",
+      "enDefinition": "guessing without solid evidence that is unlikely to be true or useful",
+      "example": {
+        "en": "Without reliable data, any theory about the cause is just idle speculation.",
+        "tr": "Güvenilir veri olmadan neden hakkındaki herhangi bir teori yalnızca boş bir tahmindir.",
+        "highlight": "idle speculation"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Akademik yazıda kanıtsız iddiaları eleştirmek için kullanılan etkileyici bir ifadedir.",
+      "ieltsHow": "Writing Task 2'de zayıf argümanları eleştirirken ve Reading'de bilimsel tartışmalarda geçer.",
+      "usageNote": "Sağlam kanıta dayanmayan, boş yere yapılan tahminleri anlatan resmi ve akademik bir ifadedir; genellikle «be dismissed as idle speculation», «nothing more than idle speculation» ve «indulge in idle speculation» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "dismissed as idle speculation",
+        "nothing more than idle speculation",
+        "indulge in idle speculation"
+      ],
+      "synonyms": [
+        {
+          "word": "baseless guesswork",
+          "tr": "dayanaksız tahmin"
+        },
+        {
+          "word": "unfounded speculation",
+          "tr": "asılsız spekülasyon"
+        },
+        {
+          "word": "wild guessing",
+          "tr": "kafadan atma"
+        },
+        {
+          "word": "conjecture",
+          "tr": "kanıtsız varsayım"
+        },
+        {
+          "word": "groundless theory",
+          "tr": "temelsiz kuram"
+        }
+      ],
+      "caution": "«Idle speculation» kanıtsızlığın yanı sıra boş ve yararsız bir uğraş olduğu yönünde güçlü bir olumsuz eleştiri taşır. «Conjecture» ise kanıt eksikliğini belirtir ama daha nötr ve akademik bir tondadır. Bir teoriyi veya yorumu ciddi biçimde reddederken «idle speculation» çok daha keskin ve küçümseyici bir ifadedir.",
+      "ieltsExample": "Theories that blame a single factor for the collapse are little more than idle speculation."
+    },
+    {
+      "id": "ancestor",
+      "word": "ancestor",
+      "pos": "İSİM",
+      "trMeaning": "ata, cet, soy",
+      "trExplanation": "Bir kişinin çok uzun zaman önce yaşamış olan soyundan gelen insandır.",
+      "enDefinition": "a person from whom someone is descended, who lived long ago",
+      "example": {
+        "en": "Our distant ancestors probably communicated mainly through sounds and gestures.",
+        "tr": "Uzak atalarımız muhtemelen ağırlıklı olarak sesler ve jestlerle iletişim kuruyordu.",
+        "highlight": "ancestors"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Tarih, evrim ve aile konulu metinlerde sık geçen temel bir isimdir.",
+      "ieltsHow": "Reading'de evrim pasajlarında ve Speaking Part 2'de aile geçmişini anlatırken geçer.",
+      "usageNote": "Çok uzun zaman önce yaşamış bir kişinin soyundan geldiği insanı anlatır; tarih, evrim ve aile bağlamında «distant ancestors», «common ancestor» ve «our ancestors» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "distant ancestors",
+        "common ancestor",
+        "our ancestors"
+      ],
+      "synonyms": [
+        {
+          "word": "forebear",
+          "tr": "ata, cet"
+        },
+        {
+          "word": "forefather",
+          "tr": "eski ata, cet"
+        },
+        {
+          "word": "progenitor",
+          "tr": "soy atası"
+        },
+        {
+          "word": "predecessor",
+          "tr": "önceki, selef"
+        },
+        {
+          "word": "foremother",
+          "tr": "kadın ata"
+        }
+      ],
+      "caution": "«Ancestor» hem bireyin hem de türün atası için kullanılabilen geniş bir isimdir. «Forefather» genellikle çoğul hâlde ve daha çok kültürel ya da tarihsel bir saygı tonuyla kullanılır, «predecessor» ise bir makamın ya da mesleğin öncülünü anlatır ve aile soyuyla ilgili değildir. İnsan evriminden ya da aile soy ağacından söz ederken «ancestor» en doğru ve nötr kelimedir.",
+      "ieltsExample": "Genetic evidence suggests that all modern humans share a common ancestor who lived in Africa."
+    },
+    {
+      "id": "wander",
+      "word": "wander",
+      "pos": "FİİL",
+      "trMeaning": "gezinmek, amaçsızca dolanmak",
+      "trExplanation": "Rahat bir biçimde ve belirli bir yön ya da amaç olmadan etrafta yürümektir.",
+      "enDefinition": "to walk slowly around without a fixed purpose or direction",
+      "example": {
+        "en": "On Sundays, I like to wander through the old town and discover quiet cafés.",
+        "tr": "Pazar günleri eski şehirde amaçsızca dolaşıp sakin kafeler keşfetmeyi seviyorum.",
+        "highlight": "wander"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Serbest zaman etkinliklerini ve seyahatleri anlatırken doğal ve canlı bir fiil sunar.",
+      "ieltsHow": "Speaking Part 1'de boş zamanlarını anlatırken ve Part 2'de bir yeri gezerken kullanılır.",
+      "usageNote": "Belirli bir yön ya da amaç olmadan, rahatça dolaşmak anlamında gündelik ve betimleyici bir fiildir; genellikle «wander around/through» ve «wander aimlessly» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "wander through the old town",
+        "wander around",
+        "wander aimlessly"
+      ],
+      "synonyms": [
+        {
+          "word": "roam",
+          "tr": "gezinmek, dolaşmak"
+        },
+        {
+          "word": "stroll",
+          "tr": "sakin sakin yürümek"
+        },
+        {
+          "word": "meander",
+          "tr": "kıvrılarak dolanmak"
+        },
+        {
+          "word": "ramble",
+          "tr": "amaçsızca yürümek"
+        },
+        {
+          "word": "stray",
+          "tr": "yolundan sapmak"
+        }
+      ],
+      "caution": "«Wander» amaçsız ve rahat bir dolaşmayı, çoğunlukla keyif için yapılan bir keşfi anlatır. «Stroll» daha çok sakin ve keyifli bir yürüyüşü belirtir, «stray» ise istemeden ya da kural dışı biçimde yolundan sapmayı anlatır. «Roam» daha geniş alanlarda ve daha uzun süreli dolaşmayı vurgular; eski bir şehirde keşif yaparak dolanmaktan söz ederken «wander» çok doğaldır.",
+      "ieltsExample": "Visitors can wander freely through the narrow streets of the old quarter at their own pace."
+    },
+    {
+      "id": "chit-chat",
+      "word": "chit-chat",
+      "pos": "İSİM",
+      "trMeaning": "havadan sudan sohbet, dedikodu",
+      "trExplanation": "Önemli olmayan konular üzerine yapılan hafif ve gündelik konuşmadır.",
+      "enDefinition": "light, informal conversation about unimportant topics",
+      "example": {
+        "en": "A little chit-chat with colleagues before a meeting helps to break the ice.",
+        "tr": "Toplantı öncesi iş arkadaşlarıyla biraz havadan sudan sohbet etmek buzları eritmeye yardımcı olur.",
+        "highlight": "chit-chat"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Günlük konuşma dilini anlamayı ve sosyal durumları doğal biçimde anlatmayı sağlar.",
+      "ieltsHow": "Listening'de iş yeri ve sosyal diyaloglarda ve Speaking'de sohbet alışkanlıklarını anlatırken geçer.",
+      "usageNote": "Önemsiz konular üzerine yapılan hafif ve gündelik sohbeti anlatır; genellikle sayılamaz isim olarak «have a bit of chit-chat», «some chit-chat» ve «chit-chat about» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a bit of chit-chat",
+        "some chit-chat",
+        "chit-chat about the weather"
+      ],
+      "synonyms": [
+        {
+          "word": "small talk",
+          "tr": "havadan sudan sohbet"
+        },
+        {
+          "word": "idle chat",
+          "tr": "boş sohbet"
+        },
+        {
+          "word": "gossip",
+          "tr": "dedikodu, havadis"
+        },
+        {
+          "word": "chatter",
+          "tr": "çene çalma, gevezelik"
+        },
+        {
+          "word": "banter",
+          "tr": "şakalaşma, takılma"
+        }
+      ],
+      "caution": "«Chit-chat» hafif, önemsiz ve genellikle kısa sohbeti anlatır ve nötr ya da hafif olumsuz bir tona sahip olabilir. «Small talk» sosyal nezaket gereği yapılan sohbeti vurgular, «gossip» ise başkalarının özel hayatı hakkında konuşmayı içerir ve daha olumsuzdur. «Banter» şakalı ve takılmalı bir sohbeti belirtir; sıradan, gündelik havadan sudan konuşmayı kastederken «chit-chat» veya «small talk» daha isabetlidir.",
+      "ieltsExample": "A few minutes of chit-chat before a job interview can help calm a candidate's nerves."
+    },
+    {
+      "id": "homo-sapiens",
+      "word": "Homo sapiens",
+      "pos": "İSİM",
+      "trMeaning": "Homo sapiens, modern insan türü",
+      "trExplanation": "Günümüzde yaşayan insanların dâhil olduğu biyolojik türün bilimsel adıdır.",
+      "enDefinition": "the scientific name for the modern human species",
+      "example": {
+        "en": "Scientists believe that Homo sapiens developed complex language around 100,000 years ago.",
+        "tr": "Bilim insanları, Homo sapiens'in karmaşık dili yaklaşık 100.000 yıl önce geliştirdiğine inanıyor.",
+        "highlight": "Homo sapiens"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Evrim ve insanlık tarihi temalı akademik metinlerde sık geçen bir terimdir.",
+      "ieltsHow": "Reading'de tarih öncesi insan metinlerinde ve Listening'de antropoloji derslerinde geçer.",
+      "usageNote": "Modern insan türünün bilimsel adıdır; akademik ve bilimsel metinlerde büyük harfle ve iki sözcük olarak yazılır, genellikle tekil fiille kullanılır ve çoğul eki almaz.",
+      "usageExamples": [
+        "early Homo sapiens",
+        "Homo sapiens populations",
+        "modern Homo sapiens"
+      ],
+      "synonyms": [
+        {
+          "word": "modern humans",
+          "tr": "modern insanlar"
+        },
+        {
+          "word": "anatomically modern humans",
+          "tr": "anatomik modern insanlar"
+        },
+        {
+          "word": "human species",
+          "tr": "insan türü"
+        },
+        {
+          "word": "humankind",
+          "tr": "insanlık, beşeriyet"
+        },
+        {
+          "word": "humanity",
+          "tr": "insanlık, insan soyu"
+        }
+      ],
+      "caution": "«Homo sapiens» bilimsel sınıflandırmada türün tam adıdır ve anatomi, evrim ya da arkeoloji bağlamında kesinlik sağlar. «Humankind» ya da «humanity» insanların tamamını toplumsal ve ahlaki bir bütün olarak anlatır, «modern humans» ise daha genel ve tanımlayıcı bir ifadedir. Türün biyolojik ve evrimsel özelliklerinden söz ederken «Homo sapiens» en kesin terimdir.",
+      "ieltsExample": "Anthropologists debate exactly when Homo sapiens first developed the ability to produce complex sounds."
+    },
+    {
+      "id": "string-together",
+      "word": "string together",
+      "pos": "İFADE",
+      "trMeaning": "bir araya getirmek, art arda sıralamak",
+      "trExplanation": "Bir grup kelimeyi, cümleyi veya şeyi bir dizi hâlinde yan yana getirmektir.",
+      "enDefinition": "to arrange words, phrases or things one after another in a series",
+      "example": {
+        "en": "Young children can string together simple sentences by the age of three.",
+        "tr": "Küçük çocuklar üç yaşına geldiklerinde basit cümleleri art arda kurabilirler.",
+        "highlight": "string together"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Dil gelişimini ve sıralama yapmayı anlatan doğal bir phrasal verb'dir.",
+      "ieltsHow": "Reading'de çocuk gelişimi metinlerinde ve Speaking'de dil öğrenme sürecini anlatırken kullanılır.",
+      "usageNote": "Kelimeleri, cümleleri ya da öğeleri art arda sıralayarak bir araya getirmek anlamında kullanılan bir phrasal verb'dür; genellikle «string together a sentence» ve «string words together» kalıplarıyla geçer.",
+      "usageExamples": [
+        "string together a sentence",
+        "string words together",
+        "string together a few phrases"
+      ],
+      "synonyms": [
+        {
+          "word": "put together",
+          "tr": "bir araya getirmek"
+        },
+        {
+          "word": "piece together",
+          "tr": "parçaları birleştirmek"
+        },
+        {
+          "word": "sequence",
+          "tr": "sıraya dizmek"
+        },
+        {
+          "word": "chain",
+          "tr": "zincir gibi sıralamak"
+        },
+        {
+          "word": "join up",
+          "tr": "birbirine bağlamak"
+        }
+      ],
+      "caution": "«String together» özellikle sözcükleri ya da cümleleri az çok bir dizi hâlinde art arda getirmeyi anlatır ve çoğunlukla parçaların birbirine gevşek biçimde bağlandığını ima eder. «Piece together» dağınık parçalardan bütün oluşturmayı vurgular, «sequence» ise daha teknik ve düzenli bir sıralamayı belirtir. Dil öğrenme ve çocuk gelişimi bağlamında cümle kurmayı anlatırken «string together» çok doğal bir seçimdir.",
+      "ieltsExample": "By the age of four, most children can string together short sentences to describe what they see."
+    },
+    {
+      "id": "grunt",
+      "word": "grunt",
+      "pos": "FİİL",
+      "trMeaning": "homurdanmak, kaba bir ses çıkarmak",
+      "trExplanation": "Genellikle öfke veya acı nedeniyle konuşmak yerine kısa ve alçak bir ses çıkarmaktır.",
+      "enDefinition": "to make a short, low sound instead of speaking, often from anger or pain",
+      "example": {
+        "en": "He was so tired that he could only grunt in reply to my question.",
+        "tr": "O kadar yorgundu ki soruma yalnızca homurdanarak karşılık verebildi.",
+        "highlight": "grunt"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Konuşma yerine çıkarılan sesleri betimleyen özgün bir fiil olarak okumada ayrıntı yakalatır.",
+      "ieltsHow": "Reading'de hikâye ve roman alıntılarında ve Listening'de konuşmacının ses tonu betimlemelerinde geçer.",
+      "usageNote": "Konuşmak yerine kısa ve alçak sesli bir homurtu çıkarmak anlamındadır; genellikle öfke, acı ya da yorgunluk bağlamında «grunt in reply» ve «grunt with effort» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "grunt in reply",
+        "grunt with pain",
+        "grunt in agreement"
+      ],
+      "synonyms": [
+        {
+          "word": "groan",
+          "tr": "acıyla inlemek"
+        },
+        {
+          "word": "mutter",
+          "tr": "alçak sesle mırıldanmak"
+        },
+        {
+          "word": "growl",
+          "tr": "öfkeyle hırlamak"
+        },
+        {
+          "word": "mumble",
+          "tr": "geveleyerek konuşmak"
+        },
+        {
+          "word": "snort",
+          "tr": "burunla homurdanmak"
+        }
+      ],
+      "caution": "«Grunt» genellikle öfke, çaba ya da rahatsızlıkla çıkarılan kısa ve alçak bir sesi anlatır. «Groan» daha uzun, derin ve acı ya da sıkıntıyı ifade eden bir iniltidir, «mutter» ise alçak sesle anlaşılır sözler söylemeyi belirtir. Sözsüz, kısa ve kaba bir homurtuyu betimlerken «grunt» en kesin fiildir.",
+      "ieltsExample": "Too exhausted to speak, he simply grunted a thank-you and collapsed onto the sofa."
+    },
+    {
+      "id": "archaic",
+      "word": "archaic",
+      "pos": "SIFAT",
+      "trMeaning": "arkaik, çok eski, kullanımdan kalkmış",
+      "trExplanation": "Çok eski dönemlere ait olan ya da günümüzde artık kullanılmayan şeydir.",
+      "enDefinition": "very old or no longer used in modern language or life",
+      "example": {
+        "en": "Many archaic words survive only in historical documents and religious texts.",
+        "tr": "Birçok arkaik kelime yalnızca tarihi belgelerde ve dini metinlerde varlığını sürdürüyor.",
+        "highlight": "archaic"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "'Ancient' kelimesinin daha akademik ve kesin bir karşılığı olarak kelime çeşitliliği sağlar.",
+      "ieltsHow": "Reading'de tarih ve dil metinlerinde ve Writing'de eski gelenekleri tartışırken geçer.",
+      "usageNote": "Çok eski olan ya da günümüzde artık kullanılmayan dilsel veya kültürel öğeleri anlatan resmi ve akademik bir sıfattır; genellikle «archaic word/form/practice» tamlamalarıyla kullanılır.",
+      "usageExamples": [
+        "archaic words",
+        "an archaic form",
+        "archaic practices"
+      ],
+      "synonyms": [
+        {
+          "word": "obsolete",
+          "tr": "kullanımdan kalkmış"
+        },
+        {
+          "word": "antiquated",
+          "tr": "modası geçmiş, eski"
+        },
+        {
+          "word": "outmoded",
+          "tr": "demode olmuş"
+        },
+        {
+          "word": "ancient",
+          "tr": "çok eski, antik"
+        },
+        {
+          "word": "old-fashioned",
+          "tr": "eski moda"
+        }
+      ],
+      "caution": "«Archaic» özellikle dilsel biçimler, yapılar ya da çok eski uygulamalar için kullanılır ve 'artık güncel olmayan' anlamını taşır. «Ancient» yalnızca çok eski çağlara ait olmayı belirtir; bir şey pekâlâ antik olup hâlâ kullanımda olabilir. «Obsolete» ise teknik ya da işlevsel yetersizlik yüzünden terk edilmişliği vurgular; kelimelerin ve dil biçimlerinin kullanımdan düşmesinden söz ederken «archaic» en isabetli terimdir.",
+      "ieltsExample": "Legal documents are sometimes criticised for retaining archaic vocabulary that ordinary citizens cannot understand."
+    },
+    {
+      "id": "hyoid",
+      "word": "hyoid",
+      "pos": "İSİM",
+      "trMeaning": "hyoid kemiği, dil kemiği",
+      "trExplanation": "Boyunda bulunan ve dili destekleyen U şeklindeki küçük bir kemiktir.",
+      "enDefinition": "a U-shaped bone in the neck that supports the tongue and helps with speech",
+      "example": {
+        "en": "The hyoid bone plays an important role in producing the sounds of human speech.",
+        "tr": "Hyoid kemiği, insan konuşmasının seslerini üretmede önemli bir rol oynar.",
+        "highlight": "hyoid"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "İnsan konuşmasının biyolojik temelini anlatan akademik metinlerde geçen özel bir terimdir.",
+      "ieltsHow": "Reading'de evrim ve anatomi pasajlarında ve Listening'de biyoloji derslerinde karşına çıkar.",
+      "usageNote": "Boyunda dili destekleyen U şeklindeki kemiği anlatan özel bir anatomi terimidir; genellikle «hyoid bone» tamlamasıyla kullanılır ve ses üretimi ile evrim çalışmalarında geçer.",
+      "usageExamples": [
+        "the hyoid bone",
+        "hyoid structure",
+        "a fossilised hyoid"
+      ],
+      "synonyms": [
+        {
+          "word": "hyoid bone",
+          "tr": "hyoid kemiği, dil kemiği"
+        },
+        {
+          "word": "lingual bone",
+          "tr": "dil kemiği (teknik)"
+        },
+        {
+          "word": "tongue bone",
+          "tr": "dil kemiği (halk dili)"
+        },
+        {
+          "word": "U-shaped bone",
+          "tr": "U şeklinde kemik"
+        },
+        {
+          "word": "throat bone",
+          "tr": "boğaz kemiği (genel)"
+        }
+      ],
+      "caution": "«Hyoid» anatomide bu kemiğin teknik adıdır ve özellikle «hyoid bone» biçiminde kullanılır. «Tongue bone» ya da «lingual bone» daha çok açıklayıcı ve seyrek kullanılan adlardır, «throat bone» ise bilimsel olmayan genel bir ifadedir. Anatomi, evrim ya da konuşmanın biyolojik temeli üzerine akademik bir metinde «hyoid» kesin ve standart terimdir.",
+      "ieltsExample": "Some researchers argue that the position of the hyoid is crucial for human speech."
+    },
+    {
+      "id": "larynx",
+      "word": "larynx",
+      "pos": "İSİM",
+      "trMeaning": "gırtlak, larinks",
+      "trExplanation": "Boğazda bulunan ve ses tellerini içeren, ses üretimini sağlayan organdır.",
+      "enDefinition": "the organ in the throat containing the vocal cords, used for producing the voice",
+      "example": {
+        "en": "The larynx contains the vocal cords, which vibrate to produce sound.",
+        "tr": "Gırtlak, ses çıkarmak için titreşen ses tellerini içerir.",
+        "highlight": "larynx"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Ses ve konuşma konulu bilimsel pasajlarda anlamayı sağlayan özel bir anatomi terimidir.",
+      "ieltsHow": "Reading'de biyoloji ve dil evrimi metinlerinde ve Listening'de ders anlatımlarında geçer.",
+      "usageNote": "Boğazda ses tellerini içeren ve ses üretimini sağlayan organı anlatan özel bir anatomi terimidir; genellikle «the larynx» biçiminde belirli tanımlıkla kullanılır ve çoğulu «larynges»dir.",
+      "usageExamples": [
+        "the larynx",
+        "muscles of the larynx",
+        "vocal cords in the larynx"
+      ],
+      "synonyms": [
+        {
+          "word": "voice box",
+          "tr": "gırtlak, ses kutusu"
+        },
+        {
+          "word": "vocal organ",
+          "tr": "ses organı"
+        },
+        {
+          "word": "throat",
+          "tr": "boğaz (genel)"
+        },
+        {
+          "word": "vocal apparatus",
+          "tr": "ses aygıtı"
+        },
+        {
+          "word": "organ of voice",
+          "tr": "ses çıkarma organı"
+        }
+      ],
+      "caution": "«Larynx» ses tellerini barındıran tam organı bilimsel olarak adlandırır; «voice box» aynı organın günlük dildeki adıdır, «throat» ise boğazın tamamını kapsayan daha geniş ve belirsiz bir kelimedir. Anatomi ve ses üretimi üzerine akademik bir metinde «larynx» tercih edilmelidir.",
+      "ieltsExample": "The human larynx sits unusually low in the throat, which helps produce a wide range of sounds."
+    },
+    {
+      "id": "ritual",
+      "word": "ritual",
+      "pos": "İSİM",
+      "trMeaning": "ritüel, tören, düzenli gelenek",
+      "trExplanation": "Özellikle bir törenin parçası olarak düzenli biçimde tekrarlanan sabit davranışlar bütünüdür.",
+      "enDefinition": "a set of fixed actions and words repeated regularly, especially as part of a ceremony",
+      "example": {
+        "en": "Sharing a meal together is an important social ritual in many Mediterranean cultures.",
+        "tr": "Birlikte yemek yemek, birçok Akdeniz kültüründe önemli bir sosyal ritüeldir.",
+        "highlight": "ritual"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Kültürel gelenekleri ve insan davranışlarını anlatan metinlerde anahtar bir kelimedir.",
+      "ieltsHow": "Reading'de kültür ve tarih pasajlarında ve Speaking Part 2'de bir geleneği anlatırken geçer.",
+      "usageNote": "Düzenli olarak tekrarlanan, çoğunlukla törensel ya da alışkanlık hâline gelmiş eylemler bütününü anlatır; «social/religious ritual», «perform a ritual» ve «daily ritual» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a social ritual",
+        "perform a ritual",
+        "daily morning ritual"
+      ],
+      "synonyms": [
+        {
+          "word": "ceremony",
+          "tr": "tören, merasim"
+        },
+        {
+          "word": "custom",
+          "tr": "gelenek, âdet"
+        },
+        {
+          "word": "rite",
+          "tr": "dinsel tören, ayin"
+        },
+        {
+          "word": "tradition",
+          "tr": "gelenek, görenek"
+        },
+        {
+          "word": "practice",
+          "tr": "uygulama, alışkanlık"
+        }
+      ],
+      "caution": "«Ritual» belirli bir düzenle ve çoğu zaman sembolik bir anlamla tekrarlanan eylemleri anlatır. «Custom» bir topluluğun yerleşik alışkanlığını belirtir ve daha genel bir gelenektir, «ceremony» ise daha çok resmi ve tek seferlik törenleri kapsar. Düzenli tekrarlanan ve neredeyse kutsal bir anlam taşıyan davranış kalıpları için «ritual» daha isabetlidir.",
+      "ieltsExample": "Sharing a cup of tea after dinner remains an important daily ritual in many Turkish families."
+    },
+    {
+      "id": "burial",
+      "word": "burial",
+      "pos": "İSİM",
+      "trMeaning": "gömme, defin, cenaze töreni",
+      "trExplanation": "Ölü bir bedenin toprağa gömülmesi veya bununla ilgili dini törendir.",
+      "enDefinition": "the act of placing a dead body in the ground, or the ceremony that goes with it",
+      "example": {
+        "en": "Archaeologists found tools and jewellery in the ancient burial site.",
+        "tr": "Arkeologlar, antik gömü alanında aletler ve takılar buldu.",
+        "highlight": "burial"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Arkeoloji ve tarih metinlerinde sık geçen temel bir kültür kelimesidir.",
+      "ieltsHow": "Reading'de antik uygarlık pasajlarında ve Listening'de tarih derslerinde karşına çıkar.",
+      "usageNote": "Bir cesedin toprağa gömülmesi ya da bununla ilgili töreni anlatan isimdir; arkeoloji ve tarih metinlerinde «burial site», «burial ground» ve «burial ceremony» tamlamalarıyla sık geçer.",
+      "usageExamples": [
+        "a burial site",
+        "burial ground",
+        "burial ceremony"
+      ],
+      "synonyms": [
+        {
+          "word": "interment",
+          "tr": "defin, toprağa gömme"
+        },
+        {
+          "word": "entombment",
+          "tr": "kabire koyma"
+        },
+        {
+          "word": "inhumation",
+          "tr": "toprağa gömme"
+        },
+        {
+          "word": "funeral",
+          "tr": "cenaze töreni"
+        },
+        {
+          "word": "laying to rest",
+          "tr": "son yolculuğa uğurlama"
+        }
+      ],
+      "caution": "«Burial» gömme eylemini ya da buna eşlik eden töreni anlatır. «Funeral» ölümden sonra yapılan anma ve uğurlama töreninin tamamıdır; gömme işlemi bu törenin yalnızca bir parçası olabilir. «Interment» ve «inhumation» çok daha resmi ve teknik terimlerdir; hem arkeolojik alandan hem de törenden söz ederken «burial» daha genel ve anlaşılırdır.",
+      "ieltsExample": "The burial site contained pottery and tools that revealed much about the community's beliefs."
+    },
+    {
+      "id": "hearth",
+      "word": "hearth",
+      "pos": "İSİM",
+      "trMeaning": "ocak, şömine önü",
+      "trExplanation": "Bir evde şöminenin önündeki alan ya da geçmişte ateş yakılan ocak yeridir.",
+      "enDefinition": "the area in front of a fireplace, once the centre of family life",
+      "example": {
+        "en": "In ancient dwellings, people gathered around the hearth to cook, talk and keep warm.",
+        "tr": "Antik konutlarda insanlar yemek pişirmek, sohbet etmek ve ısınmak için ocağın etrafında toplanırdı.",
+        "highlight": "hearth"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Eski yaşam biçimlerini ve aile birliğini anlatan metinlerde geçen edebi bir kelimedir.",
+      "ieltsHow": "Reading'de tarih ve antropoloji metinlerinde ve Speaking'de eski evleri anlatırken karşına çıkar.",
+      "usageNote": "Şöminenin önündeki, eski evlerde aile yaşamının merkezi olan alanı anlatan edebi ve tarihsel bir isimdir; çoğunlukla «around the hearth», «the family hearth» ve «hearth and home» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "around the hearth",
+        "the family hearth",
+        "hearth and home"
+      ],
+      "synonyms": [
+        {
+          "word": "fireplace",
+          "tr": "şömine, ocak"
+        },
+        {
+          "word": "fireside",
+          "tr": "ocak başı"
+        },
+        {
+          "word": "hearthstone",
+          "tr": "ocak taşı"
+        },
+        {
+          "word": "family home",
+          "tr": "aile ocağı, yuva"
+        }
+      ],
+      "caution": "«Hearth» teknik olarak şöminenin önündeki taş zemin ya da ocak yeridir, ancak eski metinlerde mecazen sıcak aile yuvasını da anlatır. «Fireplace» şöminenin mimari yapısının tamamıdır, «fireside» ise daha çok şöminenin çevresindeki sıcak ve samimi atmosferi çağrıştırır. Eski evlerdeki aile yaşamının simgesel merkezinden söz ederken «hearth» en edebi ve isabetli kelimedir.",
+      "ieltsExample": "In ancient dwellings, the hearth served as both a cooking area and a gathering place for the family."
+    },
+    {
+      "id": "groom",
+      "word": "groom",
+      "pos": "FİİL",
+      "trMeaning": "tüylerini temizlemek, tımarlamak",
+      "trExplanation": "Bir hayvanın kürkünü, tüylerini veya vücudunu fırçalayarak temizlemektir.",
+      "enDefinition": "to clean an animal's fur or skin, usually by brushing it",
+      "example": {
+        "en": "Primates spend hours each day grooming one another to keep clean.",
+        "tr": "Primatlar temiz kalmak için her gün saatlerce birbirlerinin tüylerini temizler.",
+        "highlight": "grooming"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Hayvan davranışlarını anlatan bilimsel metinlerde geçen çok yönlü bir fiildir.",
+      "ieltsHow": "Reading'de primat davranışı metinlerinde ve Listening'de biyoloji derslerinde karşına çıkar.",
+      "usageNote": "Bir hayvanın kürkünü ya da derisini tarayarak temizlemek anlamındadır; primat davranışı bağlamında «groom each other» ve «grooming behaviour» biçimleriyle sık geçer. İnsan için kullanıldığında 'birini bir role hazırlamak' anlamına da gelir.",
+      "usageExamples": [
+        "groom each other",
+        "grooming behaviour",
+        "groom a horse"
+      ],
+      "synonyms": [
+        {
+          "word": "clean",
+          "tr": "temizlemek, arındırmak"
+        },
+        {
+          "word": "brush",
+          "tr": "fırçalamak, taramak"
+        },
+        {
+          "word": "comb",
+          "tr": "tarakla taramak"
+        },
+        {
+          "word": "preen",
+          "tr": "tüyleri düzeltmek"
+        },
+        {
+          "word": "tend",
+          "tr": "bakımını yapmak"
+        }
+      ],
+      "caution": "«Groom» bir hayvanın kürkünü ya da tüylerini tarayıp temizlemeyi anlatırken kendine bakım ve sosyal bağ kurma işlevini de içerir. «Brush» ve «comb» yalnızca fiziksel tarama eylemine odaklanır, «preen» ise özellikle kuşların tüylerini gagasıyla düzeltmesi için kullanılır. Maymunların birbirinin kürkünü temizleyerek bağ kurmasını anlatırken «groom» vazgeçilmez fiildir.",
+      "ieltsExample": "Primates often groom their relatives to strengthen social bonds rather than simply to remove dirt."
+    },
+    {
+      "id": "social-grooming",
+      "word": "social grooming",
+      "pos": "İFADE",
+      "trMeaning": "sosyal tımarlama, sosyal bakım",
+      "trExplanation": "Grup içindeki bireylerin birbirlerinin vücudunu veya görünümünü temizleyerek bağ kurmasıdır.",
+      "enDefinition": "an activity in which members of a group clean each other to strengthen social bonds",
+      "example": {
+        "en": "In monkeys, social grooming is not just about hygiene; it also builds alliances.",
+        "tr": "Maymunlarda sosyal tımarlama yalnızca hijyenle ilgili değildir; aynı zamanda ittifaklar da kurar.",
+        "highlight": "social grooming"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "İnsan ve hayvan ilişkilerini inceleyen akademik pasajlarda kilit bir kavramdır.",
+      "ieltsHow": "Reading'de primat ve evrim metinlerinde ve Speaking Part 3'te sosyal bağları tartışırken geçer.",
+      "usageNote": "Bir grubun üyelerinin sosyal bağları güçlendirmek için birbirlerinin temizliğini yapmasını anlatan teknik bir ifadedir; primat davranışı ve evrim antropolojisi metinlerinde «social grooming plays a key role» gibi kalıplarla kullanılır.",
+      "usageExamples": [
+        "social grooming behaviour",
+        "social grooming plays a key role",
+        "the role of social grooming"
+      ],
+      "synonyms": [
+        {
+          "word": "mutual grooming",
+          "tr": "karşılıklı tımarlama"
+        },
+        {
+          "word": "allogrooming",
+          "tr": "başkasını tımarlama"
+        },
+        {
+          "word": "social bonding",
+          "tr": "sosyal bağ kurma"
+        },
+        {
+          "word": "affiliative behaviour",
+          "tr": "yakınlık davranışı"
+        },
+        {
+          "word": "social care",
+          "tr": "sosyal bakım"
+        }
+      ],
+      "caution": "«Social grooming» hayvanlarda hem hijyen hem de sosyal bağ kurma işlevi taşıyan karşılıklı tımarlamayı anlatır; yalnızca «grooming» dendiğinde fiziksel temizlik öne çıkar. «Social bonding» daha genel bir bağ kurma sürecidir ve tımarlama içermek zorunda değildir, «allogrooming» ise teknik olarak başkasını tımarlamayı belirtir. Türler arası sosyal bakım pratiğini bütüncül olarak anlatırken «social grooming» en kapsayıcı terimdir.",
+      "ieltsExample": "In many primate species, social grooming helps to reduce tension and prevent conflict within the group."
+    },
+    {
+      "id": "alliance",
+      "word": "alliance",
+      "pos": "İSİM",
+      "trMeaning": "ittifak, iş birliği",
+      "trExplanation": "Özellikle ülkeler veya kuruluşlar arasında karşılıklı yarar için kurulan birliktir.",
+      "enDefinition": "a union formed between countries, groups or organizations for mutual benefit",
+      "example": {
+        "en": "The two tribes formed an alliance to defend their shared hunting grounds.",
+        "tr": "İki kabile, ortak avlanma alanlarını savunmak için bir ittifak kurdu.",
+        "highlight": "alliance"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Sosyoloji, tarih ve siyaset temalı metinlerde sık geçen önemli bir isimdir.",
+      "ieltsHow": "Reading'de tarih ve siyaset metinlerinde ve Writing'de uluslararası iş birliğini tartışırken geçer.",
+      "usageNote": "Ülkeler, gruplar ya da örgütler arasında karşılıklı yarar için kurulan iş birliği veya ittifakı anlatır; «form an alliance», «military/political alliance» ve «alliance with/between» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "form an alliance",
+        "a political alliance",
+        "alliance between the two groups"
+      ],
+      "synonyms": [
+        {
+          "word": "coalition",
+          "tr": "koalisyon, geçici ittifak"
+        },
+        {
+          "word": "partnership",
+          "tr": "ortaklık, iş birliği"
+        },
+        {
+          "word": "pact",
+          "tr": "pakt, resmi anlaşma"
+        },
+        {
+          "word": "league",
+          "tr": "birlik, ittifak"
+        },
+        {
+          "word": "union",
+          "tr": "birlik, birleşme"
+        }
+      ],
+      "caution": "«Alliance» genellikle ortak bir çıkar ya da amaç için kurulan ve görece kalıcı olabilen iş birliğini anlatır. «Coalition» daha çok seçim ya da ortak hedef için geçici olarak bir araya gelen grupları belirtir, «pact» ise yazılı ya da resmi bir anlaşmayı vurgular. Gruplar arasındaki stratejik ortaklığı anlatırken «alliance» geniş ve yerleşik bir terimdir.",
+      "ieltsExample": "The two countries formed a strategic alliance to protect their shared borders and trade routes."
+    },
+    {
+      "id": "opiate",
+      "word": "opiate",
+      "pos": "İSİM",
+      "trMeaning": "afyon türevi, uyuşturucu madde",
+      "trExplanation": "Afyondan elde edilen ve morfin gibi etki yapan bağımlılık yapıcı maddedir.",
+      "enDefinition": "a drug made from opium that reduces pain and produces feelings of calm",
+      "example": {
+        "en": "Some scientists describe social bonding as a natural opiate that reduces stress.",
+        "tr": "Bazı bilim insanları sosyal bağlanmayı, stresi azaltan doğal bir uyuşturucu olarak tanımlar.",
+        "highlight": "opiate"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Beyin kimyası ve bağımlılık konulu bilimsel metinlerde geçen özel bir terimdir.",
+      "ieltsHow": "Reading'de sağlık ve sinir bilimi pasajlarında ve Listening'de derslerde karşına çıkar.",
+      "usageNote": "Afyon türevi, ağrı kesici ve yatıştırıcı bir maddeyi anlatan tıbbi bir isimdir; mecazen «a natural opiate» gibi ifadelerle stresi azaltan herhangi bir şey için de kullanılır.",
+      "usageExamples": [
+        "a natural opiate",
+        "opiate-based painkillers",
+        "the effects of opiates"
+      ],
+      "synonyms": [
+        {
+          "word": "narcotic",
+          "tr": "narkotik, uyuşturucu"
+        },
+        {
+          "word": "sedative",
+          "tr": "yatıştırıcı, sakinleştirici"
+        },
+        {
+          "word": "painkiller",
+          "tr": "ağrı kesici"
+        },
+        {
+          "word": "analgesic",
+          "tr": "analjezik, ağrı kesici"
+        },
+        {
+          "word": "tranquilizer",
+          "tr": "sakinleştirici ilaç"
+        }
+      ],
+      "caution": "«Opiate» kimyasal olarak afyondan elde edilen ya da afyon benzeri etki gösteren maddeleri anlatır ve hem tıbbi hem mecazi bağlamda kullanılır. «Painkiller» ve «analgesic» ağrı kesici işlevi öne çıkarır ama bağımlılık yapıcı niteliği belirtmez; «narcotic» ise daha geniş ve hukuki bir sınıflandırmadır. Sosyal bağın stresi azaltan etkisini «a natural opiate» benzetmesiyle anlatmak gibi özel bir kullanımda «opiate» daha isabetli ve etkileyicidir.",
+      "ieltsExample": "Some psychologists argue that social media acts as a kind of opiate that numbs emotional discomfort."
+    },
+    {
+      "id": "banter",
+      "word": "banter",
+      "pos": "İSİM",
+      "trMeaning": "şakalaşma, takılma, latife",
+      "trExplanation": "Ciddi olmayan, genellikle şakacı ve eğlenceli yapılan konuşmadır.",
+      "enDefinition": "light, playful conversation that is not meant to be serious",
+      "example": {
+        "en": "The friendly banter between the two teammates made the training sessions enjoyable.",
+        "tr": "İki takım arkadaşı arasındaki dostça şakalaşma antrenmanları keyifli hâle getiriyordu.",
+        "highlight": "banter"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Sosyal iletişimin eğlenceli yönünü anlatan, konuşmayı renklendiren bir kelimedir.",
+      "ieltsHow": "Listening'de arkadaşça diyaloglarda ve Speaking'de arkadaşlık ilişkilerini anlatırken geçer.",
+      "usageNote": "Ciddi olmayan, şakalı ve takılmalı konuşmayı anlatan isimdir; genellikle sayılamaz olarak «friendly banter», «banter between» ve «a bit of banter» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "friendly banter",
+        "banter between teammates",
+        "a bit of banter"
+      ],
+      "synonyms": [
+        {
+          "word": "repartee",
+          "tr": "hazırcevap şakalaşma"
+        },
+        {
+          "word": "teasing",
+          "tr": "takılma, latife"
+        },
+        {
+          "word": "joking",
+          "tr": "şakalaşma, şaka"
+        },
+        {
+          "word": "playful talk",
+          "tr": "şakacı sohbet"
+        },
+        {
+          "word": "ribbing",
+          "tr": "dostça takılma"
+        }
+      ],
+      "caution": "«Banter» karşılıklı ve eğlenceli takılmayı anlatır ve dostane bir ton taşır. «Teasing» tek taraflı olabilir ve bazen incitici bir tona kayabilir, «repartee» ise daha çok zekice ve hazırcevap karşılıklarla örülü sözlü atışmayı vurgular. Takım arkadaşları ya da yakın dostlar arasındaki hafif şakalaşmayı anlatırken «banter» en doğal kelimedir.",
+      "ieltsExample": "The friendly banter between the two presenters made the live broadcast feel relaxed and entertaining."
+    },
+    {
+      "id": "smattering",
+      "word": "smattering",
+      "pos": "İSİM",
+      "trMeaning": "az miktarda bilgi, yarım yamalak bilgi",
+      "trExplanation": "Bir konu ya da dil hakkında çok az, yüzeysel düzeyde sahip olunan bilgidir.",
+      "enDefinition": "a small amount of knowledge about something, or a slight amount",
+      "example": {
+        "en": "I only have a smattering of Japanese, enough to order food and ask for directions.",
+        "tr": "Yalnızca yemek siparişi vermeye ve yol sormaya yetecek kadar yarım yamalak Japoncam var.",
+        "highlight": "smattering"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Dil bilgisini abartmadan, gerçekçi ve etkileyici biçimde anlatmayı sağlar.",
+      "ieltsHow": "Speaking Part 1'de bildiğin dilleri anlatırken ve Reading'de kişisel anlatılarda geçer.",
+      "usageNote": "Bir konu ya da dil hakkında az miktarda, yüzeysel bilgi sahibi olmayı anlatan isimdir; genellikle «a smattering of + isim» kalıbıyla kullanılır ve bilginin yetersizliğini ima eder.",
+      "usageExamples": [
+        "a smattering of Japanese",
+        "a smattering of knowledge",
+        "only a smattering"
+      ],
+      "synonyms": [
+        {
+          "word": "rudiments",
+          "tr": "temel bilgiler, ilk esaslar"
+        },
+        {
+          "word": "basics",
+          "tr": "temel bilgiler"
+        },
+        {
+          "word": "nodding acquaintance",
+          "tr": "yüzeysel bilgi"
+        },
+        {
+          "word": "slight knowledge",
+          "tr": "az miktarda bilgi"
+        },
+        {
+          "word": "smidgen",
+          "tr": "minicik miktar"
+        }
+      ],
+      "caution": "«Smattering» bir dil ya da konuda yarım yamalak ama iş görebilecek kadar az bir bilgiyi anlatır. «Basics» daha nötr biçimde temel bilgileri belirtir ve yetersizlik ima etmez; «rudiments» ise resmi bir tonda ilk esasları vurgular. Bir dilde birkaç kelime ve temel kalıptan ibaret olduğunu alçakgönüllü biçimde söylerken «a smattering of» çok doğal ve yerleşik bir ifadedir.",
+      "ieltsExample": "After a month of evening classes, he had only a smattering of Portuguese, enough to greet locals politely."
+    },
+    {
+      "id": "gurgle",
+      "word": "gurgle",
+      "pos": "FİİL",
+      "trMeaning": "agulamak, mutlu sesler çıkarmak",
+      "trExplanation": "Bebeklerin boğazlarının arkasından mutlu ve yumuşak sesler çıkarmasıdır.",
+      "enDefinition": "to make happy, soft sounds in the back of the throat, especially babies",
+      "example": {
+        "en": "The baby gurgled happily when her mother leaned over the cot.",
+        "tr": "Annesi beşiğin üzerine eğildiğinde bebek mutlu mutlu aguladı.",
+        "highlight": "gurgled"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Bebeklerin dil öncesi iletişimini betimleyen ses yansımalı, canlı bir fiildir.",
+      "ieltsHow": "Reading'de dil gelişimi metinlerinde ve Speaking'de bebeklik anılarını anlatırken karşına çıkar.",
+      "usageNote": "Özellikle bebeklerin mutlulukla boğazlarının derinliklerinden yumuşak sesler çıkarmasını anlatan betimleyici bir fiildir; «gurgle happily» ve «the baby gurgled» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "gurgle happily",
+        "the baby gurgled",
+        "gurgle with delight"
+      ],
+      "synonyms": [
+        {
+          "word": "coo",
+          "tr": "agulamak, gu-gu yapmak"
+        },
+        {
+          "word": "babble",
+          "tr": "anlamsız heceler çıkarmak"
+        },
+        {
+          "word": "burble",
+          "tr": "mırıldanır gibi ses çıkarmak"
+        },
+        {
+          "word": "chuckle",
+          "tr": "kıkırdamak, neşeyle gülmek"
+        },
+        {
+          "word": "murmur",
+          "tr": "alçak sesle mırıldanmak"
+        }
+      ],
+      "caution": "«Gurgle» bebeklerin boğazdan gelen yumuşak ve neşeli sesleri için kullanılır; «coo» ise daha çok bebeğin kısa, gırtlaktan gelen 'gu' seslerini belirtir. «Babble» daha uzun ve anlamsız hece dizilerini anlatır, «murmur» ise alçak ve sürekli bir mırıltıdır. Bir bebeğin keyifli, yumuşak boğaz seslerini betimlerken «gurgle» en canlı fiildir.",
+      "ieltsExample": "The baby gurgled happily in her grandmother's arms, clearly enjoying the attention."
+    },
+    {
+      "id": "cling",
+      "word": "cling",
+      "pos": "FİİL",
+      "trMeaning": "sımsıkı sarılmak, yapışmak",
+      "trExplanation": "Bir kişiye veya nesneye bırakmayacak biçimde sıkıca sarılmaktır.",
+      "enDefinition": "to hold onto someone or something very tightly and refuse to let go",
+      "example": {
+        "en": "Young monkeys cling to their mothers' fur for safety and warmth.",
+        "tr": "Yavru maymunlar güvenlik ve sıcaklık için annelerinin tüylerine sımsıkı sarılır.",
+        "highlight": "cling"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Fiziksel bağlılığı ve duygusal bağı anlatan güçlü bir fiildir.",
+      "ieltsHow": "Reading'de hayvan davranışı metinlerinde ve Speaking'de bir anıyı anlatırken kullanılabilir.",
+      "usageNote": "Birine ya da bir şeye çok sıkı tutunup bırakmamak anlamındadır; genellikle «cling to» edatıyla kullanılır ve hem fiziksel tutunmayı hem de duygusal bağlılığı anlatır.",
+      "usageExamples": [
+        "cling to one's mother",
+        "cling tightly",
+        "cling to the past"
+      ],
+      "synonyms": [
+        {
+          "word": "hold on",
+          "tr": "sıkıca tutunmak"
+        },
+        {
+          "word": "clutch",
+          "tr": "sıkıca kavramak"
+        },
+        {
+          "word": "grip",
+          "tr": "elle kavramak"
+        },
+        {
+          "word": "hang on",
+          "tr": "asılı kalmak"
+        },
+        {
+          "word": "stick to",
+          "tr": "yapışıp kalmak"
+        }
+      ],
+      "caution": "«Cling» sıkıca tutunmayı ve bırakmama çabasını, çoğu zaman korku ya da bağımlılık tonuyla anlatır. «Hold» ve «grip» daha nötr fiziksel kavramayı belirtir, «stick to» ise bir yüzeye yapışmayı ya da bir kurala bağlı kalmayı anlatır. Korunma ihtiyacıyla birine sımsıkı sarılmayı ya da mecazen geçmişe saplanıp kalmayı betimlerken «cling» en anlamlı fiildir.",
+      "ieltsExample": "Young monkeys cling to their mothers' fur whenever the group moves through the forest."
+    },
+    {
+      "id": "soothe",
+      "word": "soothe",
+      "pos": "FİİL",
+      "trMeaning": "sakinleştirmek, yatıştırmak",
+      "trExplanation": "Birini veya bir şeyi daha sakin, huzurlu ve rahat hâle getirmektir.",
+      "enDefinition": "to make someone calmer, less upset or more relaxed",
+      "example": {
+        "en": "Mothers often use a soft, rhythmic voice to soothe a crying baby.",
+        "tr": "Anneler genellikle ağlayan bir bebeği sakinleştirmek için yumuşak, ritmik bir ses kullanır.",
+        "highlight": "soothe"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Rahatlatıcı iletişimi ve bakımı betimleyen yumuşak ama etkili bir fiildir.",
+      "ieltsHow": "Reading'de ebeveynlik ve sağlık metinlerinde ve Speaking'de iletişim yöntemlerini anlatırken geçer.",
+      "usageNote": "Birini sakinleştirmek, yatıştırmak anlamında kullanılan nazik bir fiildir; sıklıkla «soothe a crying baby», «soothe someone's nerves» ve «soothe anxiety» kalıplarıyla geçer.",
+      "usageExamples": [
+        "soothe a crying baby",
+        "soothe someone's nerves",
+        "soothe anxiety"
+      ],
+      "synonyms": [
+        {
+          "word": "calm",
+          "tr": "sakinleştirmek, yatıştırmak"
+        },
+        {
+          "word": "comfort",
+          "tr": "teselli etmek, rahatlatmak"
+        },
+        {
+          "word": "pacify",
+          "tr": "yatıştırmak, sakinleştirmek"
+        },
+        {
+          "word": "reassure",
+          "tr": "güven verip rahatlatmak"
+        },
+        {
+          "word": "quiet",
+          "tr": "susturmak, huzura kavuşturmak"
+        }
+      ],
+      "caution": "«Soothe» yumuşak bir ses, dokunuş ya da müzikle acıyı veya huzursuzluğu hafifletmeyi anlatır. «Comfort» daha çok üzüntülü birine moral ve teselli vermeyi belirtir, «reassure» ise endişesini gidererek güven vermeye odaklanır. Ağlayan bir bebeği ya da gergin birini yumuşak bir biçimde yatıştırmayı betimlerken «soothe» en uygun ve duyusal fiildir.",
+      "ieltsExample": "Parents often sing soft lullabies to soothe a restless child at bedtime."
+    },
+    {
+      "id": "primate",
+      "word": "primate",
+      "pos": "İSİM",
+      "trMeaning": "primat, maymun ve insansı grubundan memeli",
+      "trExplanation": "İnsanları, maymunları ve benzerlerini içeren memeli hayvan grubunun herhangi bir üyesidir.",
+      "enDefinition": "any member of the group of mammals that includes humans, apes and monkeys",
+      "example": {
+        "en": "Chimpanzees are highly social primates that live in complex groups.",
+        "tr": "Şempanzeler, karmaşık gruplar içinde yaşayan son derece sosyal primatlardır.",
+        "highlight": "primates"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Evrim ve hayvan davranışı pasajlarında sık geçen temel bir biyoloji terimidir.",
+      "ieltsHow": "Reading'de primat araştırmaları metinlerinde ve Listening'de biyoloji derslerinde karşına çıkar.",
+      "usageNote": "İnsan, maymun ve maymunsuları içeren memeli takımının herhangi bir üyesini anlatan biyoloji terimidir; «non-human primates», «social primates» ve «primate species» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "non-human primates",
+        "social primates",
+        "primate species"
+      ],
+      "synonyms": [
+        {
+          "word": "ape",
+          "tr": "insansı maymun"
+        },
+        {
+          "word": "monkey",
+          "tr": "kuyruklu maymun"
+        },
+        {
+          "word": "anthropoid",
+          "tr": "insansı, antropoit"
+        },
+        {
+          "word": "simian",
+          "tr": "maymunsu, maymun gibi"
+        },
+        {
+          "word": "hominid",
+          "tr": "hominid, insansı"
+        }
+      ],
+      "caution": "«Primate» bilimsel olarak insanları, maymunları ve maymunsuları kapsayan geniş takımın adıdır. «Ape» kuyruksuz iri maymunları (şempanze, goril, orangutan) anlatır, «monkey» ise kuyruklu maymunları ve daha dar bir grubu kapsar. Bilimsel bir metinde insanın da dâhil olduğu tüm takımı kastederken «primate» en doğru ve kapsayıcı terimdir.",
+      "ieltsExample": "Chimpanzees and humans are both primates that rely heavily on social learning for survival."
+    },
+    {
+      "id": "nomadic",
+      "word": "nomadic",
+      "pos": "SIFAT",
+      "trMeaning": "göçebe, sürekli yer değiştiren",
+      "trExplanation": "Aynı yerde uzun süre kalmayıp sürekli bir yerden başka bir yere göç eden kişi veya topluluktur.",
+      "enDefinition": "moving from place to place regularly rather than settling in one area",
+      "example": {
+        "en": "Nomadic tribes in the desert follow their animals to find fresh water and grass.",
+        "tr": "Çöldeki göçebe kabileler, taze su ve ot bulmak için hayvanlarının peşinden gider.",
+        "highlight": "Nomadic"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Göç, tarih ve yaşam biçimleri konulu metinlerde kullanılan akademik bir sıfattır.",
+      "ieltsHow": "Reading'de antropoloji metinlerinde ve Writing'de göçebe yaşamı tartışırken geçer.",
+      "usageNote": "Yerleşik bir düzene geçmeden, düzenli olarak bir yerden başka bir yere göç eden yaşam biçimini anlatan sıfattır; «nomadic tribes», «nomadic lifestyle» ve «nomadic herders» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "nomadic tribes",
+        "a nomadic lifestyle",
+        "nomadic herders"
+      ],
+      "synonyms": [
+        {
+          "word": "wandering",
+          "tr": "göçebe, dolaşan"
+        },
+        {
+          "word": "itinerant",
+          "tr": "seyyar, yer değiştiren"
+        },
+        {
+          "word": "migratory",
+          "tr": "göç eden, göçmen"
+        },
+        {
+          "word": "roving",
+          "tr": "gezici, dolaşan"
+        },
+        {
+          "word": "mobile",
+          "tr": "hareketli, yer değiştiren"
+        }
+      ],
+      "caution": "«Nomadic» grupların ya da toplulukların hayvanlarını otlatmak gibi bir geçim biçimiyle düzenli olarak yer değiştirmesini anlatır. «Migratory» daha çok mevsimsel hayvan göçlerini veya kuş göçlerini belirtir, «itinerant» ise iş için yer değiştiren bireyleri (seyyar satıcı, gezici işçi) anlatır. Bir topluluğun yerleşik olmayan yaşam biçimini betimlerken «nomadic» en yerleşik ve kültürel terimdir.",
+      "ieltsExample": "Nomadic communities in the region move their herds several times a year in search of fresh pasture."
+    },
+    {
+      "id": "maiden",
+      "word": "maiden",
+      "pos": "İSİM",
+      "trMeaning": "genç kız, evlenmemiş genç kadın",
+      "trExplanation": "Genç ya da evlenmemiş bir kadını ifade eden, daha çok eski metinlerde geçen kelimedir.",
+      "enDefinition": "a young girl or an unmarried young woman, used especially in older texts",
+      "example": {
+        "en": "In the old legend, a brave maiden saves her village from the sea monster.",
+        "tr": "Eski efsanede cesur bir genç kız, köyünü deniz canavarından kurtarır.",
+        "highlight": "maiden"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Edebi ve tarihi metinlerde sık geçen, okuma anlamayı kolaylaştıran edebi bir kelimedir.",
+      "ieltsHow": "Reading'de hikâye ve efsane metinlerinde ve Speaking'de bir efsaneyi özetlerken karşına çıkar.",
+      "usageNote": "Eski metinlerde veya edebi anlatılarda genç, evlenmemiş kızı anlatan arkaik bir isimdir; günümüz günlük dilinde kullanılmaz. Sıfat olarak «maiden voyage» gibi kalıplarda 'ilk' anlamına gelir.",
+      "usageExamples": [
+        "a fair maiden",
+        "the maiden's rescue",
+        "the brave maiden"
+      ],
+      "synonyms": [
+        {
+          "word": "young woman",
+          "tr": "genç kadın"
+        },
+        {
+          "word": "girl",
+          "tr": "genç kız"
+        },
+        {
+          "word": "damsel",
+          "tr": "edebi: genç kız"
+        },
+        {
+          "word": "lass",
+          "tr": "edebi: genç kız"
+        },
+        {
+          "word": "virgin",
+          "tr": "bakire, el değmemiş"
+        }
+      ],
+      "caution": "«Maiden» bugün yalnızca masallarda, efsanelerde ya da tarihi metinlerde karşılaşılan arkaik ve edebi bir kelimedir. «Young woman» günümüzün nötr ve standart ifadesidir; «damsel» ise yine edebi ama daha çok 'başı dertte olan kız' kalıbıyla yaşayan bir sözcüktür. Modern bir metinde bir genç kızdan söz ederken «maiden» kullanmak yapay ve çağdışı kaçar; bunu ancak bilinçli bir masal ya da tarihsel üslup yaratmak istediğinde tercih etmelisin.",
+      "ieltsExample": "In the medieval legend, a fearless maiden defends her village against a monstrous sea creature."
+    }
+  ]
+}

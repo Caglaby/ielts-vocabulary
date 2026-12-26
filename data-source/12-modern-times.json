@@ -1,0 +1,1758 @@
+{
+  "lesson": 12,
+  "id": "modern-times",
+  "title": "Modern Times",
+  "description": "Essential vocabulary for discussing globalization, society, economy and modern trends in IELTS.",
+  "words": [
+    {
+      "id": "brand",
+      "word": "brand",
+      "pos": "İSİM",
+      "trMeaning": "Marka, ticari ad",
+      "trExplanation": "Belirli bir şirketin ürettiği ürünün tanınmış ticari adı.",
+      "enDefinition": "A product line or name that identifies the goods of a particular company.",
+      "example": {
+        "en": "Consumers often pay more for a well-known brand.",
+        "tr": "Tüketiciler genellikle tanınmış bir marka için daha fazla ödeme yapar.",
+        "highlight": "brand"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Tüketim ve reklam konulu sorularda sık geçen bu isim, konuya uygun sözcük kullanımı sağlar.",
+      "ieltsHow": "Writing Task 2'de reklam ve tüketici davranışını tartışırken, Speaking Part 3'te alışveriş hakkında konuşurken kullanılabilir.",
+      "usageNote": "Belirli bir şirketin ürününü tanıtan ticari ad anlamında sayılabilir bir isimdir: «a well-known brand», «brand loyalty», «brand image». Pazarlama, tüketim ve reklam metinlerinde sık geçer.",
+      "usageExamples": [
+        "a well-known brand",
+        "brand loyalty",
+        "brand image"
+      ],
+      "synonyms": [
+        {
+          "word": "trademark",
+          "tr": "tescil edilmiş marka"
+        },
+        {
+          "word": "label",
+          "tr": "moda evi etiketi"
+        },
+        {
+          "word": "make",
+          "tr": "yapımcı marka"
+        },
+        {
+          "word": "brand name",
+          "tr": "markanın ticari adı"
+        },
+        {
+          "word": "logo",
+          "tr": "görsel marka amblemi"
+        }
+      ],
+      "caution": "«Logo» markanın yalnızca görsel simgesidir; «brand» ise adı, imajı ve ürün çizgisiyle birlikte bütün kimliği kapsar. «Trademark» hukuken tescil edilmiş işareti belirtir; tüketiciye yönelik genel pazarlama dilinde «brand» daha geniş ve yaygındır.",
+      "ieltsExample": "Advertisers often associate a brand with status in order to justify higher prices."
+    },
+    {
+      "id": "demographics",
+      "word": "demographics",
+      "pos": "İSİM",
+      "trMeaning": "Demografik veriler",
+      "trExplanation": "Bir nüfusun ve içindeki grupların yaş, cinsiyet gibi istatistiksel özellikleri.",
+      "enDefinition": "Statistical information about the structure of a population, such as age and income groups.",
+      "example": {
+        "en": "The survey collects demographics such as age, income and education level.",
+        "tr": "Anket yaş, gelir ve eğitim düzeyi gibi demografik veriler toplar.",
+        "highlight": "demographics"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Nüfus verilerini akademik dille ifade etmeyi sağlayarak veri anlatımında sözcük puanını artırır.",
+      "ieltsHow": "Writing Task 1'de nüfus grafiklerini anlatırken ve Reading'de toplum ve pazarlama metinlerinde geçer.",
+      "usageNote": "Bir nüfusun yaş, cinsiyet, gelir gibi istatistiksel yapısını anlatan çoğul isimdir: «collect/examine demographics», «changing demographics». Tekil «demographic» daha çok bir yaş grubunu ya da istatistiksel özelliği belirtir.",
+      "usageExamples": [
+        "changing demographics",
+        "target audience demographics",
+        "survey demographics"
+      ],
+      "synonyms": [
+        {
+          "word": "population statistics",
+          "tr": "nüfus istatistikleri"
+        },
+        {
+          "word": "demographic data",
+          "tr": "demografik veriler"
+        },
+        {
+          "word": "population profile",
+          "tr": "nüfus profili"
+        },
+        {
+          "word": "census data",
+          "tr": "nüfus sayımı verileri"
+        },
+        {
+          "word": "demographic profile",
+          "tr": "demografik yapı profili"
+        }
+      ],
+      "caution": "«Census data» yalnızca resmi nüfus sayımından elde edilen verileri belirtir; «demographics» ise anket, araştırma ya da pazarlama verileri dâhil her kaynaktan gelen nüfus yapısı bilgisini kapsar. «Population» nüfusun kendisini anlatır, yapısal istatistiklerini değil; bu istatistiksel yönü vurgulamak için «demographics» tercih edilir.",
+      "ieltsExample": "The demographics of rural towns are changing rapidly as young people move to cities."
+    },
+    {
+      "id": "globalization",
+      "word": "globalization",
+      "pos": "İSİM",
+      "trMeaning": "Küreselleşme, küresel bütünleşme",
+      "trExplanation": "Ülkeler arasında ekonomik, kültürel ve siyasi ilişkilerin giderek yakınlaşması.",
+      "enDefinition": "The growing connection of countries through shared trade, culture and politics.",
+      "example": {
+        "en": "Globalization has made it easier for small businesses to sell abroad.",
+        "tr": "Küreselleşme, küçük işletmelerin yurt dışına satış yapmasını kolaylaştırdı.",
+        "highlight": "Globalization"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Küresel konularda yüksek düzeyli bir alan sözcüğü olarak yazma ve konuşmada sözcük puanını yükseltir.",
+      "ieltsHow": "Writing Task 2'de ekonomi ve kültür konulu kompozisyonlarda ve Speaking Part 3'te tartışmalarda sık kullanılır.",
+      "usageNote": "Ülkeler arasındaki ekonomik, kültürel ve siyasi bütünleşmeyi anlatan kütlesel bir isimdir: «the effects/process of globalization», «economic globalization». Genellikle tanımlıksız kullanılır ve tartışmalı bir kavram olarak eleştirel ya da olumlu bağlamlarda geçer.",
+      "usageExamples": [
+        "the impact of globalization",
+        "economic globalization",
+        "driving globalization"
+      ],
+      "synonyms": [
+        {
+          "word": "global integration",
+          "tr": "küresel bütünleşme"
+        },
+        {
+          "word": "worldwide interconnection",
+          "tr": "dünya çapında bağlantılılık"
+        },
+        {
+          "word": "internationalization",
+          "tr": "uluslararasılaşma süreci"
+        },
+        {
+          "word": "global interdependence",
+          "tr": "küresel karşılıklı bağımlılık"
+        },
+        {
+          "word": "worldwide integration",
+          "tr": "dünya çapında bütünleşme"
+        }
+      ],
+      "caution": "«Internationalization» genellikle tek bir kurum ya da şirketin uluslararası alana açılmasını anlatır; «globalization» ise ülkeler ve toplumlar düzeyinde çok yönlü bir bütünleşmeyi kapsar. «Global integration» daha çok ekonomik boyutu vurgular; kültürel ve siyasi boyutları da içeren genel süreç için «globalization» daha kapsamlıdır.",
+      "ieltsExample": "Critics argue that globalization has widened the gap between rich and poor nations."
+    },
+    {
+      "id": "hindsight",
+      "word": "hindsight",
+      "pos": "İSİM",
+      "trMeaning": "Sonradan anlama, geçmişe bakış",
+      "trExplanation": "Bir olayın gerçek niteliğini ancak o olduktan sonra anlayabilme.",
+      "enDefinition": "The ability to understand an event only after it has already taken place.",
+      "example": {
+        "en": "With hindsight, we can see that the decision was a mistake.",
+        "tr": "Sonradan bakınca kararın bir hata olduğunu görebiliyoruz.",
+        "highlight": "hindsight"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Geçmişe dönüp değerlendirmeyi anlatan bu isim, yorum gerektiren sorularda doğal bir akademik ifade sağlar.",
+      "ieltsHow": "Speaking Part 3'te kararları değerlendirirken ve Writing Task 2'de geçmiş uygulamaları tartışırken kullanılabilir.",
+      "usageNote": "Genellikle «with hindsight», «in hindsight» ve «the benefit of hindsight» kalıplarında kullanılan kütlesel bir isimdir. Olay olduktan sonra kazanılan anlayışı anlatır ve çoğunlukla bir değerlendirme ya da pişmanlık cümlesinde geçer.",
+      "usageExamples": [
+        "with hindsight",
+        "in hindsight",
+        "the benefit of hindsight"
+      ],
+      "synonyms": [
+        {
+          "word": "retrospect",
+          "tr": "geriye dönük bakış"
+        },
+        {
+          "word": "looking back",
+          "tr": "geriye bakınca"
+        },
+        {
+          "word": "after-the-fact understanding",
+          "tr": "olay sonrası anlayış"
+        },
+        {
+          "word": "20/20 vision",
+          "tr": "geriye dönük kusursuz görüş"
+        },
+        {
+          "word": "post-hoc insight",
+          "tr": "olay sonrası içgörü"
+        }
+      ],
+      "caution": "«Retrospect» en yakın eş anlamlıdır ve «in retrospect» kalıbıyla «hindsight» ile sıklıkla birbirinin yerine kullanılır; ancak «hindsight» bilgi ve anlayışın sonradan edinildiğini daha açık vurgular. «Looking back» daha günlük ve sözlü bir ifadedir; akademik bir değerlendirmede «with hindsight» daha resmi durur.",
+      "ieltsExample": "With hindsight, many economists admit that they underestimated the risk of a housing crash."
+    },
+    {
+      "id": "icon",
+      "word": "icon",
+      "pos": "İSİM",
+      "trMeaning": "Simge, ikon",
+      "trExplanation": "Bir grubu ya da dönemi temsil eden, saygı duyulan kişi veya şey.",
+      "enDefinition": "A widely admired person or object that symbolizes a culture, era or field.",
+      "example": {
+        "en": "The singer became an icon of youth culture in the 1970s.",
+        "tr": "Şarkıcı 1970'lerde gençlik kültürünün bir simgesi hâline geldi.",
+        "highlight": "icon"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Kültürel simgeleri tanımlamayı sağlayarak konuşma ve yazmada etkili bir sözcük kullanımı sunar.",
+      "ieltsHow": "Speaking Part 2'de önemli bir kişiyi anlatırken ve Reading'de kültür ve sanat metinlerinde geçer.",
+      "usageNote": "Bir grubu, dönemi ya da alanı simgeleyen saygı duyulan kişi ya da nesne anlamında sayılabilir bir isimdir: «a cultural/fashion icon», «an icon of something». Teknoloji bağlamında «simge» anlamı da vardır.",
+      "usageExamples": [
+        "a cultural icon",
+        "a fashion icon",
+        "an icon of the era"
+      ],
+      "synonyms": [
+        {
+          "word": "symbol",
+          "tr": "genel simge"
+        },
+        {
+          "word": "emblem",
+          "tr": "arma, amblem"
+        },
+        {
+          "word": "idol",
+          "tr": "tapınırcasına sevilen kişi"
+        },
+        {
+          "word": "legend",
+          "tr": "efsanevi ünlü kişi"
+        },
+        {
+          "word": "embodiment",
+          "tr": "vücut bulmuş örnek"
+        }
+      ],
+      "caution": "«Symbol» çok genel bir simge ifadesidir ve kişi olmayan işaretler için de kullanılır; «icon» ise kültürel bir dönemi temsil eden saygı duyulan kişi ya da nesneyi belirtir. «Idol» hayranlık ve tapınma tonu taşır; «legend» ise ün ve başarı vurgusu yapar, simgesel temsil yönü zayıftır.",
+      "ieltsExample": "Her minimalist designs made her an icon of twentieth-century architecture."
+    },
+    {
+      "id": "identity",
+      "word": "identity",
+      "pos": "İSİM",
+      "trMeaning": "Kimlik, benlik",
+      "trExplanation": "Bir kişinin veya şeyin kim ya da ne olduğunu belirleyen özellikler.",
+      "enDefinition": "The qualities, beliefs and features that distinguish a person, group or thing.",
+      "example": {
+        "en": "Language plays a central role in shaping national identity.",
+        "tr": "Dil, ulusal kimliğin şekillenmesinde merkezi bir rol oynar.",
+        "highlight": "identity"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Kültür ve aidiyet konularında merkezi bir kavram olarak yazma ve konuşmada derinlik kazandırır.",
+      "ieltsHow": "Writing Task 2'de kültür ve küreselleşme kompozisyonlarında ve Speaking Part 3'te kimlik tartışmalarında kullanılır.",
+      "usageNote": "Bir kişi ya da grubun kendisini tanımlayan özelliklerini anlatan sayılabilir ya da sayılamaz isimdir: «national/cultural identity», «a sense of identity». Sosyoloji, kültür ve psikoloji metinlerinde merkezi bir terimdir.",
+      "usageExamples": [
+        "national identity",
+        "cultural identity",
+        "a strong sense of identity"
+      ],
+      "synonyms": [
+        {
+          "word": "sense of self",
+          "tr": "benlik duygusu"
+        },
+        {
+          "word": "individuality",
+          "tr": "bireysel özgünlük"
+        },
+        {
+          "word": "selfhood",
+          "tr": "kişisel benlik"
+        },
+        {
+          "word": "character",
+          "tr": "ahlaki karakter"
+        },
+        {
+          "word": "distinctiveness",
+          "tr": "ayırt edici özgünlük"
+        }
+      ],
+      "caution": "«Individuality» bir kişiyi diğerlerinden ayıran bireysel özellikleri vurgular; «identity» ise hem bireysel hem kolektif düzeyde kim olduğunu belirleyen aidiyet ve özellikler bütünüdür. «Character» daha çok ahlaki ya da kişisel nitelikleri anlatır; ulusal ya da kültürel aidiyetten söz ederken «identity» daha doğru terimdir.",
+      "ieltsExample": "Preserving local languages is essential for maintaining a community's cultural identity."
+    },
+    {
+      "id": "implication",
+      "word": "implication",
+      "pos": "İSİM",
+      "trMeaning": "Muhtemel sonuç, yansıma",
+      "trExplanation": "Bir şeyin yol açması beklenen dolaylı sonuç veya etki.",
+      "enDefinition": "A likely future result or effect of an action, decision or event.",
+      "example": {
+        "en": "The new tax law has serious implications for small businesses.",
+        "tr": "Yeni vergi yasasının küçük işletmeler için ciddi sonuçları var.",
+        "highlight": "implications"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Olası sonuçları akademik dille ifade ederek yazmada üst düzey sözcük kullanımı sağlar.",
+      "ieltsHow": "Writing Task 2'de bir politikanın sonuçlarını tartışırken ve Reading'de bilimsel metinlerde geçer.",
+      "usageNote": "Genellikle çoğul «implications for» kalıbıyla kullanılır: «have serious implications for», «the implications of a policy». Bir karar ya da gelişmenin gelecekteki olası sonuçlarını anlatan resmi bir isimdir.",
+      "usageExamples": [
+        "serious implications for",
+        "far-reaching implications",
+        "policy implications"
+      ],
+      "synonyms": [
+        {
+          "word": "consequence",
+          "tr": "doğrudan sonuç"
+        },
+        {
+          "word": "ramification",
+          "tr": "dolaylı sonuç, yansıma"
+        },
+        {
+          "word": "repercussion",
+          "tr": "olumsuz yankı"
+        },
+        {
+          "word": "effect",
+          "tr": "ortaya çıkan etki"
+        },
+        {
+          "word": "outcome",
+          "tr": "nihai sonuç"
+        }
+      ],
+      "caution": "«Consequence» ve «effect» doğrudan ve çoğu zaman şimdiki ya da geçmişteki bir sonucu anlatır; «implication» ise henüz gerçekleşmemiş, bir karardan çıkarsanan olası sonuçlara işaret eder. «Repercussion» çoğunlukla olumsuz ve gecikmeli yankıları vurgular; politika ve kararların geniş kapsamlı etkilerini tartışırken «implication» daha tarafsızdır.",
+      "ieltsExample": "The rapid ageing of the population has profound implications for pension systems."
+    },
+    {
+      "id": "joint-venture",
+      "word": "joint venture",
+      "pos": "İSİM",
+      "trMeaning": "Ortak girişim",
+      "trExplanation": "İki veya daha fazla kişi ya da şirketin birlikte yürüttüğü iş.",
+      "enDefinition": "A business project created and run together by two or more companies or people.",
+      "example": {
+        "en": "The two airlines formed a joint venture to share maintenance costs.",
+        "tr": "İki havayolu şirketi bakım maliyetlerini paylaşmak için bir ortak girişim kurdu.",
+        "highlight": "joint venture"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "İş dünyası konulu sorularda doğru terimi kullanarak konu sözcüğü bilginizi gösterir.",
+      "ieltsHow": "Reading'de ekonomi metinlerinde ve Writing Task 2'de iş birliği konulu kompozisyonlarda geçer.",
+      "usageNote": "İki ya da daha fazla tarafın birlikte kurduğu ortak iş anlamında sayılabilir bir isim tamlamasıdır: «form/enter into a joint venture», «a joint venture between». İş ve ekonomi metinlerinde resmi bir terimdir.",
+      "usageExamples": [
+        "form a joint venture",
+        "enter into a joint venture",
+        "a joint venture between"
+      ],
+      "synonyms": [
+        {
+          "word": "partnership",
+          "tr": "genel ortaklık"
+        },
+        {
+          "word": "strategic alliance",
+          "tr": "stratejik ittifak"
+        },
+        {
+          "word": "consortium",
+          "tr": "çok taraflı konsorsiyum"
+        },
+        {
+          "word": "collaboration",
+          "tr": "ortak iş birliği"
+        },
+        {
+          "word": "business alliance",
+          "tr": "ticari ittifak"
+        }
+      ],
+      "caution": "«Partnership» daha genel bir ortaklık biçimidir ve hukuki bir şirket yapısını da belirtir; «joint venture» ise iki tarafın belirli bir proje için birlikte kurduğu geçici ya da sınırlı ortak girişimi vurgular. «Consortium» çoğunlukla daha büyük ve çok taraflı yapılar için kullanılır; «collaboration» ise ortak şirket kurmayı gerektirmeyen iş birliğini anlatır.",
+      "ieltsExample": "The two technology firms established a joint venture to develop electric vehicle batteries."
+    },
+    {
+      "id": "monopoly",
+      "word": "monopoly",
+      "pos": "İSİM",
+      "trMeaning": "Tekel, piyasa hâkimiyeti",
+      "trExplanation": "Bir mal veya hizmetin arz ve ticaretinin tek bir kişi ya da şirketin elinde olması.",
+      "enDefinition": "Complete control over the supply or trade of a product or service by one company.",
+      "example": {
+        "en": "Critics argue that the company holds a near monopoly on online search.",
+        "tr": "Eleştirmenler, şirketin çevrimiçi aramada neredeyse tekel konumunda olduğunu savunuyor.",
+        "highlight": "monopoly"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Piyasa gücünü anlatan bu ekonomi terimi, tartışma sorularında güçlü bir sözcük kullanımı sağlar.",
+      "ieltsHow": "Writing Task 2'de büyük şirketler ve rekabet konularında, Reading'de ekonomi metinlerinde kullanılabilir.",
+      "usageNote": "Bir mal ya da hizmetin arzının tek bir şirketin elinde olması anlamında sayılabilir bir isimdir: «hold/have a monopoly on», «a near monopoly». Ekonomi ve rekabet hukuku metinlerinde eleştirel bir tonda geçer.",
+      "usageExamples": [
+        "hold a monopoly on",
+        "a near monopoly",
+        "break up a monopoly"
+      ],
+      "synonyms": [
+        {
+          "word": "exclusive control",
+          "tr": "tek elden denetim"
+        },
+        {
+          "word": "market dominance",
+          "tr": "piyasa hâkimiyeti"
+        },
+        {
+          "word": "cartel",
+          "tr": "fiyat anlaşmalı kartel"
+        },
+        {
+          "word": "trust",
+          "tr": "tekelci tröst yapı"
+        },
+        {
+          "word": "corner",
+          "tr": "tekel ele geçirme"
+        }
+      ],
+      "caution": "«Cartel» birden fazla şirketin fiyat ve üretimi birlikte kontrol ettiği anlaşmadır; «monopoly» ise gücün tek bir şirkette toplandığı durumu anlatır. «Market dominance» tekel kadar mutlak olmayan, baskın konumu belirtir; yasaların yasakladığı tam tekelden söz ederken «monopoly» en kesin terimdir.",
+      "ieltsExample": "Without strict regulation, a single platform could easily gain a monopoly over online retail."
+    },
+    {
+      "id": "modernization",
+      "word": "modernization",
+      "pos": "İSİM",
+      "trMeaning": "Modernleşme, çağdaşlaşma",
+      "trExplanation": "Bir şeyin modern ihtiyaç ve alışkanlıklara uyarlanma süreci.",
+      "enDefinition": "The process of updating something to meet current needs, technology or habits.",
+      "example": {
+        "en": "The modernization of the railway network reduced travel times significantly.",
+        "tr": "Demiryolu ağının modernleşmesi seyahat sürelerini önemli ölçüde kısalttı.",
+        "highlight": "modernization"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Toplumsal gelişimi akademik dille anlatarak yazma ve konuşmada sözcük puanını yükseltir.",
+      "ieltsHow": "Writing Task 2'de kalkınma ve teknoloji kompozisyonlarında ve Reading'de tarih metinlerinde geçer.",
+      "usageNote": "Bir şeyin güncel ihtiyaç ve teknolojiye uyarlanma sürecini anlatan kütlesel bir isimdir: «the modernization of», «economic modernization». Resmi, tarihsel ve politik metinlerde sık geçer.",
+      "usageExamples": [
+        "rapid modernization",
+        "economic modernization",
+        "the modernization of industry"
+      ],
+      "synonyms": [
+        {
+          "word": "upgrading",
+          "tr": "teknik yükseltme"
+        },
+        {
+          "word": "updating",
+          "tr": "güncelleme yapma"
+        },
+        {
+          "word": "renewal",
+          "tr": "yenileme süreci"
+        },
+        {
+          "word": "renovation",
+          "tr": "bina onarımı"
+        },
+        {
+          "word": "technological advancement",
+          "tr": "teknolojik ilerleme"
+        }
+      ],
+      "caution": "«Renovation» daha çok binaların fiziksel onarımı ve yenilenmesi için kullanılır; «modernization» ise sistem, kurum ya da toplumun çağdaş gereksinimlere uyarlanmasını kapsar. «Upgrading» yazılım ya da donanım gibi teknik yükseltmeleri vurgular; toplumsal ve ekonomik dönüşümden söz ederken «modernization» daha geniştir.",
+      "ieltsExample": "The modernization of agriculture has reduced manual labour but increased energy consumption."
+    },
+    {
+      "id": "multiculturalism",
+      "word": "multiculturalism",
+      "pos": "İSİM",
+      "trMeaning": "Çok kültürlülük",
+      "trExplanation": "Bir toplumdaki farklı kültürlerin hepsine önem verilmesi gerektiği görüşü.",
+      "enDefinition": "The idea that all cultures within a society deserve equal recognition and respect.",
+      "example": {
+        "en": "Multiculturalism enriches a city by exposing residents to diverse traditions.",
+        "tr": "Çok kültürlülük, sakinleri farklı geleneklerle tanıştırarak bir şehri zenginleştirir.",
+        "highlight": "Multiculturalism"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Çok kültürlü toplum tartışmalarında merkezi bir kavram olarak sözcük bilginizi gösterir.",
+      "ieltsHow": "Writing Task 2'de göç ve kültür konularında ve Speaking Part 3'te toplumsal çeşitlilik tartışmalarında kullanılır.",
+      "usageNote": "Bir toplumda farklı kültürlerin eşit tanınması ve saygı görmesi gerektiğini savunan görüşü anlatan kütlesel bir isimdir: «a policy of multiculturalism», «multiculturalism promotes...». Siyaset, sosyoloji ve göç metinlerinde geçer.",
+      "usageExamples": [
+        "a policy of multiculturalism",
+        "the rise of multiculturalism",
+        "multiculturalism promotes tolerance"
+      ],
+      "synonyms": [
+        {
+          "word": "cultural pluralism",
+          "tr": "kültürel çoğulculuk"
+        },
+        {
+          "word": "cultural diversity",
+          "tr": "kültürel çeşitlilik"
+        },
+        {
+          "word": "pluralism",
+          "tr": "genel çoğulculuk"
+        },
+        {
+          "word": "multiracialism",
+          "tr": "çok ırklı toplum yapısı"
+        },
+        {
+          "word": "ethnic inclusiveness",
+          "tr": "etnik kapsayıcılık"
+        }
+      ],
+      "caution": "«Cultural diversity» bir toplumda farklı kültürlerin bulunması durumunu anlatır ve tarafsız bir betimlemedir; «multiculturalism» ise bu çeşitliliğin korunması ve eşit tanınması gerektiğini savunan bir ilke ya da politikadır. «Pluralism» daha genel bir felsefi ve siyasi kavramdır; kültürel farklılıkların kamusal alanda tanınmasını vurgulamak için «multiculturalism» daha kapsamlıdır.",
+      "ieltsExample": "Supporters argue that multiculturalism strengthens social cohesion rather than weakening national unity."
+    },
+    {
+      "id": "projection",
+      "word": "projection",
+      "pos": "İSİM",
+      "trMeaning": "Öngörü, tahmin",
+      "trExplanation": "Mevcut bilgilere dayanarak geleceğe dair yapılan hesaplama veya tahmin.",
+      "enDefinition": "A forecast about future figures based on current data and trends.",
+      "example": {
+        "en": "Population projections suggest the city will double in size by 2050.",
+        "tr": "Nüfus tahminleri, şehrin 2050'ye kadar iki katına çıkacağını gösteriyor.",
+        "highlight": "projections"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Geleceğe dair tahminleri akademik dille ifade etmeyi sağlayarak veri anlatımında puan kazandırır.",
+      "ieltsHow": "Writing Task 1'de grafiklerdeki tahmini eğilimleri anlatırken ve Reading'de rapor metinlerinde geçer.",
+      "usageNote": "Mevcut verilere dayanarak geleceğe dönük yapılan tahmin anlamında sayılabilir bir isimdir: «population projections», «projections suggest that...». Genellikle çoğul kullanılır ve grafik ile rapor dilinde geçer.",
+      "usageExamples": [
+        "population projections",
+        "official projections suggest",
+        "long-term projections"
+      ],
+      "synonyms": [
+        {
+          "word": "forecast",
+          "tr": "kısa vadeli tahmin"
+        },
+        {
+          "word": "estimate",
+          "tr": "yaklaşık hesaplama"
+        },
+        {
+          "word": "extrapolation",
+          "tr": "eğilimi ileriye taşıma"
+        },
+        {
+          "word": "prediction",
+          "tr": "genel öngörü"
+        },
+        {
+          "word": "calculation",
+          "tr": "sayısal hesaplama"
+        }
+      ],
+      "caution": "«Prediction» genel bir tahmin ifadesidir ve herhangi bir yönteme dayanmayabilir; «projection» ise mevcut veri ve eğilimlerin matematiksel olarak ileriye taşınmasıyla elde edilen tahmini anlatır. «Forecast» hava durumu ya da ekonomik talep gibi kısa vadeli tahminlerde daha yaygındır; nüfus gibi uzun vadeli sayısal tahminlerde «projection» tercih edilir.",
+      "ieltsExample": "Current projections indicate that global demand for fresh water will rise sharply by 2040."
+    },
+    {
+      "id": "proportion",
+      "word": "proportion",
+      "pos": "İSİM",
+      "trMeaning": "Oran, bölüm",
+      "trExplanation": "Bir grubun veya parçanın bütünle karşılaştırıldığındaki miktarı.",
+      "enDefinition": "The share or amount of a part when measured against the whole.",
+      "example": {
+        "en": "A large proportion of graduates find work within six months.",
+        "tr": "Mezunların büyük bir bölümü altı ay içinde iş buluyor.",
+        "highlight": "proportion"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Oranları ve payları doğru biçimde ifade etmek için temel bir veri sözcüğü olarak yazma puanını yükseltir.",
+      "ieltsHow": "Writing Task 1'de grafik ve tablo açıklamalarında sık kullanılır, Writing Task 2'de istatistik aktarırken de geçer.",
+      "usageNote": "Bir parçanın bütüne göre oranını anlatan sayılabilir ya da sayılamaz bir isimdir: «a large/significant proportion of», «a high proportion of». Writing Task 1'de yüzde ve kesirleri aktarırken çok kullanılır.",
+      "usageExamples": [
+        "a large proportion of",
+        "a significant proportion",
+        "in proportion to"
+      ],
+      "synonyms": [
+        {
+          "word": "percentage",
+          "tr": "yüzde olarak oran"
+        },
+        {
+          "word": "share",
+          "tr": "bütün içindeki pay"
+        },
+        {
+          "word": "fraction",
+          "tr": "küçük bir kesir"
+        },
+        {
+          "word": "ratio",
+          "tr": "iki değer oranı"
+        },
+        {
+          "word": "portion",
+          "tr": "ayrılan bölüm"
+        }
+      ],
+      "caution": "«Percentage» her zaman 100 üzerinden hesaplanan sayısal bir oranı belirtir; «proportion» ise yüzde, kesir ya da basit bir oran olarak ifade edilebilen genel payı anlatır. «Ratio» iki niceliğin birbirine oranıdır ve bütünle ilişkili olmak zorunda değildir; bir grubun bütün içindeki payını ifade ederken «proportion» daha doğrudur.",
+      "ieltsExample": "A growing proportion of young adults now choose to rent rather than buy a home."
+    },
+    {
+      "id": "ethnic",
+      "word": "ethnic",
+      "pos": "SIFAT",
+      "trMeaning": "Etnik, ırksal",
+      "trExplanation": "Belirli bir halkın veya ırkın kültürel kökeniyle ilgili.",
+      "enDefinition": "Relating to the cultural or racial background of a particular group of people.",
+      "example": {
+        "en": "The city is famous for its diverse ethnic communities and festivals.",
+        "tr": "Şehir, çeşitli etnik toplulukları ve festivalleriyle ünlüdür.",
+        "highlight": "ethnic"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kültürel çeşitlilik konularında doğru sıfatı kullanarak akademik sözcük bilginizi gösterir.",
+      "ieltsHow": "Reading'de toplum metinlerinde ve Writing Task 2'de kültür konulu kompozisyonlarda geçer.",
+      "usageNote": "Bir halkın kültürel ya da ırksal kökeniyle ilgili resmi sıfattır ve neredeyse her zaman isimden önce gelir: «ethnic groups/minorities/communities». Nötr ve akademik bir tondadır.",
+      "usageExamples": [
+        "ethnic minorities",
+        "ethnic communities",
+        "ethnic diversity"
+      ],
+      "synonyms": [
+        {
+          "word": "cultural",
+          "tr": "kültürel kökene ait"
+        },
+        {
+          "word": "racial",
+          "tr": "ırksal kökene ait"
+        },
+        {
+          "word": "national",
+          "tr": "ulusal kökene ait"
+        },
+        {
+          "word": "indigenous",
+          "tr": "yerli halka ait"
+        },
+        {
+          "word": "tribal",
+          "tr": "kabileye özgü"
+        }
+      ],
+      "caution": "«Racial» biyolojik ya da fiziksel ırk özelliklerine işaret eder ve bazı bağlamlarda daha keskin bir ton taşır; «ethnic» ise köken, dil, din ve gelenek gibi kültürel ortaklığı vurgular. «Indigenous» yalnızca bir bölgenin özgün yerli halklarını belirtir; tüm azınlık gruplarını kapsamayan bu terim yerine genel ifadede «ethnic» daha doğrudur.",
+      "ieltsExample": "Schools in the city serve students from a wide range of ethnic backgrounds."
+    },
+    {
+      "id": "exotic",
+      "word": "exotic",
+      "pos": "SIFAT",
+      "trMeaning": "Egzotik, yabancı kökenli",
+      "trExplanation": "Yabancı ülkelerle bağlantılı olduğu için heyecan verici ve sıra dışı.",
+      "enDefinition": "Exciting and unusual because it comes from a distant foreign place.",
+      "example": {
+        "en": "The market sells exotic fruits from tropical countries.",
+        "tr": "Pazar, tropikal ülkelerden gelen egzotik meyveler satıyor.",
+        "highlight": "exotic"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Sıra dışı ve yabancı olanı betimleyen bu sıfat, anlatıma canlılık katarak sözcük puanını artırır.",
+      "ieltsHow": "Speaking Part 2'de bir yer ya da yemeği anlatırken ve Reading'de turizm metinlerinde geçer.",
+      "usageNote": "Uzak bir yabancı ülkeden geldiği için sıra dışı ve çekici görünen şeyleri niteleyen sıfattır: «exotic fruits», «exotic destinations». Turizm, yemek ve reklam dilinde olumlu bir ton taşır, ancak klişeleşmiş bir bakışı da yansıtabilir.",
+      "usageExamples": [
+        "exotic fruits",
+        "exotic destinations",
+        "an exotic species"
+      ],
+      "synonyms": [
+        {
+          "word": "unusual",
+          "tr": "alışılmadık olan"
+        },
+        {
+          "word": "foreign",
+          "tr": "yabancı kökenli"
+        },
+        {
+          "word": "faraway",
+          "tr": "uzak diyarlardan"
+        },
+        {
+          "word": "alien",
+          "tr": "yabancı ve tuhaf"
+        },
+        {
+          "word": "unfamiliar",
+          "tr": "tanıdık olmayan"
+        }
+      ],
+      "caution": "«Foreign» tarafsız bir şekilde «yabancı kökenli» demektir ve çekicilik ya da sıra dışılık ima etmez; «exotic» ise bu yabancılığa merak ve hayranlık katar. «Unusual» sadece alışılmadık olanı belirtir, köken bilgisi vermez; uzak bir coğrafyadan gelen egzotikliği vurgulamak için «exotic» daha renkli bir seçimdir.",
+      "ieltsExample": "Tour operators often market remote islands as exotic destinations for wealthy travellers."
+    },
+    {
+      "id": "long-term",
+      "word": "long-term",
+      "pos": "SIFAT",
+      "trMeaning": "Uzun vadeli",
+      "trExplanation": "Gelecekte uzun bir süre boyunca devam eden.",
+      "enDefinition": "Extending far into the future rather than lasting for a short period.",
+      "example": {
+        "en": "Regular exercise brings clear long-term benefits to both body and mind.",
+        "tr": "Düzenli egzersiz hem bedene hem zihne açık uzun vadeli faydalar sağlar.",
+        "highlight": "long-term"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "WRITING TASK 1",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Uzun vadeli etkileri anlatan bileşik sıfat olarak yazmada doğal ve akademik bir ifade sağlar.",
+      "ieltsHow": "Writing Task 2'de politika ve çevre konularında, Writing Task 1'de uzun dönemli eğilimleri anlatırken kullanılır.",
+      "usageNote": "Gelecekte uzun bir süre devam eden etki ya da planı niteleyen bileşik sıfattır: «long-term effects/benefits/plan». Zıttı «short-term»dır ve genellikle isimden önce gelir.",
+      "usageExamples": [
+        "long-term effects",
+        "long-term investment",
+        "long-term care"
+      ],
+      "synonyms": [
+        {
+          "word": "lasting",
+          "tr": "uzun süre devam eden"
+        },
+        {
+          "word": "long-lasting",
+          "tr": "uzun ömürlü olan"
+        },
+        {
+          "word": "durable",
+          "tr": "fiziksel olarak dayanıklı"
+        },
+        {
+          "word": "enduring",
+          "tr": "kalıcı biçimde süren"
+        },
+        {
+          "word": "sustained",
+          "tr": "istikrarlı biçimde süren"
+        }
+      ],
+      "caution": "«Lasting» bir şeyin uzun süre devam ettiğini anlatır ancak geleceğe dönük plan bağlamında kullanılmaz; «long-term» ise gelecekteki uzun bir dönemi kapsayan etki, plan ya da yatırımı belirtir. «Durable» daha çok fiziksel dayanıklılığı vurgular; ekonomik ya da sosyal sonuçlardan söz ederken «long-term» daha doğrudur.",
+      "ieltsExample": "Short-term profits should never be prioritized over the long-term health of the environment."
+    },
+    {
+      "id": "sceptical",
+      "word": "sceptical",
+      "pos": "SIFAT",
+      "trMeaning": "Şüpheci, kuşkulu",
+      "trExplanation": "Bir şeyin doğru veya yararlı olduğundan şüphe duyan.",
+      "enDefinition": "Having doubts about whether something is true, useful or effective.",
+      "example": {
+        "en": "Many experts remain sceptical about the claims made in the advertisement.",
+        "tr": "Birçok uzman, reklamda yapılan iddialara şüpheyle yaklaşmaya devam ediyor.",
+        "highlight": "sceptical"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kuşku ve eleştirel bakışı anlatan bu sıfat, tartışmacı yazma ve konuşmada güçlü bir dil sağlar.",
+      "ieltsHow": "Writing Task 2'de bir iddiayı değerlendirirken ve Reading'de bilimsel metinlerde geçer.",
+      "usageNote": "Genellikle «be sceptical about/of something» ya da «remain sceptical» kalıplarıyla kullanılan sıfattır: «sceptical about the claims». Amerikan İngilizcesinde «skeptical» yazılır; abartılı inançsızlık değil, kanıt bekleme tonu taşır.",
+      "usageExamples": [
+        "sceptical about the claims",
+        "remain sceptical",
+        "deeply sceptical of"
+      ],
+      "synonyms": [
+        {
+          "word": "doubtful",
+          "tr": "kuşku duyan"
+        },
+        {
+          "word": "dubious",
+          "tr": "pek inandırıcı olmayan"
+        },
+        {
+          "word": "unconvinced",
+          "tr": "ikna olmamış"
+        },
+        {
+          "word": "suspicious",
+          "tr": "işkillenen, kuşkulu"
+        },
+        {
+          "word": "questioning",
+          "tr": "sorgulayıcı bakan"
+        }
+      ],
+      "caution": "«Suspicious» bir kişinin kötü niyetli olabileceğinden kuşkulanmayı da kapsar ve daha güçlü bir işkil tonu taşır; «sceptical» ise bir iddianın doğruluğuna kanıt yetersizliği nedeniyle kuşkuyla bakmayı anlatır. «Doubtful» daha kısa ve genel bir kuşku ifadesidir; kanıta dayalı eleştirel tutumu vurgulamak için «sceptical» daha uygundur.",
+      "ieltsExample": "Economists remain sceptical about whether the tax cut will stimulate long-term growth."
+    },
+    {
+      "id": "subsequent",
+      "word": "subsequent",
+      "pos": "SIFAT",
+      "trMeaning": "Sonraki, müteakip",
+      "trExplanation": "Zaman olarak daha sonra gelen veya bir şeyi izleyen.",
+      "enDefinition": "Coming or happening later in time, as a result of an earlier event.",
+      "example": {
+        "en": "The first report was clear, but subsequent studies reached different conclusions.",
+        "tr": "İlk rapor açıktı, ancak sonraki çalışmalar farklı sonuçlara ulaştı.",
+        "highlight": "subsequent"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Sonraki olay ve sonuçları biçimsel biçimde ifade ederek yazmada tutarlılık ve sözcük puanı sağlar.",
+      "ieltsHow": "Writing Task 2'de neden-sonuç ilişkisi kurarken ve Reading'de tarihsel metinlerde geçer.",
+      "usageNote": "Resmi bir sıfattır ve genellikle isimden önce gelir: «subsequent studies/events/decades». Bir olaydan sonra gelen ve çoğu zaman onun sonucu olan şeyleri anlatır; zarfı «subsequently» biçimindedir.",
+      "usageExamples": [
+        "subsequent studies",
+        "subsequent events",
+        "in subsequent years"
+      ],
+      "synonyms": [
+        {
+          "word": "following",
+          "tr": "ardından gelen"
+        },
+        {
+          "word": "ensuing",
+          "tr": "hemen ardından gelen"
+        },
+        {
+          "word": "later",
+          "tr": "daha sonraki"
+        },
+        {
+          "word": "successive",
+          "tr": "kesintisiz ardışık"
+        },
+        {
+          "word": "resulting",
+          "tr": "sonuç olarak doğan"
+        }
+      ],
+      "caution": "«Following» nötr biçimde sıradaki öğeyi belirtir; «subsequent» ise önceki bir olayın ardından gelen ve çoğunlukla onunla nedensel bağlantısı olan sonraki gelişmeleri vurgular. «Successive» birbirini kesintisiz izleyen ardışık öğeleri anlatır; neden-sonuç ilişkisi kurmak için «subsequent» daha isabetlidir.",
+      "ieltsExample": "The initial study was flawed, and subsequent research failed to confirm its findings."
+    },
+    {
+      "id": "wealthy",
+      "word": "wealthy",
+      "pos": "SIFAT",
+      "trMeaning": "Zengin, varlıklı",
+      "trExplanation": "Çok parası ve maddi kaynağı olan.",
+      "enDefinition": "Having a large amount of money, property or other valuable assets.",
+      "example": {
+        "en": "Wealthy investors are increasingly interested in green technology.",
+        "tr": "Zengin yatırımcılar yeşil teknolojiye giderek daha fazla ilgi gösteriyor.",
+        "highlight": "Wealthy"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Zenginliği anlatan biçimsel bir sıfat olarak gelir ve eşitsizlik tartışmalarında üst düzey dil sağlar.",
+      "ieltsHow": "Writing Task 2'de ekonomi ve toplumsal eşitsizlik konularında ve Reading'de iş dünyası metinlerinde kullanılır.",
+      "usageNote": "Çok parası ve maddi varlığı olan kişi ya da grupları niteleyen resmi bir sıfattır: «wealthy individuals/nations/investors». «Rich»e göre daha biçimsel ve nötrdür; ismi «wealth»dir.",
+      "usageExamples": [
+        "wealthy individuals",
+        "wealthy nations",
+        "a wealthy investor"
+      ],
+      "synonyms": [
+        {
+          "word": "affluent",
+          "tr": "varlıklı, refah içinde"
+        },
+        {
+          "word": "prosperous",
+          "tr": "ekonomik açıdan müreffeh"
+        },
+        {
+          "word": "well-off",
+          "tr": "hali vakti yerinde"
+        },
+        {
+          "word": "well-to-do",
+          "tr": "maddi durumu iyi"
+        },
+        {
+          "word": "moneyed",
+          "tr": "çok paralı"
+        }
+      ],
+      "caution": "«Rich» en yaygın ve nötr sözcüktür; «wealthy» ise daha resmi yazılarda ve servetin birikimli yapısını vurgulayan bağlamlarda tercih edilir. «Prosperous» daha çok ekonomik canlılık ve refah düzeyi yüksek bölge ya da ülkeleri anlatır; bireylerin servetinden söz ederken «wealthy» daha doğaldır.",
+      "ieltsExample": "Wealthy nations should provide financial support to poorer countries affected by climate change."
+    },
+    {
+      "id": "contribute",
+      "word": "contribute",
+      "pos": "FİİL",
+      "trMeaning": "Katkıda bulunmak",
+      "trExplanation": "Bir şeyin olmasına veya bir işin başarılmasına para, emek ya da fikirle yardımcı olmak.",
+      "enDefinition": "To give money, effort or ideas that help to achieve or provide something.",
+      "example": {
+        "en": "Volunteers contribute their time and skills to local environmental projects.",
+        "tr": "Gönüllüler, yerel çevre projelerine katkıda bulunmak amacıyla zaman ve becerilerini kullanır.",
+        "highlight": "contribute"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Katkıyı anlatan çok yönlü akademik fiil olarak yazma ve konuşmada sık kullanılır ve puan yükseltir.",
+      "ieltsHow": "Writing Task 2'de toplumsal sorunlara çözüm önerirken ve Reading'de bilimsel metinlerde geçer.",
+      "usageNote": "Genellikle «contribute to/towards something» ya da «contribute something to something» kalıplarıyla kullanılan geçişli ya da geçişsiz bir fiildir: «contribute to economic growth». Bir sonuca katkıda bulunmak kadar bir soruna yol açmak anlamında da kullanılabilir.",
+      "usageExamples": [
+        "contribute to economic growth",
+        "contribute valuable insights",
+        "contribute towards the cost"
+      ],
+      "synonyms": [
+        {
+          "word": "donate",
+          "tr": "bağışta bulunmak"
+        },
+        {
+          "word": "give",
+          "tr": "karşılıksız vermek"
+        },
+        {
+          "word": "add to",
+          "tr": "katkı sağlayıp artırmak"
+        },
+        {
+          "word": "play a part in",
+          "tr": "önemli rol oynamak"
+        },
+        {
+          "word": "foster",
+          "tr": "gelişimini desteklemek"
+        }
+      ],
+      "caution": "«Donate» genellikle para, eşya ya da organ gibi somut bir bağışı anlatır; «contribute» ise para, emek, fikir ya da zaman katkısını kapsayan daha geniş bir fiildir. «Foster» bir şeyin gelişmesini desteklemeyi vurgular; bir sonucun ortaya çıkmasına katkı sağlamak için «contribute to» en doğal kalıptır.",
+      "ieltsExample": "Regular physical activity can contribute to both better mental health and higher productivity."
+    },
+    {
+      "id": "dwindle",
+      "word": "dwindle",
+      "pos": "FİİL",
+      "trMeaning": "Azalmak, tükenmek",
+      "trExplanation": "Giderek küçülmek, zayıflamak veya sayıca azalmak.",
+      "enDefinition": "To become gradually smaller, weaker or fewer in number.",
+      "example": {
+        "en": "Fish stocks in the region have dwindled sharply over the past decade.",
+        "tr": "Bölgedeki balık stokları son on yılda keskin biçimde azaldı.",
+        "highlight": "dwindled"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Azalma eğilimini güçlü bir fiille anlatarak veri yorumlama ve yazmada sözcük çeşitliliği sağlar.",
+      "ieltsHow": "Writing Task 1'de düşüş eğilimlerini anlatırken ve Reading'de kaynakların tükenmesiyle ilgili metinlerde geçer.",
+      "usageNote": "Genellikle sayı, miktar ya da kaynak gibi niceliklerin giderek azalmasını anlatan geçişsiz bir fiildir: «resources dwindled», «dwindling population». Yavaş ama süreklilik taşıyan bir azalmayı vurgular.",
+      "usageExamples": [
+        "dwindling resources",
+        "dwindle to a handful",
+        "gradually dwindle away"
+      ],
+      "synonyms": [
+        {
+          "word": "diminish",
+          "tr": "giderek azalmak"
+        },
+        {
+          "word": "decline",
+          "tr": "grafikte düşmek"
+        },
+        {
+          "word": "shrink",
+          "tr": "küçülüp daralmak"
+        },
+        {
+          "word": "decrease",
+          "tr": "nicelikçe azalmak"
+        },
+        {
+          "word": "peter out",
+          "tr": "yavaşça tükenmek"
+        }
+      ],
+      "caution": "«Decrease» nötr ve genel bir azalma fiilidir; «dwindle» ise azalmanın sürekli ve çoğunlukla endişe verici bir tükenişe doğru olduğunu ima eder. «Decline» daha çok grafik ve istatistik dilinde kullanılır; bir kaynağın ya da grubun giderek erimesini vurgulamak için «dwindle» daha etkileyicidir.",
+      "ieltsExample": "As young people migrate to cities, the population of many rural villages continues to dwindle."
+    },
+    {
+      "id": "urbanization",
+      "word": "urbanization",
+      "pos": "İSİM",
+      "trMeaning": "Şehirleşme, kentleşme",
+      "trExplanation": "Giderek daha fazla insanın kırdan kente taşınma süreci.",
+      "enDefinition": "The movement of growing numbers of people from rural areas into cities.",
+      "example": {
+        "en": "Rapid urbanization has placed heavy pressure on housing and transport.",
+        "tr": "Hızlı kentleşme, konut ve ulaşım üzerinde ağır baskı oluşturdu.",
+        "highlight": "urbanization"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "WRITING TASK 1",
+        "READING"
+      ],
+      "ieltsWhy": "Kentsel gelişimi anlatan temel bir sosyoloji terimi olarak yazma puanınızı yükseltir.",
+      "ieltsHow": "Writing Task 2'de göç ve şehirleşme kompozisyonlarında ve Writing Task 1'de nüfus grafiklerinde geçer.",
+      "usageNote": "Kırsaldan kente göç ve kentlerin büyümesi sürecini anlatan kütlesel bir isimdir: «rapid urbanization», «the pace of urbanization». Coğrafya, sosyoloji ve kalkınma metinlerinde sık geçer.",
+      "usageExamples": [
+        "rapid urbanization",
+        "the pace of urbanization",
+        "uncontrolled urbanization"
+      ],
+      "synonyms": [
+        {
+          "word": "urban growth",
+          "tr": "kentsel büyüme"
+        },
+        {
+          "word": "urban expansion",
+          "tr": "kentsel genişleme"
+        },
+        {
+          "word": "urban sprawl",
+          "tr": "plansız kentsel yayılma"
+        },
+        {
+          "word": "metropolitan growth",
+          "tr": "metropol büyümesi"
+        },
+        {
+          "word": "urban migration",
+          "tr": "kentlere göç"
+        }
+      ],
+      "caution": "«Urban sprawl» kentlerin plansız biçimde çevreye yayılmasını anlatır ve olumsuz bir eleştiri tonu taşır; «urbanization» ise nüfusun kentlere yönelmesi sürecinin nötr adıdır. «Urban growth» yalnızca kentin fiziksel ya da nüfus olarak büyümesine odaklanır; göç hareketinin kendisini vurgulamak için «urbanization» daha kapsamlıdır.",
+      "ieltsExample": "Rapid urbanization in developing countries has created severe shortages of affordable housing."
+    },
+    {
+      "id": "ethnicity",
+      "word": "ethnicity",
+      "pos": "İSİM",
+      "trMeaning": "Etnisite, etnik köken",
+      "trExplanation": "Aynı ulusal, ırksal veya kültürel kökene sahip grup ya da bu gruba ait olma durumu.",
+      "enDefinition": "A group sharing the same national, racial or cultural origins, or belonging to it.",
+      "example": {
+        "en": "The census records data on age, ethnicity and place of birth.",
+        "tr": "Nüfus sayımı yaş, etnik köken ve doğum yeri verilerini kaydeder.",
+        "highlight": "ethnicity"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Nüfus çeşitliliğini anlatan doğru terimi kullanarak akademik sözcük bilginizi gösterir.",
+      "ieltsHow": "Reading'de nüfus sayımı metinlerinde ve Writing Task 2'de göç konulu kompozisyonlarda geçer.",
+      "usageNote": "Bir kişinin ya da grubun ulusal, kültürel veya ırksal kökenini anlatan sayılabilir ya da sayılamaz bir isimdir: «data on ethnicity», «people of different ethnicities». Resmi istatistik, nüfus sayımı ve sosyoloji metinlerinde kullanılır.",
+      "usageExamples": [
+        "data on ethnicity",
+        "different ethnicities",
+        "ethnicity and age"
+      ],
+      "synonyms": [
+        {
+          "word": "ethnic background",
+          "tr": "etnik köken"
+        },
+        {
+          "word": "nationality",
+          "tr": "hukuki vatandaşlık"
+        },
+        {
+          "word": "ancestry",
+          "tr": "soy ve atalar"
+        },
+        {
+          "word": "origin",
+          "tr": "coğrafi köken"
+        },
+        {
+          "word": "heritage",
+          "tr": "kültürel miras"
+        }
+      ],
+      "caution": "«Nationality» hukuki vatandaşlık bağını belirtir ve kültürel kökeni kapsamaz; «ethnicity» ise dil, gelenek ve ortak köken gibi kültürel özellikleri öne çıkarır. «Ancestry» yalnızca soy bağını anlatır; kimlik ve kültürel aidiyeti de içeren daha geniş anlam için «ethnicity» tercih edilir.",
+      "ieltsExample": "Employers should evaluate candidates on their skills regardless of age, gender or ethnicity."
+    },
+    {
+      "id": "astounding",
+      "word": "astounding",
+      "pos": "SIFAT",
+      "trMeaning": "Hayret verici, şaşırtıcı",
+      "trExplanation": "Çok şaşırtıcı, etkileyici veya hayrete düşürücü.",
+      "enDefinition": "Extremely surprising, impressive or shocking to learn or see.",
+      "example": {
+        "en": "The team achieved an astounding increase in sales within one year.",
+        "tr": "Ekip bir yıl içinde hayret verici bir satış artışı elde etti.",
+        "highlight": "astounding"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Şaşırtıcı ölçüde büyük ya da etkileyici şeyleri betimleyerek yazma ve konuşmada sözcük puanını artırır.",
+      "ieltsHow": "Speaking Part 2'de etkileyici bir gelişmeyi anlatırken ve Writing Task 2'de verileri vurgularken kullanılabilir.",
+      "usageNote": "Çok şaşırtıcı, neredeyse inanılmaz derecede etkileyici şeyleri niteleyen güçlü bir sıfattır: «astounding results/figures/achievement». Akademik yazıda abartılı görünmemesi için ölçülü kullanılması gerekir; zarfı «astoundingly» biçimindedir.",
+      "usageExamples": [
+        "astounding results",
+        "an astounding achievement",
+        "astounding rate of growth"
+      ],
+      "synonyms": [
+        {
+          "word": "astonishing",
+          "tr": "hayret uyandıran"
+        },
+        {
+          "word": "startling",
+          "tr": "ürkütücü derecede şaşırtıcı"
+        },
+        {
+          "word": "remarkable",
+          "tr": "dikkat çekici ölçüde iyi"
+        },
+        {
+          "word": "staggering",
+          "tr": "sersemletici derecede büyük"
+        },
+        {
+          "word": "breathtaking",
+          "tr": "nefes kesici güzellikte"
+        }
+      ],
+      "caution": "«Remarkable» olumlu bir dikkat çekicilik ifade eder ve daha ölçülüdür; «astounding» ise şaşkınlık doğuran, neredeyse inanılmaz bir büyüklüğü vurgular. «Startling» çoğunlukla beklenmedik ve ürkütücü bir ani gelişme için kullanılır; bir başarı ya da veriyi etkileyici biçimde övmek için «astounding» daha uygundur.",
+      "ieltsExample": "The astounding growth of online retail has forced many traditional shops to close."
+    },
+    {
+      "id": "ridiculous",
+      "word": "ridiculous",
+      "pos": "SIFAT",
+      "trMeaning": "Saçma, gülünç",
+      "trExplanation": "Akılsızca veya mantıksız olan, gülünç görünen.",
+      "enDefinition": "Unreasonable, foolish or silly to the point of being hard to accept.",
+      "example": {
+        "en": "It seems ridiculous to buy a new phone every year.",
+        "tr": "Her yıl yeni bir telefon almak saçma görünüyor.",
+        "highlight": "ridiculous"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Mantıksız fikirleri güçlü bir sıfatla eleştirerek tartışmalarda etkileyici bir dil kullanmanızı sağlar.",
+      "ieltsHow": "Speaking Part 3'te bir görüşü eleştirirken ve Writing Task 2'de karşıt fikirleri değerlendirirken kullanılabilir.",
+      "usageNote": "Mantıksız, saçma ya da gülünç derecede akılsız bulunan şeyleri eleştiren sıfattır: «a ridiculous idea/claim/price». Konuşma diline yakındır; resmi yazıda daha ölçülü bir alternatif tercih edilmelidir.",
+      "usageExamples": [
+        "a ridiculous idea",
+        "ridiculous price",
+        "absolutely ridiculous"
+      ],
+      "synonyms": [
+        {
+          "word": "absurd",
+          "tr": "mantık dışı, saçma"
+        },
+        {
+          "word": "preposterous",
+          "tr": "akıl almaz biçimde gülünç"
+        },
+        {
+          "word": "ludicrous",
+          "tr": "gülünç derecede saçma"
+        },
+        {
+          "word": "foolish",
+          "tr": "akılsızca olan"
+        },
+        {
+          "word": "laughable",
+          "tr": "gülünç derecede yetersiz"
+        }
+      ],
+      "caution": "«Ridiculous» daha günlük ve duygusal bir tepkiyi yansıtır; «absurd» ise resmi, felsefi ve daha ölçülü bir mantıksızlık eleştirisidir. «Foolish» kişinin akılsızlığına yönelir; bir fikrin ya da ücretin mantıksızlığını resmi bir dille eleştirmek için «absurd» tercih edilir.",
+      "ieltsExample": "Paying for a brand-new phone every year seems ridiculous to many older consumers."
+    },
+    {
+      "id": "commentator",
+      "word": "commentator",
+      "pos": "İSİM",
+      "trMeaning": "Yorumcu, görüş bildiren kişi",
+      "trExplanation": "Radyo veya televizyonda haber, spor ya da başka konuları anlatan ve tartışan kişi.",
+      "enDefinition": "A broadcaster who describes and analyzes news, sports or other topics on air.",
+      "example": {
+        "en": "A political commentator explained the election results on the evening news.",
+        "tr": "Bir siyaset yorumcusu akşam haberlerinde seçim sonuçlarını açıkladı.",
+        "highlight": "commentator"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Medya ve görüş sahiplerini tanımlayan bu isim, dinleme ve okumada kişileri ayırt etmeyi kolaylaştırır.",
+      "ieltsHow": "Listening'de haber ve spor programlarında, Reading'de köşe yazılarında ve Speaking Part 3'te medya tartışmalarında geçer.",
+      "usageNote": "Radyo, televizyon ya da basında haber, spor veya güncel konuları yorumlayan kişi anlamında sayılabilir bir isimdir: «a political/sports commentator». Medya ve görüş sahiplerini tanımlarken nötr bir terimdir.",
+      "usageExamples": [
+        "a political commentator",
+        "a sports commentator",
+        "media commentators"
+      ],
+      "synonyms": [
+        {
+          "word": "analyst",
+          "tr": "uzman çözümleyici"
+        },
+        {
+          "word": "pundit",
+          "tr": "siyaset yorumcusu"
+        },
+        {
+          "word": "correspondent",
+          "tr": "bölge muhabiri"
+        },
+        {
+          "word": "critic",
+          "tr": "sanat eleştirmeni"
+        },
+        {
+          "word": "observer",
+          "tr": "olayları izleyen gözlemci"
+        }
+      ],
+      "caution": "«Correspondent» daha çok belli bir bölgeden haber toplayıp ileten muhabirdir; «commentator» ise olayları konuşarak yorumlayan kişidir. «Pundit» daha çok siyaset yorumcusu anlamına gelir ve bazen küçümseyen bir ton taşır; tarafsız genel tanım için «commentator» daha uygundur.",
+      "ieltsExample": "Several commentators have argued that social media has weakened traditional political debate."
+    },
+    {
+      "id": "bug",
+      "word": "bug",
+      "pos": "İSİM",
+      "trMeaning": "Böcek; yazılım hatası",
+      "trExplanation": "Küçük bir böcek ya da bilgisayar programındaki hata veya sorun.",
+      "enDefinition": "A tiny insect, or a fault that makes a computer program malfunction.",
+      "example": {
+        "en": "A software bug caused the app to crash whenever users logged in.",
+        "tr": "Bir yazılım hatası, kullanıcılar her giriş yaptığında uygulamanın çökmesine neden oldu.",
+        "highlight": "bug"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Teknoloji bağlamında farklı anlamıyla karşınıza çıkan bu çok anlamlı isim, bağlamı doğru anlamanızı sağlar.",
+      "ieltsHow": "Reading'de teknoloji metinlerinde ve Listening'de günlük konuşmalarda geçebilir.",
+      "usageNote": "Bilişim bağlamında «a software bug», «fix a bug» kalıplarıyla yazılımdaki hata anlamında kullanılan sayılabilir bir isimdir. Günlük dilde küçük böcek anlamına da gelir; anlam bağlamdan çıkarılır.",
+      "usageExamples": [
+        "a software bug",
+        "fix a bug",
+        "a security bug"
+      ],
+      "synonyms": [
+        {
+          "word": "glitch",
+          "tr": "kısa süreli aksaklık"
+        },
+        {
+          "word": "defect",
+          "tr": "yapısal kusur"
+        },
+        {
+          "word": "fault",
+          "tr": "teknik arıza"
+        },
+        {
+          "word": "error",
+          "tr": "genel hata"
+        },
+        {
+          "word": "flaw",
+          "tr": "gizli kusur"
+        }
+      ],
+      "caution": "«Glitch» genellikle kısa süreli ve geçici bir aksaklığı anlatır; «bug» ise düzeltilene kadar programda kalan sistematik bir koddaki hatayı belirtir. «Error» kullanıcı ya da sistem kaynaklı her tür hatayı kapsar; yazılımın kodundaki teknik arızadan söz ederken «bug» daha kesin bir terimdir.",
+      "ieltsExample": "A minor bug in the reservation system prevented hundreds of customers from booking tickets."
+    },
+    {
+      "id": "flatten-off-out",
+      "word": "flatten off/out",
+      "pos": "İFADE",
+      "trMeaning": "Düzleşmek, sabit kalmak",
+      "trExplanation": "Yükselmeyi veya düşmeyi bırakıp sabit bir seviyede kalmak.",
+      "enDefinition": "To stop increasing or decreasing and remain steady at one level.",
+      "example": {
+        "en": "Sales rose sharply in summer and then flattened off in autumn.",
+        "tr": "Satışlar yazın keskin biçimde arttı ve sonra sonbaharda aynı seviyede kaldı.",
+        "highlight": "flattened off"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Grafiklerde durağanlaşan eğilimi doğru ve doğal biçimde anlatarak veri anlatımında puan kazandırır.",
+      "ieltsHow": "Writing Task 1'de çizgi grafiklerdeki sabit dönemleri anlatırken ve Reading'de ekonomi metinlerinde geçer.",
+      "usageNote": "Grafikte bir eğilimin artış ya da düşüşünü durdurup sabit kalmasını anlatan phrasal verb'dir: «sales flattened off», «the curve flattens out». Özellikle Writing Task 1'de çizgi grafik betimlerken kullanılır.",
+      "usageExamples": [
+        "sales flattened off",
+        "the curve flattens out",
+        "growth has flattened out"
+      ],
+      "synonyms": [
+        {
+          "word": "level off",
+          "tr": "sabit seviyeye oturmak"
+        },
+        {
+          "word": "plateau",
+          "tr": "plato çizip duraklamak"
+        },
+        {
+          "word": "stabilize",
+          "tr": "istikrar kazanmak"
+        },
+        {
+          "word": "level out",
+          "tr": "düzleşip sabit kalmak"
+        },
+        {
+          "word": "stall",
+          "tr": "ilerlemeyi durdurmak"
+        }
+      ],
+      "caution": "«Plateau» ve «level off» grafik dilinde «flatten off/out» ile büyük ölçüde eş anlamlıdır; «plateau» özellikle artışın durup yatay seyrettiği dönemi anlatır. «Stabilize» dalgalanmanın azalıp dengelenmesini vurgular; eğrinin yatay hâle gelip sabit kaldığını betimlemek için «flatten out» daha görsel bir ifadedir.",
+      "ieltsExample": "After a steady rise, the unemployment rate flattened out at around five percent."
+    },
+    {
+      "id": "meddle",
+      "word": "meddle",
+      "pos": "FİİL",
+      "trMeaning": "Karışmak, burnunu sokmak",
+      "trExplanation": "Sorumluluğunda olmayan işleri değiştirmeye veya etkilemeye çalışmak.",
+      "enDefinition": "To interfere with matters that are not your responsibility or business.",
+      "example": {
+        "en": "He warned his neighbours not to meddle in his family affairs.",
+        "tr": "Komşularını aile işlerine karışmamaları konusunda uyardı.",
+        "highlight": "meddle"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Gereksiz müdahaleyi anlatan bu fiil, davranış ve sorumluluk konulu tartışmalarda güçlü bir ifade sunar.",
+      "ieltsHow": "Reading'de anlatı metinlerinde ve Speaking Part 3'te aile ya da toplum müdahalesini tartışırken kullanılabilir.",
+      "usageNote": "Genellikle «meddle in something» ya da «meddle with something» kalıbıyla kullanılan geçişsiz fiildir: «meddle in someone's affairs». Sorumluluğu dışında olan işlere karışmayı belirten olumsuz bir fiildir.",
+      "usageExamples": [
+        "meddle in family affairs",
+        "meddle with the settings",
+        "stop meddling in"
+      ],
+      "synonyms": [
+        {
+          "word": "interfere",
+          "tr": "izinsiz karışmak"
+        },
+        {
+          "word": "intrude",
+          "tr": "davetsiz dalmak"
+        },
+        {
+          "word": "tamper",
+          "tr": "izinsiz kurcalamak"
+        },
+        {
+          "word": "intervene",
+          "tr": "bilinçli müdahale etmek"
+        },
+        {
+          "word": "poke one's nose in",
+          "tr": "burnunu sokmak"
+        }
+      ],
+      "caution": "«Intervene» nötr ya da olumlu bir müdahaleyi anlatabilir; «meddle» ise gereksiz, istenmeyen ve çoğu zaman haddini aşan bir karışmayı ima eder. «Tamper» daha çok bir cihazı ya da belgeyi izinsiz kurcalamayı belirtir; izinsiz karışmayı genel bir yakınmayla ifade etmek için «meddle» daha doğrudur.",
+      "ieltsExample": "Parents should guide their children without meddling in every decision they make."
+    },
+    {
+      "id": "unfold",
+      "word": "unfold",
+      "pos": "FİİL",
+      "trMeaning": "Gelişmek, ortaya çıkmak",
+      "trExplanation": "Zaman geçtikçe bir olayın gerçekleşmeye başlaması veya açığa çıkması.",
+      "enDefinition": "To develop or become known as time passes.",
+      "example": {
+        "en": "The story of the ancient city continues to unfold through new discoveries.",
+        "tr": "Antik kentin hikâyesi yeni keşiflerle ortaya çıkmaya devam ediyor.",
+        "highlight": "unfold"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Olayların zamanla gelişmesini anlatan edebi bir fiil olarak anlatıma akıcılık ve derinlik katar.",
+      "ieltsHow": "Reading'de tarihi anlatılarda ve Speaking Part 2'de gelişen bir olayı anlatırken kullanılabilir.",
+      "usageNote": "Genellikle olayların, hikâyelerin ya da süreçlerin zamanla gelişmesini anlatan geçişsiz bir fiildir: «events unfolded», «as the story unfolds». Haber ve anlatı dilinde yaygındır.",
+      "usageExamples": [
+        "events unfolded quickly",
+        "as the story unfolds",
+        "watch the drama unfold"
+      ],
+      "synonyms": [
+        {
+          "word": "develop",
+          "tr": "adım adım gelişmek"
+        },
+        {
+          "word": "evolve",
+          "tr": "zamanla evrilmek"
+        },
+        {
+          "word": "emerge",
+          "tr": "gizliden ortaya çıkmak"
+        },
+        {
+          "word": "unravel",
+          "tr": "çözülüp açığa çıkmak"
+        },
+        {
+          "word": "play out",
+          "tr": "gelişip sonuçlanmak"
+        }
+      ],
+      "caution": "«Develop» en genel ve nötr gelişme fiilidir; «unfold» ise olayların adım adım görünür ve anlaşılır hâle gelmesini anlatan daha edebi bir tondadır. «Emerge» bir şeyin gizliden açığa çıkmasını vurgular, süreç boyutunu daha az öne çıkarır; bir hikâyenin ya da krizin seyrini anlatmak için «unfold» daha doğaldır.",
+      "ieltsExample": "The documentary follows the crisis as it unfolds over three tense weeks."
+    },
+    {
+      "id": "factor-in",
+      "word": "factor in",
+      "pos": "İFADE",
+      "trMeaning": "Hesaba katmak, dikkate almak",
+      "trExplanation": "Bir karar verirken bir etkeni göz önünde bulundurmak.",
+      "enDefinition": "To include something as an important element when making a decision or plan.",
+      "example": {
+        "en": "Planners must factor in the cost of repairs before approving the project.",
+        "tr": "Planlamacılar projeyi onaylamadan önce onarım maliyetini hesaba katmalıdır.",
+        "highlight": "factor in"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Değişkenleri hesaba katmayı anlatan kullanışlı bir phrasal verb olarak yazma ve konuşmada puan yükseltir.",
+      "ieltsHow": "Writing Task 2'de çözüm önerirken ve Speaking Part 3'te kararları tartışırken sıkça kullanılabilir.",
+      "usageNote": "Ayrılabilir bir phrasal verb'dir: «factor in the costs», «factor the weather in». Bir karar verirken bir etkeni hesaba katmayı anlatan, konuşma ve yazı dilinde yaygın, yarı resmi bir ifadedir.",
+      "usageExamples": [
+        "factor in the costs",
+        "factor in inflation",
+        "must factor in delays"
+      ],
+      "synonyms": [
+        {
+          "word": "take into account",
+          "tr": "hesaba katmak"
+        },
+        {
+          "word": "account for",
+          "tr": "göz önünde bulundurmak"
+        },
+        {
+          "word": "consider",
+          "tr": "dikkate alıp değerlendirmek"
+        },
+        {
+          "word": "allow for",
+          "tr": "hesaba dâhil etmek"
+        },
+        {
+          "word": "include",
+          "tr": "plana dâhil etmek"
+        }
+      ],
+      "caution": "«Consider» bir konuyu düşünüp değerlendirmeyi anlatır; «factor in» ise bu etkeni hesaplamaya ya da plana somut olarak dâhil etmeyi vurgular. «Account for» daha resmi bir tondadır ve niceliksel hesaplarda da kullanılır; konuşma dilinde ve pratik planlarda «factor in» daha doğal durur.",
+      "ieltsExample": "When planning new housing, authorities must factor in the need for schools and clinics."
+    },
+    {
+      "id": "project",
+      "word": "project",
+      "pos": "FİİL",
+      "trMeaning": "Öngörmek, tahmin etmek",
+      "trExplanation": "Bilinen verilere dayanarak gelecekteki bir miktarı hesaplamak.",
+      "enDefinition": "To estimate a future amount or figure using information that is already available.",
+      "example": {
+        "en": "Analysts project that demand for renewable energy will keep growing.",
+        "tr": "Analistler yenilenebilir enerjiye olan talebin artmaya devam edeceğini öngörüyor.",
+        "highlight": "project"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Gelecek tahminlerini anlatan akademik fiil olarak veri yorumlama ve yazmada sözcük çeşitliliği sağlar.",
+      "ieltsHow": "Writing Task 1'de ileriye dönük tahminleri anlatırken ve Writing Task 2'de eğilimleri tartışırken kullanılır.",
+      "usageNote": "Bilinen verilere dayanarak gelecekteki bir sayıyı tahmin etmeyi anlatan geçişli fiildir: «analysts project that...», «projected growth». Ekonomi ve nüfus raporlarında resmi bir tonda kullanılır.",
+      "usageExamples": [
+        "project future demand",
+        "analysts project that",
+        "projected growth rate"
+      ],
+      "synonyms": [
+        {
+          "word": "forecast",
+          "tr": "geleceği öngörmek"
+        },
+        {
+          "word": "predict",
+          "tr": "genel tahminde bulunmak"
+        },
+        {
+          "word": "estimate",
+          "tr": "yaklaşık hesaplamak"
+        },
+        {
+          "word": "extrapolate",
+          "tr": "eğilimi ileriye taşımak"
+        },
+        {
+          "word": "foresee",
+          "tr": "önceden sezmek"
+        }
+      ],
+      "caution": "«Predict» genel bir öngörü fiilidir ve her türlü tahmini kapsar; «project» ise mevcut sayısal veri ve eğilimlerden hareketle hesaplanan gelecek değerini vurgular. «Extrapolate» mevcut eğilimin matematiksel olarak uzatılmasıdır ve daha teknik bir terimdir; ekonomi ve nüfus tahminlerinde «project» daha yaygın ve doğaldır.",
+      "ieltsExample": "Economists project that the demand for skilled labour will rise over the next decade."
+    },
+    {
+      "id": "gdp",
+      "word": "GDP",
+      "pos": "İSİM",
+      "trMeaning": "Gayri safi yurt içi hasıla",
+      "trExplanation": "Bir ülkede bir yılda üretilen mal ve hizmetlerin toplam değeri; Gayri Safi Yurt İçi Hasıla.",
+      "enDefinition": "The total market value of all goods and services a country produces in a year.",
+      "example": {
+        "en": "Tourism accounts for nearly ten percent of the country's GDP.",
+        "tr": "Turizm, ülkenin GSYİH'sının neredeyse yüzde onunu oluşturuyor.",
+        "highlight": "GDP"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Ekonomik büyüklüğü ifade eden temel kısaltma olarak veri ve ekonomi sorularında doğru terim kullanımı sağlar.",
+      "ieltsHow": "Writing Task 1'de ekonomi grafiklerinde, Writing Task 2'de kalkınma kompozisyonlarında ve Reading'de ekonomi metinlerinde geçer.",
+      "usageNote": "Bir ülkenin yıllık toplam üretim değerini anlatan kısaltmadır ve genellikle tanımlıksız ya da «the country's GDP» biçiminde kullanılır. Ekonomi metinlerinde daima büyük harflerle yazılır.",
+      "usageExamples": [
+        "a country's GDP",
+        "GDP growth rate",
+        "as a share of GDP"
+      ],
+      "synonyms": [
+        {
+          "word": "gross domestic product",
+          "tr": "gayri safi yurt içi hasıla"
+        },
+        {
+          "word": "national output",
+          "tr": "ulusal üretim hacmi"
+        },
+        {
+          "word": "total economic output",
+          "tr": "toplam ekonomik çıktı"
+        },
+        {
+          "word": "aggregate output",
+          "tr": "toplam üretim değeri"
+        },
+        {
+          "word": "economic output",
+          "tr": "ekonomik üretim"
+        }
+      ],
+      "caution": "«Gross national product» (GNP) vatandaşların yurt içinde ve dışında ürettiği toplam değeri kapsar; «GDP» ise yalnızca ülke sınırları içindeki üretimi ölçer. «National income» gelir yönünü öne çıkarır; üretim hacmini ve ekonomik büyümeyi anlatmak için «GDP» en standart göstergedir.",
+      "ieltsExample": "The country's GDP grew by four percent last year, driven mainly by manufacturing exports."
+    },
+    {
+      "id": "embrace",
+      "word": "embrace",
+      "pos": "FİİL",
+      "trMeaning": "Benimsemek, kucaklamak",
+      "trExplanation": "Bir fikri veya değişimi istekle ve coşkuyla kabul etmek.",
+      "enDefinition": "To accept a new idea, change or technology willingly and with enthusiasm.",
+      "example": {
+        "en": "Older workers are learning to embrace digital tools in the workplace.",
+        "tr": "Daha yaşlı çalışanlar iş yerinde dijital araçları benimsemeyi öğreniyor.",
+        "highlight": "embrace"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Değişimi coşkuyla kabul etmeyi anlatan güçlü bir fiil olarak yazma ve konuşmada üst düzey dil sağlar.",
+      "ieltsHow": "Writing Task 2'de teknoloji ve değişim konularında ve Speaking Part 3'te yenilikleri tartışırken kullanılabilir.",
+      "usageNote": "Bir fikri, değişimi ya da teknolojiyi isteyerek ve coşkuyla kabul etmeyi anlatan geçişli fiildir: «embrace new technology», «embrace change». Olumlu bir ton taşır; fiziksel «kucaklamak» anlamı da vardır.",
+      "usageExamples": [
+        "embrace new technology",
+        "embrace change",
+        "fully embrace digital tools"
+      ],
+      "synonyms": [
+        {
+          "word": "adopt",
+          "tr": "kullanmaya başlamak"
+        },
+        {
+          "word": "espouse",
+          "tr": "savunup benimsemek"
+        },
+        {
+          "word": "welcome",
+          "tr": "memnuniyetle karşılamak"
+        },
+        {
+          "word": "take up",
+          "tr": "alışkanlık edinmek"
+        },
+        {
+          "word": "accept",
+          "tr": "pasifçe kabul etmek"
+        }
+      ],
+      "caution": "«Adopt» yeni bir yöntemi ya da teknolojiyi kullanmaya başlamayı anlatır ve coşku ima etmez; «embrace» ise bu kabulün istekli ve olumlu olduğunu vurgular. «Accept» daha pasif bir kabulleniştir; değişimi coşkuyla sahiplenmeyi anlatmak için «embrace» daha güçlü ve olumlu bir fiildir.",
+      "ieltsExample": "Schools should embrace digital tools instead of treating them as a threat to learning."
+    },
+    {
+      "id": "compound",
+      "word": "compound",
+      "pos": "FİİL",
+      "trMeaning": "Ağırlaştırmak, daha kötü hâle getirmek",
+      "trExplanation": "Bir sorunu veya zor durumu daha da kötü hâle getirmek.",
+      "enDefinition": "To make an existing problem or difficult situation even worse.",
+      "example": {
+        "en": "Rising fuel costs compounded the difficulties facing the transport industry.",
+        "tr": "Artan yakıt maliyetleri, ulaşım sektörünün karşılaştığı zorlukları daha da ağırlaştırdı.",
+        "highlight": "compounded"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir sorunu daha da kötüleştirmeyi anlatan bu fiil, neden-sonuç yazımında güçlü bir sözcük kullanımı sağlar.",
+      "ieltsHow": "Writing Task 2'de sorunların nasıl derinleştiğini açıklarken ve Reading'de toplumsal sorun metinlerinde geçer.",
+      "usageNote": "Bir sorunu ya da zor durumu daha da kötüleştirmek anlamında kullanılan geçişli fiildir: «compound a problem/difficulty/crisis». Resmi ve akademik metinlerde neden-sonuç anlatımında geçer; sıfat hâlinde «bileşik» anlamına gelir.",
+      "usageExamples": [
+        "compound the problem",
+        "compound existing inequalities",
+        "further compound the crisis"
+      ],
+      "synonyms": [
+        {
+          "word": "exacerbate",
+          "tr": "daha da kötüleştirmek"
+        },
+        {
+          "word": "aggravate",
+          "tr": "durumu ağırlaştırmak"
+        },
+        {
+          "word": "worsen",
+          "tr": "genel olarak kötüleşmek"
+        },
+        {
+          "word": "intensify",
+          "tr": "etkisini yoğunlaştırmak"
+        },
+        {
+          "word": "magnify",
+          "tr": "etkisini büyütmek"
+        }
+      ],
+      "caution": "«Worsen» nötr ve genel bir kötüleşme fiilidir; «compound» ise var olan bir sorunun üzerine eklenen etkenin o sorunu daha da ağırlaştırdığını vurgular. «Exacerbate» daha resmi ve teknik bir tondadır; akademik yazıda «compound» da etkili bir seçenek olmakla birlikte genellikle bir sorunla birlikte gelen ikinci etkeni öne çıkarır.",
+      "ieltsExample": "Rising energy prices compounded the difficulties faced by small businesses during the winter."
+    }
+  ]
+}

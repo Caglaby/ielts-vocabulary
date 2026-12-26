@@ -1,0 +1,1908 @@
+{
+  "lesson": 13,
+  "id": "school-life",
+  "title": "School Life",
+  "description": "Vocabulary about schools, university life, teaching and the challenges students face in education.",
+  "words": [
+    {
+      "id": "assignment",
+      "word": "assignment",
+      "pos": "İSİM",
+      "trMeaning": "ödev, görev",
+      "trExplanation": "Bir öğrenciye ya da çalışana işi veya dersinin bir parçası olarak verilen görevi ifade eder.",
+      "enDefinition": "a piece of work given to someone as part of their studies or job",
+      "example": {
+        "en": "Students must submit their final assignment before the end of the semester.",
+        "tr": "Öğrenciler dönem sonundan önce son ödevlerini teslim etmelidir.",
+        "highlight": "assignment"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Okul hayatına dair çok temel bir isim olduğu için konuşma ve dinlemede akıcılığı artırır.",
+      "ieltsHow": "Listening'de ders ve ödev diyaloglarında ve Speaking Part 2'de okul günlerini anlatırken sıkça geçer.",
+      "usageNote": "Okul ve iş hayatında kişiye verilen görevi ya da ödevi anlatan sayılabilir bir isimdir; «submit an assignment», «a written assignment» ve «complete the assignment» kalıplarıyla geçer. Ders kapsamında yapılan belirli ve genellikle teslim tarihi olan ödevler için tercih edilir.",
+      "usageExamples": [
+        "submit an assignment",
+        "a written assignment",
+        "complete the assignment"
+      ],
+      "synonyms": [
+        {
+          "word": "task",
+          "tr": "görev"
+        },
+        {
+          "word": "homework",
+          "tr": "ev ödevi"
+        },
+        {
+          "word": "project",
+          "tr": "proje ödevi"
+        },
+        {
+          "word": "piece of work",
+          "tr": "iş parçası, çalışma"
+        },
+        {
+          "word": "duty",
+          "tr": "görev, sorumluluk"
+        }
+      ],
+      "caution": "«Assignment» bir ders ya da iş kapsamında verilen, genellikle belirli bir teslim tarihi olan görevi belirtir; «homework» evde yapılan ödevlerin tümünü kapsayan daha genel bir terimdir. «Task» günlük ve kısa görevler için de kullanılabilir; teslim edilecek yazılı ya da araştırma temelli ödevden söz ederken «assignment» en isabetli sözcüktür.",
+      "ieltsExample": "University students are usually expected to submit at least one written assignment for each course."
+    },
+    {
+      "id": "controversy",
+      "word": "controversy",
+      "pos": "İSİM",
+      "trMeaning": "tartışma, ihtilaf",
+      "trExplanation": "Özellikle toplum içinde birden çok kişiyi ilgilendiren ve uzun süren bir anlaşmazlık ya da tartışmayı ifade eder.",
+      "enDefinition": "a public disagreement or heated debate about an issue that many people feel strongly about",
+      "example": {
+        "en": "The decision to ban mobile phones in schools has caused considerable controversy.",
+        "tr": "Okullarda cep telefonlarının yasaklanması kararı ciddi tartışmalara yol açtı.",
+        "highlight": "controversy"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Tartışmalı konuları ele alırken kullanılan bu isim, akademik yazıda konuyu net biçimde çerçeveler.",
+      "ieltsHow": "Writing Task 2'de tartışmalı bir soruyu girerken ve Reading'de eğitim tartışmalarını anlatan pasajlarda geçer.",
+      "usageNote": "Toplumun büyük bölümünü ilgilendiren ve güçlü duygular uyandıran tartışmaları anlatan resmi bir isimdir; «cause controversy», «controversy over» ve «spark considerable controversy» kalıplarıyla geçer. Haber, hukuk ve eğitim politikası metinlerinde sık görülür.",
+      "usageExamples": [
+        "cause controversy",
+        "controversy over",
+        "spark considerable controversy"
+      ],
+      "synonyms": [
+        {
+          "word": "dispute",
+          "tr": "anlaşmazlık, ihtilaf"
+        },
+        {
+          "word": "debate",
+          "tr": "tartışma, münazara"
+        },
+        {
+          "word": "contention",
+          "tr": "çekişme, tartışma"
+        },
+        {
+          "word": "uproar",
+          "tr": "kamuoyu gürültüsü, öfke"
+        },
+        {
+          "word": "disagreement",
+          "tr": "görüş ayrılığı"
+        }
+      ],
+      "caution": "«Controversy» uzun süren, kamuya mal olmuş ve güçlü duygular uyandıran bir anlaşmazlığı belirtir; «debate» daha düzenli ve ölçülü bir fikir tartışmasıdır. «Disagreement» kişiler arasındaki her türlü görüş ayrılığını kapsayan nötr bir sözcüktür; geniş kesimleri bölen ve hararetli tartışmalara yol açan bir konuyu anlatırken «controversy» en uygun terimdir.",
+      "ieltsExample": "The debate over whether schools should ban smartphones has sparked considerable controversy among parents."
+    },
+    {
+      "id": "curriculum",
+      "word": "curriculum",
+      "pos": "İSİM",
+      "trMeaning": "öğretim programı, müfredat",
+      "trExplanation": "Bir okulda veya üniversitede verilen derslerin tümünü ve bu derslerin planını ifade eder.",
+      "enDefinition": "the complete set of courses and subjects taught at a school, college, or university",
+      "example": {
+        "en": "Many educators believe that environmental studies should be part of the school curriculum.",
+        "tr": "Birçok eğitimci çevre çalışmalarının okul müfredatının bir parçası olması gerektiğine inanıyor.",
+        "highlight": "curriculum"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Eğitim temalı neredeyse her yazıda geçen bu kelime, konuyu uzman bir dille ele almanı sağlar.",
+      "ieltsHow": "Writing Task 2'de okullarda okutulması gereken dersleri tartışırken ve Listening'de üniversite tanıtımlarında geçer.",
+      "usageNote": "Eğitim politikası ve okul programlarıyla ilgili metinlerde tüm derslerin ve içeriklerin bütününü anlatan akademik bir isimdir; «the school curriculum», «the national curriculum» ve «part of the curriculum» kalıplarıyla geçer. Çoğulu «curricula»dır.",
+      "usageExamples": [
+        "the school curriculum",
+        "the national curriculum",
+        "part of the curriculum"
+      ],
+      "synonyms": [
+        {
+          "word": "syllabus",
+          "tr": "ders izlencesi"
+        },
+        {
+          "word": "course of study",
+          "tr": "öğrenim programı"
+        },
+        {
+          "word": "educational programme",
+          "tr": "eğitim programı"
+        },
+        {
+          "word": "programme of study",
+          "tr": "öğretim programı"
+        },
+        {
+          "word": "subjects",
+          "tr": "dersler"
+        }
+      ],
+      "caution": "«Curriculum» bir okulda ya da programda okutulan tüm derslerin ve içeriklerin bütününü belirtir; «syllabus» ise tek bir dersin konularını ve kaynaklarını gösteren plandır. «Programme» daha geniş bir eğitim ya da etkinlik planını ifade edebilir; okulun genel öğretim içeriğini anlatırken «curriculum» tercih edilir.",
+      "ieltsExample": "Many educators argue that financial literacy should be included in the secondary school curriculum."
+    },
+    {
+      "id": "dissertation",
+      "word": "dissertation",
+      "pos": "İSİM",
+      "trMeaning": "doktora/lisans bitirme tezi",
+      "trExplanation": "Özellikle üniversitede bir derece almak için belirli bir konuda yazılan uzun akademik çalışmayı ifade eder.",
+      "enDefinition": "a long, detailed academic piece of writing on a chosen topic, required for a university degree",
+      "example": {
+        "en": "She spent the whole summer in the library writing her dissertation on child language development.",
+        "tr": "Bütün yazı kütüphanede çocuklarda dil gelişimi üzerine tezini yazarak geçirdi.",
+        "highlight": "dissertation"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Üniversite hayatı ve akademik çalışmalardan bahseden metinlerde karşına çıkan temel bir terimdir.",
+      "ieltsHow": "Listening'de üniversite derslerinde, Reading'de akademik yaşamı konu alan pasajlarda geçer.",
+      "usageNote": "Üniversitede bir derece için yazılan uzun ve özgün akademik çalışmayı anlatan resmi bir isimdir; «write a dissertation», «a doctoral dissertation» ve «submit a dissertation» kalıplarıyla geçer. İngiliz İngilizcesinde özellikle lisans ve yüksek lisans bitirme tezleri için kullanılır.",
+      "usageExamples": [
+        "write a dissertation",
+        "a doctoral dissertation",
+        "submit a dissertation"
+      ],
+      "synonyms": [
+        {
+          "word": "thesis",
+          "tr": "tez"
+        },
+        {
+          "word": "treatise",
+          "tr": "bilimsel inceleme"
+        },
+        {
+          "word": "monograph",
+          "tr": "monografi, özel inceleme"
+        },
+        {
+          "word": "academic paper",
+          "tr": "akademik makale"
+        },
+        {
+          "word": "research paper",
+          "tr": "araştırma makalesi"
+        }
+      ],
+      "caution": "«Dissertation» bir derece için hazırlanan, kapsamlı ve bağımsız araştırmaya dayalı uzun tezi belirtir; «essay» çok daha kısa ve belirli bir soruya odaklanan bir yazıdır. «Thesis» de benzer anlamda kullanılır ama bazı ülkelerde doktora çalışması için yeğlenir; lisans ya da yüksek lisans düzeyindeki uzun bitirme çalışmasını anlatırken «dissertation» yaygın ve nettir.",
+      "ieltsExample": "Writing a dissertation requires students to review existing research and present original arguments clearly."
+    },
+    {
+      "id": "findings",
+      "word": "findings",
+      "pos": "İSİM",
+      "trMeaning": "bulgular, araştırma sonuçları",
+      "trExplanation": "Ayrıntılı bir araştırma veya inceleme sonucunda keşfedilen bilgi ve sonuçları ifade eder.",
+      "enDefinition": "the information or conclusions discovered through careful research or detailed study",
+      "example": {
+        "en": "The findings of the study suggest that regular reading improves vocabulary.",
+        "tr": "Araştırmanın bulguları düzenli okumanın kelime dağarcığını geliştirdiğini göstermektedir.",
+        "highlight": "findings"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 1",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Akademik içerikte araştırma sonuçlarını aktarırken kullanılan bu çoğul isim, yazıya bilimsel bir ton kazandırır.",
+      "ieltsHow": "Reading'de araştırma özetlerinde ve Writing Task 1'de bir çalışmanın sonuçlarını özetlerken kullanılır.",
+      "usageNote": "Bilimsel araştırma ve raporlarda elde edilen sonuçları aktarmak için kullanılan, genellikle çoğul biçimde geçen akademik bir isimdir; «research findings», «the findings of the study» ve «findings suggest that» kalıplarıyla kullanılır. Tekil «finding» daha çok tek bir bulguyu belirtir.",
+      "usageExamples": [
+        "research findings",
+        "the findings of the study",
+        "findings suggest that"
+      ],
+      "synonyms": [
+        {
+          "word": "results",
+          "tr": "sonuçlar"
+        },
+        {
+          "word": "data",
+          "tr": "veriler"
+        },
+        {
+          "word": "conclusions",
+          "tr": "sonuçlar, çıkarımlar"
+        },
+        {
+          "word": "outcomes",
+          "tr": "sonuçlar, çıktılar"
+        },
+        {
+          "word": "evidence",
+          "tr": "kanıtlar, bulgular"
+        }
+      ],
+      "caution": "«Findings» araştırma sonucunda ortaya çıkan yorumlanmış bilgileri ve eğilimleri belirtir; «data» ise henüz işlenmemiş ham verileri ifade eder. «Results» daha genel bir sözcüktür ve deney ya da sınav sonuçları için de kullanılır; bir çalışmanın ortaya koyduğu anlamlı sonuçları akademik bir dille aktarırken «findings» daha isabetlidir.",
+      "ieltsExample": "The findings of the survey indicate that most students prefer online materials to printed textbooks."
+    },
+    {
+      "id": "funding",
+      "word": "funding",
+      "pos": "İSİM",
+      "trMeaning": "fon, mali kaynak",
+      "trExplanation": "Bir etkinlik, kurum veya proje için hükümet ya da bir kuruluş tarafından sağlanan parayı ifade eder.",
+      "enDefinition": "money provided by a government or organization to support a project, event, or institution",
+      "example": {
+        "en": "Universities need sufficient funding to maintain modern laboratories and libraries.",
+        "tr": "Üniversitelerin modern laboratuvarlar ve kütüphaneleri sürdürebilmesi için yeterli fona ihtiyacı vardır.",
+        "highlight": "funding"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Eğitim ve kamu hizmetleri politikalarını tartışırken kullanılan temel akademik isimlerden biridir.",
+      "ieltsHow": "Writing Task 2'de devletin eğitime ne kadar yatırım yapması gerektiğini tartışırken ve Reading'de ekonomi metinlerinde geçer.",
+      "usageNote": "Hükümet, kurum ya da kuruluşların bir projeye veya kuruma sağladığı parayı anlatan resmi bir isimdir; «government funding», «funding for research» ve «cut funding» kalıplarıyla geçer. Sayılamaz bir isimdir.",
+      "usageExamples": [
+        "government funding",
+        "funding for research",
+        "cut funding"
+      ],
+      "synonyms": [
+        {
+          "word": "financing",
+          "tr": "finansman"
+        },
+        {
+          "word": "financial support",
+          "tr": "maddi destek"
+        },
+        {
+          "word": "backing",
+          "tr": "mali destek, arka çıkma"
+        },
+        {
+          "word": "investment",
+          "tr": "yatırım"
+        },
+        {
+          "word": "capital",
+          "tr": "sermaye"
+        }
+      ],
+      "caution": "«Funding» bir kurumun, projenin ya da etkinliğin sürdürülmesi için dışarıdan sağlanan kaynağı vurgular; «money» gündelik ve genel bir sözcüktür. «Investment» daha çok getiri beklenen bir yatırımı ima eder; devletin ya da bir vakfın eğitime, araştırmaya ayırdığı parayı kurumsal bir dille anlatırken «funding» en doğru terimdir.",
+      "ieltsExample": "Without adequate government funding, many rural schools cannot afford modern laboratories or libraries."
+    },
+    {
+      "id": "graduation",
+      "word": "graduation",
+      "pos": "İSİM",
+      "trMeaning": "mezuniyet, mezun olma",
+      "trExplanation": "Bir kişinin okulda veya üniversitede bir dereceyi ya da öğrenim programını tamamlamasını ifade eder.",
+      "enDefinition": "the successful completion of a degree or course of study at a school or university",
+      "example": {
+        "en": "After graduation, many young people choose to work abroad for a few years.",
+        "tr": "Mezuniyetten sonra birçok genç birkaç yıl yurt dışında çalışmayı tercih eder.",
+        "highlight": "graduation"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Eğitim geçmişine dair kişisel sorulara cevap verirken doğal ve gerekli bir kelimedir.",
+      "ieltsHow": "Speaking Part 1'de eğitim hayatından bahsederken ve Listening'de kampüs duyurularında geçer.",
+      "usageNote": "Bir okulu ya da üniversiteyi tamamlayıp derece almayı ya da bunu kutlayan töreni anlatan isimdir; «after graduation», «graduation ceremony» ve «upon graduation» kalıplarıyla geçer. Hem süreci hem töreni belirtebilir.",
+      "usageExamples": [
+        "after graduation",
+        "graduation ceremony",
+        "upon graduation"
+      ],
+      "synonyms": [
+        {
+          "word": "commencement",
+          "tr": "mezuniyet töreni"
+        },
+        {
+          "word": "completion",
+          "tr": "tamamlama, bitirme"
+        },
+        {
+          "word": "convocation",
+          "tr": "mezuniyet töreni"
+        },
+        {
+          "word": "degree ceremony",
+          "tr": "diploma töreni"
+        },
+        {
+          "word": "finishing",
+          "tr": "bitirme"
+        }
+      ],
+      "caution": "«Graduation» hem öğrenimin başarıyla tamamlanmasını hem de bunun kutlandığı töreni belirtir; «commencement» çoğunlukla Amerikan İngilizcesinde yalnızca tören anlamında kullanılır. «Completion» her türlü işin ya da programın bitirilmesini belirtir; bir dereceden mezun olma sürecini ya da törenini anlatırken «graduation» en yaygın ve doğal sözcüktür.",
+      "ieltsExample": "Many graduates take a gap year after graduation to gain work experience before starting a career."
+    },
+    {
+      "id": "grant",
+      "word": "grant",
+      "pos": "İSİM",
+      "trMeaning": "hibe, devlet desteği",
+      "trExplanation": "Bir kişiye veya kuruma özel bir amaç için hükümet, üniversite ya da özel bir kuruluş tarafından verilen para miktarını ifade eder.",
+      "enDefinition": "an amount of money awarded by a government, university, or private body for a specific purpose",
+      "example": {
+        "en": "The young researcher received a government grant to continue her work on renewable energy.",
+        "tr": "Genç araştırmacı yenilenebilir enerji üzerine çalışmasını sürdürmek için devlet hibesi aldı.",
+        "highlight": "grant"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Burs ve maddi destek türlerini birbirinden ayırt etmek için önemli bir kelime bilgisidir.",
+      "ieltsHow": "Listening'de üniversite başvuru konuşmalarında ve Reading'de araştırma fonlarından bahseden metinlerde geçer.",
+      "usageNote": "Bir kişiye ya da kuruma belirli bir amaç için verilen parayı anlatan resmi bir isimdir; «receive a grant», «a research grant» ve «a government grant» kalıplarıyla geçer. Genellikle geri ödenmesi beklenmeyen mali destektir.",
+      "usageExamples": [
+        "receive a grant",
+        "a research grant",
+        "a government grant"
+      ],
+      "synonyms": [
+        {
+          "word": "subsidy",
+          "tr": "devlet desteği, sübvansiyon"
+        },
+        {
+          "word": "allowance",
+          "tr": "ödenek, harçlık"
+        },
+        {
+          "word": "allocation",
+          "tr": "tahsis, ödenek"
+        },
+        {
+          "word": "endowment",
+          "tr": "bağış fonu"
+        },
+        {
+          "word": "bursary",
+          "tr": "burs, mali yardım"
+        }
+      ],
+      "caution": "«Grant» belirli bir proje ya da araştırma için başvuru sonucunda verilen ve genellikle geri ödenmeyen mali destektir; «scholarship» öğrencinin eğitim masraflarını karşılamak için verilir. «Subsidy» genellikle bir sektöre ya da hizmete devlet desteği olarak sağlanır; araştırma ya da sanat projesi için alınan destek söz konusu olduğunda «grant» en doğru terimdir.",
+      "ieltsExample": "The local council awarded a grant to the school for its ambitious environmental project."
+    },
+    {
+      "id": "junior-school",
+      "word": "junior school",
+      "pos": "İFADE",
+      "trMeaning": "ilkokulun üst kademesi (İngiliz sistemi)",
+      "trExplanation": "İngiltere'de yaklaşık yedi ile on bir yaş arasındaki çocukların devam ettiği okulu ifade eder.",
+      "enDefinition": "in the UK, a school for children aged roughly seven to eleven years old",
+      "example": {
+        "en": "In Britain, pupils usually move to junior school when they are seven.",
+        "tr": "İngiltere'de öğrenciler genellikle yedi yaşında junior school'a geçer.",
+        "highlight": "junior school"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "İngiliz eğitim sistemiyle ilgili dinleme ve okuma sorularında okulları ayırt etmeyi kolaylaştırır.",
+      "ieltsHow": "Listening'de İngiltere'deki okul sistemi anlatılırken ve Reading'de eğitim sistemi karşılaştırmalarında geçer.",
+      "usageNote": "İngiltere'deki eğitim sistemiyle ilgili metinlerde 7-11 yaş çocuklarının devam ettiği okulu anlatan kültüre özgü bir ifadedir; «at junior school», «junior school pupils» ve «move to junior school» kalıplarıyla geçer. ABD'de bu kademe genellikle «elementary school» olarak adlandırılır.",
+      "usageExamples": [
+        "at junior school",
+        "junior school pupils",
+        "move to junior school"
+      ],
+      "synonyms": [
+        {
+          "word": "elementary school",
+          "tr": "ilkokul (ABD)"
+        },
+        {
+          "word": "primary school",
+          "tr": "ilkokul"
+        },
+        {
+          "word": "grade school",
+          "tr": "ilkokul (ABD)"
+        },
+        {
+          "word": "preparatory school",
+          "tr": "hazırlık okulu"
+        },
+        {
+          "word": "middle school",
+          "tr": "ortaokul"
+        }
+      ],
+      "caution": "«Junior school» Birleşik Krallık'a özgüdür ve ilkokulun 7-11 yaş aralığındaki üst kademesini belirtir; «primary school» 5-11 yaş arasındaki tüm ilkokulu kapsar. «Elementary school» Amerikan sistemindeki ilkokulu anlatır; İngiliz eğitim sistemiyle ilgili bir metinde bu özel kademeyi vurgulamak için «junior school» tercih edilir.",
+      "ieltsExample": "In the UK, most pupils leave infant school at seven and move on to junior school."
+    },
+    {
+      "id": "kindergarten",
+      "word": "kindergarten",
+      "pos": "İSİM",
+      "trMeaning": "anaokulu, yuva",
+      "trExplanation": "Yaklaşık iki ile beş yaş arasındaki çocukların gittiği, oyun ve temel eğitim odaklı okulu ifade eder.",
+      "enDefinition": "a school or class for very young children, usually aged about two to five",
+      "example": {
+        "en": "At kindergarten, children learn mainly through play, singing, and simple activities.",
+        "tr": "Anaokulunda çocuklar çoğunlukla oyun, şarkı ve basit etkinliklerle öğrenir.",
+        "highlight": "kindergarten"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Eğitimin ilk basamağını anlatırken kullanılan bu kelime, kişisel geçmiş anlatımında işe yarar.",
+      "ieltsHow": "Speaking Part 1'de ilk okul anılarından bahsederken ve Listening'de ailelerle ilgili diyaloglarda geçer.",
+      "usageNote": "Yaklaşık 2-5 yaşındaki çocukların oyun yoluyla temel eğitim aldığı okul öncesi kurumu anlatan isimdir; «start kindergarten», «at kindergarten» ve «kindergarten teachers» kalıplarıyla geçer. Türkiye'deki «anaokulu» ile büyük ölçüde örtüşür.",
+      "usageExamples": [
+        "start kindergarten",
+        "at kindergarten",
+        "kindergarten teachers"
+      ],
+      "synonyms": [
+        {
+          "word": "nursery school",
+          "tr": "kreş, anaokulu"
+        },
+        {
+          "word": "preschool",
+          "tr": "okul öncesi eğitim"
+        },
+        {
+          "word": "playgroup",
+          "tr": "oyun grubu"
+        },
+        {
+          "word": "pre-K",
+          "tr": "okul öncesi sınıf"
+        },
+        {
+          "word": "childcare centre",
+          "tr": "çocuk bakım merkezi"
+        }
+      ],
+      "caution": "«Kindergarten» oyun ve temel beceriler üzerine kurulu okul öncesi eğitim kurumunu belirtir; «nursery» ise çalışan ebeveynlerin çocuklarının bakıldığı, daha çok bakım ağırlıklı yeri anlatır. «Preschool» eğitim vurgusuyla kindergarten ile neredeyse eş anlamlıdır; terimin kültürel olarak tanıdık geldiği bu anlam için «kindergarten» doğrudan kullanılabilir.",
+      "ieltsExample": "Research suggests that children who attend a high-quality kindergarten adapt more easily to primary school."
+    },
+    {
+      "id": "learning-disorder",
+      "word": "learning disorder",
+      "pos": "İFADE",
+      "trMeaning": "öğrenme güçlüğü, öğrenme bozukluğu",
+      "trExplanation": "Zekâsı normal olan bir çocuğun bazı becerileri öğrenmede yaşadığı kalıcı güçlüğü ifade eder.",
+      "enDefinition": "a condition causing normal-intelligence children to struggle with learning specific skills such as reading",
+      "example": {
+        "en": "Children with a learning disorder often need extra support and personalised teaching methods.",
+        "tr": "Öğrenme güçlüğü olan çocuklar genellikle ek desteğe ve kişiye özel öğretim yöntemlerine ihtiyaç duyar.",
+        "highlight": "learning disorder"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Eğitim ve fırsat eşitliği konularında farkındalık gösteren bu terim, yazıda akademik derinlik sağlar.",
+      "ieltsHow": "Reading'de özel eğitimle ilgili metinlerde ve Writing Task 2'de okulların tüm öğrencilere nasıl destek olması gerektiğini tartışırken geçer.",
+      "usageNote": "Özel eğitim ve psikoloji metinlerinde, zekâsı normal olan bir kişinin belirli becerileri öğrenmede yaşadığı kalıcı güçlüğü anlatan resmi bir terimdir; «a learning disorder», «diagnosed with a learning disorder» ve «children with learning disorders» kalıplarıyla geçer. Disleksi gibi durumları kapsayan genel bir üst terimdir.",
+      "usageExamples": [
+        "a learning disorder",
+        "diagnosed with a learning disorder",
+        "children with learning disorders"
+      ],
+      "synonyms": [
+        {
+          "word": "learning difficulty",
+          "tr": "öğrenme güçlüğü"
+        },
+        {
+          "word": "learning disability",
+          "tr": "öğrenme engeli"
+        },
+        {
+          "word": "learning impairment",
+          "tr": "öğrenme yetersizliği"
+        },
+        {
+          "word": "specific learning difficulty",
+          "tr": "özel öğrenme güçlüğü"
+        },
+        {
+          "word": "learning deficit",
+          "tr": "öğrenme açığı"
+        }
+      ],
+      "caution": "«Learning disorder» tanı ve tıbbi değerlendirme bağlamında kullanılan resmi bir terimdir; «learning difficulty» Birleşik Krallık'ta daha yaygın, daha yumuşak ve eğitim odaklı bir ifadedir. «Learning disability» bazı ülkelerde zihinsel engeli de kapsayacak biçimde daha geniş kullanılabildiği için yanlış anlamalara yol açabilir; özel eğitim gereksiniminden söz ederken «learning disorder» ya da «learning difficulty» daha güvenlidir.",
+      "ieltsExample": "Early identification of a learning disorder can prevent children from falling behind their classmates."
+    },
+    {
+      "id": "lecturer",
+      "word": "lecturer",
+      "pos": "İSİM",
+      "trMeaning": "öğretim görevlisi, üniversite hocası",
+      "trExplanation": "Bir kolej veya üniversitede ders veren öğretim elemanını ifade eder.",
+      "enDefinition": "a person who teaches courses at a university or college, often delivering lectures",
+      "example": {
+        "en": "Our history lecturer always encourages students to question what they read.",
+        "tr": "Tarih öğretim görevlimiz öğrencileri her zaman okuduklarını sorgulamaya teşvik eder.",
+        "highlight": "lecturer"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Akademik ortamda öğretim elemanlarını ifade ederken 'teacher' yerine kullanılan doğru ve resmi bir kelimedir.",
+      "ieltsHow": "Listening'de üniversite dersleri hakkında konuşmalarda ve Speaking Part 2'de bir öğretmeni anlatırken geçer.",
+      "usageNote": "Üniversite ya da kolejde ders veren öğretim elemanını anlatan resmi bir isimdir; «a university lecturer», «senior lecturer» ve «a history lecturer» kalıplarıyla geçer. Okul öğretmenleri için değil, yükseköğretim kurumlarındaki akademisyenler için kullanılır.",
+      "usageExamples": [
+        "a university lecturer",
+        "senior lecturer",
+        "a history lecturer"
+      ],
+      "synonyms": [
+        {
+          "word": "instructor",
+          "tr": "öğretim görevlisi, eğitmen"
+        },
+        {
+          "word": "professor",
+          "tr": "profesör"
+        },
+        {
+          "word": "academic",
+          "tr": "akademisyen"
+        },
+        {
+          "word": "teacher",
+          "tr": "öğretmen"
+        },
+        {
+          "word": "tutor",
+          "tr": "özel öğretmen, danışman"
+        }
+      ],
+      "caution": "«Lecturer» üniversitede ders veren öğretim elemanını belirtir; «professor» genellikle daha üst düzey bir akademik unvanı ifade eder. «Teacher» okul öğretmenleri için kullanılır; yükseköğretimde ders veren kişiden söz ederken «lecturer» en doğru ve resmi terimdir.",
+      "ieltsExample": "A supportive lecturer can inspire students to explore ideas far beyond the syllabus."
+    },
+    {
+      "id": "nursery",
+      "word": "nursery",
+      "pos": "İSİM",
+      "trMeaning": "kreş, çocuk bakımevi",
+      "trExplanation": "Küçük çocukların ebeveynleri çalışırken bakıldığı yeri veya okul öncesi eğitim kurumunu ifade eder.",
+      "enDefinition": "a place where very young children are looked after while their parents are at work",
+      "example": {
+        "en": "Many working parents send their children to a nursery before they start primary school.",
+        "tr": "Birçok çalışan ebeveyn çocuklarını ilkokula başlamadan önce kreşe gönderir.",
+        "highlight": "nursery"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Küçük çocukların bakımından bahseden metin ve konuşmalarda ayırt edici bir isim olarak öne çıkar.",
+      "ieltsHow": "Listening'de günlük yaşam ve aile diyaloglarında ve Speaking Part 1'de çocuk bakımı hakkında konuşurken geçer.",
+      "usageNote": "Küçük çocukların ebeveynleri çalışırken bakıldığı kurumu anlatan İngiliz İngilizcesine özgü bir isimdir; «send a child to nursery», «at nursery» ve «a nursery teacher» kalıplarıyla geçer. Ayrıca bitki fidanlığı ya da çocuk odası anlamlarına da gelir.",
+      "usageExamples": [
+        "send a child to nursery",
+        "at nursery",
+        "a nursery teacher"
+      ],
+      "synonyms": [
+        {
+          "word": "crèche",
+          "tr": "kreş, gündüz bakımevi"
+        },
+        {
+          "word": "childcare centre",
+          "tr": "çocuk bakım merkezi"
+        },
+        {
+          "word": "day nursery",
+          "tr": "gündüz bakımevi"
+        },
+        {
+          "word": "preschool",
+          "tr": "okul öncesi kurum"
+        },
+        {
+          "word": "playgroup",
+          "tr": "oyun grubu"
+        }
+      ],
+      "caution": "«Nursery» küçük çocukların gün içinde bakıldığı ve temel eğitim aldığı kurumu belirtir; «kindergarten» daha çok oyun ve okula hazırlık odaklı eğitim kurumudur. «Crèche» genellikle alışveriş merkezi ya da etkinliklerdeki kısa süreli bakım hizmetini belirtir; çalışan ebeveynlerin çocuklarını bıraktığı düzenli kurum için «nursery» daha yerinde ve yaygındır.",
+      "ieltsExample": "Many working parents rely on a local nursery to look after their children during the day."
+    },
+    {
+      "id": "resource-2",
+      "word": "resource",
+      "pos": "İSİM",
+      "trMeaning": "kaynak, yardımcı materyal",
+      "trExplanation": "Bir işi yapmak veya öğrenmeyi kolaylaştırmak için kullanılabilecek araç, materyal veya imkânı ifade eder.",
+      "enDefinition": "something such as a book or tool that can be used to help you do something",
+      "example": {
+        "en": "The school library provides students with useful resources for their research projects.",
+        "tr": "Okul kütüphanesi öğrencilere araştırma projeleri için yararlı kaynaklar sunar.",
+        "highlight": "resources"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Eğitim imkânlarını ve olanakları anlatırken kullanılan temel akademik isimlerden biridir.",
+      "ieltsHow": "Listening'de kütüphane tanıtımlarında ve Writing Task 2'de okulların kaynaklarının yeterliliğini tartışırken kullanılır.",
+      "usageNote": "Bir işi yapmayı ya da öğrenmeyi kolaylaştıran kitap, materyal, araç ya da imkânı anlatan sayılabilir bir isimdir; en sık «learning resources», «allocate resources» ve «a valuable resource» kalıplarında geçer. Tekil kullanımda bir araç ya da kaynağı belirtir.",
+      "usageExamples": [
+        "learning resources",
+        "allocate resources",
+        "a valuable resource"
+      ],
+      "synonyms": [
+        {
+          "word": "material",
+          "tr": "materyal, gereç"
+        },
+        {
+          "word": "teaching aid",
+          "tr": "öğretim aracı"
+        },
+        {
+          "word": "asset",
+          "tr": "varlık, kaynak"
+        },
+        {
+          "word": "supply",
+          "tr": "kaynak, tedarik"
+        },
+        {
+          "word": "facility",
+          "tr": "imkân, tesis"
+        }
+      ],
+      "caution": "«Resource» öğrenmeyi ya da bir işi yürütmeyi sağlayan her türlü araç ve imkânı kapsar; «material» genellikle ders kitapları, çalışma kâğıtları gibi somut içerikleri belirtir. «Facility» daha çok spor salonu, laboratuvar gibi fiziksel tesisleri anlatır; okulun öğretim için sağladığı araç, materyal ve desteklerin tümünden söz ederken «resource» daha geniş ve isabetlidir.",
+      "ieltsExample": "Schools in disadvantaged areas often lack the resources needed to provide practical science lessons."
+    },
+    {
+      "id": "scholarship",
+      "word": "scholarship",
+      "pos": "İSİM",
+      "trMeaning": "burs, öğrenim desteği",
+      "trExplanation": "Bir kişinin eğitim masraflarını karşılamasına yardımcı olmak için verilen para desteğini ifade eder.",
+      "enDefinition": "money awarded to a student to help cover the cost of their education",
+      "example": {
+        "en": "She won a full scholarship to study engineering at a top university.",
+        "tr": "Seçkin bir üniversitede mühendislik okumak için tam burs kazandı.",
+        "highlight": "scholarship"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Eğitim finansmanı ve başarıları anlatırken kullanılan bu kelime, konuşmada güçlü bir izlenim bırakır.",
+      "ieltsHow": "Listening'de üniversite başvurularında ve Speaking Part 1'de eğitim planlarından bahsederken geçer.",
+      "usageNote": "Öğrencinin eğitim masraflarını karşılamasına yardımcı olmak için genellikle başarı karşılığında verilen para desteğini anlatan isimdir; «win a scholarship», «apply for a scholarship» ve «a full scholarship» kalıplarıyla geçer. Ayrıca 'akademik çalışma' anlamına da gelir.",
+      "usageExamples": [
+        "win a scholarship",
+        "apply for a scholarship",
+        "a full scholarship"
+      ],
+      "synonyms": [
+        {
+          "word": "bursary",
+          "tr": "burs, mali yardım"
+        },
+        {
+          "word": "grant",
+          "tr": "hibe, destek"
+        },
+        {
+          "word": "financial aid",
+          "tr": "mali yardım"
+        },
+        {
+          "word": "fellowship",
+          "tr": "araştırma bursu"
+        },
+        {
+          "word": "award",
+          "tr": "ödül, burs"
+        }
+      ],
+      "caution": "«Scholarship» çoğunlukla akademik ya da sportif başarıya dayalı olarak verilen ve öğrenim masraflarını karşılayan destektir; «grant» genellikle bir araştırma ya da proje için sağlanır. «Bursary» daha çok maddi ihtiyaca göre verilen yardımı belirtir; üniversiteye girişte başarıyla kazanılan destekten söz ederken «scholarship» en doğru terimdir.",
+      "ieltsExample": "Winning a full scholarship allowed her to study abroad without putting financial strain on her family."
+    },
+    {
+      "id": "scope",
+      "word": "scope",
+      "pos": "İSİM",
+      "trMeaning": "kapsam, alan",
+      "trExplanation": "Bir kitabın, programın, tartışmanın veya dersin ele aldığı konuların genişliğini ve sınırlarını ifade eder.",
+      "enDefinition": "the range of subjects or topics covered by a book, course, discussion, or activity",
+      "example": {
+        "en": "The scope of the new history course extends far beyond European events.",
+        "tr": "Yeni tarih dersinin kapsamı Avrupa olaylarının çok ötesine uzanıyor.",
+        "highlight": "scope"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir konunun sınırlarını ve genişliğini ifade ederken akıcı ve akademik bir anlatım sağlar.",
+      "ieltsHow": "Reading'de ders içeriklerinin anlatıldığı metinlerde ve Writing Task 2'de araştırma konularını sınırlandırırken kullanılır.",
+      "usageNote": "Bir dersin, kitabın, araştırmanın ya da tartışmanın kapsadığı konuların genişliğini ve sınırlarını anlatan resmi bir isimdir; «the scope of the study», «beyond the scope of» ve «broaden the scope» kalıplarıyla geçer. Genellikle tekil olarak kullanılır.",
+      "usageExamples": [
+        "the scope of the study",
+        "beyond the scope of",
+        "broaden the scope"
+      ],
+      "synonyms": [
+        {
+          "word": "range",
+          "tr": "kapsam, yelpaze"
+        },
+        {
+          "word": "breadth",
+          "tr": "genişlik, kapsam"
+        },
+        {
+          "word": "extent",
+          "tr": "kapsam, derece"
+        },
+        {
+          "word": "remit",
+          "tr": "görev alanı, yetki alanı"
+        },
+        {
+          "word": "ambit",
+          "tr": "kapsam, alan"
+        }
+      ],
+      "caution": "«Scope» bir çalışmanın ya da tartışmanın sınırları içinde kalan konuların tümünü belirtir; «range» bir şeyin çeşitliliğini ya da çeşit yelpazesini vurgular. «Extent» daha çok bir olgunun ne kadar geniş ya da büyük olduğunu ölçer; bir dersin ya da araştırmanın hangi konuları kapsayıp hangilerini dışarıda bıraktığını anlatırken «scope» en isabetli sözcüktür.",
+      "ieltsExample": "The scope of the research was limited to secondary schools in three major cities."
+    },
+    {
+      "id": "syllabus",
+      "word": "syllabus",
+      "pos": "İSİM",
+      "trMeaning": "ders izlencesi, müfredat planı",
+      "trExplanation": "Belirli bir derste okutulacak konuları ve kitapları gösteren planı ifade eder.",
+      "enDefinition": "a plan listing the topics and materials to be studied in a particular course",
+      "example": {
+        "en": "The teacher explained that the final exam would cover the whole syllabus.",
+        "tr": "Öğretmen final sınavının tüm ders izlencesini kapsayacağını açıkladı.",
+        "highlight": "syllabus"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Ders planlaması ve sınav içeriğinden bahseden sorularda doğru terimi kullanmayı sağlar.",
+      "ieltsHow": "Listening'de dersin ilk günü konuşmalarında ve Reading'de üniversite rehberlerinde geçer.",
+      "usageNote": "Belirli bir derste işlenecek konuları ve kullanılacak kaynakları gösteren planı anlatan isimdir; «the course syllabus», «cover the syllabus» ve «on the syllabus» kalıplarıyla geçer. Çoğulu «syllabuses» ya da «syllabi» olabilir.",
+      "usageExamples": [
+        "the course syllabus",
+        "cover the syllabus",
+        "on the syllabus"
+      ],
+      "synonyms": [
+        {
+          "word": "course outline",
+          "tr": "ders izlencesi"
+        },
+        {
+          "word": "course plan",
+          "tr": "ders planı"
+        },
+        {
+          "word": "curriculum",
+          "tr": "müfredat"
+        },
+        {
+          "word": "programme",
+          "tr": "program"
+        },
+        {
+          "word": "scheme of work",
+          "tr": "çalışma programı"
+        }
+      ],
+      "caution": "«Syllabus» tek bir dersin konularını, sırasını ve kaynaklarını gösteren ayrıntılı plandır; «curriculum» okulun ya da programın tüm derslerini kapsayan daha geniş bir bütündür. «Course outline» neredeyse eş anlamlıdır ama daha çok öğrenciye dağıtılan özet niteliğindedir; bir dersin sınav kapsamını ve işlenecek konuları belirtmek için «syllabus» daha kesin bir terimdir.",
+      "ieltsExample": "The teacher warned that the final examination would cover every topic on the syllabus."
+    },
+    {
+      "id": "tutor",
+      "word": "tutor",
+      "pos": "İSİM",
+      "trMeaning": "özel öğretmen, danışman",
+      "trExplanation": "Bir öğrenciyle veya küçük bir grupla ücret karşılığında özel olarak çalışan öğretmeni ifade eder.",
+      "enDefinition": "a teacher who is paid to work privately with one student or a small group",
+      "example": {
+        "en": "Her parents hired a maths tutor to help her prepare for the entrance exam.",
+        "tr": "Ailesi giriş sınavına hazırlanmasına yardımcı olması için ona özel bir matematik öğretmeni tuttu.",
+        "highlight": "tutor"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Özel ders ve bireysel eğitim gibi güncel eğitim konularında doğru kelimeyi kullanmayı sağlar.",
+      "ieltsHow": "Speaking Part 1'de özel ders deneyimlerinden bahsederken ve Listening'de akademik destek hizmetlerinde geçer.",
+      "usageNote": "Bir öğrenciyle ya da küçük bir grupla ücret karşılığında özel olarak ilgilenen öğretmeni anlatan isimdir; «a private tutor», «a maths tutor» ve «hire a tutor» kalıplarıyla geçer. Üniversitede öğrencilerin akademik danışmanı anlamına da gelir.",
+      "usageExamples": [
+        "a private tutor",
+        "a maths tutor",
+        "hire a tutor"
+      ],
+      "synonyms": [
+        {
+          "word": "private teacher",
+          "tr": "özel öğretmen"
+        },
+        {
+          "word": "coach",
+          "tr": "eğitmen, koç"
+        },
+        {
+          "word": "mentor",
+          "tr": "danışman, rehber"
+        },
+        {
+          "word": "instructor",
+          "tr": "eğitmen, öğretici"
+        },
+        {
+          "word": "educational adviser",
+          "tr": "eğitim danışmanı"
+        }
+      ],
+      "caution": "«Tutor» bir öğrenciye bireysel ya da küçük grup hâlinde özel ders veren kişiyi belirtir; «teacher» genellikle bir sınıfın dersini yürüten okul öğretmenidir. «Mentor» kariyer ve kişisel gelişimde rehberlik eden deneyimli kişiyi anlatır; sınav hazırlığı ya da zayıf bir derste destek için tutulan kişiden söz ederken «tutor» en doğru sözcüktür.",
+      "ieltsExample": "Many families hire a private tutor when their children fall behind in mathematics."
+    },
+    {
+      "id": "eligible",
+      "word": "eligible",
+      "pos": "SIFAT",
+      "trMeaning": "uygun, hak sahibi",
+      "trExplanation": "Bir şeyi yapmaya veya bir haktan yararlanmaya resmi olarak uygun ya da izinli olan anlamına gelir.",
+      "enDefinition": "having the right qualifications or meeting the conditions to do or receive something",
+      "example": {
+        "en": "Students who achieve high grades in their first year are eligible for the scholarship.",
+        "tr": "Birinci yılında yüksek notlar alan öğrenciler burs için hak sahibidir.",
+        "highlight": "eligible"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Burs ve başvuru koşullarını anlatan metinlerde doğru koşul ilişkisi kurmayı sağlar.",
+      "ieltsHow": "Reading'de başvuru şartlarında ve Listening'de üniversite duyurularında sıkça karşına çıkar.",
+      "usageNote": "Resmi koşulları sağlayarak bir haktan, burstan ya da programdan yararlanmaya uygun olmayı anlatan resmi sıfattır; «eligible for a scholarship», «eligible to apply» ve «fully eligible» kalıplarıyla geçer. Genellikle yüklemden sonra gelir.",
+      "usageExamples": [
+        "eligible for a scholarship",
+        "eligible to apply",
+        "fully eligible"
+      ],
+      "synonyms": [
+        {
+          "word": "qualified",
+          "tr": "hak kazanmış, nitelikli"
+        },
+        {
+          "word": "entitled",
+          "tr": "hak sahibi"
+        },
+        {
+          "word": "suitable",
+          "tr": "uygun, münasip"
+        },
+        {
+          "word": "in line for",
+          "tr": "hak kazanmış, sırada"
+        },
+        {
+          "word": "meet the criteria",
+          "tr": "ölçütleri karşılayan"
+        }
+      ],
+      "caution": "«Eligible» bir kişinin resmi koşulları sağladığı için bir haktan ya da imkândan yararlanabileceğini belirtir; «qualified» daha çok bir iş ya da görev için gerekli niteliklere sahip olmayı anlatır. «Suitable» çoğunlukla bir şeyin bir amaca uygunluğunu belirtir; burs, sınav ya da programa kabul gibi resmi hak kazanma durumlarında «eligible» en kesin terimdir.",
+      "ieltsExample": "Students whose families earn below a certain income may be eligible for additional financial support."
+    },
+    {
+      "id": "mixed",
+      "word": "mixed",
+      "pos": "SIFAT",
+      "trMeaning": "karma, kız erkek bir arada",
+      "trExplanation": "Her iki cinsiyetten kişilerin bir arada bulunduğu veya yer aldığı bir grubu ya da okulu ifade eder.",
+      "enDefinition": "including people of both sexes, especially in a school or social group",
+      "example": {
+        "en": "Most state schools in the country are mixed, with boys and girls studying together.",
+        "tr": "Ülkedeki devlet okullarının çoğu karmadır; kız ve erkek öğrenciler birlikte okur.",
+        "highlight": "mixed"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Eğitim sistemleri ve okul türlerini karşılaştırırken kullanılan bu sıfat, ifadeyi kısa ve net kılar.",
+      "ieltsHow": "Reading'de kız-erkek eğitimi tartışmalarında ve Speaking Part 3'te tek cinsiyetli okulları değerlendirirken geçer.",
+      "usageNote": "Kız ve erkek öğrencilerin birlikte eğitim gördüğü okulları anlatan sıfattır; «a mixed school», «mixed education» ve «mixed classes» kalıplarıyla eğitim metinlerinde geçer. Ayrıca «mixed feelings» ve «mixed results» gibi tamlamalarda çeşitlilik ya da bir aradalık anlamı taşır.",
+      "usageExamples": [
+        "a mixed school",
+        "mixed education",
+        "mixed classes"
+      ],
+      "synonyms": [
+        {
+          "word": "co-educational",
+          "tr": "karma eğitim veren"
+        },
+        {
+          "word": "co-ed",
+          "tr": "karma (okul)"
+        },
+        {
+          "word": "integrated",
+          "tr": "bütünleşik"
+        },
+        {
+          "word": "combined",
+          "tr": "birleşik, karma"
+        },
+        {
+          "word": "diverse",
+          "tr": "çeşitli, heterojen"
+        }
+      ],
+      "caution": "«Mixed» eğitim bağlamında kız ve erkek öğrencilerin aynı okulda bulunduğunu belirtir; «co-educational» aynı anlamda daha resmi ve teknik bir terimdir. «Combined» farklı şeylerin bir araya getirilmesini anlatır; okul türünü sıfat olarak kısa ve doğal biçimde belirtmek için «mixed» yeterlidir.",
+      "ieltsExample": "Some parents believe that mixed schools prepare children better for adult life than single-sex schools."
+    },
+    {
+      "id": "relevant",
+      "word": "relevant",
+      "pos": "SIFAT",
+      "trMeaning": "ilgili, konuyla bağlantılı",
+      "trExplanation": "Şu anda olan veya tartışılan konuyla doğrudan bağlantılı olan anlamına gelir.",
+      "enDefinition": "closely connected with the subject or situation being discussed at the moment",
+      "example": {
+        "en": "A good essay should include only information that is directly relevant to the question.",
+        "tr": "İyi bir deneme yalnızca soruyla doğrudan ilgili bilgiler içermelidir.",
+        "highlight": "relevant"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "WRITING TASK 1",
+        "READING"
+      ],
+      "ieltsWhy": "Akademik yazıda konu bütünlüğünü sağlamak ve ilgili fikirleri vurgulamak için kritik bir kelimedir.",
+      "ieltsHow": "Writing Task 2'de cevabını soruya bağlarken ve Writing Task 1'de verilerin konuyla ilgili olanlarını seçerken kullanılır.",
+      "usageNote": "Akademik yazıda tartışılan konuyla doğrudan bağlantılı bilgiyi anlatan çok işlek bir sıfattır; «relevant to the topic», «highly relevant» ve «relevant information» kalıplarıyla geçer. Genellikle «to» edatıyla kullanılır.",
+      "usageExamples": [
+        "relevant to the topic",
+        "highly relevant",
+        "relevant information"
+      ],
+      "synonyms": [
+        {
+          "word": "pertinent",
+          "tr": "konuyla ilgili, isabetli"
+        },
+        {
+          "word": "applicable",
+          "tr": "uygulanabilir, ilgili"
+        },
+        {
+          "word": "germane",
+          "tr": "konuya ait, ilgili"
+        },
+        {
+          "word": "related",
+          "tr": "ilişkili, bağlantılı"
+        },
+        {
+          "word": "appropriate",
+          "tr": "uygun, yerinde"
+        }
+      ],
+      "caution": "«Relevant» bir bilginin ya da örneğin ele alınan konuya doğrudan katkı sunduğunu belirtir; «related» yalnızca bir bağlantı olduğunu söyler ve zayıf bir bağlantıyı da kapsayabilir. «Pertinent» daha resmi ve keskin bir tondadır; sınav yazılarında konu bütünlüğünü ve cevabın soruyla bağlantısını vurgulamak için «relevant» en doğal ve isabetli sözcüktür.",
+      "ieltsExample": "Examiners reward essays that include relevant examples rather than memorised general statements."
+    },
+    {
+      "id": "seniors",
+      "word": "seniors",
+      "pos": "İSİM",
+      "trMeaning": "yaşlılar, emekliler",
+      "trExplanation": "Genellikle emekli olmuş, ileri yaştaki insanları ifade eden çoğul isimdir.",
+      "enDefinition": "older people, especially those who have retired from work",
+      "example": {
+        "en": "Many seniors enjoy taking art and language classes at the local community centre.",
+        "tr": "Birçok yaşlı, yerel toplum merkezinde sanat ve dil dersleri almaktan keyif alır.",
+        "highlight": "seniors"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Farklı yaş gruplarından bahsederken 'old people' yerine daha saygın bir ifade kullanmayı sağlar.",
+      "ieltsHow": "Speaking Part 3'te yaşlıların eğitimi konusunu tartışırken ve Writing Task 2'de yaşlanan nüfusla ilgili yazılarda kullanılır.",
+      "usageNote": "Emekli olmuş ya da ileri yaştaki insanları anlatan saygılı bir çoğul isimdir; «helping seniors», «support for seniors» ve «services for seniors» kalıplarıyla geçer. Amerikan İngilizcesinde ayrıca üniversitenin son sınıf öğrencileri anlamına da gelir.",
+      "usageExamples": [
+        "helping seniors",
+        "support for seniors",
+        "services for seniors"
+      ],
+      "synonyms": [
+        {
+          "word": "elderly people",
+          "tr": "yaşlı insanlar"
+        },
+        {
+          "word": "senior citizens",
+          "tr": "yaşlı yurttaşlar"
+        },
+        {
+          "word": "pensioners",
+          "tr": "emekliler"
+        },
+        {
+          "word": "older adults",
+          "tr": "yaşlı yetişkinler"
+        },
+        {
+          "word": "the aged",
+          "tr": "yaşlılar, ihtiyarlar"
+        }
+      ],
+      "caution": "«Seniors» yaşça büyük ve çoğunlukla emekli olmuş kişileri saygılı bir dille belirtir; «old people» kaba ve yaş ayrımcısı bir ton taşıyabilir. «Pensioners» yalnızca emekli maaşı alan kişileri vurgular; genel olarak yaşlı nüfustan ve onlara sunulan hizmetlerden söz ederken «seniors» ya da «older adults» daha kapsayıcı ve saygılıdır.",
+      "ieltsExample": "Community centres that offer free technology classes for seniors help reduce the digital divide."
+    },
+    {
+      "id": "studious",
+      "word": "studious",
+      "pos": "SIFAT",
+      "trMeaning": "çalışkan, okumayı seven",
+      "trExplanation": "Ders çalışmayı seven ya da derslerine çok zaman ayıran kişiyi ifade eden sıfattır.",
+      "enDefinition": "enjoying studying or spending a great deal of time on academic work",
+      "example": {
+        "en": "She is a quiet, studious student who rarely misses a lecture.",
+        "tr": "Nadiren ders kaçıran sessiz ve çalışkan bir öğrencidir.",
+        "highlight": "studious"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir öğrencinin kişiliğini betimlerken basit sıfatların yerine daha nitelikli bir kelime sunar.",
+      "ieltsHow": "Speaking Part 2'de bir kişiyi anlatırken ve Reading'de okul temalı öykülerde geçer.",
+      "usageNote": "Ders çalışmayı seven, zamanını akademik işlere ayıran kişiyi betimleyen olumlu bir sıfattır; «a studious student», «studious habits» ve «quiet and studious» kalıplarıyla geçer. Olumsuz bir anlam taşımaz, bazen fazla ciddi bir ton da verebilir.",
+      "usageExamples": [
+        "a studious student",
+        "studious habits",
+        "quiet and studious"
+      ],
+      "synonyms": [
+        {
+          "word": "diligent",
+          "tr": "çalışkan, özenli"
+        },
+        {
+          "word": "scholarly",
+          "tr": "akademik yönü güçlü"
+        },
+        {
+          "word": "industrious",
+          "tr": "çalışkan, gayretli"
+        },
+        {
+          "word": "bookish",
+          "tr": "kitap kurdu, kitabi"
+        },
+        {
+          "word": "assiduous",
+          "tr": "özverili, titiz çalışan"
+        }
+      ],
+      "caution": "«Studious» kişinin ders çalışmayı sevmesini ve zamanını akademik işlere ayırmasını vurgular; «diligent» her türlü işte gösterilen özenli ve gayretli çalışmayı belirtir. «Bookish» kitap okumaya fazla düşkün, biraz içe kapanık bir çağrışım taşıyabilir; bir öğrencinin derslerine bağlılığını olumlu ve nötr bir dille anlatırken «studious» daha uygundur.",
+      "ieltsExample": "Although she was quiet and studious, she became a confident public speaker later in life."
+    },
+    {
+      "id": "adopt-2",
+      "word": "adopt",
+      "pos": "FİİL",
+      "trMeaning": "benimsemek, uygulamaya koymak",
+      "trExplanation": "Bir düşünceyi, yöntemi veya yaklaşımı kabul edip kullanmaya başlamak demektir.",
+      "enDefinition": "to accept or start using a particular method, idea, or policy",
+      "example": {
+        "en": "Many schools have adopted new methods for teaching science through experiments.",
+        "tr": "Birçok okul bilimi deneylerle öğretmek için yeni yöntemler benimsedi.",
+        "highlight": "adopted"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yeni yöntem ve politikaların benimsenmesini anlatırken kullanılan resmi ve etkili bir fiildir.",
+      "ieltsHow": "Writing Task 2'de okulların yeni öğretim tekniklerini kullanmasını savunurken ve Listening'de kurum konuşmalarında geçer.",
+      "usageNote": "Bir yöntemi, yaklaşımı ya da politikayı kabul edip uygulamaya başlamayı anlatan resmi fiildir; «adopt a new method», «adopt an approach» ve «widely adopted» kalıplarıyla geçer. Ayrıca bir çocuğu evlat edinmek anlamına da gelir; hangi anlamın kastedildiği bağlamdan anlaşılır.",
+      "usageExamples": [
+        "adopt a new method",
+        "adopt an approach",
+        "widely adopted"
+      ],
+      "synonyms": [
+        {
+          "word": "embrace",
+          "tr": "benimsemek, kucaklamak"
+        },
+        {
+          "word": "implement",
+          "tr": "uygulamaya koymak"
+        },
+        {
+          "word": "take up",
+          "tr": "kullanmaya başlamak"
+        },
+        {
+          "word": "introduce",
+          "tr": "başlatmak, getirmek"
+        },
+        {
+          "word": "follow",
+          "tr": "izlemek, uymak"
+        }
+      ],
+      "caution": "«Adopt» bir yöntemi ya da politikayı kendi seçimiyle kabul edip kullanmaya başlamayı belirtir; «implement» kabul edilmiş bir kararı uygulamaya geçirmeyi vurgular. «Take up» daha çok bir hobiye ya da alışkanlığa başlamayı anlatır; okulların yeni bir öğretim yaklaşımını benimsemesinden söz ederken «adopt» en isabetli fiildir.",
+      "ieltsExample": "More schools have adopted project-based learning to develop students' problem-solving skills."
+    },
+    {
+      "id": "conduct",
+      "word": "conduct",
+      "pos": "FİİL",
+      "trMeaning": "yürütmek, gerçekleştirmek",
+      "trExplanation": "Bir araştırmayı, deneyi veya etkinliği düzenleyip onu planlandığı gibi gerçekleştirmek demektir.",
+      "enDefinition": "to organize and carry out a particular activity, such as a study, survey, or experiment",
+      "example": {
+        "en": "The university plans to conduct a survey on student satisfaction next month.",
+        "tr": "Üniversite gelecek ay öğrenci memnuniyeti üzerine bir anket yürütmeyi planlıyor.",
+        "highlight": "conduct"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Araştırma ve anketlerden bahsederken 'do' fiili yerine güçlü ve akademik bir fiil kullanmayı sağlar.",
+      "ieltsHow": "Writing Task 1'de bir çalışmanın yöntemini anlatırken ve Writing Task 2'de araştırmalara atıf yaparken kullanılır.",
+      "usageNote": "Araştırma, anket, deney ya da resmi bir etkinliği planlayıp yürütmeyi anlatan akademik fiildir; «conduct a survey», «conduct research» ve «conduct an experiment» kalıplarıyla geçer. İsim olarak «conduct» davranış anlamına gelirken fiil olarak son hecesi vurgulanır.",
+      "usageExamples": [
+        "conduct a survey",
+        "conduct research",
+        "conduct an experiment"
+      ],
+      "synonyms": [
+        {
+          "word": "carry out",
+          "tr": "yürütmek, gerçekleştirmek"
+        },
+        {
+          "word": "perform",
+          "tr": "gerçekleştirmek, yapmak"
+        },
+        {
+          "word": "undertake",
+          "tr": "üstlenmek, girişmek"
+        },
+        {
+          "word": "run",
+          "tr": "yürütmek, işletmek"
+        },
+        {
+          "word": "administer",
+          "tr": "idare etmek, uygulamak"
+        }
+      ],
+      "caution": "«Conduct» araştırma ya da anket gibi sistemli etkinliklerin planlanıp yürütülmesini anlatan resmi bir fiildir; «do» gündelik dilde aynı anlamı karşılar ama akademik tonda zayıftır. «Perform» daha çok bir gösteri ya da beceriyi sergilemeyi belirtir; bilimsel bir çalışmanın yöntemini anlatırken «conduct» veya «carry out» en doğru seçenektir.",
+      "ieltsExample": "The researchers conducted interviews with over two hundred teachers across the country."
+    },
+    {
+      "id": "consider",
+      "word": "consider",
+      "pos": "FİİL",
+      "trMeaning": "dikkatle düşünmek, göz önünde bulundurmak",
+      "trExplanation": "Bir şey hakkında bir karar vermeden önce dikkatlice düşünmek veya onu hesaba katmak demektir.",
+      "enDefinition": "to think about something carefully before making a decision or forming an opinion",
+      "example": {
+        "en": "Before choosing a university, students should consider the location, cost, and course content.",
+        "tr": "Üniversite seçmeden önce öğrenciler konumu, maliyeti ve ders içeriğini dikkatle düşünmelidir.",
+        "highlight": "consider"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Fikir yürütürken ve gerekçe sunarken kullanılan bu fiil, akademik ifadeyi daha olgun hale getirir.",
+      "ieltsHow": "Writing Task 2'de seçenekleri değerlendirirken ve Speaking Part 3'te karar faktörlerini tartışırken kullanılır.",
+      "usageNote": "Bir karar vermeden önce bir şey üzerinde dikkatle düşünmeyi ya da onu hesaba katmayı anlatan çok yönlü fiildir; «carefully consider», «consider the options» ve «consider doing something» kalıplarıyla geçer. Ayrıca «be considered + sıfat» yapısında 'sayılmak' anlamına gelir.",
+      "usageExamples": [
+        "carefully consider",
+        "consider the options",
+        "consider doing something"
+      ],
+      "synonyms": [
+        {
+          "word": "contemplate",
+          "tr": "iyice düşünmek"
+        },
+        {
+          "word": "weigh up",
+          "tr": "olumlu olumsuz yanlarını tartmak"
+        },
+        {
+          "word": "take into account",
+          "tr": "hesaba katmak"
+        },
+        {
+          "word": "ponder",
+          "tr": "kafa yormak"
+        },
+        {
+          "word": "evaluate",
+          "tr": "değerlendirmek"
+        }
+      ],
+      "caution": "«Consider» bir karar öncesinde seçenekler hakkında dikkatlice düşünmeyi belirtir; «think about» daha gündelik ve yüzeysel bir düşünmeyi kapsar. «Weigh up» özellikle olumlu ve olumsuz yanları karşılaştırarak tartmayı vurgular; resmi bir tonda bir etkeni hesaba katmayı ya da bir seçeneği değerlendirmeyi anlatırken «consider» en doğal fiildir.",
+      "ieltsExample": "Governments should consider the long-term costs of higher education before reducing public support."
+    },
+    {
+      "id": "overcome",
+      "word": "overcome",
+      "pos": "FİİL",
+      "trMeaning": "üstesinden gelmek, aşmak",
+      "trExplanation": "Bir zorluğu, engeli veya sorunu kontrol altına alıp başarıyla ortadan kaldırmak demektir.",
+      "enDefinition": "to succeed in dealing with or defeating a problem, difficulty, or fear",
+      "example": {
+        "en": "Students can overcome exam anxiety by practising relaxation techniques and preparing thoroughly.",
+        "tr": "Öğrenciler gevşeme teknikleri pratik yaparak ve iyice hazırlanarak sınav kaygısının üstesinden gelebilir.",
+        "highlight": "overcome"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Zorlukları yenmeyi anlatırken kullanılan bu fiil, yazıya güçlü ve olumlu bir ton katar.",
+      "ieltsHow": "Speaking Part 2'de aştığın bir zorluğu anlatırken ve Writing Task 2'de öğrencilerin karşılaştığı güçlüklere çözüm önerirken kullanılır.",
+      "usageNote": "Bir zorluğu, engeli ya da korkuyu çaba göstererek yenmeyi anlatan güçlü ve olumlu fiildir; «overcome a barrier», «overcome difficulties» ve «overcome fear» kalıplarıyla geçer. Genellikle zorluk bildiren isimlerle birlikte kullanılır.",
+      "usageExamples": [
+        "overcome a barrier",
+        "overcome difficulties",
+        "overcome fear"
+      ],
+      "synonyms": [
+        {
+          "word": "surmount",
+          "tr": "üstesinden gelmek"
+        },
+        {
+          "word": "conquer",
+          "tr": "yenmek, alt etmek"
+        },
+        {
+          "word": "get over",
+          "tr": "atlatmak, üstesinden gelmek"
+        },
+        {
+          "word": "deal with",
+          "tr": "başa çıkmak, ilgilenmek"
+        },
+        {
+          "word": "triumph over",
+          "tr": "galip gelmek, yenmek"
+        }
+      ],
+      "caution": "«Overcome» bir engelin ya da sorunun üstesinden başarıyla gelmeyi ve onu geride bırakmayı vurgular; «deal with» yalnızca sorunla ilgilenmeyi, onu çözmeyi garanti etmeden belirtir. «Get over» daha çok hastalık ya da ayrılık gibi duygusal ve bedensel süreçler için gündelik tonda kullanılır; sınav kaygısı ya da yoksulluk gibi yapısal zorlukları aşmaktan söz ederken «overcome» daha güçlü ve resmidir.",
+      "ieltsExample": "Targeted support can help students from disadvantaged backgrounds overcome barriers to academic success."
+    },
+    {
+      "id": "review",
+      "word": "review",
+      "pos": "FİİL",
+      "trMeaning": "gözden geçirmek, değerlendirmek",
+      "trExplanation": "Bir şeyi değiştirmek, incelemek veya hakkında görüş bildirmek amacıyla dikkatle ele almak demektir.",
+      "enDefinition": "to examine something again carefully in order to change it, assess it, or give an opinion",
+      "example": {
+        "en": "Teachers should review their lesson plans regularly to meet students' changing needs.",
+        "tr": "Öğretmenler öğrencilerin değişen ihtiyaçlarını karşılamak için ders planlarını düzenli olarak gözden geçirmelidir.",
+        "highlight": "review"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Eleştirel değerlendirme ve iyileştirme fikirlerini ifade ederken güçlü bir akademik fiil sunar.",
+      "ieltsHow": "Writing Task 2'de eğitim politikalarının düzenli olarak yeniden değerlendirilmesi gerektiğini savunurken ve Reading'de kitap incelemelerinde kullanılır.",
+      "usageNote": "Bir şeyi değiştirmek, değerlendirmek ya da hakkında görüş bildirmek amacıyla yeniden dikkatle incelemeyi anlatan fiildir; «review a policy», «review progress» ve «regularly review» kalıplarıyla geçer. İsim olarak «a review» inceleme ya da eleştiri yazısı anlamına gelir.",
+      "usageExamples": [
+        "review a policy",
+        "review progress",
+        "regularly review"
+      ],
+      "synonyms": [
+        {
+          "word": "reassess",
+          "tr": "yeniden değerlendirmek"
+        },
+        {
+          "word": "evaluate",
+          "tr": "değerlendirmek"
+        },
+        {
+          "word": "revise",
+          "tr": "gözden geçirip düzeltmek"
+        },
+        {
+          "word": "re-examine",
+          "tr": "yeniden incelemek"
+        },
+        {
+          "word": "reconsider",
+          "tr": "yeniden düşünmek"
+        }
+      ],
+      "caution": "«Review» mevcut bir uygulamayı, planı ya da kararı değişebilecek bir bakışla yeniden incelemeyi belirtir; «evaluate» daha çok bir şeyin değerini ya da etkinliğini ölçmeyi vurgular. «Revise» inceleyip gerekli değişiklikleri yapmayı ima eder; düzenli aralıklarla gözden geçirilmesi gereken politika ya da planlardan söz ederken «review» en doğal fiildir.",
+      "ieltsExample": "Schools should review their assessment methods regularly to reflect the changing needs of learners."
+    },
+    {
+      "id": "struggle",
+      "word": "struggle",
+      "pos": "FİİL",
+      "trMeaning": "zorlanmak, uğraşmak",
+      "trExplanation": "Bir şeyi yapmak için çok çaba harcamak, genellikle zorlukla karşılaşmak demektir.",
+      "enDefinition": "to try very hard to do something difficult, often with limited success",
+      "example": {
+        "en": "Many first-year students struggle to manage their time when they start university.",
+        "tr": "Birçok birinci sınıf öğrencisi üniversiteye başladığında zamanını yönetmekte zorlanır.",
+        "highlight": "struggle"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Zorluk çekmeyi anlatırken kullanılan bu fiil, konuşmada duyguyu ve gerçekliği güçlendirir.",
+      "ieltsHow": "Speaking Part 1'de öğrenme güçlüklerinden bahsederken ve Writing Task 2'de öğrencilerin yaşadığı sorunları anlatırken kullanılır.",
+      "usageNote": "Bir şeyi yapmakta büyük çaba harcamayı ya da zorlukla karşılaşmayı anlatan fiildir; en sık «struggle with mathematics», «struggle to concentrate» ve «struggle to keep up» kalıplarıyla geçer. Hem fiziksel hem zihinsel zorlanmalar için kullanılabilir.",
+      "usageExamples": [
+        "struggle with mathematics",
+        "struggle to concentrate",
+        "struggle to keep up"
+      ],
+      "synonyms": [
+        {
+          "word": "strive",
+          "tr": "çabalamak, gayret etmek"
+        },
+        {
+          "word": "grapple with",
+          "tr": "uğraşmak, boğuşmak"
+        },
+        {
+          "word": "toil",
+          "tr": "didinmek, çok çalışmak"
+        },
+        {
+          "word": "have difficulty",
+          "tr": "zorluk çekmek"
+        },
+        {
+          "word": "battle with",
+          "tr": "mücadele etmek"
+        }
+      ],
+      "caution": "«Struggle» bir işi yaparken güçlük çekmeyi ve çoğu zaman tam başarı elde edememeyi ima eder; «strive» başarıya ulaşmak için bilinçli ve kararlı bir çaba göstermeyi belirtir, başarısızlık izlenimi taşımaz. «Have difficulty» daha nötr ve resmidir; öğrencilerin bir konuda gerçekten zorlandığını ve desteğe ihtiyaç duyduğunu vurgulamak istediğinde «struggle» daha canlıdır.",
+      "ieltsExample": "Students who struggle with time management often benefit from structured study plans and regular feedback."
+    },
+    {
+      "id": "distraction",
+      "word": "distraction",
+      "pos": "İSİM",
+      "trMeaning": "dikkat dağıtan şey, oyalama",
+      "trExplanation": "Bir kişinin dikkatini başka bir şeye vermesini engelleyen şeyi veya durumu ifade eder.",
+      "enDefinition": "something that takes your attention away from what you are trying to focus on",
+      "example": {
+        "en": "Social media is a major distraction for students who are preparing for exams.",
+        "tr": "Sosyal medya sınavlara hazırlanan öğrenciler için önemli bir dikkat dağıtıcıdır.",
+        "highlight": "distraction"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Odaklanma ve verimlilik konularında kullanılan bu isim, akademik tartışmayı somutlaştırır.",
+      "ieltsHow": "Writing Task 2'de teknolojinin öğrenciler üzerindeki etkisini tartışırken ve Speaking Part 3'te çalışma alışkanlıklarını değerlendirirken kullanılır.",
+      "usageNote": "Bir kişinin dikkatini asıl işten uzaklaştıran şeyi ya da durumu anlatan sayılabilir isimdir; «a major distraction», «cause a distraction» ve «constant distractions» kalıplarıyla geçer. Teknoloji, gürültü ve sosyal medya bağlamlarında sık görülür.",
+      "usageExamples": [
+        "a major distraction",
+        "cause a distraction",
+        "constant distractions"
+      ],
+      "synonyms": [
+        {
+          "word": "diversion",
+          "tr": "dikkat dağıtan şey, oyalama"
+        },
+        {
+          "word": "interference",
+          "tr": "müdahale, karışma"
+        },
+        {
+          "word": "disturbance",
+          "tr": "rahatsızlık, kesinti"
+        },
+        {
+          "word": "interruption",
+          "tr": "kesinti, söz kesme"
+        },
+        {
+          "word": "temptation",
+          "tr": "ayartıcı şey, cazibe"
+        }
+      ],
+      "caution": "«Distraction» dikkati asıl odaklanılması gereken şeyden uzaklaştıran bir uyaranı belirtir; «interruption» süregelen bir işi geçici olarak kesintiye uğratan olayı anlatır. «Diversion» daha çok hoş vakit geçirmek için yapılan oyalanmayı belirtir; sosyal medyanın ders çalışmayı engellemesi gibi durumlarda «distraction» en isabetli sözcüktür.",
+      "ieltsExample": "Checking notifications every few minutes is a major distraction that reduces the quality of study time."
+    },
+    {
+      "id": "protractor",
+      "word": "protractor",
+      "pos": "İSİM",
+      "trMeaning": "iletki, açıölçer",
+      "trExplanation": "Açıları ölçmek ve çizmek için kullanılan, genellikle yarım daire biçimindeki aracı ifade eder.",
+      "enDefinition": "a flat tool shaped like a half circle, used for measuring and drawing angles",
+      "example": {
+        "en": "Every student in the geometry class brought a ruler and a protractor to the lesson.",
+        "tr": "Geometri sınıfındaki her öğrenci derse cetvel ve iletki getirdi.",
+        "highlight": "protractor"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Okul ve ders malzemeleriyle ilgili dinleme sorularında ayırt edici bir kelime olarak işine yarar.",
+      "ieltsHow": "Listening'de okul eşyaları veya geometri dersi anlatılırken ve Reading'de sınıf betimlemelerinde geçer.",
+      "usageNote": "Geometri derslerinde açıları ölçmek ve çizmek için kullanılan yarım daire biçimli aracı anlatan somut ve teknik bir isimdir; «use a protractor», «a ruler and a protractor» ve «measure with a protractor» kalıplarıyla geçer. Günlük konuşmada pek geçmez, daha çok okul ve ölçüm bağlamlarında kullanılır.",
+      "usageExamples": [
+        "use a protractor",
+        "a ruler and a protractor",
+        "measure with a protractor"
+      ],
+      "synonyms": [
+        {
+          "word": "angle measurer",
+          "tr": "açı ölçer"
+        },
+        {
+          "word": "angle gauge",
+          "tr": "açı ölçüm aleti"
+        },
+        {
+          "word": "measuring tool",
+          "tr": "ölçüm aleti"
+        },
+        {
+          "word": "ruler",
+          "tr": "cetvel"
+        },
+        {
+          "word": "compass",
+          "tr": "pergel"
+        }
+      ],
+      "caution": "«Protractor» yalnızca açıları ölçmeye ve çizmeye yarayan yarım daire biçimli araçtır; «ruler» uzunluk ölçmek ya da düz çizgi çizmek için kullanılır. «Compass» ise daire çizmeye yarar; geometri dersindeki açı ölçümünden söz ederken «protractor» dışındaki terimler yanlış aracı belirtir.",
+      "ieltsExample": "During the geometry lesson, students used a protractor to measure the angles of several triangles."
+    },
+    {
+      "id": "dyslexia",
+      "word": "dyslexia",
+      "pos": "İSİM",
+      "trMeaning": "disleksi, okuma güçlüğü",
+      "trExplanation": "Okuma ve yazma becerilerini öğrenmeyi zorlaştıran, kelimeleri tanıma güçlüğüyle beliren öğrenme bozukluğunu ifade eder.",
+      "enDefinition": "a learning difficulty that makes reading, spelling, and recognising written words unusually hard",
+      "example": {
+        "en": "With early diagnosis and suitable teaching methods, children with dyslexia can achieve excellent results.",
+        "tr": "Erken teşhis ve uygun öğretim yöntemleriyle disleksili çocuklar mükemmel sonuçlar elde edebilir.",
+        "highlight": "dyslexia"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Özel eğitim gerektiren durumları adlandırarak konuya dair doğru ve güçlü bir sözcük dağarcığı sergiler.",
+      "ieltsHow": "Reading'de öğrenme güçlükleriyle ilgili metinlerde ve Writing Task 2'de kapsayıcı eğitimi savunurken geçer.",
+      "usageNote": "Okuma, yazma ve kelimeleri tanıma becerilerini öğrenmeyi zorlaştıran öğrenme bozukluğunu anlatan tıbbi ve eğitsel bir terimdir; «children with dyslexia», «diagnosed with dyslexia» ve «dyslexia support» kalıplarıyla geçer. Genellikle sayılamaz bir isim olarak kullanılır.",
+      "usageExamples": [
+        "children with dyslexia",
+        "diagnosed with dyslexia",
+        "dyslexia support"
+      ],
+      "synonyms": [
+        {
+          "word": "reading difficulty",
+          "tr": "okuma güçlüğü"
+        },
+        {
+          "word": "reading disorder",
+          "tr": "okuma bozukluğu"
+        },
+        {
+          "word": "specific learning difficulty",
+          "tr": "özel öğrenme güçlüğü"
+        },
+        {
+          "word": "learning impairment",
+          "tr": "öğrenme yetersizliği"
+        },
+        {
+          "word": "word blindness",
+          "tr": "sözel okuma güçlüğü"
+        }
+      ],
+      "caution": "«Dyslexia» okuma, yazma ve heceleme güçlüğüyle kendini gösteren özel bir öğrenme bozukluğudur; «learning disorder» disleksinin de dâhil olduğu daha geniş bir şemsiye terimdir. «Reading difficulty» her türlü okuma sorununu kapsayan daha genel ve nötr bir ifadedir; bu belirli tanıyı vurgulamak istediğinde «dyslexia» kullanılır.",
+      "ieltsExample": "With appropriate support, children with dyslexia can develop strong reading skills and achieve academic success."
+    },
+    {
+      "id": "knit",
+      "word": "knit",
+      "pos": "FİİL",
+      "trMeaning": "örmek, birleştirmek",
+      "trExplanation": "İplik ve şiş kullanarak kumaş oluşturmak ya da mecazen parçaları birbirine sıkıca bağlamak demektir.",
+      "enDefinition": "to make fabric or clothing by looping threads together, or to join things closely",
+      "example": {
+        "en": "Students learned to knit simple scarves as part of the school's handicraft course.",
+        "tr": "Öğrenciler el sanatları dersinin bir parçası olarak basit atkılar örmeyi öğrendi.",
+        "highlight": "knit"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Geleneksel el sanatları ve hobilerden bahsederken kullanılan somut bir fiil bilgisi gösterir.",
+      "ieltsHow": "Speaking Part 1'de hobilerden bahsederken ve Reading'de el sanatları temalı metinlerde geçer.",
+      "usageNote": "İplik ve şiş kullanarak kumaş ya da giysi örmeyi anlatan fiildir; «learn to knit», «knit a scarf» ve «knit together» kalıplarıyla geçer. Mecazen «knit together» insanları ya da parçaları sıkıca birleştirmek anlamına gelir.",
+      "usageExamples": [
+        "learn to knit",
+        "knit a scarf",
+        "knit together"
+      ],
+      "synonyms": [
+        {
+          "word": "weave",
+          "tr": "dokumak"
+        },
+        {
+          "word": "crochet",
+          "tr": "tığ işi yapmak"
+        },
+        {
+          "word": "sew",
+          "tr": "dikmek"
+        },
+        {
+          "word": "bind",
+          "tr": "bağlamak, sarmak"
+        },
+        {
+          "word": "unite",
+          "tr": "birleştirmek"
+        }
+      ],
+      "caution": "«Knit» iplik ve şişlerle ilmek oluşturarak kumaş üretmeyi belirtir; «weave» dokuma tezgâhında iplikleri çaprazlayarak kumaş dokumayı anlatır. «Sew» iğne ve iplikle dikmeyi ifade eder; şişle yapılan el örgüsünden söz ederken «knit» diğerlerinden açıkça ayrılır.",
+      "ieltsExample": "Learning to knit can improve children's concentration and give them a lasting practical hobby."
+    },
+    {
+      "id": "artefact",
+      "word": "artefact",
+      "pos": "İSİM",
+      "trMeaning": "tarihi eser, yapıt",
+      "trExplanation": "İnsan tarafından yapılmış, özellikle tarihi değeri olan alet veya süs eşyası gibi nesneyi ifade eder.",
+      "enDefinition": "an object made by a person, such as a tool or decoration, often of historical importance",
+      "example": {
+        "en": "The museum's new exhibition displays several ancient artefacts discovered near the school.",
+        "tr": "Müzenin yeni sergisi okulun yakınında bulunan birkaç antik eseri sergiliyor.",
+        "highlight": "artefacts"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Tarih, kültür ve müze konulu metinlerde sık geçen bu kelime, okuma ve dinlemede zaman kazandırır.",
+      "ieltsHow": "Reading'de arkeoloji ve müze pasajlarında ve Listening'de okul gezisi planlarında geçer.",
+      "usageNote": "İnsan eliyle yapılmış, çoğunlukla tarihi değeri olan nesneleri anlatan akademik bir isimdir; «ancient artefacts», «a collection of artefacts» ve «historic artefacts» kalıplarıyla geçer. Arkeoloji ve müze metinlerinde «artifact» biçimiyle Amerikan yazımı da görülür.",
+      "usageExamples": [
+        "ancient artefacts",
+        "a collection of artefacts",
+        "historic artefacts"
+      ],
+      "synonyms": [
+        {
+          "word": "relic",
+          "tr": "kalıntı, tarihi eser"
+        },
+        {
+          "word": "antiquity",
+          "tr": "antik eser"
+        },
+        {
+          "word": "heirloom",
+          "tr": "aile yadigârı"
+        },
+        {
+          "word": "vestige",
+          "tr": "iz, kalıntı"
+        },
+        {
+          "word": "monument",
+          "tr": "anıt, abide"
+        }
+      ],
+      "caution": "«Artefact» insan eliyle üretilmiş, taşınabilir nitelikteki tarihi ya da kültürel nesneleri belirtir; «monument» ise anıt mezar, tapınak gibi genellikle yerinde duran büyük yapıları anlatır. «Relic» dini bir değer taşıyan kalıntıları da çağrıştırabilir; müzelerde sergilenen tarihi eşyalardan söz ederken «artefact» en isabetli ve akademik terimdir.",
+      "ieltsExample": "The museum's new gallery displays artefacts recovered from a Bronze Age settlement near the river."
+    },
+    {
+      "id": "internship",
+      "word": "internship",
+      "pos": "İSİM",
+      "trMeaning": "staj, meslek alıştırması",
+      "trExplanation": "Bir öğrenci veya yeni mezunun bir kuruluşta mesleki deneyim kazanmak için yaptığı geçici çalışmayı ifade eder.",
+      "enDefinition": "temporary work that a student or graduate does to gain practical experience in a field",
+      "example": {
+        "en": "A summer internship at a local newspaper gave her valuable reporting experience.",
+        "tr": "Yerel bir gazetedeki yaz stajı ona değerli bir muhabirlik deneyimi kazandırdı.",
+        "highlight": "internship"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "İş deneyimi ve üniversite sonrası planlardan bahsederken kullanılacak çağdaş ve önemli bir kelimedir.",
+      "ieltsHow": "Speaking Part 1'de iş deneyimlerinden bahsederken ve Writing Task 2'de üniversite eğitiminin işe hazırlaması gerektiğini tartışırken kullanılır.",
+      "usageNote": "Öğrencilerin ya da yeni mezunların mesleki deneyim kazanmak için bir kuruluşta yaptığı geçici çalışmayı anlatan güncel ve resmi bir isimdir; «do an internship», «a summer internship» ve «complete an internship» kalıplarıyla geçer. Genellikle eğitimle iş hayatı arasında bir köprü işlevi görür.",
+      "usageExamples": [
+        "do an internship",
+        "a summer internship",
+        "complete an internship"
+      ],
+      "synonyms": [
+        {
+          "word": "traineeship",
+          "tr": "stajyerlik, yetiştirme programı"
+        },
+        {
+          "word": "work placement",
+          "tr": "iş yeri stajı"
+        },
+        {
+          "word": "practical training",
+          "tr": "uygulamalı eğitim"
+        },
+        {
+          "word": "apprenticeship",
+          "tr": "çıraklık"
+        },
+        {
+          "word": "work experience",
+          "tr": "iş deneyimi"
+        }
+      ],
+      "caution": "«Internship» genellikle üniversite öğrencilerinin ya da yeni mezunların ofis ve meslek ortamlarında deneyim kazanmak için yaptığı geçici çalışmayı belirtir; «apprenticeship» daha çok el sanatları ve teknik mesleklerde uzun süreli çıraklık eğitimini anlatır. «Work experience» okul dönemindeki kısa gözlem amaçlı stajları da kapsar; bir gazetede ya da şirkette yapılan mesleki staj için «internship» en doğru terimdir.",
+      "ieltsExample": "A well-structured internship can give university students the practical skills that employers value."
+    },
+    {
+      "id": "placement",
+      "word": "placement",
+      "pos": "İSİM",
+      "trMeaning": "staj yeri, geçici görev",
+      "trExplanation": "Bir kuruluşta geçici olarak üstlenilen görevi veya öğrencilerin deneyim için yerleştirildiği pozisyonu ifade eder.",
+      "enDefinition": "a short-term job or position arranged for someone, especially a student, to gain experience",
+      "example": {
+        "en": "The teaching course includes a six-week placement in a local primary school.",
+        "tr": "Öğretmenlik kursu yerel bir ilkokulda altı haftalık bir staj dönemi içerir.",
+        "highlight": "placement"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Eğitim ve iş hayatı arasındaki geçişi anlatan metinlerde sık kullanılan bir terimdir.",
+      "ieltsHow": "Listening'de üniversite ders tanıtımlarında ve Speaking Part 1'de staj deneyiminden bahsederken geçer.",
+      "usageNote": "Öğrencilerin deneyim kazanmak için bir kuruluşta geçici olarak yerleştirildiği görevi ya da pozisyonu anlatan resmi bir isimdir; «a work placement», «complete a placement» ve «a teaching placement» kalıplarıyla geçer. Ayrıca öğrencilerin sınav ya da ders için gruplara yerleştirilmesi anlamına da gelir.",
+      "usageExamples": [
+        "a work placement",
+        "complete a placement",
+        "a teaching placement"
+      ],
+      "synonyms": [
+        {
+          "word": "work placement",
+          "tr": "iş yeri stajı"
+        },
+        {
+          "word": "traineeship",
+          "tr": "stajyerlik"
+        },
+        {
+          "word": "assignment",
+          "tr": "görevlendirme"
+        },
+        {
+          "word": "internship",
+          "tr": "staj"
+        },
+        {
+          "word": "secondment",
+          "tr": "geçici görevlendirme"
+        }
+      ],
+      "caution": "«Placement» genellikle bir eğitim programının parçası olarak öğrencinin bir kurumda geçici bir süre görev almasını belirtir; «internship» daha çok öğrencinin kendi başvurusuyla yaptığı stajı anlatır. «Secondment» çalışan bir personelin geçici olarak başka bir birime ya da kuruma gönderilmesidir; öğretmenlik gibi meslek programlarındaki okul stajından söz ederken «placement» en doğru terimdir.",
+      "ieltsExample": "Trainee teachers usually complete a supervised placement in a local school before they qualify."
+    },
+    {
+      "id": "daunting",
+      "word": "daunting",
+      "pos": "SIFAT",
+      "trMeaning": "göz korkutucu, ürkütücü",
+      "trExplanation": "Bir kişide bir şeyi başaramayacağına dair hafif bir korku veya endişe uyandıran anlamına gelir.",
+      "enDefinition": "making someone feel slightly frightened or worried about their ability to succeed",
+      "example": {
+        "en": "Starting a dissertation can feel daunting, but good planning makes the task manageable.",
+        "tr": "Bir teze başlamak göz korkutucu gelebilir, ancak iyi planlama işi yönetilebilir kılar.",
+        "highlight": "daunting"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Zorlu bir görev karşısındaki duyguları anlatırken kullanılan bu sıfat, ifadeye derinlik ve doğallık katar.",
+      "ieltsHow": "Speaking Part 2'de zor bir deneyimini anlatırken ve Reading'de üniversite yaşamını konu alan metinlerde geçer.",
+      "usageNote": "Bir görevin üstesinden gelinemeyecek kadar zor görünerek hafif bir korku ya da endişe uyandırdığını anlatan sıfattır; «a daunting task», «seem daunting» ve «a daunting prospect» kalıplarıyla geçer. Genellikle yeni başlanan büyük işler için kullanılır.",
+      "usageExamples": [
+        "a daunting task",
+        "seem daunting",
+        "a daunting prospect"
+      ],
+      "synonyms": [
+        {
+          "word": "intimidating",
+          "tr": "göz korkutan"
+        },
+        {
+          "word": "formidable",
+          "tr": "zorlu, heybetli"
+        },
+        {
+          "word": "discouraging",
+          "tr": "cesaret kırıcı"
+        },
+        {
+          "word": "off-putting",
+          "tr": "itici, ürkütücü"
+        },
+        {
+          "word": "challenging",
+          "tr": "zorlu, meydan okuyan"
+        }
+      ],
+      "caution": "«Daunting» bir işin zorluğu karşısında duyulan hafif korku ve yetersizlik hissini vurgular; «frightening» gerçek bir korku ya da tehlikeyi belirtir ve çok daha güçlüdür. «Challenging» olumlu ve motive edici bir zorluğu ima ederken «daunting» daha çok cesaret kırıcı bir ilk izlenimi anlatır; bir teze ya da yeni bir okula başlamanın göz korkutuculuğundan söz ederken «daunting» en doğal sözcüktür.",
+      "ieltsExample": "Starting university can feel daunting, but orientation programmes help new students settle in quickly."
+    },
+    {
+      "id": "specialization",
+      "word": "specialization",
+      "pos": "İSİM",
+      "trMeaning": "uzmanlaşma, uzmanlık alanı",
+      "trExplanation": "Bir kişinin öğrenimini veya çalışmasını belirli bir alanla sınırlandırmasını ya da bu alanı ifade eder.",
+      "enDefinition": "the act of limiting your study or work to one particular area of knowledge",
+      "example": {
+        "en": "After two years of general courses, students choose a specialization such as marketing or finance.",
+        "tr": "İki yıllık genel derslerden sonra öğrenciler pazarlama veya finans gibi bir uzmanlık alanı seçer.",
+        "highlight": "specialization"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Üniversite eğitimi ve kariyer planlaması konularında fikirlerini akademik bir dille ifade etmeni sağlar.",
+      "ieltsHow": "Writing Task 2'de genel eğitim mi uzmanlık mı sorusunu tartışırken ve Speaking Part 3'te kariyer seçimlerini değerlendirirken kullanılır.",
+      "usageNote": "Bir kişinin öğrenimini ya da çalışmasını belirli bir alanla sınırlandırmasını ya da bu uzmanlık alanını anlatan resmi bir isimdir; «choose a specialization», «a specialization in law» ve «early specialization» kalıplarıyla geçer. İngiliz İngilizcesinde «specialisation» biçiminde de yazılır.",
+      "usageExamples": [
+        "choose a specialization",
+        "a specialization in law",
+        "early specialization"
+      ],
+      "synonyms": [
+        {
+          "word": "area of expertise",
+          "tr": "uzmanlık alanı"
+        },
+        {
+          "word": "field",
+          "tr": "alan, saha"
+        },
+        {
+          "word": "niche",
+          "tr": "niş, özel alan"
+        },
+        {
+          "word": "concentration",
+          "tr": "yoğunlaşma alanı"
+        },
+        {
+          "word": "focus",
+          "tr": "odak alanı"
+        }
+      ],
+      "caution": "«Specialization» hem uzmanlaşma sürecini hem de seçilen uzmanlık alanını belirtir; «field» bir bilim ya da çalışma alanını genel olarak ifade eder ve uzmanlaşma vurgusu taşımaz. «Concentration» Amerikan üniversitelerinde ana dal içindeki yoğunlaşma alanı için kullanılır; genel eğitimden uzmanlaşmaya geçişi tartışırken «specialization» en doğru terimdir.",
+      "ieltsExample": "Early specialization allows students to gain deep knowledge, but it may also limit their broader intellectual development."
+    }
+  ]
+}

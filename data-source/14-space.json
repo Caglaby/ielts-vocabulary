@@ -1,0 +1,2074 @@
+{
+  "lesson": 14,
+  "id": "space",
+  "title": "Space",
+  "description": "Vocabulary about the universe, space exploration and the science of the cosmos.",
+  "words": [
+    {
+      "id": "asteroid",
+      "word": "asteroid",
+      "pos": "İSİM",
+      "trMeaning": "asteroit, göktaşı",
+      "trExplanation": "Güneş'in çevresinde dolanan büyük kaya kütlelerinden biridir.",
+      "enDefinition": "a large rocky body that travels around the sun",
+      "example": {
+        "en": "An asteroid passed close to Earth last night.",
+        "tr": "Dün gece bir asteroit Dünya'nın yakınından geçti.",
+        "highlight": "asteroid"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Uzay ve astronomi temalı metinlerde sık geçen temel bir terimdir.",
+      "ieltsHow": "Reading'de gök bilimi pasajlarında ve Listening'de bilim derslerinde geçebilir.",
+      "usageNote": "Güneş'in çevresinde dolanan büyük kaya kütlelerini anlatan astronomi terimidir; bilimsel metinlerde, uzay haberlerinde ve felaket senaryoları tartışmalarında geçer. «An asteroid impact», «the asteroid belt» ve «an asteroid approaches Earth» kalıplarıyla gelir.",
+      "usageExamples": [
+        "an asteroid impact",
+        "the asteroid belt",
+        "an asteroid approaches Earth"
+      ],
+      "synonyms": [
+        {
+          "word": "minor planet",
+          "tr": "küçük gezegen"
+        },
+        {
+          "word": "planetoid",
+          "tr": "gezegenimsi gök cismi"
+        },
+        {
+          "word": "space rock",
+          "tr": "uzay kayası"
+        },
+        {
+          "word": "rocky body",
+          "tr": "kayalık gök cismi"
+        },
+        {
+          "word": "celestial body",
+          "tr": "gök cismi"
+        }
+      ],
+      "caution": "«Asteroid» Güneş çevresinde dolanan, gezegenlerden çok daha küçük kayalık bir gök cismini anlatır; «meteoroid» daha küçük boyutlu uzay kayaları için kullanılır ve atmosfere girip yanmaya başladığında buna «meteor» denir. «Comet» ise buz ve gaz içeren, kuyruklu olabilen bir gök cismidir. «Planetoid» ve «minor planet» bilimsel olarak asteroitlerin büyük üyelerini kapsayan daha teknik terimlerdir. Dünya'ya yaklaşan kayalık bir cisimden ya da çarpma tehlikesinden söz ederken «asteroid» en yaygın ve doğru terimdir.",
+      "ieltsExample": "Scientists are developing ways to deflect any asteroid that might threaten to collide with Earth."
+    },
+    {
+      "id": "cosmos",
+      "word": "cosmos",
+      "pos": "İSİM",
+      "trMeaning": "kozmos, evren",
+      "trExplanation": "Özellikle bir sistem olarak düşünüldüğünde tüm evrendir.",
+      "enDefinition": "the entire universe, especially viewed as one ordered system",
+      "example": {
+        "en": "Astronomers are still trying to understand the origins of the cosmos.",
+        "tr": "Gök bilimciler hâlâ kozmosun kökenlerini anlamaya çalışıyor.",
+        "highlight": "cosmos"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "'Universe' yerine kullanılabilecek akademik ve etkileyici bir eş anlamlı sunar.",
+      "ieltsHow": "Reading'de bilim metinlerinde ve Writing Task 2'de uzay çalışmaları üzerine yazarken kullanılır.",
+      "usageNote": "Tüm evreni, özellikle düzenli bir sistem olarak düşünüldüğünde anlatan edebî ve bilimsel bir isimdir; genellikle «the cosmos» biçiminde belirli tanımlıkla ya da «the origins of the cosmos» gibi kalıplarla kullanılır.",
+      "usageExamples": [
+        "the origins of the cosmos",
+        "the vast cosmos",
+        "explore the cosmos"
+      ],
+      "synonyms": [
+        {
+          "word": "universe",
+          "tr": "evren"
+        },
+        {
+          "word": "macrocosm",
+          "tr": "büyük evren, makrokozmos"
+        },
+        {
+          "word": "creation",
+          "tr": "yaratılmış evren"
+        },
+        {
+          "word": "all existence",
+          "tr": "tüm varlık"
+        },
+        {
+          "word": "the heavens",
+          "tr": "gökler, gökyüzü"
+        }
+      ],
+      "caution": "«Cosmos» evrenin tamamını, özellikle düzen ve bütünlük içeren bir sistem olarak anlatan daha edebî ve felsefî bir terimdir; «universe» ise evrenin standart, nötr ve bilimsel adıdır. «Macrocosm» evreni bir bütün olarak küçük evrenin (mikrokozmos) karşıtı olarak ele alan felsefî bir terimdir. «Creation» dinî bir çağrışım taşır. Bir şiirsel ya da etkileyici anlatımda, özellikle evrenin düzeni ve kökenlerinden söz ederken «cosmos» güçlü bir seçimdir; nötr bilimsel anlatımda «universe» daha uygundur.",
+      "ieltsExample": "Telescopes such as Hubble have transformed our understanding of the birth and structure of the cosmos."
+    },
+    {
+      "id": "crater",
+      "word": "crater",
+      "pos": "İSİM",
+      "trMeaning": "krater, çukur",
+      "trExplanation": "Yanardağın tepesindeki büyük çukur ya da bir çarpma sonucu oluşan çukurdur.",
+      "enDefinition": "a large bowl-shaped hole on a volcano or on the surface of a planet",
+      "example": {
+        "en": "The moon's surface is covered with craters.",
+        "tr": "Ay'ın yüzeyi kraterlerle kaplıdır.",
+        "highlight": "craters"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Gezegen yüzeylerinin betimlendiği metinlerde görsel anlamayı kolaylaştırır.",
+      "ieltsHow": "Reading'de astronomi pasajlarında ve Listening'de belgesel tarzı konuşmalarda geçer.",
+      "usageNote": "Bir gezegenin, uydunun ya da yanardağın yüzeyindeki kase biçimli büyük çukuru anlatan bir isimdir; astronomi ve coğrafya metinlerinde geçer. «A crater on the moon/Mars», «a meteor impact crater» ve «a volcanic crater» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a crater on the moon",
+        "a meteor impact crater",
+        "a volcanic crater"
+      ],
+      "synonyms": [
+        {
+          "word": "impact hollow",
+          "tr": "çarpma çukuru"
+        },
+        {
+          "word": "basin",
+          "tr": "havza, çanak"
+        },
+        {
+          "word": "caldera",
+          "tr": "kaldera, yanardağ çukuru"
+        },
+        {
+          "word": "pit",
+          "tr": "çukur, oyuk"
+        },
+        {
+          "word": "depression",
+          "tr": "çöküntü, çukur"
+        }
+      ],
+      "caution": "«Crater» bir çarpma ya da volkanik patlama sonucu oluşan büyük, kase biçimli çukuru anlatır; «pit» gündelik dildedir ve her türlü küçük çukuru kapsar, gök cismi yüzeyiyle sınırlı değildir. «Caldera» yalnızca volkanik patlama sonrası çöken çok büyük volkanik çukuru belirtir. «Basin» ise daha geniş, genellikle bir bölgeyi kaplayan çanak biçimli oluşumdur (bir okyanus havzası gibi). Ay ya da Mars yüzeyindeki çarpma kökenli çukurları anlatırken «crater» standart ve kesin terimdir.",
+      "ieltsExample": "Detailed photographs revealed a huge crater on the planet's surface, probably caused by an ancient impact."
+    },
+    {
+      "id": "debris",
+      "word": "debris",
+      "pos": "İSİM",
+      "trMeaning": "enkaz, kalıntı, moloz",
+      "trExplanation": "Daha büyük bir şeyin kırılmış ya da kopmuş parçalarıdır.",
+      "enDefinition": "broken or torn pieces left from something larger",
+      "example": {
+        "en": "Space debris is becoming a serious threat to satellites.",
+        "tr": "Uzay enkazı, uydular için ciddi bir tehdit hâline geliyor.",
+        "highlight": "debris"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Çevre kirliliği ve uzay atıkları gibi güncel tartışmalarda yüksek puan sağlayan bir kelimedir.",
+      "ieltsHow": "Reading'de uzay kirliliği metinlerinde ve Writing Task 2'de insanların uzaydaki etkisini yazarken kullanılır.",
+      "usageNote": "Daha büyük bir şeyin kırılmış, kopmuş parçalarını ya da enkazını anlatan, sayılamaz bir isimdir; uzay kirliliği ve afet metinlerinde geçer. «Space debris», «debris from a satellite/crash» ve «remove debris from orbit» kalıplarıyla gelir; tekil «a debris» denmez.",
+      "usageExamples": [
+        "space debris",
+        "debris from a broken satellite",
+        "remove debris from orbit"
+      ],
+      "synonyms": [
+        {
+          "word": "wreckage",
+          "tr": "enkaz, kırıntılar"
+        },
+        {
+          "word": "rubble",
+          "tr": "moloz, döküntü"
+        },
+        {
+          "word": "fragments",
+          "tr": "parçalar, kırıklar"
+        },
+        {
+          "word": "detritus",
+          "tr": "kalıntı, döküntü"
+        },
+        {
+          "word": "remains",
+          "tr": "kalıntılar"
+        }
+      ],
+      "caution": "«Debris» bir şeyin parçalanmasıyla ortada kalan dağınık, kullanılamaz parçaları anlatan resmî ve akademik bir terimdir; «rubbish» ve «trash» daha çok atılmış çöp ve evsel atıklardır. «Wreckage» bir kaza ya da felaket sonrası kalan büyük enkazı belirtir. «Fragments» ise parçaların kendisine odaklanır ve büyüklük ya da atık niteliği vurgulamaz. Uzaydaki kırık uydu parçalarından ve bunların oluşturduğu tehlikeden söz ederken «debris» en doğru terimdir.",
+      "ieltsExample": "The growing amount of space debris in orbit poses a serious risk to satellites and space stations."
+    },
+    {
+      "id": "exploration",
+      "word": "exploration",
+      "pos": "İSİM",
+      "trMeaning": "keşif, araştırma",
+      "trExplanation": "Bir şeyi araştırma ve hakkında bilgi edinme etkinliğidir.",
+      "enDefinition": "the activity of travelling to or studying somewhere to learn about it",
+      "example": {
+        "en": "Space exploration has led to many useful technologies.",
+        "tr": "Uzay araştırmaları birçok yararlı teknolojinin doğmasına yol açtı.",
+        "highlight": "Space exploration"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Uzay araştırmalarının yararlarını tartışırken konuya özgü temel bir kavram sunar.",
+      "ieltsHow": "Writing Task 2'de uzay çalışmalarına ayrılan bütçe tartışmalarında ve Speaking Part 2'de ilgi duyduğunuz bir alanı anlatırken kullanılır.",
+      "usageNote": "Bir yeri, alanı ya da konuyu araştırmak, tanımak amacıyla oraya gitme ya da inceleme etkinliğini anlatan resmî bir isimdir; «space exploration», «oil/mineral exploration» ve «the exploration of» kalıplarıyla gelir.",
+      "usageExamples": [
+        "space exploration",
+        "exploration of the ocean floor",
+        "scientific exploration"
+      ],
+      "synonyms": [
+        {
+          "word": "investigation",
+          "tr": "araştırma, inceleme"
+        },
+        {
+          "word": "expedition",
+          "tr": "keşif gezisi"
+        },
+        {
+          "word": "research",
+          "tr": "araştırma, inceleme"
+        },
+        {
+          "word": "survey",
+          "tr": "araştırma, tarama"
+        },
+        {
+          "word": "reconnaissance",
+          "tr": "keşif, gözlem"
+        }
+      ],
+      "caution": "«Exploration» özellikle bilinmeyen ya da az bilinen bir yerin, alanın fiziksel olarak gidilerek ya da kapsamlı biçimde incelenerek öğrenilmesini anlatır; «research» ise daha genel bilimsel araştırma sürecini kapsar ve laboratuvar çalışması olabilir. «Expedition» keşif amacıyla yapılan yolculuğun kendisidir; «survey» ise bir alanın sistematik olarak taranıp kayıt altına alınmasıdır. Uzaya ya da yeni bölgelere keşif amacıyla gitme etkinliğinden söz ederken «exploration» en doğru ve yaygın terimdir.",
+      "ieltsExample": "Some argue that space exploration is a waste of money when so many people live in poverty."
+    },
+    {
+      "id": "galaxy",
+      "word": "galaxy",
+      "pos": "İSİM",
+      "trMeaning": "galaksi, yıldız sistemi",
+      "trExplanation": "Yıldızlardan ve onların çevresindeki sistemlerden oluşan büyük, bağımsız sistemdir.",
+      "enDefinition": "a very large independent system of stars and their planets, like the Milky Way",
+      "example": {
+        "en": "Our galaxy contains billions of stars.",
+        "tr": "Galaksimiz milyarlarca yıldız içerir.",
+        "highlight": "galaxy"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Evrenin ölçeğini anlatan metinlerde sayı ve ölçek sorularını anlamayı kolaylaştırır.",
+      "ieltsHow": "Reading'de astronomi metinlerinde ve Listening'de bilim programlarında geçebilir.",
+      "usageNote": "Milyonlarca yıldız, gaz ve tozdan oluşan çok büyük, bağımsız yıldız sistemini anlatan astronomi terimidir. «The Milky Way galaxy», «a distant galaxy» ve «billions of galaxies» kalıplarıyla gelir; karıştırılmaması gereken terim «solar system»dır.",
+      "usageExamples": [
+        "the Milky Way galaxy",
+        "a distant galaxy",
+        "billions of galaxies"
+      ],
+      "synonyms": [
+        {
+          "word": "star system",
+          "tr": "yıldız sistemi"
+        },
+        {
+          "word": "spiral galaxy",
+          "tr": "sarmal galaksi"
+        },
+        {
+          "word": "star cluster",
+          "tr": "yıldız kümesi"
+        },
+        {
+          "word": "nebula",
+          "tr": "bulutsu, nebula"
+        },
+        {
+          "word": "island universe",
+          "tr": "ada evren"
+        }
+      ],
+      "caution": "«Galaxy» milyarlarca yıldızı ve onların gezegenlerini içeren dev bir yıldız sistemini anlatır; «solar system» ise yalnızca tek bir yıldızın (Güneş'in) ve çevresindeki gezegenlerin sistemidir ve bir galaksinin içindeki çok küçük bir parçadır. «Star cluster» aynı gaz bulutundan doğmuş yüzlerce ya da binlerce yıldızın oluşturduğu daha küçük topluluktur. «Nebula» yıldızlar arası gaz ve toz bulutudur, yıldız sistemi değil. Samanyolu ve benzeri dev sistemlerden söz ederken «galaxy» tek doğru terimdir.",
+      "ieltsExample": "Our galaxy, the Milky Way, contains an estimated two hundred billion stars."
+    },
+    {
+      "id": "horizon",
+      "word": "horizon",
+      "pos": "İSİM",
+      "trMeaning": "ufuk, gökyüzü çizgisi",
+      "trExplanation": "Uzakta gökyüzü ile yerin birleşiyor gibi göründüğü yerdir.",
+      "enDefinition": "the distant line where the earth and the sky appear to meet",
+      "example": {
+        "en": "The sun slowly disappeared below the horizon.",
+        "tr": "Güneş yavaşça ufkun altında kayboldu.",
+        "highlight": "horizon"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Manzara ve doğa betimlemelerinde görkemli bir anlatım sağlayan betimleyici bir kelimedir.",
+      "ieltsHow": "Speaking Part 2'de güzel bir manzarayı anlatırken ve Reading'de seyahat metinlerinde geçer.",
+      "usageNote": "Uzakta gökyüzü ile yerin ya da denizin birleşiyor gibi göründüğü çizgiyi anlatan bir isimdir; manzara betimlemelerinde ve mecazen «broaden one's horizons» (ufkunu genişletmek) kalıbında kullanılır. «On the horizon», «above/below the horizon» ve «the sun sinks below the horizon» kalıplarıyla gelir.",
+      "usageExamples": [
+        "on the horizon",
+        "the sun below the horizon",
+        "broaden your horizons"
+      ],
+      "synonyms": [
+        {
+          "word": "skyline",
+          "tr": "ufuk çizgisi, gökyüzü sınırı"
+        },
+        {
+          "word": "visible edge",
+          "tr": "görüş sınırı"
+        },
+        {
+          "word": "line of sight",
+          "tr": "görüş hattı"
+        },
+        {
+          "word": "range of vision",
+          "tr": "görüş alanı"
+        },
+        {
+          "word": "vista",
+          "tr": "manzara, geniş görünüm"
+        }
+      ],
+      "caution": "«Horizon» gökyüzü ile yerin birleşiyor gibi göründüğü çizgiyi anlatır; «skyline» ise bir şehrin ya da yapılar topluluğunun gökyüzüne karşı çizilen siluetidir, doğal ufuk değildir. «Vista» geniş ve etkileyici bir manzarayı belirtir; «line of sight» ise bir noktanın görülebildiği düz hattı anlatan teknik bir ifadedir. Güneşin batışını ya da denizdeki ufuk çizgisini betimlerken «horizon» doğru kelimedir; mecazî «broaden your horizons» kalıbı da akademik ve konuşma dilinde oldukça etkilidir.",
+      "ieltsExample": "Travelling to different countries can broaden young people's horizons and increase their cultural awareness."
+    },
+    {
+      "id": "launch",
+      "word": "launch",
+      "pos": "İSİM",
+      "trMeaning": "fırlatma, denize indirme",
+      "trExplanation": "Bir geminin suya ya da bir uzay aracının ilk kez uzaya gönderilmesidir.",
+      "enDefinition": "the occasion when a spacecraft is sent into space or a ship enters water",
+      "example": {
+        "en": "The launch of the new rocket was broadcast live.",
+        "tr": "Yeni roketin fırlatılışı canlı yayınlandı.",
+        "highlight": "launch"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Uzay görevleriyle ilgili haber ve duyuruları anlamayı kolaylaştıran temel bir kelimedir.",
+      "ieltsHow": "Listening'de bilim haberlerinde ve Reading'de uzay programı duyurularında geçer.",
+      "usageNote": "Bir uzay aracının, roketin ya da geminin ilk kez uzaya gönderilmesi veya suya indirilmesi olayını anlatan bir isimdir; ayrıca mecazen bir ürün ya da kampanyanın piyasaya sunulması anlamında da kullanılır. «The launch of a rocket/satellite», «a successful launch», «a launch pad» ve «a product launch» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a rocket launch",
+        "the launch of a satellite",
+        "a successful launch"
+      ],
+      "synonyms": [
+        {
+          "word": "lift-off",
+          "tr": "kalkış, fırlatma"
+        },
+        {
+          "word": "blast-off",
+          "tr": "fırlatma, kalkış"
+        },
+        {
+          "word": "take-off",
+          "tr": "havalanma, kalkış"
+        },
+        {
+          "word": "debut",
+          "tr": "ilk çıkış, tanıtım"
+        },
+        {
+          "word": "initiation",
+          "tr": "başlatma, başlangıç"
+        }
+      ],
+      "caution": "«Launch» uzay aracının ya da roketin fırlatılması olayını anlatır; «lift-off» ve «blast-off» ise özellikle roketin yerden ayrıldığı o ilk hareket anına odaklanır ve daha gayriresmîdir. «Take-off» uçakların kalkışı için kullanılır, uzay araçları için de olabilir ama roket fırlatmasının resmî adı değildir. Bir ürünün piyasaya çıkarılması anlamında da «launch» en yaygın terimdir. Bir uzay görevinin fırlatma töreninden ya da tarihinden söz ederken «launch» en doğru seçimdir.",
+      "ieltsExample": "The launch of the new space telescope was delayed twice because of technical problems."
+    },
+    {
+      "id": "meteor",
+      "word": "meteor",
+      "pos": "İSİM",
+      "trMeaning": "meteor, kayan yıldız",
+      "trExplanation": "Atmosferden geçerken parlak ışık oluşturan uzay kaynaklı kaya ya da madde parçasıdır.",
+      "enDefinition": "a piece of space rock that glows brightly as it falls through the atmosphere",
+      "example": {
+        "en": "We stayed up late to watch a meteor shoot across the sky.",
+        "tr": "Gökyüzünde bir meteorun kayışını izlemek için geç saate kadar uyanık kaldık.",
+        "highlight": "meteor"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Astronomi terimlerini birbirinden ayırt etmeyi ve bilimsel metinleri doğru anlamayı sağlar.",
+      "ieltsHow": "Reading'de gök olaylarıyla ilgili pasajlarda ve Listening'de bilim derslerinde geçer.",
+      "usageNote": "Uzaydan gelip Dünya atmosferine giren ve sürtünmeyle parlaya parlayan kaya parçasını ya da bunun gökyüzünde bıraktığı ışık izini anlatan astronomi terimidir; halk arasında «shooting star» da denir. «A meteor shower», «a meteor enters the atmosphere» ve «a meteor streaks across the sky» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a meteor shower",
+        "a meteor enters the atmosphere",
+        "a meteor streaks across the sky"
+      ],
+      "synonyms": [
+        {
+          "word": "shooting star",
+          "tr": "kayan yıldız"
+        },
+        {
+          "word": "falling star",
+          "tr": "kayan yıldız"
+        },
+        {
+          "word": "meteoroid",
+          "tr": "meteoroid, uzay kayası"
+        },
+        {
+          "word": "space rock",
+          "tr": "uzay kayası"
+        },
+        {
+          "word": "fireball",
+          "tr": "ateş topu, parlak meteor"
+        }
+      ],
+      "caution": "«Meteor» atmosfere giren uzay kayasının havada bıraktığı parlak ışık izi ve bu sırada yanan cismin adıdır; «meteoroid» henüz atmosfere girmeden uzayda bulunan kaya parçasıdır, Dünya'ya düşmeyi başarırsa buna «meteorite» denir. «Shooting star» ve «falling star» gündelik ve şiirsel ifadelerdir, bilimsel metinlerde tercih edilmez. «Asteroid» ise çok daha büyük, Güneş çevresinde dolanan kayalık bir gök cismidir. Bir meteor yağmurunu ya da gökyüzünde çakan parlak bir meteoru bilimsel doğrulukla anlatırken «meteor» en doğru terimdir.",
+      "ieltsExample": "Every August, thousands of people camp outside to watch the annual meteor shower."
+    },
+    {
+      "id": "outer-space",
+      "word": "outer space",
+      "pos": "İSİM",
+      "trMeaning": "uzay, dış uzay",
+      "trExplanation": "Dünya atmosferinin ötesindeki evrenin tamamıdır.",
+      "enDefinition": "the vast area of the universe beyond the earth's atmosphere",
+      "example": {
+        "en": "Scientists are testing new materials for travel in outer space.",
+        "tr": "Bilim insanları dış uzayda yolculuk için yeni malzemeleri test ediyor.",
+        "highlight": "outer space"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Uzay konusunu net biçimde ifade eden ve akademik metinlerde sık geçen temel bir kalıptır.",
+      "ieltsHow": "Writing Task 2'de uzay yolculuğu tartışılırken ve Speaking Part 2'de uzayla ilgili bir konudan söz ederken kullanılır.",
+      "usageNote": "Dünya atmosferinin ötesindeki uzayı anlatan yerleşik bir ifadedir; bilimsel, hukukî ve siyaset metinlerinde «in outer space», «exploration of outer space» ve «outer space law» kalıplarıyla geçer. Genellikle «the» almadan kullanılır.",
+      "usageExamples": [
+        "travel in outer space",
+        "exploration of outer space",
+        "outer space exploration"
+      ],
+      "synonyms": [
+        {
+          "word": "deep space",
+          "tr": "derin uzay"
+        },
+        {
+          "word": "cosmos",
+          "tr": "kozmos, evren"
+        },
+        {
+          "word": "the universe",
+          "tr": "evren"
+        },
+        {
+          "word": "cosmic space",
+          "tr": "kozmik uzay"
+        },
+        {
+          "word": "interplanetary space",
+          "tr": "gezegenler arası uzay"
+        }
+      ],
+      "caution": "«Outer space» Dünya atmosferinin ötesindeki tüm uzayı anlatan resmî ve hukukî bir ifadedir; «deep space» ise Güneş Sistemi'nin ve Dünya'nın etkisinden uzak, çok uzak uzay bölgelerini belirtir. «Cosmos» ve «universe» daha çok evrenin bütününü felsefî ya da bilimsel olarak anlatır; «space» tek başına da aynı anlama gelebilir ama alan, boşluk anlamıyla karışabilir. Uluslararası antlaşmalarda, uzay hukukunda ya da «in outer space» kalıbında uzayı net biçimde belirtmek için «outer space» en isabetli ifadedir.",
+      "ieltsExample": "International treaties state that no country can claim national sovereignty over any part of outer space."
+    },
+    {
+      "id": "simulator",
+      "word": "simulator",
+      "pos": "İSİM",
+      "trMeaning": "simülatör, benzetim cihazı",
+      "trExplanation": "Uçak ya da uzay aracı gibi gerçek koşulları temsil etmek için tasarlanmış ekipmandır.",
+      "enDefinition": "equipment designed to reproduce real conditions, such as those in a spacecraft",
+      "example": {
+        "en": "Pilots train in a simulator before flying a real aircraft.",
+        "tr": "Pilotlar gerçek bir uçağı kullanmadan önce simülatörde eğitim alır.",
+        "highlight": "simulator"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Teknoloji ve eğitim temalı dinleme metinlerinde geçen teknik bir kelimeyi anlamayı sağlar.",
+      "ieltsHow": "Listening'de eğitim programı tanıtımlarında ve Reading'de teknoloji metinlerinde geçebilir.",
+      "usageNote": "Uçak, uzay aracı ya da araç kullanımında gerçek koşulları güvenli biçimde taklit eden eğitim cihazını anlatan bir isimdir; havacılık ve uzay eğitimi metinlerinde geçer. «A flight simulator», «train in a simulator» ve «practice on a simulator» kalıplarıyla gelir.",
+      "usageExamples": [
+        "train in a flight simulator",
+        "a spaceflight simulator",
+        "practice on a simulator"
+      ],
+      "synonyms": [
+        {
+          "word": "mock-up",
+          "tr": "maket, benzetim düzeneği"
+        },
+        {
+          "word": "training device",
+          "tr": "eğitim cihazı"
+        },
+        {
+          "word": "replica",
+          "tr": "tıpkı kopya, eş örnek"
+        },
+        {
+          "word": "emulator",
+          "tr": "öykünücü, taklit edici"
+        },
+        {
+          "word": "training model",
+          "tr": "eğitim modeli"
+        }
+      ],
+      "caution": "«Simulator» gerçek koşulları ve kullanım hissini canlı biçimde taklit eden, genellikle etkileşimli eğitim cihazını anlatır; «mock-up» ise genellikle tam boyutlu ama çalışmayan ya da işlevsiz bir maket/modeldir. «Emulator» daha çok yazılım ya da bilgisayar bağlamında başka bir sistemi taklit eden programı belirtir. «Training device» her türlü eğitim aracını kapsayan genel bir ifadedir. Pilotların ya da astronotların gerçek uçağa ya da uzay aracına binmeden önce kullandığı cihazı anlatırken «simulator» en kesin terimdir.",
+      "ieltsExample": "Astronauts spend hundreds of hours in a simulator before they are allowed to operate real spacecraft."
+    },
+    {
+      "id": "solar-system",
+      "word": "solar system",
+      "pos": "İFADE",
+      "trMeaning": "güneş sistemi",
+      "trExplanation": "Güneş ve onun çevresinde dönen gezegenler topluluğudur.",
+      "enDefinition": "the sun together with the planets that move around it",
+      "example": {
+        "en": "Jupiter is the largest planet in our solar system.",
+        "tr": "Jüpiter güneş sistemimizdeki en büyük gezegendir.",
+        "highlight": "solar system"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Uzay ve gezegenler hakkında konuşurken doğru terimi kullanmayı sağlar.",
+      "ieltsHow": "Speaking Part 1'de bilim ilginizi anlatırken ve Listening'de okul derslerinde geçer.",
+      "usageNote": "Güneş'i ve onun çevresinde dolanan gezegenleri, uyduları ve diğer gök cisimlerini anlatan temel astronomi terimidir. «Our solar system», «explore the solar system» ve «the solar system's planets» kalıplarıyla gelir; «galaxy» ile karıştırılmamalıdır.",
+      "usageExamples": [
+        "our solar system",
+        "explore the solar system",
+        "the solar system's planets"
+      ],
+      "synonyms": [
+        {
+          "word": "planetary system",
+          "tr": "gezegen sistemi"
+        },
+        {
+          "word": "the Sun and its planets",
+          "tr": "Güneş ve gezegenleri"
+        },
+        {
+          "word": "heliocentric system",
+          "tr": "güneş merkezli sistem"
+        },
+        {
+          "word": "Sun-centred system",
+          "tr": "Güneş merkezli dizge"
+        },
+        {
+          "word": "solar neighbourhood",
+          "tr": "güneş komşuluğu"
+        }
+      ],
+      "caution": "«Solar system» yalnızca Güneş'i ve çevresindeki gezegenleri kapsayan sistemin adıdır; «galaxy» ise milyarlarca yıldızı içeren çok daha büyük sistemdir ve bizim galaksimiz Samanyolu'nda milyonlarca yıldız sistemi bulunur. «Planetary system» bir yıldızın çevresinde dolanan gezegen topluluğunu anlatan genel terimdir ve başka yıldızların sistemleri için de kullanılır. Güneş'in sisteminden söz ederken küçük harflerle «solar system» ya da belirli tanımlıkla «the solar system» standart kullanımdır.",
+      "ieltsExample": "Space probes have now visited every planet in our solar system at least once."
+    },
+    {
+      "id": "spacecraft",
+      "word": "spacecraft",
+      "pos": "İSİM",
+      "trMeaning": "uzay aracı",
+      "trExplanation": "Uzayda yolculuk etmek için kullanılan araçtır.",
+      "enDefinition": "a vehicle built for travelling in space",
+      "example": {
+        "en": "The spacecraft returned to Earth after six months.",
+        "tr": "Uzay aracı altı ay sonra Dünya'ya döndü.",
+        "highlight": "spacecraft"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Uzay görevlerini anlatan metinlerde hem tekil hem çoğul kullanılan temel bir terimdir.",
+      "ieltsHow": "Reading'de uzay görevi haberlerinde, Listening'de bilim programlarında ve Writing'de uzay araştırmaları yazarken geçer.",
+      "usageNote": "Uzayda yolculuk etmek için tasarlanmış her türlü aracı (roket, uydu, uzay kapsülü, sonda) kapsayan genel bir terimdir; tekil ve çoğul biçimi aynıdır («one spacecraft», «several spacecraft»). «A manned/unmanned spacecraft», «launch a spacecraft» ve «board a spacecraft» kalıplarıyla gelir.",
+      "usageExamples": [
+        "launch a spacecraft",
+        "an unmanned spacecraft",
+        "board a spacecraft"
+      ],
+      "synonyms": [
+        {
+          "word": "spaceship",
+          "tr": "uzay gemisi"
+        },
+        {
+          "word": "space vehicle",
+          "tr": "uzay aracı"
+        },
+        {
+          "word": "space probe",
+          "tr": "uzay sondası"
+        },
+        {
+          "word": "rocket",
+          "tr": "roket, fırlatma aracı"
+        },
+        {
+          "word": "orbiter",
+          "tr": "yörünge aracı"
+        }
+      ],
+      "caution": "«Spacecraft» uzayda görev yapan her türlü aracı kapsayan resmî ve teknik üst terimdir ve çoğulu değişmez; «spaceship» ise genellikle insanlı uzay araçlarını anlatan daha edebî ve popüler bir kelimedir. «Space probe» özellikle bilimsel veri toplamak için fırlatılan, genellikle insansız araçtır; «rocket» ise çoğunlukla aracı uzaya taşıyan fırlatma aracıdır. Bir uydu, sonda ya da kapsülü genel olarak adlandırırken, özellikle bilimsel ve haber metinlerinde «spacecraft» en doğru terimdir.",
+      "ieltsExample": "The unmanned spacecraft transmitted detailed images of the distant planet back to Earth."
+    },
+    {
+      "id": "space-shuttle",
+      "word": "space shuttle",
+      "pos": "İFADE",
+      "trMeaning": "uzay mekiği",
+      "trExplanation": "İnsanları uzaya taşıyıp yeniden Dünya'ya getiren araçtır.",
+      "enDefinition": "a vehicle that carries people into space and returns to Earth",
+      "example": {
+        "en": "The space shuttle carried five astronauts to the station.",
+        "tr": "Uzay mekiği beş astronotu istasyona taşıdı.",
+        "highlight": "space shuttle"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Uzay araçlarını birbirinden ayırt etmeyi ve tarihî uzay görevlerini anlamayı sağlar.",
+      "ieltsHow": "Reading'de uzay programları tarihinde ve Listening'de belgesellerde geçebilir.",
+      "usageNote": "İnsanları ve kargoyu uzaya taşıyıp yeniden Dünya'ya dönebilen, tekrar kullanılabilir uzay aracını anlatan tarihî bir terimdir; özellikle ABD'nin NASA tarafından işletilen mekik programı için kullanılır. «Fly on a space shuttle», «the space shuttle programme» ve «a reusable space shuttle» kalıplarıyla gelir.",
+      "usageExamples": [
+        "fly on a space shuttle",
+        "the space shuttle programme",
+        "a reusable space shuttle"
+      ],
+      "synonyms": [
+        {
+          "word": "shuttle",
+          "tr": "mekik, uzay mekiği"
+        },
+        {
+          "word": "orbiter",
+          "tr": "yörünge aracı"
+        },
+        {
+          "word": "reusable spacecraft",
+          "tr": "yeniden kullanılabilir uzay aracı"
+        },
+        {
+          "word": "space plane",
+          "tr": "uzay uçağı"
+        },
+        {
+          "word": "lifting body",
+          "tr": "kaldırma gövdeli araç"
+        }
+      ],
+      "caution": "«Space shuttle» özellikle ABD'nin 1981-2011 yılları arasında kullandığı, tekrar kullanılabilen insanlı mekik araçlarını anlatır ve tarihî bir terimdir. «Spacecraft» ise günümüzde de kullanılan, her türlü uzay aracını kapsayan genel terimdir. «Orbiter» mekiğin yörüngede uçan ve Dünya'ya dönen ana kısmının teknik adıdır. «Space capsule» ise genellikle tek kullanımlık, kapsül biçimli insanlı araçları belirtir. NASA'nın mekik programından ya da tarihî bir görevden söz ederken «space shuttle» doğru terimdir; gelecekteki araçlar için «spacecraft» daha uygundur.",
+      "ieltsExample": "Before its retirement in 2011, the space shuttle carried hundreds of astronauts into orbit."
+    },
+    {
+      "id": "cosmic",
+      "word": "cosmic",
+      "pos": "SIFAT",
+      "trMeaning": "kozmik, evrenle ilgili; devasa",
+      "trExplanation": "Evrenle ilgili olan ya da çok büyük olan anlamındadır.",
+      "enDefinition": "relating to the universe, or extremely vast in size",
+      "example": {
+        "en": "Astronomers measure cosmic distances in light years.",
+        "tr": "Gök bilimciler kozmik mesafeleri ışık yılıyla ölçer.",
+        "highlight": "cosmic"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Hem bilimsel hem mecazi anlamda kullanılan ileri düzey bir sıfat sunar.",
+      "ieltsHow": "Reading'de astronomi metinlerinde ve Writing'de büyük ölçekli olayları betimlerken geçer.",
+      "usageNote": "Evrenle ilgili olan ya da mecazen devasa, olağanüstü büyük anlamına gelen bir sıfattır; bilimsel metinlerde «cosmic radiation/dust/distances» gibi tamlamalarla gelir. «Cosmic rays», «cosmic dust» ve «cosmic distances» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "cosmic radiation",
+        "cosmic dust",
+        "cosmic distances"
+      ],
+      "synonyms": [
+        {
+          "word": "universal",
+          "tr": "evrensel"
+        },
+        {
+          "word": "celestial",
+          "tr": "göksel, göklerle ilgili"
+        },
+        {
+          "word": "astronomical",
+          "tr": "astronomik, devasa"
+        },
+        {
+          "word": "vast",
+          "tr": "uçsuz bucaksız, engin"
+        },
+        {
+          "word": "immense",
+          "tr": "muazzam, kocaman"
+        }
+      ],
+      "caution": "«Cosmic» bilimsel bağlamda doğrudan evrenle ilgili olanı belirtir («cosmic rays» = kozmik ışınlar); mecazi anlamda ise devasa, akıl almaz büyük bir ölçeği veya önemi vurgular. «Celestial» gök cisimleri ve gökyüzüyle ilgilidir, evrenin bütünüyle sınırlı değildir; «astronomical» ise mecazi olarak çok büyük miktarları anlatır ama bilimsel anlamda astronomi bilimiyle ilgilidir. «Vast» ve «immense» yalnızca büyüklüğü belirtir, evrenle bağlantı kurmaz. Evrenle ilgili bilimsel bir niteliği ya da evren ölçeğinde bir büyüklüğü anlatırken «cosmic» en isabetli sıfattır.",
+      "ieltsExample": "Cosmic radiation poses one of the greatest health risks for astronauts on long missions."
+    },
+    {
+      "id": "gravitational",
+      "word": "gravitational",
+      "pos": "SIFAT",
+      "trMeaning": "yer çekimiyle ilgili",
+      "trExplanation": "Yer çekimini içeren ya da onunla ilgili olan anlamındadır.",
+      "enDefinition": "connected with or involving the force of gravity",
+      "example": {
+        "en": "The moon's gravitational pull causes ocean tides.",
+        "tr": "Ay'ın yer çekimi kuvveti okyanus gelgitlerine neden olur.",
+        "highlight": "gravitational"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bilimsel açıklamalarda neden-sonuç ilişkisini anlamayı kolaylaştıran teknik bir sıfattır.",
+      "ieltsHow": "Reading'de fizik ve astronomi metinlerinde ve Listening'de bilim derslerinde geçer.",
+      "usageNote": "Yer çekimi kuvvetiyle ilgili olan anlamına gelen teknik bir sıfattır; fizik ve astronomi metinlerinde neredeyse her zaman bir isimle birlikte kullanılır. «Gravitational pull/force», «gravitational waves» ve «gravitational field» kalıplarıyla gelir.",
+      "usageExamples": [
+        "gravitational pull",
+        "gravitational force",
+        "gravitational waves"
+      ],
+      "synonyms": [
+        {
+          "word": "gravity-related",
+          "tr": "yer çekimiyle ilgili"
+        },
+        {
+          "word": "of gravity",
+          "tr": "yer çekimine ait"
+        },
+        {
+          "word": "gravity-induced",
+          "tr": "yer çekiminin yol açtığı"
+        },
+        {
+          "word": "gravity-based",
+          "tr": "yer çekimine dayalı"
+        },
+        {
+          "word": "weight-related",
+          "tr": "ağırlıkla ilgili"
+        }
+      ],
+      "caution": "«Gravitational» yalnızca yer çekimi kuvvetine ve onun etkilerine ilişkin teknik bir sıfattır ve bilimsel anlatımda bir isimden önce gelir («gravitational pull»). Gündelik dilde aynı anlamı vermek için «gravity» ismi tamlama içinde kullanılır («the force of gravity»); «weight-related» ise ağırlık ve kilo ile ilgili daha genel ve gündelik durumları anlatır, çekim kuvvetini değil. Bir gezegenin başka bir cismi çekmesi ya da gelgitlerin oluşması gibi bilimsel olayları anlatırken «gravitational» en doğru ve kesin sıfattır.",
+      "ieltsExample": "The Moon's gravitational force not only causes tides but also gradually slows the Earth's rotation."
+    },
+    {
+      "id": "lunar",
+      "word": "lunar",
+      "pos": "SIFAT",
+      "trMeaning": "aya ait, ayla ilgili",
+      "trExplanation": "Ay ile ilgili ya da Ay'a ait olan anlamındadır.",
+      "enDefinition": "relating to or belonging to the moon",
+      "example": {
+        "en": "A lunar eclipse occurs when the Earth blocks sunlight from reaching the moon.",
+        "tr": "Dünya, Güneş ışığının Ay'a ulaşmasını engellediğinde ay tutulması gerçekleşir.",
+        "highlight": "lunar"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Ay ile ilgili bilimsel terimleri tanımayı ve okuma sorularını doğru yanıtlamayı sağlar.",
+      "ieltsHow": "Reading'de astronomi pasajlarında ve Listening'de uzay konulu derslerde geçer.",
+      "usageNote": "Ay'a ait ya da Ay ile ilgili anlamına gelen resmî ve teknik bir sıfattır; astronomi metinlerinde «lunar surface», «lunar eclipse», «lunar mission» ve «lunar soil» gibi tamlamalarla gelir. Günlük dilde Ay ile ilgili demek için daha çok «moon» ismi tamlama içinde kullanılır («moon mission»).",
+      "usageExamples": [
+        "lunar surface",
+        "lunar eclipse",
+        "lunar mission"
+      ],
+      "synonyms": [
+        {
+          "word": "moon-related",
+          "tr": "Ay ile ilgili"
+        },
+        {
+          "word": "of the moon",
+          "tr": "Ay'a ait"
+        },
+        {
+          "word": "moon-based",
+          "tr": "Ay'da bulunan"
+        },
+        {
+          "word": "moonlike",
+          "tr": "Ay gibi, Ay'a benzeyen"
+        }
+      ],
+      "caution": "«Lunar» Ay'a ilişkin resmî ve bilimsel terimdir; gündelik dilde bunun yerine genellikle «moon» ismi tamlama içinde kullanılır («a moon mission», «the moon's surface»). «Moonlike» Ay'a benzeyen başka bir şeyi betimler, Ay'ın kendisine ait bir niteliği değil; «moon-related» ise daha gündelik ve düz bir karşılıktır. «Solar» Güneş'e, «terrestrial» Dünya'ya ilişkin demektir ve bu üçlü bilimsel metinlerde sıkça karşılaştırılır. Bilimsel metinlerde Ay yüzeyi, tutulması ya da görevinden söz ederken «lunar» en doğru sıfattır.",
+      "ieltsExample": "The lunar soil contains valuable resources that could support future human settlements on the Moon."
+    },
+    {
+      "id": "meteoric",
+      "word": "meteoric",
+      "pos": "SIFAT",
+      "trMeaning": "meteora ait, baş döndürücü",
+      "trExplanation": "Meteorla ilgili ya da çok hızlı ve çarpıcı biçimde gerçekleşen anlamında kullanılır.",
+      "enDefinition": "relating to a meteor, or extremely sudden and rapid",
+      "example": {
+        "en": "The young singer's meteoric rise to fame surprised everyone.",
+        "tr": "Genç şarkıcının baş döndürücü şöhret yükselişi herkesi şaşırttı.",
+        "highlight": "meteoric"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Mecazi anlamıyla hızlı yükselişleri anlatmak için etkili, ileri düzey bir sıfat sunar.",
+      "ieltsHow": "Reading'de başarı hikâyelerinde ve Writing'de kariyer ya da popülerlik yükselişini anlatırken kullanılır.",
+      "usageNote": "Mecazen çok hızlı, ani ve çarpıcı biçimde gerçekleşen bir yükselişi ya da başarıyı anlatan etkili bir sıfattır; neredeyse her zaman «meteoric rise» kalıbıyla kullanılır. Gerçek anlamda meteorla ilgili kullanımı bilimsel metinlerde seyrektir.",
+      "usageExamples": [
+        "a meteoric rise",
+        "meteoric rise to fame",
+        "a meteoric career"
+      ],
+      "synonyms": [
+        {
+          "word": "spectacular",
+          "tr": "çarpıcı, olağanüstü"
+        },
+        {
+          "word": "rapid",
+          "tr": "hızlı, süratli"
+        },
+        {
+          "word": "lightning-fast",
+          "tr": "şimşek gibi hızlı"
+        },
+        {
+          "word": "dazzling",
+          "tr": "baş döndürücü, göz kamaştırıcı"
+        },
+        {
+          "word": "overnight",
+          "tr": "bir gecede olan"
+        }
+      ],
+      "caution": "«Meteoric» bir yükselişin hem çok hızlı hem de göz kamaştırıcı olduğunu, ancak çoğunlukla kısa süreli olabileceğini ima eden mecazi bir sıfattır ve neredeyse sadece «meteoric rise» kalıbında kullanılır. «Rapid» yalnızca hızı belirtir, çarpıcılık ya da hayranlık tonu taşımaz; «overnight» ise bir gecede gerçekleşen ani başarıyı vurgular ama abartılı ve gündelik bir tondadır. «Spectacular» çarpıcılığı anlatır, hız boyutunu zayıf bırakır. Bir sporcunun, şarkıcının ya da şirketin hızla ve göz kamaştırıcı biçimde yükselişini anlatırken «meteoric rise» en etkili kalıptır.",
+      "ieltsExample": "The young entrepreneur's meteoric rise surprised even the most experienced investors in the industry."
+    },
+    {
+      "id": "outer",
+      "word": "outer",
+      "pos": "SIFAT",
+      "trMeaning": "dış, dıştaki",
+      "trExplanation": "Merkezden daha uzakta bulunan anlamındadır.",
+      "enDefinition": "located further away from the centre of something",
+      "example": {
+        "en": "The outer planets are much colder than the inner ones.",
+        "tr": "Dış gezegenler iç gezegenlerden çok daha soğuktur.",
+        "highlight": "outer"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 1"
+      ],
+      "ieltsWhy": "Konumu ve katmanları betimlerken doğru sıfat kullanımıyla anlatımı netleştirir.",
+      "ieltsHow": "Reading'de güneş sistemi metinlerinde ve Speaking'de uzay konulu sorularda geçer.",
+      "usageNote": "Bir şeyin merkezinden uzak, dışta kalan kısmını anlatan bir sıfattır; astronomide «outer space», «outer planets», «outer layer» ve «outer edge» gibi tamlamalarla gelir. Tek başına değil, neredeyse her zaman bir ismi niteleyerek kullanılır.",
+      "usageExamples": [
+        "the outer planets",
+        "outer space",
+        "outer layer of the atmosphere"
+      ],
+      "synonyms": [
+        {
+          "word": "exterior",
+          "tr": "dış, haricî"
+        },
+        {
+          "word": "external",
+          "tr": "dış, dışsal"
+        },
+        {
+          "word": "outermost",
+          "tr": "en dıştaki"
+        },
+        {
+          "word": "peripheral",
+          "tr": "çevresel, dış"
+        },
+        {
+          "word": "outward",
+          "tr": "dışa dönük"
+        }
+      ],
+      "caution": "«Outer» bir şeyin merkeze göre daha dışta olan kısmını anlatır ve bir ismi nitelemek için kullanılır («outer planets», «outer layer»); «exterior» ve «external» daha çok bir yapının ya da bedenin dış yüzeyine, dışsal olana işaret eder ve daha resmîdir. «Outermost» ise dıştaki katmanların en dıştakini belirtir, yani daha da uç bir konumu vurgular. «Peripheral» merkezden uzak ve ikincil anlamına gelir ve genellikle soyut konularda kullanılır. Güneş Sistemi'nin dış gezegenlerinden ya da bir katmanın dış kısmından söz ederken «outer» en doğal ve kesin sıfattır.",
+      "ieltsExample": "The outer planets, such as Jupiter and Saturn, are mainly composed of gas rather than solid rock."
+    },
+    {
+      "id": "terrestrial",
+      "word": "terrestrial",
+      "pos": "SIFAT",
+      "trMeaning": "karasal, dünyevi",
+      "trExplanation": "Yerle yani Dünya ile ilgili olan anlamındadır.",
+      "enDefinition": "relating to the planet Earth rather than to space",
+      "example": {
+        "en": "Terrestrial animals cannot survive on Mars without special equipment.",
+        "tr": "Karasal hayvanlar özel ekipman olmadan Mars'ta yaşayamaz.",
+        "highlight": "Terrestrial"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Dünya ile uzayı karşılaştıran bilimsel metinlerde ayrımı netleştiren bir sıfattır.",
+      "ieltsHow": "Reading'de astronomi ve biyoloji metinlerinde ve Writing'de uzayda yaşam tartışmalarında geçer.",
+      "usageNote": "Dünya'yla, karayla ya da karasal ortamla ilgili anlamına gelen resmî ve bilimsel bir sıfattır; astronomi ve biyolojide sıklıkla «terrestrial life/animals», «terrestrial planets» ve «terrestrial television» gibi tamlamalarla kullanılır. Uzay ve gökyüzüyle karşıtlık içinde Dünya'yı vurgulamak için tercih edilir.",
+      "usageExamples": [
+        "terrestrial animals",
+        "terrestrial planets",
+        "terrestrial life"
+      ],
+      "synonyms": [
+        {
+          "word": "earthly",
+          "tr": "dünyevi, yeryüzüne ait"
+        },
+        {
+          "word": "earthbound",
+          "tr": "yere bağlı, yerde kalan"
+        },
+        {
+          "word": "earth-like",
+          "tr": "Dünya benzeri"
+        },
+        {
+          "word": "land-dwelling",
+          "tr": "karada yaşayan"
+        },
+        {
+          "word": "telluric",
+          "tr": "karasal, yersel"
+        }
+      ],
+      "caution": "«Terrestrial» bilimsel bağlamda Dünya'ya ya da karaya ilişkin olanı anlatır ve uzayla ya da denizle karşıtlık oluşturur; «earthly» ise daha çok dinî ya da edebî bir tonda dünyevi, göksel olmayan anlamına gelir. «Earthbound» yer yüzüne bağlı olan, uçamayan ya da yere düşen şeyleri belirtir; «land-dwelling» yalnızca karada yaşayan canlıları anlatır, gezegen türleri için kullanılmaz. «Terrestrial planets» (Merkür, Venüs, Dünya, Mars) gibi astronomik sınıflandırmalarda ya da Dünya'da yaşayan canlıları uzaydaki yaşamla karşılaştırırken «terrestrial» en kesin terimdir.",
+      "ieltsExample": "All terrestrial life depends on liquid water, which is why scientists look for it on other planets."
+    },
+    {
+      "id": "uninhabitable",
+      "word": "uninhabitable",
+      "pos": "SIFAT",
+      "trMeaning": "yaşanılamaz, oturulamaz",
+      "trExplanation": "İçinde yaşamaya uygun olmayan bir yer anlamındadır.",
+      "enDefinition": "too harsh or dangerous for people to live in",
+      "example": {
+        "en": "Without water or oxygen, the surface of Mars is uninhabitable.",
+        "tr": "Su ve oksijen olmadan Mars'ın yüzeyi yaşanılamaz durumdadır.",
+        "highlight": "uninhabitable"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Gezegenlerin koşullarını değerlendirirken ileri düzey, isabetli bir sıfat sunar.",
+      "ieltsHow": "Reading'de gezegen metinlerinde ve Writing Task 2'de Mars'ta yaşam tartışmalarında kullanılır.",
+      "usageNote": "İçinde yaşanması insan ya da canlılar için uygun olmayan, çok sert veya tehlikeli bir yer ya da ortamı anlatan güçlü bir sıfattır; gezegen koşulları ve iklim değişikliği tartışmalarında kullanılır. «Uninhabitable for humans», «become uninhabitable» ve «an uninhabitable planet» kalıplarıyla gelir.",
+      "usageExamples": [
+        "uninhabitable for humans",
+        "become uninhabitable",
+        "an uninhabitable planet"
+      ],
+      "synonyms": [
+        {
+          "word": "unlivable",
+          "tr": "yaşanamaz, oturulamaz"
+        },
+        {
+          "word": "hostile to life",
+          "tr": "yaşama elverişsiz"
+        },
+        {
+          "word": "unoccupiable",
+          "tr": "oturulamaz, kullanılamaz"
+        },
+        {
+          "word": "barren",
+          "tr": "çorak, verimsiz"
+        },
+        {
+          "word": "inhospitable",
+          "tr": "yaşamaya elverişsiz, sert"
+        }
+      ],
+      "caution": "«Uninhabitable» bir yerin ya da gezegenin koşulları nedeniyle insanların ya da canlıların orada güvenle yaşayamayacağını anlatır; «unlivable» gündelik dile daha yakındır ve genellikle ev, ücret ya da yaşam koşulları için kullanılır. «Inhospitable» daha çok insanların sert, konuksevmez tutumunu ya da doğanın yaşamaya elverişsizliğini daha edebî bir tonda anlatır. «Barren» verimsiz, bitki yetişmeyen toprak ya da araziyi belirtir, yaşanabilirlikle ilgili değildir. Bir gezegenin ya da bölgenin insan yaşamına elverişsiz olduğunu bilimsel dille vurgularken «uninhabitable» en doğru sıfattır.",
+      "ieltsExample": "Climate change could make some densely populated coastal regions uninhabitable within a few decades."
+    },
+    {
+      "id": "unmanned",
+      "word": "unmanned",
+      "pos": "SIFAT",
+      "trMeaning": "insansız, mürettebatsız",
+      "trExplanation": "İçinde insan bulunmayan araç ya da görev anlamındadır.",
+      "enDefinition": "having no people on board and controlled by machines from a distance",
+      "example": {
+        "en": "The unmanned probe sent back detailed pictures of the planet.",
+        "tr": "İnsansız araştırma aracı gezegenin ayrıntılı fotoğraflarını geri gönderdi.",
+        "highlight": "unmanned"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Uzay görevlerinin türünü ayırt etmeyi ve bilim haberlerini doğru anlamayı sağlar.",
+      "ieltsHow": "Reading'de uzay araştırmaları metinlerinde ve Listening'de bilim haberlerinde geçer.",
+      "usageNote": "İçinde insan bulunmayan, uzaktan ya da otomatik olarak kontrol edilen araç, görev ya da uzay istasyonunu anlatan resmî ve teknik bir sıfattır. «An unmanned spacecraft/probe/mission» ve «unmanned flights» kalıplarıyla gelir; karşıtı «manned» ya da günümüzde daha yaygın olarak «crewed»dur.",
+      "usageExamples": [
+        "an unmanned spacecraft",
+        "an unmanned mission",
+        "unmanned flights into space"
+      ],
+      "synonyms": [
+        {
+          "word": "crewless",
+          "tr": "mürettebatsız"
+        },
+        {
+          "word": "pilotless",
+          "tr": "pilotsuz"
+        },
+        {
+          "word": "robotic",
+          "tr": "robotik, insansız"
+        },
+        {
+          "word": "remotely controlled",
+          "tr": "uzaktan kumandalı"
+        },
+        {
+          "word": "driverless",
+          "tr": "sürücüsüz"
+        }
+      ],
+      "caution": "«Unmanned» içinde insan bulunmayan araç ya da görevleri anlatan resmî ve teknik terimdir; «crewed» ise insanlı araçları belirtir ve astronot ya da mürettebat vurgusu taşır. «Robotic» aracın robotik sistemlerle çalıştığını vurgular ve günümüzde uzay görevleri için sık tercih edilen daha modern bir ifadedir; «remotely controlled» kontrol biçimine odaklanır. «Pilotless» genellikle insansız hava araçları için kullanılır. Uzay sondaları ve insansız görevlerden söz ederken «unmanned» tarihsel olarak yerleşik ve anlaşılır bir terimdir; insan faktörünün yokluğunu özellikle vurgulamak istediğinde «unmanned» iyi bir seçimdir.",
+      "ieltsExample": "Unmanned probes can explore distant planets at a fraction of the cost of crewed missions."
+    },
+    {
+      "id": "acclimatize",
+      "word": "acclimatize",
+      "pos": "FİİL",
+      "trMeaning": "ortama alışmak, uyum sağlamak",
+      "trExplanation": "Farklı yaşam, hava ya da koşullara uyum sağlamak veya birini buna alıştırmaktır.",
+      "enDefinition": "to become used to new weather or living conditions",
+      "example": {
+        "en": "Astronauts need time to acclimatize to living without gravity.",
+        "tr": "Astronotların yer çekimi olmadan yaşamaya alışmak için zamana ihtiyacı vardır.",
+        "highlight": "acclimatize"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Uyum sürecini anlatan bu fiil, hem bilim hem de seyahat metinlerinde üst düzey bir kullanım sunar.",
+      "ieltsHow": "Reading'de uzayda yaşam metinlerinde ve Writing'de adaptasyon konularında geçer.",
+      "usageNote": "Yeni bir iklime, yüksekliğe ya da yaşam koşullarına bedensel ve zihinsel olarak alışmak ya da birini buna alıştırmak anlamına gelen resmî bir fiildir; genellikle «acclimatize to» edatıyla kullanılır. «Acclimatize to living without gravity», «gradually acclimatize» ve «help someone acclimatize» kalıplarıyla gelir; Amerikan yazımı «acclimate»dir.",
+      "usageExamples": [
+        "acclimatize to high altitude",
+        "acclimatize to weightlessness",
+        "gradually acclimatize to the climate"
+      ],
+      "synonyms": [
+        {
+          "word": "adapt",
+          "tr": "uyum sağlamak, uyarlanmak"
+        },
+        {
+          "word": "adjust",
+          "tr": "alışmak, uyum sağlamak"
+        },
+        {
+          "word": "acclimate",
+          "tr": "iklime alışmak"
+        },
+        {
+          "word": "get used to",
+          "tr": "alışmak, alışkanlık edinmek"
+        },
+        {
+          "word": "adapt physically",
+          "tr": "bedensel olarak uyum sağlamak"
+        }
+      ],
+      "caution": "«Acclimatize» özellikle bedenin yeni bir iklime, yüksekliğe, sıcaklığa ya da yer çekimi gibi fiziksel koşullara yavaş yavaş uyum sağlamasını anlatır; «adapt» ve «adjust» daha genel bir uyum sağlamayı belirtir ve davranış, alışkanlık ya da sosyal ortam için de kullanılır. «Acclimate» Amerikan İngilizcesinde aynı anlama gelir. «Get used to» gündelik dildedir ve fiziksel uyum sürecinin teknik yönünü vurgulamaz. Astronotların yer çekimsiz ortama ya da dağcıların yüksek irtifaya bedensel uyumunu anlatırken «acclimatize» en isabetli fiildir.",
+      "ieltsExample": "New astronauts must acclimatize to weightlessness before they can perform complex tasks in orbit."
+    },
+    {
+      "id": "colonize",
+      "word": "colonize",
+      "pos": "FİİL",
+      "trMeaning": "sömürgeleştirmek, yerleşmek",
+      "trExplanation": "İnsanları başka bir yere yerleşmeye ve orayı yönetmeye göndermektir.",
+      "enDefinition": "to send people to settle in and control another place",
+      "example": {
+        "en": "Some experts believe humans will eventually colonize Mars.",
+        "tr": "Bazı uzmanlar insanların sonunda Mars'ı kolonileştireceğine inanıyor.",
+        "highlight": "colonize"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Uzayda koloni kurma gibi tartışmalı konularda fikri güçlü biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de Mars'a yerleşme üzerine yazarken ve Speaking Part 3'te uzayın geleceği tartışılırken kullanılır.",
+      "usageNote": "İnsanları başka bir yere yerleştirmek, orada koloniler kurmak ve genellikle orayı kontrol altına almak anlamına gelen bir fiildir; uzay tartışmalarında «colonize Mars/the Moon» kalıbıyla, tarih bağlamında ise olumsuz bir yüklemeyle kullanılır. «Colonize a planet», «be colonized by» ve «colonize space» kalıplarıyla gelir.",
+      "usageExamples": [
+        "colonize Mars",
+        "colonize a distant planet",
+        "plan to colonize the Moon"
+      ],
+      "synonyms": [
+        {
+          "word": "settle",
+          "tr": "yerleşmek, iskân etmek"
+        },
+        {
+          "word": "populate",
+          "tr": "nüfuslandırmak, yerleştirmek"
+        },
+        {
+          "word": "inhabit",
+          "tr": "oturmak, yaşamak"
+        },
+        {
+          "word": "occupy",
+          "tr": "işgal etmek, yerleşmek"
+        },
+        {
+          "word": "pioneer",
+          "tr": "öncülük edip yerleşmek"
+        }
+      ],
+      "caution": "«Colonize» bir yere yerleşmekle kalmaz, orayı bir koloni olarak kurup genellikle dışarıdan gelen bir otoriteye bağlı hâle getirmeyi de ima eder ve tarihsel olarak sömürgecilikle güçlü bir olumsuz çağrışım taşır. «Settle» sadece bir yere yerleşmeyi anlatır, kontrol ya da sömürü boyutu yoktur; «inhabit» ise bir yerde yaşamak, oturmak anlamına gelen tamamen nötr bir fiildir. «Populate» bir bölgeye nüfus yerleştirmeyi vurgular. Mars gibi bir gezegenin insanlar tarafından kalıcı koloniler hâlinde ele geçirilip yönetilmesi tartışılırken «colonize» en güçlü ve tartışma yaratan terimdir; nötr bir anlatım için «settle on Mars» daha yumuşaktır.",
+      "ieltsExample": "Some scientists argue that we should colonize Mars to ensure the long-term survival of humanity."
+    },
+    {
+      "id": "propel",
+      "word": "propel",
+      "pos": "FİİL",
+      "trMeaning": "itmek, ileri hareket ettirmek",
+      "trExplanation": "Bir şeyin ileri doğru hareket etmesine neden olmaktır.",
+      "enDefinition": "to cause something to move forward with force",
+      "example": {
+        "en": "Rocket engines propel the spacecraft upwards.",
+        "tr": "Roket motorları uzay aracını yukarı doğru iter.",
+        "highlight": "propel"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Hareket ve güç aktarımını anlatan bilimsel metinlerde isabetli bir fiil sunar.",
+      "ieltsHow": "Reading'de roket ve uzay aracı açıklamalarında ve Listening'de bilim derslerinde geçer.",
+      "usageNote": "Bir şeyi güç uygulayarak ileri doğru hareket ettirmek anlamına gelen resmî bir fiildir; roket ve uzay aracı teknolojisini anlatırken kullanılır, ayrıca mecazen birini ileri itmek, hızlandırmak anlamında da geçer. «Propel something forward/upwards», «propel a spacecraft» ve «be propelled by» kalıplarıyla gelir.",
+      "usageExamples": [
+        "propel a spacecraft forward",
+        "propel the rocket upwards",
+        "be propelled by engines"
+      ],
+      "synonyms": [
+        {
+          "word": "thrust",
+          "tr": "itmek, ileri itmek"
+        },
+        {
+          "word": "push",
+          "tr": "itmek, bastırmak"
+        },
+        {
+          "word": "drive",
+          "tr": "sürmek, hareket ettirmek"
+        },
+        {
+          "word": "impel",
+          "tr": "itmek, sevk etmek"
+        },
+        {
+          "word": "launch",
+          "tr": "fırlatmak, yollamak"
+        }
+      ],
+      "caution": "«Propel» bir şeyi güç uygulayarak belirli bir yöne doğru hareket ettirmeyi anlatan resmî ve teknik bir fiildir; «push» gündelik dildedir ve her türlü itmeyi kapsar. «Thrust» genellikle aniden ve sertçe ileri doğru itmeyi ya da itme kuvvetinin kendisini belirtir. «Drive» enerjiyle çalıştırıp hareket ettirmeyi vurgular («steam drives the turbine»); «impel» ise daha çok mecazi bir güçle birini bir eyleme sevk etmek anlamında edebî bir tondadır. Roket motorlarının uzay aracını nasıl hareket ettirdiğini bilimsel dille anlatırken «propel» en doğru fiildir.",
+      "ieltsExample": "Powerful rocket engines are needed to propel a heavy spacecraft beyond the Earth's atmosphere."
+    },
+    {
+      "id": "sustain",
+      "word": "sustain",
+      "pos": "FİİL",
+      "trMeaning": "sürdürmek, ayakta tutmak",
+      "trExplanation": "Bir şeyi çalışır durumda tutmak ya da devam ettirmektir.",
+      "enDefinition": "to keep something going or operating over a period of time",
+      "example": {
+        "en": "Scientists are studying how to sustain life in space.",
+        "tr": "Bilim insanları uzayda yaşamı nasıl sürdürebileceklerini araştırıyor.",
+        "highlight": "sustain"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Sürdürülebilirlik ve kaynak yönetimi temalarında sıkça gereken akademik bir fiildir.",
+      "ieltsHow": "Reading'de uzayda yaşam metinlerinde ve Writing Task 2'de kaynakların sürdürülmesi tartışmalarında kullanılır.",
+      "usageNote": "Bir şeyi çalışır durumda tutmak, bir süreç ya da durumu devam ettirmek, yaşamı desteklemek anlamına gelen resmî ve akademik bir fiildir; uzayda yaşam, kaynak yönetimi ve sürdürülebilirlik metinlerinde kullanılır. «Sustain life», «sustain growth/interest» ve «sustain a colony/ecosystem» kalıplarıyla gelir.",
+      "usageExamples": [
+        "sustain life in space",
+        "sustain a long-term mission",
+        "sustain economic growth"
+      ],
+      "synonyms": [
+        {
+          "word": "maintain",
+          "tr": "sürdürmek, korumak"
+        },
+        {
+          "word": "keep up",
+          "tr": "sürdürmek, devam ettirmek"
+        },
+        {
+          "word": "preserve",
+          "tr": "korumak, yaşatmak"
+        },
+        {
+          "word": "support",
+          "tr": "desteklemek, ayakta tutmak"
+        },
+        {
+          "word": "prolong",
+          "tr": "uzatmak, devam ettirmek"
+        }
+      ],
+      "caution": "«Sustain» bir şeyi aynı düzeyde ya da canlı biçimde uzun süre devam ettirmeyi, onu destekleyip ayakta tutmayı anlatır; «maintain» ise bir şeyi aynı durumda tutmayı, bozulmasını önlemeyi vurgular ve bakım/onarım çağrışımı taşıyabilir. «Support» bir şeye ağırlık ya da kaynak sağlamak anlamında daha geneldir; «keep up» gündelik dildedir ve genellikle hız, tempo ya da çabayı sürdürmek için kullanılır. «Prolong» ise bir süreyi uzatmayı, daha uzun devam etmesini sağlamayı belirtir. Bir gezegende ya da sığınakta yaşamın uzun süre mümkün kılınması ve devam ettirilmesinden söz ederken «sustain» en isabetli fiildir.",
+      "ieltsExample": "Future colonies on Mars will need reliable systems that can sustain human life for many years."
+    },
+    {
+      "id": "undergo",
+      "word": "undergo",
+      "pos": "FİİL",
+      "trMeaning": "geçirmek, maruz kalmak",
+      "trExplanation": "Genellikle zor ya da yorucu bir şeyi yaşamak veya onun etkisine maruz kalmaktır.",
+      "enDefinition": "to experience something difficult or demanding, such as a tough test",
+      "example": {
+        "en": "The astronauts will undergo months of training before the mission.",
+        "tr": "Astronotlar görevden önce aylarca süren bir eğitimden geçecek.",
+        "highlight": "undergo"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Zorlu süreçleri anlatan akademik metinlerde sık kullanılan resmî bir fiil sunar.",
+      "ieltsHow": "Reading'de bilimsel süreç metinlerinde ve Listening'de görev hazırlığı konuşmalarında geçer.",
+      "usageNote": "Genellikle zorlu, yorucu ya da istenmeyen bir süreci yaşamak, ona maruz kalmak anlamına gelen resmî bir fiildir; astronot eğitimi, tıbbî testler ve bilimsel süreçlerde kullanılır. «Undergo training/tests/surgery/changes» kalıplarıyla gelir; cümle genellikle edilgen ya da kişi özneli kullanılır.",
+      "usageExamples": [
+        "undergo intensive training",
+        "undergo medical tests",
+        "undergo major changes"
+      ],
+      "synonyms": [
+        {
+          "word": "experience",
+          "tr": "deneyimlemek, yaşamak"
+        },
+        {
+          "word": "go through",
+          "tr": "geçirmek, yaşamak"
+        },
+        {
+          "word": "endure",
+          "tr": "katlanmak, dayanmak"
+        },
+        {
+          "word": "be subjected to",
+          "tr": "maruz kalmak, tabi tutulmak"
+        },
+        {
+          "word": "pass through",
+          "tr": "geçmek, yaşamak"
+        }
+      ],
+      "caution": "«Undergo» bir süreci ya da değişimi geçirmek anlamına gelen resmî ve akademik bir fiildir ve genellikle sürecin zorlu ya da kapsamlı olduğunu ima eder; «experience» daha nötr ve geneldir, olumlu ya da olumsuz her türlü deneyim için kullanılabilir. «Go through» aynı anlama gelen gündelik bir phrasal verb'dür ve zorluk vurgusu taşır. «Endure» ise sürece katlanma ve dayanma boyutunu öne çıkarır; «be subjected to» ise dışarıdan uygulanan, çoğunlukla istenmeyen bir muameleye maruz kalmayı vurgular. Tıbbî testler, eğitim ya da büyük değişimler gibi resmî süreçlerden söz ederken «undergo» en uygun fiildir.",
+      "ieltsExample": "Before a space mission, astronauts undergo years of physical and psychological training."
+    },
+    {
+      "id": "acrophobia",
+      "word": "acrophobia",
+      "pos": "İSİM",
+      "trMeaning": "yükseklik korkusu",
+      "trExplanation": "Yüksek yerlerden duyulan yoğun ve mantık dışı korkudur.",
+      "enDefinition": "an intense and irrational fear of being at high places",
+      "example": {
+        "en": "His acrophobia kept him from climbing the cathedral tower.",
+        "tr": "Yükseklik korkusu, katedral kulesine tırmanmasını engelledi.",
+        "highlight": "acrophobia"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Fobileri ve kişisel korkuları adlandırırken kelime dağarcığınızı özgün biçimde gösterir.",
+      "ieltsHow": "Speaking Part 2'de bir korkunuzu ya da deneyiminizi anlatırken ve Reading'de psikoloji metinlerinde geçer.",
+      "usageNote": "Yüksek yerlerde bulunmaya karşı duyulan yoğun, mantık dışı ve kalıcı korkuyu anlatan psikolojik bir terimdir; genellikle «a fear of heights» ile açıklanır ve «have/suffer from acrophobia» kalıplarıyla gelir. Gündelik dilde «fear of heights» daha yaygındır.",
+      "usageExamples": [
+        "suffer from acrophobia",
+        "severe acrophobia",
+        "overcome acrophobia"
+      ],
+      "synonyms": [
+        {
+          "word": "fear of heights",
+          "tr": "yükseklik korkusu"
+        },
+        {
+          "word": "height phobia",
+          "tr": "yükseklik fobisi"
+        },
+        {
+          "word": "vertigo",
+          "tr": "baş dönmesi, yükseklik baş dönmesi"
+        },
+        {
+          "word": "dread of heights",
+          "tr": "yükseklikten dehşet duyma"
+        },
+        {
+          "word": "altitude anxiety",
+          "tr": "irtifa kaygısı"
+        }
+      ],
+      "caution": "«Acrophobia» yükseklik korkusunun klinik ve psikolojik adıdır ve genellikle yoğun, işlev bozucu bir fobi düzeyini anlatır; «fear of heights» aynı durumun gündelik, herkesin anlayacağı karşılığıdır ve daha hafif bir çekingenlikten klinik fobiye kadar geniş bir yelpazeyi kapsayabilir. «Vertigo» ise yükseklikten bağımsız olarak baş dönmesi hissi veren tıbbî bir durumdur, korkunun kendisi değildir; «altitude anxiety» ise daha çok yüksek irtifada oksijen azlığıyla ilgili kaygıyı çağrıştırır. Psikolojik bir tanıdan ya da şiddetli, mantıksız bir korkudan söz ederken «acrophobia» en kesin terimdir; günlük anlatımda «fear of heights» daha doğaldır.",
+      "ieltsExample": "His acrophobia was so severe that he could not even climb to the second floor of a building."
+    },
+    {
+      "id": "feasible",
+      "word": "feasible",
+      "pos": "SIFAT",
+      "trMeaning": "uygulanabilir, yapılabilir",
+      "trExplanation": "Yapılması, başarılması ya da gerçekleştirilmesi mümkün olan anlamındadır.",
+      "enDefinition": "possible and practical to do, make or achieve",
+      "example": {
+        "en": "Sending people to Mars may soon be technically feasible.",
+        "tr": "İnsanları Mars'a göndermek yakında teknik olarak uygulanabilir olabilir.",
+        "highlight": "feasible"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir önerinin pratikte mümkün olup olmadığını değerlendirirken güçlü, akademik bir sıfat sunar.",
+      "ieltsHow": "Writing Task 2'de çözüm önerilerini değerlendirirken ve Speaking Part 3'te fikirleri tartışırken kullanılır.",
+      "usageNote": "Bir planın, önerinin ya da çözümün pratikte yapılabilir, gerçekleştirilebilir olduğunu anlatan resmî ve akademik bir sıfattır; genellikle «technically/economically feasible», «a feasible solution/plan» ve «it is feasible to» kalıplarıyla gelir.",
+      "usageExamples": [
+        "technically feasible",
+        "a feasible solution",
+        "economically feasible"
+      ],
+      "synonyms": [
+        {
+          "word": "viable",
+          "tr": "uygulanabilir, yaşayabilir"
+        },
+        {
+          "word": "practicable",
+          "tr": "hayata geçirilebilir"
+        },
+        {
+          "word": "workable",
+          "tr": "işleyebilir, kullanışlı"
+        },
+        {
+          "word": "achievable",
+          "tr": "başarılabilir, ulaşılabilir"
+        },
+        {
+          "word": "realistic",
+          "tr": "gerçekçi, akla yatkın"
+        }
+      ],
+      "caution": "«Feasible» bir planın teknik, mali ya da pratik açıdan gerçekten yapılabilir olduğunu anlatır; «possible» yalnızca mantıksal ya da teorik olasılığı belirtir ve pratik uygulanabilirliği garanti etmez. «Viable» ise sadece yapılabilmeyi değil, uzun vadede başarılı ve sürdürülebilir biçimde işleyebilmeyi de ima eder. «Workable» daha gündelik ve pratik bir tondadır; «achievable» ise bir hedefin ulaşılabilir olmasını vurgular. Bilimsel ya da politik bir önerinin uygulanabilirliğini değerlendirirken, özellikle maliyet ve teknoloji boyutunu tartışırken «feasible» en isabetli sıfattır.",
+      "ieltsExample": "Building a permanent base on the Moon may become feasible once launch costs fall significantly."
+    },
+    {
+      "id": "in-terms-of",
+      "word": "in terms of",
+      "pos": "İFADE",
+      "trMeaning": "açısından, bakımından",
+      "trExplanation": "Bir konunun hangi alanından söz ettiğini belirtmek için kullanılır.",
+      "enDefinition": "used to show which particular aspect of something you are discussing",
+      "example": {
+        "en": "In terms of cost, unmanned missions are far cheaper.",
+        "tr": "Maliyet açısından insansız görevler çok daha ucuzdur.",
+        "highlight": "In terms of"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Fikirleri kategorilere ayırıp karşılaştırırken yazıya akademik bir yapı ve akış kazandırır.",
+      "ieltsHow": "Writing Task 2'de maliyet, eğitim gibi ölçütlerle karşılaştırma yaparken ve Speaking Part 3'te sıkça kullanılır.",
+      "usageNote": "Bir konuyu belirli bir açıdan, ölçütten ya da boyuttan ele aldığınızı belirten çok kullanışlı bir akademik kalıptır; cümle başında («In terms of cost, ...») ya da cümle içinde («better in terms of quality») kullanılır. Genellikle karşılaştırma ve sınıflandırma yaparken tercih edilir.",
+      "usageExamples": [
+        "in terms of cost",
+        "in terms of quality",
+        "better in terms of efficiency"
+      ],
+      "synonyms": [
+        {
+          "word": "with regard to",
+          "tr": "açısından, bakımından"
+        },
+        {
+          "word": "regarding",
+          "tr": "ilişkin olarak, gelince"
+        },
+        {
+          "word": "as far as X is concerned",
+          "tr": "X söz konusu olduğunda"
+        },
+        {
+          "word": "in relation to",
+          "tr": "ile ilgili olarak"
+        },
+        {
+          "word": "in the case of",
+          "tr": "söz konusu olduğunda"
+        }
+      ],
+      "caution": "«In terms of» bir karşılaştırmanın ya da değerlendirmenin hangi ölçüte göre yapıldığını belirtir ve genellikle cümleye akıcı bir geçiş sağlar; «with regard to» ve «regarding» ise daha çok bir konuya yönelmeyi belirtir ve bir ölçüt ya da boyut vurgusu taşımaz. «As far as ... is concerned» benzer işlevi görür ama daha uzun ve konuşma diline daha yakındır; «in relation to» ise iki şey arasındaki ilişkiyi vurgular. Bir şeyin maliyet, kalite, güvenlik gibi belirli bir boyutta nasıl karşılaştırıldığını netleştirmek istediğinde «in terms of» en pratik ve akademik kalıptır.",
+      "ieltsExample": "In terms of cost, unmanned missions are far cheaper than sending astronauts into space."
+    },
+    {
+      "id": "thunderstorm",
+      "word": "thunderstorm",
+      "pos": "İSİM",
+      "trMeaning": "gök gürültülü fırtına",
+      "trExplanation": "Gök gürültüsü ve şimşekle birlikte gelişen fırtınadır.",
+      "enDefinition": "a storm that brings thunder, lightning and often heavy rain",
+      "example": {
+        "en": "The rocket launch was delayed by a severe thunderstorm.",
+        "tr": "Roket fırlatılışı şiddetli bir gök gürültülü fırtına yüzünden ertelendi.",
+        "highlight": "thunderstorm"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Hava durumu ve program değişikliklerini anlatan dinleme metinlerinde sık geçer.",
+      "ieltsHow": "Listening'de hava durumu tahminlerinde ve ertelenen etkinlik konuşmalarında geçer.",
+      "usageNote": "Gök gürültüsü, şimşek ve genellikle sağanak yağışla birlikte gelen şiddetli havayı anlatan bir isimdir; hava durumu tahminlerinde ve etkinliklerin ertelenmesiyle ilgili haberlerde geçer. «A severe/violent thunderstorm», «a thunderstorm delays/cancels something» ve «be caught in a thunderstorm» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a severe thunderstorm",
+        "be caught in a thunderstorm",
+        "a thunderstorm delays the launch"
+      ],
+      "synonyms": [
+        {
+          "word": "storm",
+          "tr": "fırtına"
+        },
+        {
+          "word": "electrical storm",
+          "tr": "elektrik fırtınası"
+        },
+        {
+          "word": "tempest",
+          "tr": "şiddetli fırtına"
+        },
+        {
+          "word": "squall",
+          "tr": "ani rüzgârlı fırtına"
+        },
+        {
+          "word": "downpour",
+          "tr": "sağanak yağış"
+        }
+      ],
+      "caution": "«Thunderstorm» gök gürültüsü ve şimşeğin açıkça görüldüğü fırtına türünü anlatır; «storm» daha geneldir ve kar fırtınası, rüzgâr fırtınası gibi başka türleri de kapsar. «Downpour» yalnızca şiddetli sağanağı belirtir, gök gürültüsü ve şimşek içermeyebilir; «tempest» ise şiddetli fırtınalar için kullanılan edebî bir sözcüktür. «Squall» kısa süreli, ani ve sert rüzgârlı fırtınadır. Gök gürültüsü ve şimşekle birlikte gelen fırtınadan söz ederken, özellikle bir etkinliğin ertelenme nedeni olarak, «thunderstorm» en kesin terimdir.",
+      "ieltsExample": "A sudden thunderstorm forced ground staff to postpone the rocket launch for several hours."
+    },
+    {
+      "id": "barely",
+      "word": "barely",
+      "pos": "ZARF",
+      "trMeaning": "zar zor, neredeyse hiç",
+      "trExplanation": "Bir şeyin ancak ya da neredeyse hiç olması anlamındadır.",
+      "enDefinition": "only just; by only a very small amount",
+      "example": {
+        "en": "The stars were barely visible through the clouds.",
+        "tr": "Yıldızlar bulutların arasından zar zor görünüyordu.",
+        "highlight": "barely"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "'Neredeyse hiç' anlamını tek kelimeyle vurgulayarak cümleye akıcılık ve kesinlik katar.",
+      "ieltsHow": "Speaking'de derece belirtirken ve Reading'de miktar ya da olasılık sorularında karşınıza çıkar.",
+      "usageNote": "Bir şeyin ancak olduğunu, neredeyse hiç gerçekleşmediğini ya da çok küçük bir farkla mümkün olduğunu vurgulayan bir zarftır; genellikle «can/could barely», «barely visible/audible» ve «barely enough» kalıplarıyla gelir. Olumsuz bir vurgu taşıdığı için genellikle «hardly», «scarcely» ile eşdeğerdir ve cümlede ayrıca olumsuz bir yapı kullanılmaz.",
+      "usageExamples": [
+        "barely visible",
+        "barely enough time",
+        "could barely see the stars"
+      ],
+      "synonyms": [
+        {
+          "word": "hardly",
+          "tr": "neredeyse hiç, güç bela"
+        },
+        {
+          "word": "scarcely",
+          "tr": "neredeyse hiç, ancak"
+        },
+        {
+          "word": "only just",
+          "tr": "ancak, kıl payı"
+        },
+        {
+          "word": "narrowly",
+          "tr": "kıl payı, güçlükle"
+        },
+        {
+          "word": "faintly",
+          "tr": "hafifçe, belli belirsiz"
+        }
+      ],
+      "caution": "«Barely» bir eşiğin ancak aşıldığını ya da bir şeyin neredeyse hiç gerçekleşmediğini vurgular ve genellikle bir fiilden ya da sıfattan önce gelir; «hardly» ve «scarcely» anlamca çok yakındır ve birbirlerinin yerine kullanılabilir, ancak «scarcely» daha resmî ve edebî bir tondadır. «Only just» daha gündelik ve konuşma diline yakındır; «narrowly» ise başarı, kaçırma ya da kurtulma gibi eylemlerde kıl payı anlamına gelir («narrowly escaped»). Yıldızların bulutların arasından güçlükle seçildiğini ya da bir şeyin neredeyse görünmediğini ifade ederken «barely» en doğal ve yaygın zarftır.",
+      "ieltsExample": "On a cloudy night, the Moon was barely visible through the thick fog."
+    },
+    {
+      "id": "scramble",
+      "word": "scramble",
+      "pos": "FİİL",
+      "trMeaning": "tırmanmak, sürünerek çıkmak",
+      "trExplanation": "Bir şeye zorlukla ve hızlı biçimde tırmanmak, inip çıkmaktır.",
+      "enDefinition": "to climb up, down or over something quickly and with effort",
+      "example": {
+        "en": "The climbers scrambled up the rocky slope before sunset.",
+        "tr": "Dağcılar gün batımından önce kayalık yamacı tırmanarak çıktı.",
+        "highlight": "scrambled"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Zorlu bir tırmanışı ya da hareketi canlı biçimde betimleyen etkileyici bir fiil sunar.",
+      "ieltsHow": "Speaking Part 2'de macera dolu bir deneyimi anlatırken ve Reading'de gezi metinlerinde geçer.",
+      "usageNote": "Bir yere ya da şeyin üzerine zorlanarak, hızla ve genellikle elleriyle tutunarak tırmanmak ya da hareket etmek anlamına gelen canlı bir fiildir; macera ve gezi betimlemelerinde geçer. «Scramble up/over/across something», «scramble to safety» ve «scramble through the rocks» kalıplarıyla gelir; ayrıca aceleyle bir şeyi yapmaya çalışmak anlamında da kullanılır.",
+      "usageExamples": [
+        "scramble up the slope",
+        "scramble over the rocks",
+        "scramble to safety"
+      ],
+      "synonyms": [
+        {
+          "word": "clamber",
+          "tr": "tırmanmak, zorlanarak çıkmak"
+        },
+        {
+          "word": "climb",
+          "tr": "tırmanmak, çıkmak"
+        },
+        {
+          "word": "scurry",
+          "tr": "telaşla koşuşmak, cıvıyormuş gibi gitmek"
+        },
+        {
+          "word": "crawl",
+          "tr": "emeklemek, sürünmek"
+        },
+        {
+          "word": "scrabble",
+          "tr": "tırmalamak, tutunmaya çalışmak"
+        }
+      ],
+      "caution": "«Scramble» özellikle engebeli, dik ya da kaygan bir yerde elleri ve ayakları kullanarak zorlanıp hızla tırmanmayı ya da ilerlemeyi anlatır; «climb» daha genel bir tırmanma fiilidir ve düzenli ya da amaçlı tırmanışları da kapsar. «Clamber» neredeyse eşanlamlıdır ama daha çok beceriksizce, zorlanarak tırmanmayı vurgular ve daha resmî bir tondadır. «Crawl» dört elle emeklemeyi, «scurry» ise küçük ve hızlı adımlarla telaşla koşmayı belirtir. Kayalık bir yamacı aceleyle ve elini kolunu kullanarak aşmayı canlı biçimde betimlerken «scramble» en etkili fiildir.",
+      "ieltsExample": "When the rain started, we scrambled up the muddy slope to reach the shelter before dark."
+    },
+    {
+      "id": "fellow",
+      "word": "fellow",
+      "pos": "İSİM",
+      "trMeaning": "üye, akademik üye",
+      "trExplanation": "Belirli bir konu ya da iş için resmî bir kuruluşun üyesidir.",
+      "enDefinition": "a member of an official organization for a particular subject or profession",
+      "example": {
+        "en": "She was elected a fellow of the Royal Astronomical Society.",
+        "tr": "Kraliyet Astronomi Derneği'ne üye seçildi.",
+        "highlight": "fellow"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Akademik unvan ve kurum üyeliklerini anlatan metinlerde karıştırılmaması gereken bir kelimedir.",
+      "ieltsHow": "Reading'de bilim insanı biyografilerinde ve Listening'de üniversite duyurularında geçer.",
+      "usageNote": "Bir meslek kuruluşunun, akademik derneğin ya da üniversitenin seçkin üyesi anlamına gelen resmî bir isimdir; ayrıca isimden önce gelerek «fellow students/workers» gibi aynı gruptan olan anlamında sıfat olarak da kullanılır. Bu derste «a research fellow», «be elected a fellow» ve «a fellow of the Royal Society» kalıplarıyla akademik üyelik anlamındadır.",
+      "usageExamples": [
+        "a research fellow",
+        "be elected a fellow",
+        "a fellow of the Royal Society"
+      ],
+      "synonyms": [
+        {
+          "word": "member",
+          "tr": "üye"
+        },
+        {
+          "word": "associate",
+          "tr": "ortak üye"
+        },
+        {
+          "word": "academic",
+          "tr": "akademisyen, öğretim üyesi"
+        },
+        {
+          "word": "scholar",
+          "tr": "bilgin, araştırmacı"
+        },
+        {
+          "word": "peer",
+          "tr": "akran, akran üye"
+        }
+      ],
+      "caution": "Bu anlamıyla «fellow» bir öğrenci değil, bir akademik derneğin ya da üniversitenin seçkin, genellikle doktora sonrası düzeydeki üyesini anlatır ve bir unvan niteliği taşır; «member» her düzeydeki üyeyi kapsayan daha genel ve nötr terimdir. «Associate» genellikle daha düşük bir üyelik kademesidir; «scholar» ise bilgin ya da burslu öğrenci anlamına gelir, kurumsal üyelik belirtmez. Ayrıca «fellow» isim olarak adam, herif gibi gündelik bir anlama da gelebilir; bu yüzden akademik bağlamda «a fellow of ...» kalıbıyla kullanıldığında unvan anlamı netleşir. Bir bilim insanının seçkin bir derneğe kabul edildiğini söylerken «fellow» en kesin terimdir.",
+      "ieltsExample": "She became a fellow of the Royal Astronomical Society at the unusually young age of thirty."
+    },
+    {
+      "id": "eventuality",
+      "word": "eventuality",
+      "pos": "İSİM",
+      "trMeaning": "olası durum, ihtimal",
+      "trExplanation": "Gerçekleşmesi mümkün olan bir olay ya da sonuçtur.",
+      "enDefinition": "something that might possibly happen in the future",
+      "example": {
+        "en": "Engineers must prepare for every eventuality before a launch.",
+        "tr": "Mühendisler fırlatmadan önce her olası duruma hazırlıklı olmalıdır.",
+        "highlight": "eventuality"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Olasılıkları ve önlemleri anlatan akademik metinlerde ileri düzey bir isim sunar.",
+      "ieltsHow": "Reading'de risk yönetimi metinlerinde ve Writing Task 2'de planlama üzerine yazarken geçer.",
+      "usageNote": "Gelecekte olması mümkün olan bir durumu, ihtimali ya da sonucu anlatan resmî bir isimdir; genellikle planlama, risk yönetimi ve hazırlık bağlamlarında «prepare for every eventuality» ve «in the eventuality of» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "prepare for every eventuality",
+        "in the eventuality of a failure",
+        "plan for any eventuality"
+      ],
+      "synonyms": [
+        {
+          "word": "contingency",
+          "tr": "olası durum, beklenmedik hal"
+        },
+        {
+          "word": "possibility",
+          "tr": "olasılık, ihtimal"
+        },
+        {
+          "word": "likelihood",
+          "tr": "olasılık, ihtimal derecesi"
+        },
+        {
+          "word": "scenario",
+          "tr": "senaryo, olası gelişme"
+        },
+        {
+          "word": "outcome",
+          "tr": "sonuç, netice"
+        }
+      ],
+      "caution": "«Eventuality» gelecekte gerçekleşmesi mümkün, genellikle olumsuz ya da dikkat edilmesi gereken olası bir durumu anlatır ve hazırlık/önlem bağlamında kullanılır; «possibility» daha genel ve nötr bir olasılık terimidir. «Contingency» ise özellikle beklenmedik durumlara karşı önceden hazırlanan yedek plan ve önlem vurgusu yapar («contingency plan»). «Scenario» bir durumun gelişebileceği olası senaryoyu belirtir; «likelihood» ise bir şeyin olma olasılığının derecesidir, durumun kendisi değil. Bir lansman ya da görev öncesinde her olası aksaklığa hazırlıklı olmayı anlatırken «every eventuality» kalıbı yerleşik ve isabetli bir kullanımdır.",
+      "ieltsExample": "Space agencies plan meticulously for every eventuality, from equipment failure to sudden changes in weather."
+    },
+    {
+      "id": "contemplate",
+      "word": "contemplate",
+      "pos": "FİİL",
+      "trMeaning": "düşünüp taşınmak, kafa yormak",
+      "trExplanation": "Gelecekteki olası bir eylemi dikkatlice değerlendirmektir.",
+      "enDefinition": "to spend time seriously considering a possible future action",
+      "example": {
+        "en": "He sat by the window and contemplated the vastness of the universe.",
+        "tr": "Pencerenin yanında oturup evrenin uçsuz bucaksızlığı üzerine düşündü.",
+        "highlight": "contemplated"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Düşünme ve değerlendirme eylemlerini 'think'ten daha derin bir fiille anlatmayı sağlar.",
+      "ieltsHow": "Speaking Part 2'de düşündüren bir anı anlatırken ve Writing'de karar süreçlerini yazarken kullanılır.",
+      "usageNote": "Bir eylemi ya da kararı ciddi ve derinlemesine düşünmek, iyice tartmak anlamına gelen resmî bir fiildir; ayrıca bir şeyi uzun uzun seyredip üzerine düşünmek anlamında da kullanılır. «Contemplate doing something», «contemplate the future» ve «sit and contemplate» kalıplarıyla gelir; «contemplate»dan sonra genellikle -ing biçimi gelir, «to» almaz.",
+      "usageExamples": [
+        "contemplate the future",
+        "contemplate doing something",
+        "sit and contemplate the stars"
+      ],
+      "synonyms": [
+        {
+          "word": "ponder",
+          "tr": "derin derin düşünmek"
+        },
+        {
+          "word": "consider",
+          "tr": "düşünmek, göz önünde bulundurmak"
+        },
+        {
+          "word": "reflect on",
+          "tr": "üzerine düşünmek"
+        },
+        {
+          "word": "mull over",
+          "tr": "kafa yormak, evirip çevirmek"
+        },
+        {
+          "word": "deliberate",
+          "tr": "iyice tartmak, müzakere etmek"
+        }
+      ],
+      "caution": "«Contemplate» bir eylemi ya da olasılığı ciddi, sakin ve genellikle uzun süreli bir düşünmeyle değerlendirmeyi anlatır ve resmî, biraz edebî bir ton taşır; «consider» daha nötr ve geneldir, karar verme sürecinin her aşamasında kullanılabilir. «Ponder» ve «mull over» bir konuyu kafada evirip çevirmeyi vurgular ve daha gündelik ya da edebî bir tondadır; «reflect on» ise geçmiş bir deneyim ya da fikir üzerine derin düşünmeyi belirtir. Bir uzay görevine girişmeyi ciddi ciddi düşünmekten ya da evrenin büyüklüğü üzerine derin derin düşünmekten söz ederken «contemplate» en etkili ve isabetli fiildir.",
+      "ieltsExample": "Before investing billions in a Mars mission, governments should contemplate the possible risks and benefits."
+    },
+    {
+      "id": "cathedral",
+      "word": "cathedral",
+      "pos": "İSİM",
+      "trMeaning": "katedral, büyük kilise",
+      "trExplanation": "Genellikle taştan yapılan, Hristiyan ibadetine ayrılmış çok büyük yapıdır.",
+      "enDefinition": "a very large, usually stone church used for Christian worship",
+      "example": {
+        "en": "The ancient cathedral attracts thousands of visitors every year.",
+        "tr": "Antik katedral her yıl binlerce ziyaretçi çekiyor.",
+        "highlight": "cathedral"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Tarihî yapıları ve turistik yerleri betimlerken kullanılan önemli bir kültür kelimesidir.",
+      "ieltsHow": "Listening'de şehir turu anlatımlarında ve Speaking Part 2'de ziyaret ettiğiniz bir yeri anlatırken geçer.",
+      "usageNote": "Genellikle taştan yapılmış, çok büyük ve görkemli bir Hristiyan kilisesini, özellikle bir piskoposun merkez kilisesini anlatan bir isimdir; tarihî yapılar ve turistik yerler betimlenirken kullanılır. «A medieval/Gothic cathedral», «visit a cathedral» ve «climb the cathedral tower» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a medieval cathedral",
+        "a Gothic cathedral",
+        "climb the cathedral tower"
+      ],
+      "synonyms": [
+        {
+          "word": "minster",
+          "tr": "büyük katedral kilisesi"
+        },
+        {
+          "word": "basilica",
+          "tr": "bazilika, büyük kilise"
+        },
+        {
+          "word": "great church",
+          "tr": "büyük kilise"
+        },
+        {
+          "word": "place of worship",
+          "tr": "ibadet yeri"
+        },
+        {
+          "word": "temple",
+          "tr": "tapınak, ibadethane"
+        }
+      ],
+      "caution": "«Cathedral» özellikle piskoposluk merkezi olan, çok büyük ve görkemli Hristiyan kilisesini anlatır; «church» daha küçük ve sıradan Hristiyan ibadet yerlerini kapsayan genel terimdir. «Basilica» ise Katolik Kilisesi tarafından özel bir statü verilen önemli kiliselerin unvanıdır ve mimari olarak farklı bir yapı türü olabilir; «minster» Birleşik Krallık'ta tarihî büyük kiliseler için kullanılan bir sözcüktür. «Temple» ise Hristiyanlık dışındaki dinlerin ibadet yerleri için de kullanılır. Avrupa'nın tarihî şehirlerindeki görkemli Hristiyan ibadet yapılarını anlatırken «cathedral» en doğru ve kesin terimdir.",
+      "ieltsExample": "The medieval cathedral attracts thousands of tourists who come to admire its stained-glass windows."
+    },
+    {
+      "id": "foresee",
+      "word": "foresee",
+      "pos": "FİİL",
+      "trMeaning": "öngörmek, önceden tahmin etmek",
+      "trExplanation": "Bir şeyin ne zaman olacağını önceden bilmek ya da tahmin etmektir.",
+      "enDefinition": "to predict or know that something will happen before it does",
+      "example": {
+        "en": "No one could foresee how quickly space tourism would develop.",
+        "tr": "Kimse uzay turizminin bu kadar hızlı gelişeceğini öngöremezdi.",
+        "highlight": "foresee"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Geleceğe dair tahminleri ve sonuçları anlatan yazılarda güçlü bir fiil seçeneği sunar.",
+      "ieltsHow": "Writing Task 2'de gelecekteki gelişmeleri tartışırken ve Reading'de bilim kurgu ya da teknoloji metinlerinde geçer.",
+      "usageNote": "Bir şeyin olacağını önceden bilmek, tahmin etmek ya da görmek anlamına gelen resmî bir fiildir; gelecekteki gelişmeleri ve bunların sonuçlarını değerlendirirken kullanılır. «Foresee problems/changes/consequences», «be foreseen» ve «foresee that» kalıplarıyla gelir; «foreseeable future» kalıbı da çok yaygındır.",
+      "usageExamples": [
+        "foresee potential problems",
+        "foresee future trends",
+        "the foreseeable future"
+      ],
+      "synonyms": [
+        {
+          "word": "predict",
+          "tr": "tahmin etmek, öngörmek"
+        },
+        {
+          "word": "anticipate",
+          "tr": "önceden tahmin etmek, beklemek"
+        },
+        {
+          "word": "forecast",
+          "tr": "öngörmek, tahmin etmek"
+        },
+        {
+          "word": "envisage",
+          "tr": "öngörmek, tasavvur etmek"
+        },
+        {
+          "word": "foretell",
+          "tr": "önceden haber vermek"
+        }
+      ],
+      "caution": "«Foresee» bir şeyin olacağını akıl yürüterek ve bilgiye dayanarak önceden görmeyi anlatır; «predict» daha çok bilimsel ya da istatistiksel verilere dayalı tahminleri belirtir. «Anticipate» bir şeyin olacağını beklemek ve ona göre hazırlanmak anlamına gelir; «envisage» ise bir olasılığı zihninde canlandırıp öngörmek anlamına gelir ve daha çok planlama bağlamında kullanılır. «Foretell» daha mistik ya da edebî bir tondadır. Bir gelişmenin ya da sorunun önceden sezilip öngörülmesinden söz ederken, özellikle «could not foresee» gibi olumsuz yapılarda, «foresee» en doğal ve resmî fiildir.",
+      "ieltsExample": "Few people could foresee how profoundly the internet would change the way we work and communicate."
+    },
+    {
+      "id": "shield",
+      "word": "shield",
+      "pos": "İSİM",
+      "trMeaning": "kalkan, koruyucu",
+      "trExplanation": "Koruma sağlayan ya da koruma amacıyla kullanılan şeydir.",
+      "enDefinition": "something used to protect people or objects from danger or harm",
+      "example": {
+        "en": "The Earth's atmosphere acts as a shield against harmful radiation.",
+        "tr": "Dünya'nın atmosferi zararlı radyasyona karşı bir kalkan görevi görür.",
+        "highlight": "shield"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Koruma işlevini anlatan bilimsel ve mecazi cümlelerde etkili bir benzetme sunar.",
+      "ieltsHow": "Reading'de çevre ve astronomi metinlerinde ve Writing'de koruma tedbirlerini anlatırken kullanılır.",
+      "usageNote": "Birini ya da bir şeyi tehlike, zarar ya da saldırıya karşı koruyan kalkanı ya da koruyucu şeyi anlatan bir isimdir; mecazen «act as a shield against», «a protective shield» ve «a shield against radiation» kalıplarıyla kullanılır. Fiil olarak «shield somebody/something from» biçiminde de geçer.",
+      "usageExamples": [
+        "act as a shield against",
+        "a protective shield",
+        "a shield against harmful radiation"
+      ],
+      "synonyms": [
+        {
+          "word": "barrier",
+          "tr": "bariyer, engel"
+        },
+        {
+          "word": "buffer",
+          "tr": "tampon, koruyucu"
+        },
+        {
+          "word": "safeguard",
+          "tr": "güvence, koruma önlemi"
+        },
+        {
+          "word": "armour",
+          "tr": "zırh, koruyucu kaplama"
+        },
+        {
+          "word": "screen",
+          "tr": "perde, siper"
+        }
+      ],
+      "caution": "«Shield» koruma sağlayan fiziksel ya da mecazi bir kalkanı anlatır; «barrier» ise bir şeyin geçişini engelleyen bariyer ya da engeldir ve her zaman koruma amacı taşımaz. «Buffer» iki şey arasındaki darbeyi ya da etkiyi yumuşatan tampon bölge ya da koruyucudur; «safeguard» daha çok hukukî ya da kurumsal bir güvence anlamına gelir. «Screen» ise görüşü, ışığı ya da zararlı etkiyi perdeleyen bir siperdir. Atmosferin zararlı ışınlara karşı koruyucu işlevini anlatırken «act as a shield against radiation» gibi kalıplarda «shield» en güçlü ve doğal benzetmedir.",
+      "ieltsExample": "The ozone layer acts as a natural shield, protecting life on Earth from dangerous ultraviolet radiation."
+    },
+    {
+      "id": "realm",
+      "word": "realm",
+      "pos": "İSİM",
+      "trMeaning": "alan, saha, dünya",
+      "trExplanation": "Bir ilgi ya da etkinlik alanıdır.",
+      "enDefinition": "a particular area of knowledge, interest or activity",
+      "example": {
+        "en": "Space law is a relatively new realm of legal study.",
+        "tr": "Uzay hukuku, hukuk eğitiminin görece yeni bir alanıdır.",
+        "highlight": "realm"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "'Alan' anlamını 'field'a göre daha edebî ve ileri düzeyde ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de bilim ya da hukuk gibi alanlardan söz ederken ve Reading'de akademik metinlerde geçer.",
+      "usageNote": "Bir bilgi, ilgi ya da etkinlik alanını anlatan, alan, saha anlamına gelen edebî ve resmî bir isimdir; genellikle «the realm of science/space law/politics» kalıbıyla gelir. «Field» ve «area»dan daha ağır ve etkileyici bir tondadır.",
+      "usageExamples": [
+        "the realm of space law",
+        "the realm of science",
+        "enter the realm of politics"
+      ],
+      "synonyms": [
+        {
+          "word": "domain",
+          "tr": "alan, saha, hüküm alanı"
+        },
+        {
+          "word": "sphere",
+          "tr": "alan, küre, saha"
+        },
+        {
+          "word": "field",
+          "tr": "alan, dal"
+        },
+        {
+          "word": "territory",
+          "tr": "alan, bölge"
+        },
+        {
+          "word": "province",
+          "tr": "alan, saha, yetki alanı"
+        }
+      ],
+      "caution": "«Realm» bir bilgi, ilgi ya da etkinlik alanını daha edebî ve görkemli bir tonda anlatır; «field» ve «area» en nötr ve gündelik terimlerdir ve akademik metinlerde daha sık geçer. «Domain» bir alanın özellikle bir otoriteye ya da uzmanlığa ait olduğunu vurgular; «sphere» ise etki ya da faaliyet alanını anlatır («the sphere of politics»). «Province» Kuzey Amerika İngilizcesinde alan, iş kolu anlamında kullanılır ama aynı zamanda eyalet anlamına gelir. Bir konunun henüz yeni ya da az bilinen bir alan olduğunu etkileyici biçimde vurgulamak istediğinde, örneğin uzay hukuku gibi, «realm» güçlü ve isabetli bir seçimdir.",
+      "ieltsExample": "The exploration of space has opened up a completely new realm of scientific research."
+    },
+    {
+      "id": "faith",
+      "word": "faith",
+      "pos": "İSİM",
+      "trMeaning": "inanç, güven",
+      "trExplanation": "Bir şeye duyulan tam güven ya da bağlılıktır.",
+      "enDefinition": "complete trust or confidence in someone or something",
+      "example": {
+        "en": "The public's faith in space travel grew after the successful mission.",
+        "tr": "Başarılı görevin ardından halkın uzay yolculuğuna olan güveni arttı.",
+        "highlight": "faith"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Güven ve inanç temalarını 'trust'a göre daha derin bir anlamla ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de teknolojiye güven tartışmalarında ve Speaking Part 3'te inanç ve bilim konuşulurken kullanılır.",
+      "usageNote": "Bir kişiye, kuruma ya da şeye duyulan tam güveni anlatan bir isimdir; ayrıca dinsel inanç anlamına da gelir ve bağlamdan ayırt edilmelidir. «Have faith in somebody/something», «lose faith in» ve «restore faith in» kalıplarıyla gelir; bu derste özellikle uzay yolculuğuna ya da teknolojiye duyulan güven anlamındadır.",
+      "usageExamples": [
+        "have faith in technology",
+        "lose faith in the project",
+        "restore public faith in"
+      ],
+      "synonyms": [
+        {
+          "word": "trust",
+          "tr": "güven, itimat"
+        },
+        {
+          "word": "confidence",
+          "tr": "güven, itimat"
+        },
+        {
+          "word": "belief",
+          "tr": "inanç, kanaat"
+        },
+        {
+          "word": "reliance",
+          "tr": "güvenme, dayanma"
+        },
+        {
+          "word": "conviction",
+          "tr": "kesin inanç, kanaat"
+        }
+      ],
+      "caution": "«Faith» bir kişiye, kuruma ya da teknolojiye duyulan derin ve genellikle sorgusuz güveni anlatır; «trust» daha çok deneyim ve güvenilirliğe dayanan güveni belirtir ve daha yaygın, nötr bir terimdir. «Confidence» bir şeyin başarılı olacağına ya da güvenilir olduğuna dair inancı vurgular; «reliance» ise bir şeye fiilen dayanmayı, onu gerekli saymayı anlatır. «Belief» genel bir inançtır ve güven boyutunu zayıf bırakır. Halkın uzay programına ya da bir kuruma duyduğu güvenin sarsılması ya da güçlenmesini etkili biçimde anlatmak için «faith in» kalıbı güçlü ve doğal bir seçimdir.",
+      "ieltsExample": "The success of the rescue mission helped restore public faith in the country's space programme."
+    },
+    {
+      "id": "frontier",
+      "word": "frontier",
+      "pos": "İSİM",
+      "trMeaning": "sınır, yeni keşif alanı",
+      "trExplanation": "Keşfedilmekte olan bir alan ya da bölgedir.",
+      "enDefinition": "an area of activity or place that is still being explored and developed",
+      "example": {
+        "en": "Space is often described as the final frontier of science.",
+        "tr": "Uzay sıklıkla bilimin son sınırı olarak tanımlanır.",
+        "highlight": "frontier"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Keşif ve bilimsel ilerleme temalı yazılarda etkileyici, kalıplaşmış bir ifade sunar.",
+      "ieltsHow": "Writing Task 2'de uzay araştırmalarını tartışırken ve Speaking Part 2'de uzayla ilgili bir konuyu anlatırken kullanılır.",
+      "usageNote": "Henüz keşfedilmekte ve geliştirilmekte olan alanı ya da sınır bölgesini anlatan etkileyici bir isimdir; bilim ve keşif yazılarında «the final frontier», «the frontiers of science/space» ve «push back the frontiers of knowledge» kalıplarıyla gelir.",
+      "usageExamples": [
+        "the final frontier",
+        "the frontiers of science",
+        "push back the frontiers of knowledge"
+      ],
+      "synonyms": [
+        {
+          "word": "uncharted territory",
+          "tr": "keşfedilmemiş alan"
+        },
+        {
+          "word": "new domain",
+          "tr": "yeni alan, yeni saha"
+        },
+        {
+          "word": "boundary",
+          "tr": "sınır, hudut"
+        },
+        {
+          "word": "cutting edge",
+          "tr": "en ileri nokta"
+        },
+        {
+          "word": "unexplored region",
+          "tr": "keşfedilmemiş bölge"
+        }
+      ],
+      "caution": "«Frontier» hem keşfedilmekte olan yeni bir alanı hem de bir ülkenin ya da bölgenin sınırını anlatır; mecazi anlamda bilimin, teknolojinin ya da insan bilgisinin ulaştığı en ileri ve henüz keşfedilmemiş sınırı vurgular. «Boundary» yalnızca bir şeyin son sınırını belirtir ve keşif ya da yenilik çağrışımı taşımaz; «cutting edge» ise bir alanın en ileri, en modern noktasını anlatır ama henüz keşfedilmemişlik boyutunu kapsamaz. «Uncharted territory» benzer bir mecazi anlam taşır ve daha gündelik bir ifadedir. Uzay araştırmalarını insanlığın yeni bir keşif alanı olarak etkileyici biçimde sunmak istediğinde, özellikle «the final frontier» kalıbıyla, «frontier» en güçlü terimdir.",
+      "ieltsExample": "Many scientists regard deep-sea exploration as the next great frontier of human knowledge."
+    }
+  ]
+}

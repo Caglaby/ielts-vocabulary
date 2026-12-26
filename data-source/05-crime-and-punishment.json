@@ -1,0 +1,2326 @@
+{
+  "lesson": 5,
+  "id": "crime-and-punishment",
+  "title": "Crime & Punishment",
+  "description": "Vocabulary about crime, justice, punishment and the legal system in society.",
+  "words": [
+    {
+      "id": "appreciate",
+      "word": "appreciate",
+      "pos": "FİİL",
+      "trMeaning": "değerini bilmek, takdir etmek",
+      "trExplanation": "Bir kişinin ya da şeyin ne kadar değerli veya iyi olduğunu fark edip ona değer vermeyi anlatır.",
+      "enDefinition": "to recognize the value or quality of someone or something and be grateful for it",
+      "example": {
+        "en": "Many citizens appreciate the work of police officers who keep their neighbourhoods safe.",
+        "tr": "Birçok vatandaş, mahallelerini güvende tutan polis memurlarının çalışmalarını takdir eder.",
+        "highlight": "appreciate"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Fikir belirtirken minnettarlık ve değer verme tonu katarak konuşmayı daha doğal ve olgun hale getirir.",
+      "ieltsHow": "Speaking'de toplumdaki meslekler veya kurumlar hakkında konuşurken, Writing Task 2'de ise kamu hizmetlerinin önemini tartışırken kullanılabilir.",
+      "usageNote": "Genellikle olumlu bir değer verme ve minnettarlık tonu taşır; «appreciate somebody's help/effort» ve «deeply appreciate» gibi yapılarla yarı resmî ve resmî bağlamlarda kullanılır.",
+      "usageExamples": [
+        "appreciate your honest opinion",
+        "deeply appreciate their efforts",
+        "appreciate the value of teamwork"
+      ],
+      "synonyms": [
+        {
+          "word": "value",
+          "tr": "değer vermek"
+        },
+        {
+          "word": "be grateful for",
+          "tr": "minnettar olmak"
+        },
+        {
+          "word": "cherish",
+          "tr": "kıymetini bilmek"
+        },
+        {
+          "word": "recognize",
+          "tr": "takdir etmek"
+        },
+        {
+          "word": "prize",
+          "tr": "çok değer vermek"
+        }
+      ],
+      "caution": "«Appreciate» hem minnettarlık hem de gerçek değerin farkında olmayı içerir; «be grateful for» yalnızca teşekkür duygusunu, «recognize» ise sadece farkına varmayı anlatır. Bir hizmetten veya kişiden duyulan memnuniyeti nazikçe dile getirmek için «appreciate» daha doğal ve dengeli bir tercihtir.",
+      "ieltsExample": "I really appreciate the effort teachers put into supporting students who struggle with academic writing."
+    },
+    {
+      "id": "arson",
+      "word": "arson",
+      "pos": "İSİM",
+      "trMeaning": "kundaklama, kasten yangın çıkarma",
+      "trExplanation": "Bir binaya ya da mala zarar vermek amacıyla kasıtlı olarak yangın çıkarma suçudur.",
+      "enDefinition": "the crime of deliberately setting fire to a building or property in order to damage it",
+      "example": {
+        "en": "The man was arrested for arson after firefighters found evidence of petrol near the burnt house.",
+        "tr": "Adam, itfaiyecilerin yanan evin yakınında benzin izlerine rastlaması üzerine kundaklama nedeniyle tutuklandı.",
+        "highlight": "arson"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Suç türlerini kesin adlandıran bu kelime, suç ve ceza temalı metinlerde anlamayı kolaylaştırır.",
+      "ieltsHow": "Reading'de suç haberleri içeren pasajlarda, Listening'de polis raporlarında ve Speaking Part 3'te suç türlerini tartışırken karşına çıkabilir.",
+      "usageNote": "Hukuki ve haber dilinde kullanılan sayılamayan bir isimdir; «commit arson», «arson attack» ve «suspected arson» gibi kalıplarla geçer.",
+      "usageExamples": [
+        "commit arson for insurance",
+        "suspected arson attack",
+        "arrested for arson"
+      ],
+      "synonyms": [
+        {
+          "word": "incendiarism",
+          "tr": "kasten yangın çıkarma"
+        },
+        {
+          "word": "torching",
+          "tr": "bilerek ateşe verme"
+        },
+        {
+          "word": "fire-setting",
+          "tr": "kasıtlı yangın çıkarma"
+        },
+        {
+          "word": "pyromania",
+          "tr": "yangın çıkarma tutkusu"
+        }
+      ],
+      "caution": "«Arson» hukukta kasıtlı yangın çıkarma suçunun resmî adıdır; «torching» daha konuşma diline yakın ve gazete üslubunda sert bir sözcüktür, «pyromania» ise suçtan çok psikolojik bir dürtüyü anlatır. Mahkeme, sigorta veya polis raporlarında suçun adını vermek gerektiğinde «arson» açık ara en uygun seçimdir.",
+      "ieltsExample": "The number of arson cases in the district has fallen sharply since CCTV cameras were installed."
+    },
+    {
+      "id": "authority",
+      "word": "authority",
+      "pos": "İSİM",
+      "trMeaning": "yetki, otorite, resmi makam",
+      "trExplanation": "Başkaları adına karar verme ve emir verme konusunda resmi güce sahip olma durumudur.",
+      "enDefinition": "the official power or right to give orders and make decisions for other people",
+      "example": {
+        "en": "The local council has the authority to close shops that repeatedly sell alcohol to teenagers.",
+        "tr": "Yerel meclis, ergenlere tekrar tekrar alkol satan dükkânları kapatma yetkisine sahiptir.",
+        "highlight": "authority"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Güç, sorumluluk ve kurumlar arası ilişkileri anlatırken akademik ve kesin bir dil sağlar.",
+      "ieltsHow": "Writing Task 2'de hükümetlerin veya kurumların sorumluluklarını tartışırken ve Reading'de yönetim temalı metinlerde geçer.",
+      "usageNote": "Hem «the authorities» biçiminde resmî kurumları hem de «have the authority to do something» kalıbıyla karar verme yetkisini anlatır; akademik ve resmî metinlerde yaygındır.",
+      "usageExamples": [
+        "local authorities have failed",
+        "authority to make decisions",
+        "challenge the authority of officials"
+      ],
+      "synonyms": [
+        {
+          "word": "power",
+          "tr": "güç, yetki"
+        },
+        {
+          "word": "jurisdiction",
+          "tr": "yasal yetki alanı"
+        },
+        {
+          "word": "authorization",
+          "tr": "resmî izin, yetki"
+        },
+        {
+          "word": "official bodies",
+          "tr": "resmî makamlar"
+        },
+        {
+          "word": "command",
+          "tr": "emir verme yetkisi"
+        }
+      ],
+      "caution": "«Authority» belirli bir makamdan gelen meşru ve resmî yetkiyi anlatır; «power» daha genel bir güç kavramıdır ve meşruiyet içermek zorunda değildir, «jurisdiction» ise yetkinin sınırlı bir hukuki alanla çevrili olduğunu vurgular. Kurumların yasal dayanağını veya çoğul «the authorities» ile resmî makamları kastederken «authority» tercih edilmelidir.",
+      "ieltsExample": "Local authorities should have the authority to fine companies that pollute rivers in their region."
+    },
+    {
+      "id": "convict",
+      "word": "convict",
+      "pos": "İSİM",
+      "trMeaning": "hükümlü, mahkûm",
+      "trExplanation": "İşlediği suçtan dolayı mahkemece suçlu bulunup hapse girmiş kişidir.",
+      "enDefinition": "a person who has been found guilty of a crime and is serving a prison sentence",
+      "example": {
+        "en": "The convict spent ten years in prison before new evidence proved his innocence.",
+        "tr": "Hükümlü, yeni kanıtlar masumiyetini kanıtlayana kadar on yıl hapiste geçirdi.",
+        "highlight": "convict"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Suçlu kişileri tanımlarken kullanılan bu isim, ceza adaleti metinlerinde terim çeşitliliği kazandırır.",
+      "ieltsHow": "Reading'de mahkeme ve hapishane konulu metinlerde, Listening'de haber bültenlerinde ve Speaking Part 3'te ceza sistemi tartışmalarında geçer.",
+      "usageNote": "Hukuki ve haber dilinde, mahkemece suçlu bulunup hapse girmiş kişiyi adlandırır; «former convict» ve «convict serving a sentence» gibi kalıplarla kullanılır, sıfat biçimi «convicted» ile karıştırılmamalıdır.",
+      "usageExamples": [
+        "released convict struggles",
+        "former convict finds work",
+        "dangerous convict escaped"
+      ],
+      "synonyms": [
+        {
+          "word": "prisoner",
+          "tr": "cezaevindeki mahkum"
+        },
+        {
+          "word": "felon",
+          "tr": "ağır suçlu"
+        },
+        {
+          "word": "inmate",
+          "tr": "hapishane mahkumu"
+        },
+        {
+          "word": "offender",
+          "tr": "suç işleyen kimse"
+        },
+        {
+          "word": "malefactor",
+          "tr": "ağır suçlu, kötücül kimse"
+        }
+      ],
+      "caution": "«Convict» mahkemece suçlu bulunup hapis cezası almış kişiyi anlatır; «prisoner» cezaevinde tutulan herkesi, «offender» ise suç işlemiş kişiyi cezasından bağımsız olarak ifade eder. Hapis cezasının mahkûmiyetle birlikte vurgulanması gereken haber ve hukuk metinlerinde «convict» daha isabetlidir.",
+      "ieltsExample": "After his release, the former convict struggled to find stable work because employers distrusted him."
+    },
+    {
+      "id": "criminal",
+      "word": "criminal",
+      "pos": "İSİM",
+      "trMeaning": "suçlu, suç işleyen kimse",
+      "trExplanation": "Yasalara aykırı bir davranışta bulunarak suç işleyen kişiyi ifade eder.",
+      "enDefinition": "a person who has broken the law by committing an illegal act",
+      "example": {
+        "en": "The police finally caught the criminal who had robbed three banks in one month.",
+        "tr": "Polis, bir ayda üç bankayı soyan suçluyu sonunda yakaladı.",
+        "highlight": "criminal"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Suç işleyen kişileri anlatırken en temel kelime olup suç nedenleri ve önlemleri hakkında akıcı cümleler kurmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de suçun nedenlerini yazarken, Speaking Part 3'te ceza sistemi üzerine tartışırken ve Reading'de suç haberlerinde kullanılır.",
+      "usageNote": "Gündelik ve resmî dilde suç işleyen kişiyi anlatan en yaygın isimdir; bu derste isim anlamındadır, sıfat olarak da «criminal activity» gibi kalıplarda kullanılır.",
+      "usageExamples": [
+        "catch a dangerous criminal",
+        "convicted criminal escapes",
+        "criminal involved in fraud"
+      ],
+      "synonyms": [
+        {
+          "word": "offender",
+          "tr": "suç işleyen kimse"
+        },
+        {
+          "word": "lawbreaker",
+          "tr": "yasalara karşı gelen"
+        },
+        {
+          "word": "felon",
+          "tr": "ağır suç işleyen kimse"
+        },
+        {
+          "word": "culprit",
+          "tr": "suçun sorumlusu"
+        },
+        {
+          "word": "wrongdoer",
+          "tr": "kötü davranan kimse"
+        }
+      ],
+      "caution": "«Criminal» suç işleyen kişi için en genel ve tarafsız terimdir; «offender» hukuk dilinde daha resmîdir, «culprit» ise bir suçun ya da sorunun sorumlusunu işaret eder ve suçun faili olduğu kanıtlanıncaya dek kullanılması sakıncalıdır. Cezai sorumluluktan çok kişinin yasa dışı davranışını genel olarak nitelemek için «criminal» tercih edilir.",
+      "ieltsExample": "Some people argue that every criminal should receive education and job training before returning to society."
+    },
+    {
+      "id": "deterrent",
+      "word": "deterrent",
+      "pos": "İSİM",
+      "trMeaning": "caydırıcı, engelleyici unsur",
+      "trExplanation": "Birinin istenmeyen bir davranışta bulunmasını korku ya da olası olumsuz sonuç yoluyla engelleyen şeydir.",
+      "enDefinition": "something that makes people less willing to do something because of the possible consequences",
+      "example": {
+        "en": "Many people believe that heavy fines act as an effective deterrent against reckless driving.",
+        "tr": "Birçok kişi, ağır para cezalarının dikkatsiz araç kullanımına karşı etkili bir caydırıcı olduğuna inanır.",
+        "highlight": "deterrent"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Ceza ve önleme tartışmalarında öneri ve gerekçe cümleleri kurmayı kolaylaştıran güçlü bir akademik kelimedir.",
+      "ieltsHow": "Writing Task 2'de hapis cezalarının caydırıcılığını tartışırken ve Speaking Part 3'te suçla mücadele yöntemlerini anlatırken kullanılır.",
+      "usageNote": "Genellikle «act as a deterrent against/to something» ve «a strong deterrent» kalıplarıyla kullanılır; politika ve hukuk tartışmalarında cezaların önleyici işlevini anlatır.",
+      "usageExamples": [
+        "act as a strong deterrent",
+        "effective deterrent against crime",
+        "deterrent to potential offenders"
+      ],
+      "synonyms": [
+        {
+          "word": "disincentive",
+          "tr": "caydırıcı unsur"
+        },
+        {
+          "word": "preventive measure",
+          "tr": "önleyici tedbir"
+        },
+        {
+          "word": "restraint",
+          "tr": "engelleyici kısıt"
+        },
+        {
+          "word": "curb",
+          "tr": "sınırlama, fren"
+        }
+      ],
+      "caution": "«Deterrent» bir davranışı korku ya da sonuç kaygısıyla önleyen şeyi anlatır ve çoğunlukla ceza, para cezası veya hapis bağlamında kullanılır; «preventive measure» daha geniş kapsamlı her türlü önlemi kapsar, «disincentive» ise daha çok ekonomik ve teşvik karşıtı durumlar için uygundur. Ceza politikalarının suç işlemeyi engelleme amacını vurgularken «deterrent» en keskin terimdir.",
+      "ieltsExample": "Many criminologists doubt that long prison sentences are an effective deterrent against non-violent offences."
+    },
+    {
+      "id": "fine",
+      "word": "fine",
+      "pos": "İSİM",
+      "trMeaning": "para cezası",
+      "trExplanation": "Bir kuralı ya da yasayı ihlal etmenin karşılığında ödenmesi gereken para tutarıdır.",
+      "enDefinition": "money that a person must pay as a punishment for breaking a rule or law",
+      "example": {
+        "en": "Drivers who ignore speed limits often receive a heavy fine of several hundred pounds.",
+        "tr": "Hız sınırlarını göz ardı eden sürücüler genellikle birkaç yüz sterlinlik ağır bir para cezası alır.",
+        "highlight": "fine"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Cezaların türlerini karşılaştırırken hafif cezalarla hapis arasındaki farkı net biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Listening'de trafik ihlalleri veya kurallarla ilgili konuşmalarda, Writing Task 2'de ceza türlerini değerlendirirken geçer.",
+      "usageNote": "Suç veya kural ihlali karşılığında ödenen para cezası anlamında isimdir; «receive/impose a fine», «a heavy fine for something» ve «pay a fine» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "impose a heavy fine",
+        "pay a parking fine",
+        "fine for speeding"
+      ],
+      "synonyms": [
+        {
+          "word": "penalty",
+          "tr": "ceza, yaptırım"
+        },
+        {
+          "word": "financial penalty",
+          "tr": "mali ceza"
+        },
+        {
+          "word": "monetary sanction",
+          "tr": "para cezası"
+        },
+        {
+          "word": "forfeit",
+          "tr": "zoralım, ceza bedeli"
+        }
+      ],
+      "caution": "«Fine» yalnızca para ile ödenen cezayı anlatır; «penalty» cezanın her türünü (puan silme, men etme dahil) kapsar, «financial penalty» ise resmî ve nötr bir alternatiftir. Cezanın tam olarak para tutarı olduğu belirtilecekse «fine» en açık seçimdir.",
+      "ieltsExample": "Anyone who dumps waste illegally should face a heavy fine rather than a short prison sentence."
+    },
+    {
+      "id": "fraud",
+      "word": "fraud",
+      "pos": "İSİM",
+      "trMeaning": "dolandırıcılık, hile",
+      "trExplanation": "İnsanları aldatıp kandırarak onlardan para ya da mal elde etme suçudur.",
+      "enDefinition": "the crime of deceiving people in order to obtain money or other benefits illegally",
+      "example": {
+        "en": "The businessman was sentenced to five years in jail for fraud involving millions of pounds.",
+        "tr": "İşadamı, milyonlarca sterlin içeren dolandırıcılık suçundan beş yıl hapis cezasına çarptırıldı.",
+        "highlight": "fraud"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Ekonomik ve teknolojik suçları anlatırken kullanılan bu kelime, haber temalı metinlerde anlamayı artırır.",
+      "ieltsHow": "Reading'de ekonomi ve suç konulu pasajlarda, Listening'de haber bültenlerinde ve Writing Task 2'de online suçları tartışırken kullanılır.",
+      "usageNote": "Aldatma yoluyla maddi çıkar sağlama suçunu anlatır; «commit fraud», «tax/credit-card fraud» ve «victims of fraud» gibi kalıplarla hukuk ve ekonomi haberlerinde geçer.",
+      "usageExamples": [
+        "convicted of tax fraud",
+        "commit online fraud",
+        "victims of financial fraud"
+      ],
+      "synonyms": [
+        {
+          "word": "deception",
+          "tr": "aldatma, hile"
+        },
+        {
+          "word": "scam",
+          "tr": "dolandırıcılık planı"
+        },
+        {
+          "word": "swindle",
+          "tr": "dolandırma, vurgun"
+        },
+        {
+          "word": "deceit",
+          "tr": "hilekârlık, aldatma"
+        },
+        {
+          "word": "misrepresentation",
+          "tr": "gerçeği saptırma"
+        }
+      ],
+      "caution": "«Fraud» hukuki bir suç adıdır ve maddi kazanç elde etmek için kasıtlı aldatmayı gerektirir; «deception» suç olmayan küçük yalanlardan da söz edebilir, «scam» ise daha çok halk arasında kullanılan somut bir dolandırıcılık planını anlatır. Mahkeme kararlarında, resmî suçlamalarda ve ciddi ekonomik suçlarda «fraud» tercih edilmelidir.",
+      "ieltsExample": "Online banking fraud has risen sharply, prompting banks to introduce stronger identity checks for customers."
+    },
+    {
+      "id": "imprisonment",
+      "word": "imprisonment",
+      "pos": "İSİM",
+      "trMeaning": "hapsetme, tutukluluk, hapis",
+      "trExplanation": "Bir kişinin hapishanede tutulması ya da orada geçirdiği süreyi ifade eder.",
+      "enDefinition": "the condition of being kept in prison or the length of time spent there",
+      "example": {
+        "en": "The judge decided that life imprisonment was the only suitable punishment for such a brutal murder.",
+        "tr": "Hâkim, böylesine vahşi bir cinayet için tek uygun cezanın ömür boyu hapis olduğuna karar verdi.",
+        "highlight": "imprisonment"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Hapis cezasını resmi ve akademik bir dille ifade ederek ceza adaleti konulu yazılarda üslubu yükseltir.",
+      "ieltsHow": "Writing Task 2'de hapis cezalarının uzunluğunu tartışırken, Reading'de hukuk metinlerinde ve Speaking Part 3'te suç ve ceza sorularında geçer.",
+      "usageNote": "Hapis cezasını anlatan resmî ve hukuki bir isimdir; «life imprisonment», «a sentence of imprisonment» ve «wrongful imprisonment» gibi kalıplarla kullanılır ve sayılamaz isimdir.",
+      "usageExamples": [
+        "life imprisonment for murder",
+        "sentence of ten years' imprisonment",
+        "wrongful imprisonment claim"
+      ],
+      "synonyms": [
+        {
+          "word": "incarceration",
+          "tr": "hapse atma, tutukluluk"
+        },
+        {
+          "word": "custody",
+          "tr": "gözaltı, tutukluluk"
+        },
+        {
+          "word": "confinement",
+          "tr": "kapalı tutulma"
+        },
+        {
+          "word": "detention",
+          "tr": "gözaltına alma"
+        },
+        {
+          "word": "captivity",
+          "tr": "esaret, tutsaklık"
+        }
+      ],
+      "caution": "«Imprisonment» mahkemece verilen hapis cezasını anlatır ve süre belirtmeye çok elverişlidir; «custody» ve «detention» dava öncesi gözaltı ya da tutukluluk için de kullanılır, «captivity» ise kaçırılma veya savaş esirliği gibi ceza dışı durumları kapsar. Ceza süresinin veya mahkûmiyetin hukuki karşılığı olarak «imprisonment» en doğru terimdir.",
+      "ieltsExample": "The judge imposed a sentence of ten years' imprisonment on the man who led the smuggling ring."
+    },
+    {
+      "id": "inequality",
+      "word": "inequality",
+      "pos": "İSİM",
+      "trMeaning": "eşitsizlik, adaletsizlik",
+      "trExplanation": "Toplumdaki bazı grupların diğerlerine göre daha fazla para, güç ya da fırsata sahip olduğu adaletsiz durumdur.",
+      "enDefinition": "an unfair situation where some groups have more wealth, power, or opportunities than others",
+      "example": {
+        "en": "Rising social inequality is often seen as one of the main causes of crime in large cities.",
+        "tr": "Artan sosyal eşitsizlik, büyük şehirlerdeki suçun başlıca nedenlerinden biri olarak görülür.",
+        "highlight": "inequality"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Suçun toplumsal nedenlerini tartışırken yüksek seviyeli ve akademik bir kelime çeşitliliği sağlar.",
+      "ieltsHow": "Writing Task 2'de yoksulluk, eğitim ve suç arasındaki ilişkiyi anlatırken, Speaking Part 3'te toplumsal sorunları tartışırken kullanılır.",
+      "usageNote": "Toplumdaki gelir, eğitim ve güç gibi kaynakların adaletsiz dağılımını anlatır; «social/income inequality», «widening inequality» ve «inequality between groups» kalıplarıyla akademik metinlerde sık geçer.",
+      "usageExamples": [
+        "rising income inequality",
+        "social inequality fuels crime",
+        "inequality of opportunity"
+      ],
+      "synonyms": [
+        {
+          "word": "disparity",
+          "tr": "eşitsiz fark, uçurum"
+        },
+        {
+          "word": "unfairness",
+          "tr": "adaletsizlik, haksızlık"
+        },
+        {
+          "word": "imbalance",
+          "tr": "dengesizlik, oransızlık"
+        },
+        {
+          "word": "injustice",
+          "tr": "adaletsizlik, haksızlık"
+        },
+        {
+          "word": "disproportion",
+          "tr": "oransızlık, dengesizlik"
+        }
+      ],
+      "caution": "«Inequality» kaynakların ve fırsatların gruplar arasındaki yapısal eşitsiz dağılımını anlatır; «disparity» iki şey arasındaki ölçülebilir farkı vurgular, «injustice» ise daha geniş bir ahlaki yargı içerir. Gelir, eğitim veya cinsiyet gibi toplumsal kavramlarla birlikte kullanıldığında «inequality» en yerleşik akademik terimdir.",
+      "ieltsExample": "Widening income inequality is widely regarded as a major driver of violent crime in urban areas."
+    },
+    {
+      "id": "intent",
+      "word": "intent",
+      "pos": "İSİM",
+      "trMeaning": "niyet, maksat, amaç",
+      "trExplanation": "Bir şeyi yapmayı isteme ve bunu önceden planlama durumudur.",
+      "enDefinition": "the wish and plan to do something, especially when judging if an act was deliberate",
+      "example": {
+        "en": "The lawyer argued that there was no clear intent to cause harm, so the charge should be reduced.",
+        "tr": "Avukat, zarar verme niyetinin açık olmadığını ve bu yüzden suçlamanın hafifletilmesi gerektiğini savundu.",
+        "highlight": "intent"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir eylemin arkasındaki amacı ve kasıt unsurunu tartışırken hukuki ve akademik bir ifade gücü kazandırır.",
+      "ieltsHow": "Reading'de hukuk ve suç konulu metinlerde, Writing Task 2'de cezaların adil olup olmadığını tartışırken ve Speaking Part 3'te geçer.",
+      "usageNote": "Hukukta bir eylemin bilerek ve istenerek yapıldığını gösteren kasıt unsurunu anlatır; «with intent to do something», «criminal intent» ve «no intent to harm» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "with intent to deceive",
+        "criminal intent must be proved",
+        "no intent to cause harm"
+      ],
+      "synonyms": [
+        {
+          "word": "intention",
+          "tr": "niyet, amaç"
+        },
+        {
+          "word": "purpose",
+          "tr": "amaç, maksat"
+        },
+        {
+          "word": "aim",
+          "tr": "hedef, amaç"
+        },
+        {
+          "word": "design",
+          "tr": "kasti tasarı"
+        },
+        {
+          "word": "motive",
+          "tr": "güdü, saik"
+        }
+      ],
+      "caution": "«Intent» hukuk dilinde eylemin bilerek yapıldığını gösteren kasıt anlamına gelir; «intention» günlük dilde daha yaygındır, «motive» ise kişiyi suça iten nedeni, yani neden yaptığını açıklar. Suçlamanın kasıtlı olup olmadığını tartışırken «intent» kullanmak hukuki kesinlik sağlar.",
+      "ieltsExample": "The court reduced the sentence because the jury found no clear intent to cause serious injury."
+    },
+    {
+      "id": "intrusion",
+      "word": "intrusion",
+      "pos": "İSİM",
+      "trMeaning": "izinsiz girme, müdahale, ihlal",
+      "trExplanation": "Birinin istenmediği ya da beklenmediği bir yere veya duruma girmesi olayıdır.",
+      "enDefinition": "an occasion when someone enters a place or situation where they are not wanted",
+      "example": {
+        "en": "Reading a colleague's private emails without permission is a serious intrusion into personal privacy.",
+        "tr": "Bir iş arkadaşının özel e-postalarını izinsiz okumak, kişisel mahremiyete ciddi bir müdahaledir.",
+        "highlight": "intrusion"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Mahremiyet ihlallerini anlatırken kullanılan bu isim, teknoloji ve haklar konulu tartışmalarda etkili bir ifade sunar.",
+      "ieltsHow": "Writing Task 2'de gözetim ve mahremiyet konularını yazarken, Reading'de teknoloji kaynaklı hak ihlalleri metinlerinde geçer.",
+      "usageNote": "Birinin özel alanına, mahremiyetine veya süregelen bir duruma istenmeden girmeyi anlatır; «intrusion into privacy», «unwarranted intrusion» ve «intrusion on someone's time» kalıplarıyla geçer.",
+      "usageExamples": [
+        "intrusion into private life",
+        "unwarranted intrusion into privacy",
+        "intrusion on personal freedom"
+      ],
+      "synonyms": [
+        {
+          "word": "encroachment",
+          "tr": "izinsiz müdahale"
+        },
+        {
+          "word": "invasion",
+          "tr": "istila, izinsiz giriş"
+        },
+        {
+          "word": "interference",
+          "tr": "karışma, müdahale"
+        },
+        {
+          "word": "trespass",
+          "tr": "izinsiz girme"
+        },
+        {
+          "word": "incursion",
+          "tr": "akın, istilacı giriş"
+        }
+      ],
+      "caution": "«Intrusion» çoğunlukla mahremiyete veya kişisel alana yapılan izinsiz ve rahatsız edici girişi anlatır; «interference» bir işe karışmayı, «trespass» ise hukuken mülke izinsiz girmeyi ifade eder. Teknoloji, gözetim veya özel hayat gibi soyut alanlarda «intrusion» daha isabetli ve resmîdir.",
+      "ieltsExample": "Many citizens view constant surveillance in public spaces as an unacceptable intrusion into their private lives."
+    },
+    {
+      "id": "kidnap",
+      "word": "kidnap",
+      "pos": "FİİL",
+      "trMeaning": "kaçırmak, zorla alıkoymak",
+      "trExplanation": "Bir kişiyi genellikle fidye almak amacıyla zorla ve yasa dışı olarak götürmektir.",
+      "enDefinition": "to take someone away illegally by force, often in order to demand money for their return",
+      "example": {
+        "en": "The gang tried to kidnap the wealthy businessman's son but were caught by the police.",
+        "tr": "Çete, zengin işadamının oğlunu kaçırmaya çalıştı ancak polis tarafından yakalandı.",
+        "highlight": "kidnap"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Ciddi suçları anlatırken doğru fiili kullanmak, Reading ve Listening'de olay örgüsünü hızlı kavramayı sağlar.",
+      "ieltsHow": "Reading'de suç ve haber metinlerinde, Listening'de polis veya haber bültenlerinde ve Speaking Part 2'de bir haber anlatırken geçebilir.",
+      "usageNote": "Bir kişiyi zorla kaçırıp alıkoymayı anlatan fiildir; «kidnap a child», «be kidnapped for ransom» ve «attempt to kidnap» kalıplarıyla haber ve hukuk dilinde geçer, geçmiş zamanı «kidnapped» biçimindedir.",
+      "usageExamples": [
+        "kidnap a wealthy businessman",
+        "be kidnapped for ransom",
+        "attempt to kidnap the child"
+      ],
+      "synonyms": [
+        {
+          "word": "abduct",
+          "tr": "kaçırmak, zorla götürmek"
+        },
+        {
+          "word": "take hostage",
+          "tr": "rehin almak"
+        },
+        {
+          "word": "seize",
+          "tr": "zorla yakalamak"
+        },
+        {
+          "word": "snatch",
+          "tr": "kapıp kaçırmak"
+        },
+        {
+          "word": "hijack",
+          "tr": "aracı kaçırmak"
+        }
+      ],
+      "caution": "«Kidnap» genellikle fidye veya başka bir çıkar için insan kaçırmayı anlatır; «abduct» daha resmî ve hukuki bir terimdir, «hijack» ise kaçırılan şeyin bir araç (uçak, otobüs) olduğu durumlarda kullanılır. Haber dilinde suçun adını net koymak için «kidnap» doğal, «abduct» ise resmî raporlarda tercih edilir.",
+      "ieltsExample": "The gang planned to kidnap the bank manager's daughter and demand a ransom for her safe return."
+    },
+    {
+      "id": "motive",
+      "word": "motive",
+      "pos": "İSİM",
+      "trMeaning": "güdü, sebep, saik",
+      "trExplanation": "Bir kişiyi belli bir şeyi yapmaya yönlendiren içsel nedendir.",
+      "enDefinition": "a reason that explains why someone does something, especially why they commit a crime",
+      "example": {
+        "en": "The police still do not know the motive behind the attack on the young journalist.",
+        "tr": "Polis, genç gazeteciye yönelik saldırının arkasındaki nedeni hâlâ bilmiyor.",
+        "highlight": "motive"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Suçun nedenlerini ve suçluların amaçlarını tartışırken gerekçe bildiren cümleler kurmayı kolaylaştırır.",
+      "ieltsHow": "Reading'de dedektiflik ve suç hikâyelerinde, Listening'de haberlerde ve Speaking Part 3'te suçun nedenlerini değerlendirirken kullanılır.",
+      "usageNote": "Bir kişiyi özellikle suç işlemeye yönelten içsel nedeni anlatır; «motive for murder», «financial motive» ve «the motive behind the attack» kalıplarıyla hukuk ve haber dilinde geçer.",
+      "usageExamples": [
+        "motive for the murder",
+        "financial motive behind fraud",
+        "question the suspect's motive"
+      ],
+      "synonyms": [
+        {
+          "word": "motivation",
+          "tr": "güdülenme, isteklendirme"
+        },
+        {
+          "word": "reason",
+          "tr": "neden, sebep"
+        },
+        {
+          "word": "incentive",
+          "tr": "teşvik, özendirici"
+        },
+        {
+          "word": "impulse",
+          "tr": "dürtü, ani istek"
+        },
+        {
+          "word": "rationale",
+          "tr": "mantıksal gerekçe"
+        }
+      ],
+      "caution": "«Motive» özellikle suçun veya kötü bir eylemin arkasındaki içsel nedeni anlatır; «reason» tarafsız ve genel bir nedendir, «motivation» ise bir hedefe ulaşmak için duyulan istek ve enerjiyi vurgular. Bir suçun nedenini sorgulayan polisiye, hukuki ve haber metinlerinde «motive» daha keskin bir terimdir.",
+      "ieltsExample": "Investigators believe that financial gain was the main motive behind the deliberate destruction of the warehouse."
+    },
+    {
+      "id": "offense",
+      "word": "offense",
+      "pos": "İSİM",
+      "trMeaning": "suç, kabahat, ihlal",
+      "trExplanation": "Yasaları çiğneyen belirli bir davranış ya da eylemdir.",
+      "enDefinition": "a particular action that breaks a law or rule and can be punished",
+      "example": {
+        "en": "Driving without a licence is a serious offense that can lead to a heavy fine.",
+        "tr": "Ehliyetsiz araç kullanmak, ağır bir para cezasına yol açabilecek ciddi bir suçtur.",
+        "highlight": "offense"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Suçun tek tek eylemlerini adlandırmayı ve suç–ceza ilişkisini netleştirmeyi sağlar.",
+      "ieltsHow": "Reading'de hukuk temalı metinlerde, Listening'de resmi duyurularda ve Writing Task 2'de hangi eylemlerin cezalandırılması gerektiğini tartışırken kullanılır.",
+      "usageNote": "Belirli bir yasa veya kural ihlalini adlandıran sayılabilir bir isimdir; «commit an offense», «a serious/criminal offense» ve «offense against public order» kalıplarıyla kullanılır. Amerikan İngilizcesinde «offense», İngiliz İngilizcesinde «offence» yazılır.",
+      "usageExamples": [
+        "commit a serious offense",
+        "arrested for a minor offense",
+        "criminal offense under the law"
+      ],
+      "synonyms": [
+        {
+          "word": "crime",
+          "tr": "suç, cürüm"
+        },
+        {
+          "word": "violation",
+          "tr": "ihlal, aykırılık"
+        },
+        {
+          "word": "infraction",
+          "tr": "kural ihlali"
+        },
+        {
+          "word": "misdemeanor",
+          "tr": "kabahat, hafif suç"
+        },
+        {
+          "word": "wrongdoing",
+          "tr": "kötü davranış, haksızlık"
+        }
+      ],
+      "caution": "«Offense» cezalandırılabilir tek bir yasa ihlalini anlatır ve hafif kabahatlerden ağır suçlara kadar uzanır; «crime» daha genel ve ağır çağrışımlıdır, «violation» ise hak, anlaşma veya kural ihlallerini de kapsayacak biçimde hukuk dışına taşabilir. Resmî suçlama ve polis tutanaklarında belirli eylemi adlandırmak için «offense» uygundur.",
+      "ieltsExample": "Driving without insurance is a serious offense that carries a substantial fine and possible disqualification from driving."
+    },
+    {
+      "id": "pickpocketing",
+      "word": "pickpocketing",
+      "pos": "İSİM",
+      "trMeaning": "yankesicilik, cep karıştırma",
+      "trExplanation": "Özellikle kalabalık yerlerde insanların cebinden ya da çantasından eşya çalma suçudur.",
+      "enDefinition": "the crime of secretly stealing money or other items from people's pockets or bags",
+      "example": {
+        "en": "Pickpocketing is common on crowded buses, so tourists are advised to keep their bags closed.",
+        "tr": "Kalabalık otobüslerde yankesicilik yaygındır, bu yüzden turistlere çantalarını kapalı tutmaları önerilir.",
+        "highlight": "Pickpocketing"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Şehir hayatı ve güvenlik hakkında konuşurken günlük ve doğal bir suç kelimesi sunar.",
+      "ieltsHow": "Speaking Part 1'de yaşadığın şehir veya güvenlik sorularında, Speaking Part 2'de bir seyahat anısı anlatırken ve Listening'de turistik diyaloglarda geçer.",
+      "usageNote": "Kalabalık yerlerde insanların cebinden veya çantasından gizlice bir şey çalma suçunu anlatır; sayılamaz isimdir ve genellikle «pickpocketing is common/rife» veya «prevent pickpocketing» kalıplarıyla geçer.",
+      "usageExamples": [
+        "pickpocketing on crowded buses",
+        "tourists targeted by pickpocketing",
+        "prevent pickpocketing in markets"
+      ],
+      "synonyms": [
+        {
+          "word": "theft",
+          "tr": "hırsızlık, çalma eylemi"
+        },
+        {
+          "word": "petty theft",
+          "tr": "küçük çaplı hırsızlık"
+        },
+        {
+          "word": "purse-snatching",
+          "tr": "çanta kapma"
+        },
+        {
+          "word": "pilfering",
+          "tr": "ufak tefek aşırma"
+        },
+        {
+          "word": "larceny",
+          "tr": "mal hırsızlığı suçu"
+        }
+      ],
+      "caution": "«Pickpocketing» yalnızca cepten veya çantadan gizlice yapılan hırsızlığı anlatır; «theft» her türlü hırsızlığı kapsayan genel terimdir, «purse-snatching» ise çantanın zorla kapılıp alınmasını ifade eder. Turistik bölgelerdeki gündelik güvenlik uyarılarında suçun türünü tam olarak belirtmek için «pickpocketing» tercih edilir.",
+      "ieltsExample": "Pickpocketing is particularly common in crowded tourist attractions, where thieves can disappear into the crowd quickly."
+    },
+    {
+      "id": "prosecutor",
+      "word": "prosecutor",
+      "pos": "İSİM",
+      "trMeaning": "savcı, iddia makamı",
+      "trExplanation": "Mahkemede bir kişinin suçlu olduğunu kanıtlamak için resmi olarak dava açan yetkilidir.",
+      "enDefinition": "a public official who brings legal charges against someone accused of a crime in court",
+      "example": {
+        "en": "The prosecutor presented detailed bank records to prove that the suspect had stolen public funds.",
+        "tr": "Savcı, şüphelinin kamu parasını çaldığını kanıtlamak için ayrıntılı banka kayıtları sundu.",
+        "highlight": "prosecutor"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Mahkeme sürecindeki kişileri doğru adlandırmak, hukuk temalı pasajlarda ve dinleme sorularında hız kazandırır.",
+      "ieltsHow": "Reading'de hukuk ve mahkeme temalı metinlerde, Listening'de haber ve dava anlatımlarında ve Speaking Part 3'te adalet sistemi tartışmalarında geçer.",
+      "usageNote": "Mahkemede sanık aleyhine suçlamayı resmen yürüten kamu görevlisini anlatır; «public prosecutor», «the prosecutor argued/presented» gibi kalıplarla hukuk ve haber dilinde kullanılır.",
+      "usageExamples": [
+        "public prosecutor demanded a retrial",
+        "prosecutor presented new evidence",
+        "state prosecutor filed charges"
+      ],
+      "synonyms": [
+        {
+          "word": "prosecuting attorney",
+          "tr": "davayı yürüten savcı"
+        },
+        {
+          "word": "the prosecution",
+          "tr": "iddia makamı"
+        },
+        {
+          "word": "district attorney",
+          "tr": "bölge savcısı"
+        },
+        {
+          "word": "crown prosecutor",
+          "tr": "kraliyet savcısı"
+        }
+      ],
+      "caution": "«Prosecutor» kamu adına suçlamayı mahkemeye taşıyan yetkiliyi anlatır; «the prosecution» savcılık makamını veya davadaki iddia tarafını bir bütün olarak ifade eder, «defence lawyer» ise sanığı savunan kişidir ve karıştırılmamalıdır. Bireysel görevliden söz ediliyorsa «prosecutor», taraf olarak kurumdan söz ediliyorsa «the prosecution» kullanılır.",
+      "ieltsExample": "The prosecutor argued that the company's managers had knowingly concealed dangerous defects for several years."
+    },
+    {
+      "id": "recklessness",
+      "word": "recklessness",
+      "pos": "İSİM",
+      "trMeaning": "umursamazlık, dikkatsizlik, pervasızlık",
+      "trExplanation": "Kişinin eylemlerinin tehlikelerini ya da sonuçlarını hiç önemsememesidir.",
+      "enDefinition": "behaviour that shows a complete lack of care for the risks or results of one's actions",
+      "example": {
+        "en": "His recklessness on the motorway caused a terrible accident that injured two children.",
+        "tr": "Otoyoldaki pervasızlığı, iki çocuğun yaralandığı korkunç bir kazaya neden oldu.",
+        "highlight": "recklessness"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Tehlikeli davranışların ve sorumsuzluğun ciddiyetini anlatan güçlü bir soyut isim sunar.",
+      "ieltsHow": "Writing Task 2'de trafik güvenliği ve sorumluluk konularını tartışırken, Reading'de kaza ve suç metinlerinde geçer.",
+      "usageNote": "Kişinin eylemlerinin risklerini ve sonuçlarını umursamamasını anlatan olumsuz bir soyut isimdir; «gross recklessness» ve «recklessness with regard to safety» gibi kalıplarla hukuk ve güvenlik metinlerinde geçer.",
+      "usageExamples": [
+        "gross recklessness endangers lives",
+        "recklessness on the road",
+        "sheer recklessness of the driver"
+      ],
+      "synonyms": [
+        {
+          "word": "carelessness",
+          "tr": "dikkatsizlik, savrukluk"
+        },
+        {
+          "word": "disregard",
+          "tr": "umursamazlık, hiçe sayma"
+        },
+        {
+          "word": "foolhardiness",
+          "tr": "düşüncesiz atılganlık"
+        },
+        {
+          "word": "negligence",
+          "tr": "ihmal, savsaklama"
+        },
+        {
+          "word": "temerity",
+          "tr": "cüretkârlık, pervasızlık"
+        }
+      ],
+      "caution": "«Recklessness» bilinçli bir risk alma ve sonuçları hiçe sayma eylemini anlatır; «carelessness» ya da «negligence» ise daha çok dikkatsizlik veya ihmal sonucu ortaya çıkan durumlardır. Özellikle hukukta «gross recklessness» gibi ağır sorumsuzluğu vurgulamak için bu sözcük kullanılır.",
+      "ieltsExample": "The driver's gross recklessness caused a fatal crash that could easily have been prevented by slowing down."
+    },
+    {
+      "id": "smuggling",
+      "word": "smuggling",
+      "pos": "İSİM",
+      "trMeaning": "kaçakçılık, kaçak mal taşıma",
+      "trExplanation": "Malları ya da insanları yasa dışı yollarla bir ülkeye sokma veya ülkeden çıkarma suçudur.",
+      "enDefinition": "the illegal crime of moving goods or people into or out of a country secretly",
+      "example": {
+        "en": "Border guards have stepped up checks to stop the smuggling of rare animals into the country.",
+        "tr": "Sınır muhafızları, nadir hayvanların ülkeye kaçakçılığını durdurmak için kontrolleri artırdı.",
+        "highlight": "smuggling"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Sınır güvenliği ve yasa dışı ticaret temalı metinlerde kilit anlam taşıyan bir isimdir.",
+      "ieltsHow": "Reading'de suç ve ticaret konulu pasajlarda, Listening'de gümrük ve haber bültenlerinde ve Speaking Part 3'te sınır güvenliği tartışmalarında geçer.",
+      "usageNote": "Malların, insanların veya hayvanların sınırlardan yasa dışı yollarla geçirilmesini anlatır; «smuggling of goods/people», «arms/drug smuggling» gibi kalıplarla sınır ve suç haberlerinde geçer ve sayılamaz isimdir.",
+      "usageExamples": [
+        "smuggling of illegal goods",
+        "cross-border drug smuggling",
+        "tackle human smuggling networks"
+      ],
+      "synonyms": [
+        {
+          "word": "trafficking",
+          "tr": "yasa dışı ticaret"
+        },
+        {
+          "word": "bootlegging",
+          "tr": "kaçak mal satıcılığı"
+        },
+        {
+          "word": "contraband trade",
+          "tr": "kaçak mal ticareti"
+        },
+        {
+          "word": "illegal trade",
+          "tr": "yasa dışı ticaret"
+        }
+      ],
+      "caution": "«Smuggling» malların veya kişilerin sınır ötesine yasa dışı geçirilmesini anlatır; «trafficking» özellikle insan, uyuşturucu veya silah gibi yasa dışı ticaretin organize biçimini vurgular, «bootlegging» ise daha sınırlı ve tarihsel olarak kaçak içki satışına özgüdür. Gümrük ve sınır ihlallerini anlatırken «smuggling» en kapsayıcı terimdir.",
+      "ieltsExample": "Stronger border controls alone cannot stop the smuggling of endangered species into the country."
+    },
+    {
+      "id": "swearing",
+      "word": "swearing",
+      "pos": "İSİM",
+      "trMeaning": "küfür, sövme, küfürlü konuşma",
+      "trExplanation": "Özellikle kızgınken kullanılan kaba ve incitici sözlerdir.",
+      "enDefinition": "rude or offensive words that someone uses, especially when they are very angry",
+      "example": {
+        "en": "The teacher warned the students that loud swearing in the corridor would not be tolerated.",
+        "tr": "Öğretmen, koridorda yüksek sesle küfredilmesine göz yumulmayacağı konusunda öğrencileri uyardı.",
+        "highlight": "swearing"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Günlük davranış kurallarını ve görgü tartışmalarını anlatırken kullanılan doğal bir kelimedir.",
+      "ieltsHow": "Listening'de okul ve davranış kurallarıyla ilgili konuşmalarda, Speaking'de gençlerin davranışları hakkında konuşurken geçebilir.",
+      "usageNote": "Kızgınlık veya vurgu amacıyla kullanılan kaba sözleri anlatan sayılamaz bir isimdir; «bad language and swearing», «swearing in public» ve «fine for swearing» kalıplarıyla günlük ve okul bağlamlarında geçer.",
+      "usageExamples": [
+        "swearing in public places",
+        "fined for loud swearing",
+        "bad language and swearing"
+      ],
+      "synonyms": [
+        {
+          "word": "profanity",
+          "tr": "küfürlü dil, sövgü"
+        },
+        {
+          "word": "cursing",
+          "tr": "küfretme, sövme"
+        },
+        {
+          "word": "bad language",
+          "tr": "kaba dil"
+        },
+        {
+          "word": "foul language",
+          "tr": "müstehcen dil"
+        },
+        {
+          "word": "vulgarity",
+          "tr": "kabalık, bayağı söz"
+        }
+      ],
+      "caution": "«Swearing» kızgınlık ya da vurgu amacıyla edilen kaba sözleri anlatır; «profanity» daha resmî ve yazılı bir terimdir, «bad language» ise çocuklar ve okul bağlamında daha yumuşak ve kapsayıcı bir ifadedir. Günlük davranış kuralları ve görgü tartışmalarında «swearing» en doğal tercihtir.",
+      "ieltsExample": "Some people believe that swearing in films should be restricted because it may influence young viewers."
+    },
+    {
+      "id": "the-accused",
+      "word": "the accused",
+      "pos": "İFADE",
+      "trMeaning": "sanık, suçlanan kişi",
+      "trExplanation": "Mahkemede hakkında dava görülen ve suçla itham edilen kişidir.",
+      "enDefinition": "the person who is being tried in a court for an alleged crime",
+      "example": {
+        "en": "The accused denied all the charges and insisted that he had been at home that night.",
+        "tr": "Sanık tüm suçlamaları reddetti ve o gece evde olduğunu ısrarla söyledi.",
+        "highlight": "The accused"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Mahkeme sürecindeki kişiyi resmi ve tarafsız bir ifadeyle adlandırarak hukuk metinlerini anlamayı sağlar.",
+      "ieltsHow": "Reading'de haber ve dava metinlerinde, Listening'de hukuki diyaloglarda ve Speaking Part 3'te adalet sistemi tartışmalarında geçer.",
+      "usageNote": "Mahkemede hakkında dava görülen ve suçlanan kişiyi anlatan resmî hukuk ifadesidir; her zaman «the» ile kullanılır ve tekil ya da çoğul anlam taşıyabilir.",
+      "usageExamples": [
+        "the accused denied all charges",
+        "the accused took the stand",
+        "the accused pleaded not guilty"
+      ],
+      "synonyms": [
+        {
+          "word": "the defendant",
+          "tr": "sanık, davalı"
+        },
+        {
+          "word": "the suspect",
+          "tr": "şüpheli kişi"
+        },
+        {
+          "word": "the alleged offender",
+          "tr": "suçlanan kişi"
+        },
+        {
+          "word": "the person on trial",
+          "tr": "yargılanan kişi"
+        }
+      ],
+      "caution": "«The accused» dava sürecinde suçlamayla karşı karşıya olan kişiyi tarafsız biçimde anlatır; «the suspect» suçun işlenmesinden hemen sonra şüphelenilen kişidir, «the defendant» ise hukukta hem ceza hem hukuk davalarında savunma tarafını ifade eder. Suçluluğu henüz kanıtlanmamış kişiden mahkeme bağlamında söz ederken «the accused» en nötr ve resmî seçenektir.",
+      "ieltsExample": "Throughout the trial, the accused maintained that he had never visited the building on the night of the fire."
+    },
+    {
+      "id": "vandalism",
+      "word": "vandalism",
+      "pos": "İSİM",
+      "trMeaning": "vandalizm, mala kasıtlı zarar verme",
+      "trExplanation": "Başkalarına ait mala kasıtlı olarak zarar verme suçudur.",
+      "enDefinition": "the crime of deliberately destroying or damaging property that belongs to other people",
+      "example": {
+        "en": "Vandalism in the city centre has increased, with broken windows and graffiti appearing every weekend.",
+        "tr": "Şehir merkezinde vandalizm arttı; her hafta sonu kırık camlar ve duvar yazıları ortaya çıkıyor.",
+        "highlight": "Vandalism"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Mahalle ve şehir sorunlarını anlatırken somut ve güncel bir suç kelimesi sunar.",
+      "ieltsHow": "Speaking Part 1'de yaşadığın çevre sorularında, Speaking Part 2'de bir şehir tasviri yaparken ve Reading'de yerel haber metinlerinde geçer.",
+      "usageNote": "Kamuya ya da başkalarına ait mala kasıtlı olarak zarar verme suçunu anlatır; sayılamaz isimdir ve «acts of vandalism», «vandalism in public spaces» gibi kalıplarla geçer.",
+      "usageExamples": [
+        "acts of vandalism",
+        "vandalism in public parks",
+        "rise in urban vandalism"
+      ],
+      "synonyms": [
+        {
+          "word": "property damage",
+          "tr": "mala zarar verme"
+        },
+        {
+          "word": "destruction of property",
+          "tr": "mala zarar verme"
+        },
+        {
+          "word": "defacement",
+          "tr": "yüzeyi bozma, karalama"
+        },
+        {
+          "word": "hooliganism",
+          "tr": "holiganlık, taşkınlık"
+        },
+        {
+          "word": "mischief",
+          "tr": "yaramazlık, hafif zarar"
+        }
+      ],
+      "caution": "«Vandalism» mala kasıtlı zarar vermeyi anlatan hukuki ve toplumsal bir terimdir; «hooliganism» daha çok kalabalık veya taraftar gruplarının taşkınlığını, «mischief» ise hafif ve yaramazca zararı ifade eder. Duvar yazısı, kırık cam veya tahrip edilmiş park gibi somut kentsel zararları anlatırken «vandalism» en yerleşik kelimedir.",
+      "ieltsExample": "Better street lighting and more youth facilities could reduce vandalism in the town centre."
+    },
+    {
+      "id": "violation",
+      "word": "violation",
+      "pos": "İSİM",
+      "trMeaning": "ihlal, ihlal etme, aykırılık",
+      "trExplanation": "Bir yasayı, kuralı ya da anlaşmayı çiğneyen bir eylemdir.",
+      "enDefinition": "an action that breaks a law, rule, agreement, or someone's basic rights",
+      "example": {
+        "en": "Searching a person's home without a warrant is a clear violation of their legal rights.",
+        "tr": "Bir kişinin evini arama izni olmadan aramak, yasal haklarının açık bir ihlalidir.",
+        "highlight": "violation"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Hak ve kuralların çiğnenmesini akademik bir dille ifade ederek argümanları daha güçlü kılar.",
+      "ieltsHow": "Writing Task 2'de insan hakları ve kuralların ihlali konularını yazarken, Reading'de hukuk ve politika metinlerinde geçer.",
+      "usageNote": "Bir yasanın, kuralın, anlaşmanın ya da temel bir hakkın çiğnenmesini anlatan resmî isimdir; «a flagrant violation of human rights», «violation of privacy/rules» gibi kalıplarla geçer.",
+      "usageExamples": [
+        "violation of human rights",
+        "flagrant violation of privacy",
+        "violation of safety regulations"
+      ],
+      "synonyms": [
+        {
+          "word": "breach",
+          "tr": "ihlal, çiğneme"
+        },
+        {
+          "word": "infringement",
+          "tr": "hak ihlali, tecavüz"
+        },
+        {
+          "word": "contravention",
+          "tr": "aykırılık, ihlal"
+        },
+        {
+          "word": "transgression",
+          "tr": "kural çiğneme"
+        },
+        {
+          "word": "infraction",
+          "tr": "kural ihlali"
+        }
+      ],
+      "caution": "«Violation» özellikle hakların, anlaşmaların veya ciddi kuralların çiğnenmesini anlatan ağır ve resmî bir terimdir; «breach» sözleşme veya güven ihlaliyle daha sık eşleşir, «infraction» ise daha hafif kural ihlallerini kapsar. İnsan hakları, mahremiyet ya da uluslararası hukuk bağlamında «violation» en güçlü seçimdir.",
+      "ieltsExample": "Many lawyers argue that collecting personal data without consent is a clear violation of users' fundamental rights."
+    },
+    {
+      "id": "evil",
+      "word": "evil",
+      "pos": "SIFAT",
+      "trMeaning": "kötücül, zalim, şeytani",
+      "trExplanation": "Ahlaki açıdan kötü, acımasız ya da son derece rahatsız edici bir niteliği anlatır.",
+      "enDefinition": "morally bad, cruel, and deliberately causing great harm or suffering to others",
+      "example": {
+        "en": "The court heard how the evil man had cruelly abused vulnerable elderly residents for years.",
+        "tr": "Mahkeme, bu kötücül adamın yıllarca savunmasız yaşlı sakinlere acımasızca kötü davrandığını dinledi.",
+        "highlight": "evil"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Ahlaki yargı belirtirken güçlü ve duygusal etkisi olan bir sıfat sunarak konuşmayı renklendirir.",
+      "ieltsHow": "Speaking Part 3'te insan doğası ve suçun kökeni tartışmalarında, Writing Task 2'de ahlak temalı yazılarda ve Reading'de edebi metinlerde geçer.",
+      "usageNote": "Ahlaki kötülüğü ve kasıtlı zulmü niteleyen güçlü bir sıfattır; genellikle insanları veya eylemleri tanımlar ve edebî, dinî ya da ahlaki tartışmalarda kullanılır.",
+      "usageExamples": [
+        "evil and cruel leader",
+        "evil deeds of the gang",
+        "an evil act of revenge"
+      ],
+      "synonyms": [
+        {
+          "word": "wicked",
+          "tr": "kötücül, ahlaksız"
+        },
+        {
+          "word": "malevolent",
+          "tr": "kötülük saçan, art niyetli"
+        },
+        {
+          "word": "vicious",
+          "tr": "zalim, acımasız"
+        },
+        {
+          "word": "depraved",
+          "tr": "ahlaken bozulmuş"
+        },
+        {
+          "word": "heinous",
+          "tr": "iğrenç, çirkin"
+        }
+      ],
+      "caution": "«Evil» güçlü bir ahlaki yargı içerir ve kişinin ya da eylemin kötülüğünü kasten yaptığını ima eder; «vicious» daha çok fiziksel acımasızlığı, «heinous» ise eylemin iğrençliğini vurgular. Ahlaki kötülüğün kökenini tartışırken «evil», şiddetin sertliğini betimlerken «vicious» daha uygundur.",
+      "ieltsExample": "Some philosophers claim that ordinary people are capable of evil acts under extreme pressure or fear."
+    },
+    {
+      "id": "harsh",
+      "word": "harsh",
+      "pos": "SIFAT",
+      "trMeaning": "sert, acımasız, ağır, katı",
+      "trExplanation": "Gereğinden fazla katı, acımasız ya da sert olan bir şeyi veya davranışı anlatır.",
+      "enDefinition": "too severe, unkind, or cruel, especially when dealing with people or punishing them",
+      "example": {
+        "en": "Many lawyers argue that a ten-year sentence is far too harsh for a first-time offender.",
+        "tr": "Birçok avukat, ilk kez suç işleyen biri için on yıllık cezanın çok fazla ağır olduğunu savunuyor.",
+        "highlight": "harsh"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Cezaların sertliğini değerlendirirken ve görüş belirtirken kullanılan çok işlevli bir sıfattır.",
+      "ieltsHow": "Writing Task 2'de cezaların adil olup olmadığını tartışırken, Speaking Part 3'te eğitim ve hukuk konularında ve Reading'de yorum metinlerinde geçer.",
+      "usageNote": "Cezaların, kuralların, sözlerin veya koşulların gereğinden fazla sert ve katı olduğunu anlatan sıfattır; «harsh punishment/sentence», «harsh criticism» ve «harsh conditions» sık görülen eşdizimlerdir.",
+      "usageExamples": [
+        "harsh prison sentence",
+        "harsh criticism of the police",
+        "harsh weather conditions"
+      ],
+      "synonyms": [
+        {
+          "word": "severe",
+          "tr": "ağır, şiddetli"
+        },
+        {
+          "word": "stringent",
+          "tr": "çok katı, sıkı"
+        },
+        {
+          "word": "stern",
+          "tr": "sert, otoriter"
+        },
+        {
+          "word": "punitive",
+          "tr": "cezalandırıcı, baskıcı"
+        },
+        {
+          "word": "draconian",
+          "tr": "aşırı acımasız, zalimce"
+        }
+      ],
+      "caution": "«Harsh» bir cezanın veya davranışın hak ettiğinden daha sert ve acımasız olduğunu ima eder; «severe» daha nötr ve resmî bir şiddet derecesini belirtir, «stringent» ise genellikle kurallar ve güvenlik önlemleri için kullanılır. Bir cezanın adaletsiz ya da aşırı olduğunu eleştirirken «harsh», yalnızca ciddiyetini bildirirken «severe» tercih edilir.",
+      "ieltsExample": "Critics argue that the new law imposes harsh penalties on homeless people who beg in public areas."
+    },
+    {
+      "id": "intentional",
+      "word": "intentional",
+      "pos": "SIFAT",
+      "trMeaning": "kasıtlı, bilerek yapılan",
+      "trExplanation": "Bir şeyin isteyerek ve bilinçli olarak, kaza sonucu değil planlanarak yapıldığını anlatır.",
+      "enDefinition": "done deliberately and on purpose rather than by accident or without thinking",
+      "example": {
+        "en": "The fire was ruled intentional after investigators found traces of fuel around the building.",
+        "tr": "Soruşturmacılar binanın çevresinde yakıt izleri bulduktan sonra yangının kasıtlı çıkarıldığına karar verildi.",
+        "highlight": "intentional"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir eylemin kazara mı yoksa bilerek mi yapıldığını ayırt ederek hukuki ve ahlaki tartışmalarda kesinlik sağlar.",
+      "ieltsHow": "Reading'de suç ve kaza raporlarında, Writing Task 2'de sorumluluk konularını yazarken ve Speaking Part 3'te ceza tartışmalarında kullanılır.",
+      "usageNote": "Bir eylemin kazayla değil, bilerek ve isteyerek yapıldığını gösteren sıfattır; «intentional act», «intentional damage» ve «intentional or accidental» gibi biçimlerde hukuk ve rapor dilinde geçer.",
+      "usageExamples": [
+        "intentional damage to property",
+        "prove intentional misconduct",
+        "was it intentional or accidental"
+      ],
+      "synonyms": [
+        {
+          "word": "deliberate",
+          "tr": "kasten yapılan"
+        },
+        {
+          "word": "premeditated",
+          "tr": "önceden tasarlanmış"
+        },
+        {
+          "word": "wilful",
+          "tr": "kasten, inatla yapılan"
+        },
+        {
+          "word": "calculated",
+          "tr": "hesaplanmış, kasıtlı"
+        },
+        {
+          "word": "purposeful",
+          "tr": "amaçlı, bilinçli"
+        }
+      ],
+      "caution": "«Intentional» yalnızca eylemin bilerek yapıldığını söyler; «premeditated» eylemin önceden planlandığını da ekler, «wilful» ise kural tanımazlık veya inatla bilerek yapmayı ima eder. Bir kazanın mı yoksa bilinçli bir eylemin mi söz konusu olduğunu ayırt ederken «intentional» en net ve nötr terimdir.",
+      "ieltsExample": "The investigators concluded that the damage to the bridge was intentional rather than the result of an accident."
+    },
+    {
+      "id": "law-abiding",
+      "word": "law-abiding",
+      "pos": "SIFAT",
+      "trMeaning": "yasalara saygılı, kurallara uyan",
+      "trExplanation": "Yasaları ve toplum kurallarını düzenli olarak uygulayan, onlara uyan kişiyi anlatır.",
+      "enDefinition": "honest and obedient, always obeying the laws and rules of society",
+      "example": {
+        "en": "Most law-abiding citizens are shocked when they hear about violent crimes in their area.",
+        "tr": "Yasalara saygılı vatandaşların çoğu, bölgelerinde işlenen şiddet suçlarını duyduklarında şok olur.",
+        "highlight": "law-abiding"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Toplumun kurallara uyan kesimini anlatan bu bileşik sıfat, suç ve toplum yazılarında doğal bir ifade çeşitliliği sağlar.",
+      "ieltsHow": "Writing Task 2'de suçun toplum üzerindeki etkisini tartışırken, Speaking Part 3'te vatandaşlık görevleri hakkında konuşurken kullanılır.",
+      "usageNote": "Yasaları ve toplum kurallarını düzenli olarak uygulayan kişileri niteleyen bileşik sıfattır; genellikle «citizens», «people» ve «public» gibi isimlerden önce gelir.",
+      "usageExamples": [
+        "law-abiding citizens pay taxes",
+        "law-abiding members of society",
+        "honest, law-abiding people"
+      ],
+      "synonyms": [
+        {
+          "word": "obedient",
+          "tr": "itaatkâr, söz dinleyen"
+        },
+        {
+          "word": "compliant",
+          "tr": "kurallara uyan"
+        },
+        {
+          "word": "honest",
+          "tr": "dürüst, namuslu"
+        },
+        {
+          "word": "upright",
+          "tr": "erdemli, dürüst"
+        },
+        {
+          "word": "peaceable",
+          "tr": "uyumlu, kavgacı olmayan"
+        }
+      ],
+      "caution": "«Law-abiding» özellikle yasalara ve resmî kurallara uymayı vurgular; «obedient» çocuk ya da hayvan gibi otoriteye söz dinlemeyi anlatır, «honest» ise dürüstlüğü öne çıkarır ve yasalarla sınırlı değildir. Toplumun suça bulaşmayan kesimini tanımlarken «law-abiding citizens» kalıbı en doğal ve güçlü tercihtir.",
+      "ieltsExample": "The vast majority of law-abiding citizens simply want safer streets and reliable public services."
+    },
+    {
+      "id": "offensive",
+      "word": "offensive",
+      "pos": "SIFAT",
+      "trMeaning": "incitici, kaba, saldırgan, kırıcı",
+      "trExplanation": "Çok kaba ve aşağılayıcı olup insanları kızdıran ya da gücendiren bir şeyi anlatır.",
+      "enDefinition": "very rude or insulting, and likely to upset or anger other people",
+      "example": {
+        "en": "The broadcaster apologized after making offensive remarks about a disabled athlete during the show.",
+        "tr": "Yayıncı, program sırasında engelli bir sporcu hakkında incitici sözler sarf ettikten sonra özür diledi.",
+        "highlight": "offensive"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "İfade özgürlüğü ve medya sınırları gibi tartışmalarda kırıcı içerikleri tanımlamayı sağlar.",
+      "ieltsHow": "Speaking Part 3'te ifade özgürlüğü tartışmalarında, Writing Task 2'de medya düzenlemesi yazılarında ve Listening'de şikâyet diyaloglarında geçer.",
+      "usageNote": "İnsanları gücendiren, kızdıran ya da aşağılayan sözleri, davranışları veya içerikleri niteleyen sıfattır; «offensive remarks/language», «deeply offensive» ve «offensive to someone» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "deeply offensive remarks",
+        "offensive online content",
+        "offensive to religious groups"
+      ],
+      "synonyms": [
+        {
+          "word": "insulting",
+          "tr": "aşağılayıcı, hakaret içeren"
+        },
+        {
+          "word": "disrespectful",
+          "tr": "saygısız, kaba"
+        },
+        {
+          "word": "rude",
+          "tr": "kaba, görgüsüz"
+        },
+        {
+          "word": "objectionable",
+          "tr": "kabul edilemez, sakıncalı"
+        },
+        {
+          "word": "outrageous",
+          "tr": "çileden çıkarıcı, şok edici"
+        }
+      ],
+      "caution": "«Offensive» dinleyende kırgınlık veya öfke yaratan söz ve davranışları anlatır; «rude» sadece görgüsüzlüğü ve kabalığı ifade eder, «insulting» ise doğrudan bir kişiyi hedef alan aşağılamayı vurgular. Medya içeriği, şaka veya yorumun toplumda tepki uyandırma potansiyelini tartışırken «offensive» daha geniş ve dengeli bir değerlendirmedir.",
+      "ieltsExample": "Broadcasters should avoid offensive language during family programmes because children may imitate what they hear."
+    },
+    {
+      "id": "petty",
+      "word": "petty",
+      "pos": "SIFAT",
+      "trMeaning": "önemsiz, ufak tefek, küçük",
+      "trExplanation": "Önemli olmayan, üzerinde durmaya değmeyecek kadar küçük veya önemsiz bir şeyi anlatır.",
+      "enDefinition": "small and unimportant, not serious enough to deserve much attention or worry",
+      "example": {
+        "en": "Some people think the courts waste time on petty crimes while serious offenders go unpunished.",
+        "tr": "Bazıları, mahkemelerin ciddi suçlular cezasız kalırken önemsiz suçlarla vakit kaybettiğini düşünüyor.",
+        "highlight": "petty"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Suçların ciddiyet derecesini karşılaştırırken kullanılan bu sıfat, hafif ve ağır suç ayrımını netleştirir.",
+      "ieltsHow": "Writing Task 2'de hafif suçlara verilen cezaları tartışırken, Reading'de hukuk metinlerinde ve Speaking Part 3'te adalet sistemi üzerine konuşurken geçer.",
+      "usageNote": "Önemsiz, küçük veya ciddi olmayan şeyleri niteleyen sıfattır; suç bağlamında «petty crime/theft/offense» kalıplarıyla hafif suçları ağır suçlardan ayırır, gündelik dilde «petty jealousies/quarrels» gibi küçük kıskançlık ve kavgalar için de kullanılır.",
+      "usageExamples": [
+        "petty crimes like shoplifting",
+        "petty theft in supermarkets",
+        "petty disputes between neighbours"
+      ],
+      "synonyms": [
+        {
+          "word": "minor",
+          "tr": "küçük, önemsiz"
+        },
+        {
+          "word": "trivial",
+          "tr": "önemsiz, cıvık"
+        },
+        {
+          "word": "insignificant",
+          "tr": "önemsiz, küçük"
+        },
+        {
+          "word": "small-scale",
+          "tr": "küçük çaplı"
+        },
+        {
+          "word": "frivolous",
+          "tr": "ciddiyetsiz, uçarı"
+        }
+      ],
+      "caution": "«Petty» suç veya anlaşmazlığın hem küçük ölçekli hem de önemsiz görüldüğünü ima eder; «minor» yalnızca ciddiyet derecesinin düşük olduğunu belirtir ve daha nötrdür, «trivial» ise neredeyse hiç önemi olmadığını vurgular. Hukukta hafif suçları adlandırırken «petty theft» veya «petty offence» kalıbı yerleşiktir; ancak tarafsız kalınması gereken resmî metinlerde «minor offence» daha güvenlidir.",
+      "ieltsExample": "Some judges complain that courts spend too much time on petty offences while serious cases wait for months."
+    },
+    {
+      "id": "punishable",
+      "word": "punishable",
+      "pos": "SIFAT",
+      "trMeaning": "cezalandırılabilir, cezası olan",
+      "trExplanation": "Yasalarca suç sayılan ve mahkemece cezalandırılması mümkün olan bir eylemi anlatır.",
+      "enDefinition": "legally able to be punished by the court because it is a crime",
+      "example": {
+        "en": "In many countries, using a mobile phone while driving is punishable by a large fine or even prison.",
+        "tr": "Birçok ülkede araç kullanırken cep telefonu kullanmak, büyük bir para cezası, hatta hapisle cezalandırılabilir.",
+        "highlight": "punishable"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir eylemin yasal sonucunu bildirirken kullanılan bu sıfat, hukuk ve kural temalı cümleleri doğru kurmayı sağlar.",
+      "ieltsHow": "Reading'de yasa ve ceza metinlerinde, Writing Task 2'de hangi davranışların cezalandırılması gerektiğini yazarken ve Listening'de resmi duyurularda geçer.",
+      "usageNote": "Yasalara göre cezalandırılabilir bir eylemi niteleyen sıfattır; «punishable by a fine/imprisonment» ve «punishable offence» kalıplarıyla yalnızca hukuki ve resmî metinlerde kullanılır.",
+      "usageExamples": [
+        "punishable by a heavy fine",
+        "punishable with up to ten years",
+        "crime punishable by imprisonment"
+      ],
+      "synonyms": [
+        {
+          "word": "illegal",
+          "tr": "yasa dışı"
+        },
+        {
+          "word": "unlawful",
+          "tr": "hukuka aykırı"
+        },
+        {
+          "word": "criminal",
+          "tr": "suç teşkil eden"
+        },
+        {
+          "word": "actionable",
+          "tr": "dava edilebilir"
+        },
+        {
+          "word": "prohibited",
+          "tr": "yasaklanmış, men edilmiş"
+        }
+      ],
+      "caution": "«Punishable» bir eylemin sadece yasa dışı olduğunu değil, aynı zamanda mahkemece cezalandırılabileceğini ve genellikle cezasının ne olduğunu belirtir; «illegal» ve «unlawful» yalnızca yasaklanmışlığı anlatır, «actionable» ise hukuken dava açılabilirliği vurgular. Yasanın öngördüğü yaptırımı belirtmek için «punishable by...» kalıbıyla kullanılması gerekir.",
+      "ieltsExample": "In some countries, insulting public officials online is punishable by a large fine or even a short jail term."
+    },
+    {
+      "id": "strict",
+      "word": "strict",
+      "pos": "SIFAT",
+      "trMeaning": "katı, sıkı, tavizsiz",
+      "trExplanation": "İnsanların davranışlarını sınırlayan, kurallara tam uyulmasını isteyen bir tutumu anlatır.",
+      "enDefinition": "demanding complete obedience to rules and limiting people's freedom more than usual",
+      "example": {
+        "en": "The school has strict rules about uniform and mobile phones that every student must follow.",
+        "tr": "Okulun, her öğrencinin uyması gereken üniforma ve cep telefonu konusunda katı kuralları var.",
+        "highlight": "strict"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Kural, disiplin ve ceza konularında sert tutumları anlatan yaygın ve işlevsel bir sıfattır.",
+      "ieltsHow": "Speaking Part 1'de okul kuralları hakkında konuşurken, Writing Task 2'de ebeveynlik ve disiplin tartışmalarında ve Reading'de kurum temalı metinlerde geçer.",
+      "usageNote": "Kurallara tam uyulmasını isteyen kişileri, kurumları veya kuralların kendisini niteleyen sıfattır; «strict rules», «strict parents/teacher» ve «strictly enforce» kalıplarıyla yaygındır.",
+      "usageExamples": [
+        "strict rules about uniforms",
+        "strict teacher demands silence",
+        "strict immigration controls"
+      ],
+      "synonyms": [
+        {
+          "word": "stern",
+          "tr": "sert, otoriter"
+        },
+        {
+          "word": "rigid",
+          "tr": "katı, esnemez"
+        },
+        {
+          "word": "stringent",
+          "tr": "çok sıkı, titiz"
+        },
+        {
+          "word": "exacting",
+          "tr": "titiz, zorlayıcı"
+        },
+        {
+          "word": "rigorous",
+          "tr": "sıkı, titiz"
+        }
+      ],
+      "caution": "«Strict» kurallara tam uyulmasını isteyen ve sınırları belirleyen bir tutumu anlatır ve genellikle olumsuz bir aşırılık ima etmez; «stern» daha çok kişinin sert ve gülümsemeyen tavrını, «rigid» ise değişime kapalı, esnemeyen katılığı vurgular. Eğitim, disiplin ve yönetmelik bağlamlarında «strict rules» veya «strict teacher» en doğal eşdizimlerdir.",
+      "ieltsExample": "Some parents believe that strict discipline at home prepares children for the demands of adult life."
+    },
+    {
+      "id": "victimless",
+      "word": "victimless",
+      "pos": "SIFAT",
+      "trMeaning": "mağdursuz, kurbanı olmayan",
+      "trExplanation": "Hiç kimseye doğrudan zarar vermediği düşünülen suçları anlatır.",
+      "enDefinition": "describing an illegal act that is believed not to harm any particular person directly",
+      "example": {
+        "en": "Supporters of reform argue that victimless crimes such as gambling should not be treated so harshly.",
+        "tr": "Reform destekçileri, kumar gibi mağdursuz suçlara bu kadar sert davranılmaması gerektiğini savunuyor.",
+        "highlight": "victimless"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Hukuk ve ahlak tartışmalarında ileri düzey ve özgün bir sıfat kullanarak fikirleri daha rafine ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de hangi eylemlerin suç sayılması gerektiğini tartışırken, Reading'de hukuk reformu metinlerinde ve Speaking Part 3'te ceza tartışmalarında geçer.",
+      "usageNote": "Doğrudan zarar gören belirli bir kişi olmadığı düşünülen yasa dışı eylemleri niteleyen sıfattır; neredeyse yalnızca «victimless crime» eşdizimiyle hukuk ve ahlak tartışmalarında geçer.",
+      "usageExamples": [
+        "victimless crimes like gambling",
+        "so-called victimless offences",
+        "debate over victimless crimes"
+      ],
+      "synonyms": [
+        {
+          "word": "harmless",
+          "tr": "zararsız, zarar vermeyen"
+        },
+        {
+          "word": "consensual",
+          "tr": "karşılıklı rızaya dayalı"
+        },
+        {
+          "word": "non-violent",
+          "tr": "şiddet içermeyen"
+        },
+        {
+          "word": "self-regarding",
+          "tr": "kişinin kendisini ilgilendiren"
+        }
+      ],
+      "caution": "«Victimless» bir suçun doğrudan mağduru olmadığı iddiasını taşır ve tartışmalı bir kavramdır; «harmless» eylemin hiçbir zararı olmadığını kesin bir dille söyler, «consensual» ise tarafların rızasını öne çıkarır ama dolaylı zararları dışarıda bırakmaz. Hukukta hangi suçların cezalandırılacağını tartışırken «victimless crime» kalıbı en yerleşik ve en güçlü ifadedir.",
+      "ieltsExample": "Some argue that victimless crimes such as gambling waste court time and should be decriminalized."
+    },
+    {
+      "id": "abide",
+      "word": "abide",
+      "pos": "FİİL",
+      "trMeaning": "uymak, riayet etmek, katlanmak",
+      "trExplanation": "Bir kurala ya da anlaşmaya uymak veya bir şeye katlanmak anlamına gelir.",
+      "enDefinition": "to accept and obey a rule, law, or decision, or to bear something unpleasant",
+      "example": {
+        "en": "All residents must abide by the building's rules, including the ban on loud music after midnight.",
+        "tr": "Tüm sakinler, gece yarısından sonra yüksek sesle müzik çalma yasağı da dâhil binanın kurallarına uymak zorundadır.",
+        "highlight": "abide"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Özellikle 'abide by' yapısıyla kurallara uyma anlamını resmi ve olgun bir üslupla ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de yasalara veya kurallara uyulması gerektiğini savunurken, Speaking Part 3'te toplumsal düzen tartışmalarında ve Reading'de yönetmelik metinlerinde geçer.",
+      "usageNote": "Neredeyse her zaman «by» edatıyla, «abide by a rule/law/decision» kalıbında kullanılan resmî fiildir; «katlanmak» anlamıyla olumsuz cümlelerde «cannot abide something» biçiminde de görülür.",
+      "usageExamples": [
+        "abide by the rules",
+        "abide by the law",
+        "abide by strict regulations"
+      ],
+      "synonyms": [
+        {
+          "word": "comply with",
+          "tr": "uymak, riayet etmek"
+        },
+        {
+          "word": "adhere to",
+          "tr": "bağlı kalmak"
+        },
+        {
+          "word": "obey",
+          "tr": "itaat etmek"
+        },
+        {
+          "word": "follow",
+          "tr": "uymak, takip etmek"
+        },
+        {
+          "word": "conform to",
+          "tr": "uyum göstermek"
+        }
+      ],
+      "caution": "«Abide by» kurallara, yasalara ve kararlara uymayı anlatan resmî ve ağır bir fiildir; «obey» bir otoriteye itaati vurgular, «follow» gündelik ve genel bir uymayı ifade eder, «comply with» ise daha çok dışarıdan gelen resmî taleplere uymayı anlatır. Yasal veya sözleşmesel yükümlülüklere bağlı kalmayı vurgularken «abide by» güçlü ve olgun bir seçenektir.",
+      "ieltsExample": "All online platforms should abide by strict transparency rules when they publish political advertisements."
+    },
+    {
+      "id": "abolish",
+      "word": "abolish",
+      "pos": "FİİL",
+      "trMeaning": "kaldırmak, ilga etmek, yürürlükten kaldırmak",
+      "trExplanation": "Bir kuralı, kurumu ya da geleneği tamamen sona erdirmeyi anlatır.",
+      "enDefinition": "to officially end a law, system, organization, or custom so that it no longer exists",
+      "example": {
+        "en": "Many human rights groups are calling on the government to abolish the death penalty completely.",
+        "tr": "Birçok insan hakları grubu, hükümeti ölüm cezasını tamamen kaldırmaya çağırıyor.",
+        "highlight": "abolish"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Yasa ve kurumların sona erdirilmesini anlatan güçlü bir akademik fiil olup tartışma yazılarında fikirleri keskinleştirir.",
+      "ieltsHow": "Writing Task 2'de ölüm cezası veya ücretli kamu hizmetleri gibi konularda çözüm önerirken, Speaking Part 3'te politika tartışmalarında geçer.",
+      "usageNote": "Bir yasayı, sistemi, kurumu veya geleneği resmen ve tamamen sona erdirmeyi anlatan resmî fiildir; genellikle «abolish slavery/the death penalty/a tax» gibi nesnelerle kullanılır.",
+      "usageExamples": [
+        "abolish the death penalty",
+        "abolish outdated laws",
+        "campaign to abolish tuition fees"
+      ],
+      "synonyms": [
+        {
+          "word": "eliminate",
+          "tr": "ortadan kaldırmak"
+        },
+        {
+          "word": "repeal",
+          "tr": "yürürlükten kaldırmak"
+        },
+        {
+          "word": "eradicate",
+          "tr": "kökünü kurutmak"
+        },
+        {
+          "word": "annul",
+          "tr": "iptal etmek, geçersiz kılmak"
+        },
+        {
+          "word": "revoke",
+          "tr": "geri almak, iptal etmek"
+        }
+      ],
+      "caution": "«Abolish» bir uygulamayı veya kurumu tamamen ve resmen ortadan kaldırmayı anlatır; «repeal» yalnızca yasalar için kullanılır, «eliminate» ise sorunları ya da olumsuz durumları ortadan kaldırmak için daha geniş kapsamlıdır, «revoke» ise tek bir lisansı ya da kararı geri almaktır. Ölüm cezası, kölelik veya bir vergi gibi yerleşik sistemlerin sona erdirilmesinde «abolish» en güçlü terimdir.",
+      "ieltsExample": "Several countries have abolished capital punishment, arguing that it fails to deter crime and violates human dignity."
+    },
+    {
+      "id": "combat",
+      "word": "combat",
+      "pos": "FİİL",
+      "trMeaning": "mücadele etmek, önlemeye çalışmak",
+      "trExplanation": "Zararlı ya da istenmeyen bir şeyi durdurmak için aktif olarak mücadele etmeyi anlatır.",
+      "enDefinition": "to take active steps to try to stop something harmful or unpleasant from continuing",
+      "example": {
+        "en": "The government has introduced new measures to combat online fraud and protect elderly citizens.",
+        "tr": "Hükümet, çevrimiçi dolandırıcılıkla mücadele etmek ve yaşlı vatandaşları korumak için yeni önlemler getirdi.",
+        "highlight": "combat"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Sorunlara çözüm önerirken kullanılan bu fiil, öneri ve çözüm paragraflarında akademik bir üslup kazandırır.",
+      "ieltsHow": "Writing Task 2'de suç, yoksulluk veya kirlilik gibi sorunlarla mücadeleden bahsederken ve Reading'de haber metinlerinde sıkça geçer.",
+      "usageNote": "Zararlı ya da istenmeyen bir şeyi durdurmak veya azaltmak için aktif önlem almayı anlatan resmî fiildir; «combat crime/poverty/pollution/misinformation» gibi nesnelerle akademik ve haber dilinde geçer.",
+      "usageExamples": [
+        "combat rising crime rates",
+        "combat online misinformation",
+        "measures to combat fraud"
+      ],
+      "synonyms": [
+        {
+          "word": "tackle",
+          "tr": "üstesinden gelmeye çalışmak"
+        },
+        {
+          "word": "fight",
+          "tr": "mücadele etmek, savaşmak"
+        },
+        {
+          "word": "counter",
+          "tr": "karşı koymak"
+        },
+        {
+          "word": "curb",
+          "tr": "dizginlemek, sınırlamak"
+        },
+        {
+          "word": "resist",
+          "tr": "direnmek, karşı durmak"
+        }
+      ],
+      "caution": "«Combat» sorunun kendisine karşı sistemli ve sürekli önlem almayı anlatır; «fight» daha genel ve duygusal olabilir, «curb» ise sorunu tamamen ortadan kaldırmak değil sınırlamak ve dizginlemek anlamına gelir. Suç, yoksulluk veya dezenformasyon gibi toplumsal sorunlara yönelik politika ve strateji cümlelerinde «combat» daha resmî ve isabetlidir.",
+      "ieltsExample": "Governments need to combat tax evasion more effectively by sharing information across borders."
+    },
+    {
+      "id": "deter",
+      "word": "deter",
+      "pos": "FİİL",
+      "trMeaning": "caydırmak, vazgeçirmek",
+      "trExplanation": "Bir kişiyi korkutarak ya da olumsuz sonuç göstererek bir şeyi yapmaktan vazgeçirmeyi anlatır.",
+      "enDefinition": "to make someone less likely to do something by making them fear the consequences",
+      "example": {
+        "en": "Higher fines are meant to deter drivers from using their phones while they are behind the wheel.",
+        "tr": "Daha yüksek para cezaları, sürücüleri direksiyon başındayken telefonlarını kullanmaktan caydırmayı amaçlıyor.",
+        "highlight": "deter"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Cezaların amacını açıklayan bu fiil, suçla mücadele ve önleme yazılarında kilit rol oynar.",
+      "ieltsHow": "Writing Task 2'de hapis veya para cezalarının caydırıcı etkisini tartışırken ve Speaking Part 3'te suçu önleme yollarını anlatırken kullanılır.",
+      "usageNote": "Birini olası olumsuz sonuçlardan korkutarak bir şeyi yapmaktan vazgeçirmeyi anlatan fiildir; en sık «deter somebody from doing something» yapısıyla kullanılır.",
+      "usageExamples": [
+        "deter potential criminals from offending",
+        "deter drivers from speeding",
+        "deter people from littering"
+      ],
+      "synonyms": [
+        {
+          "word": "discourage",
+          "tr": "caydırmak, cesaretini kırmak"
+        },
+        {
+          "word": "dissuade",
+          "tr": "vazgeçirmek, caydırmak"
+        },
+        {
+          "word": "prevent",
+          "tr": "önlemek, engellemek"
+        },
+        {
+          "word": "hinder",
+          "tr": "engellemek, zorlaştırmak"
+        },
+        {
+          "word": "daunt",
+          "tr": "gözünü korkutmak"
+        }
+      ],
+      "caution": "«Deter» eylemi yasaklamak yerine kişinin sonuçlardan çekinerek vazgeçmesini sağlar; «prevent» eylemin gerçekleşmesini fiziksel ya da yapısal olarak engeller, «discourage» ise cesaretini kırmayı anlatır ama her zaman sonuç korkusuna dayanmaz. Ceza, gözetim ve caydırıcılık tartışmalarında «deter somebody from...» kalıbı en keskin ifadedir.",
+      "ieltsExample": "Harsher penalties may deter some young people from committing crimes, but they cannot remove the causes of poverty."
+    },
+    {
+      "id": "enforce",
+      "word": "enforce",
+      "pos": "FİİL",
+      "trMeaning": "uygulamak, yürütmek, uygulatmak",
+      "trExplanation": "İnsanların bir kurala ya da yasaya uymasını sağlamak, onu uygulatmak anlamına gelir.",
+      "enDefinition": "to make sure that people obey a particular law, rule, or court decision",
+      "example": {
+        "en": "Park rangers will enforce the new rules strictly, and anyone who feeds the bears will deal with a heavy fine.",
+        "tr": "Park görevlileri yeni kuralları sıkı biçimde uygulayacak ve ayılara yiyecek veren herkes ağır bir para cezasıyla karşılaşacak.",
+        "highlight": "enforce"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yasaların kâğıt üzerinde kalması ile gerçekten uygulanması arasındaki farkı anlatan önemli bir akademik fiildir.",
+      "ieltsHow": "Writing Task 2'de yasaların etkili biçimde uygulanması gerektiğini savunurken, Reading'de yönetim ve hukuk metinlerinde ve Speaking Part 3'te geçer.",
+      "usageNote": "Bir yasanın veya kuralın insanlar tarafından gerçekten uygulanmasını sağlamayı anlatan resmî fiildir; sıklıkla «enforce a law/rule/ban» ve «strictly enforced» biçimlerinde geçer.",
+      "usageExamples": [
+        "enforce strict speed limits",
+        "strictly enforce the law",
+        "enforce a nationwide ban"
+      ],
+      "synonyms": [
+        {
+          "word": "implement",
+          "tr": "uygulamaya koymak"
+        },
+        {
+          "word": "administer",
+          "tr": "yönetmek, uygulamak"
+        },
+        {
+          "word": "impose",
+          "tr": "dayatmak, uygulamak"
+        },
+        {
+          "word": "carry out",
+          "tr": "yürütmek, uygulamak"
+        },
+        {
+          "word": "uphold",
+          "tr": "desteklemek, korumak"
+        }
+      ],
+      "caution": "«Enforce» bir kuralın zaten var olduğunu ve yetkililerin onu uygulatmak için zorlayıcı güç kullandığını ima eder; «implement» bir politikayı ya da planı hayata geçirmeyi anlatır, «impose» ise bir cezayı ya da yükümlülüğü zorla yüklemeyi vurgular. Yasaların kâğıt üzerinde kalması değil, uygulanması tartışıldığında «enforce» en doğru fiildir.",
+      "ieltsExample": "Without enough police officers, it is almost impossible to enforce the ban on mobile phone use while driving."
+    },
+    {
+      "id": "imprison",
+      "word": "imprison",
+      "pos": "FİİL",
+      "trMeaning": "hapsetmek, hapse atmak",
+      "trExplanation": "Bir kişiyi yasal bir cezanın parçası olarak hapishaneye koymayı anlatır.",
+      "enDefinition": "to put someone into prison as a legal punishment for a crime they committed",
+      "example": {
+        "en": "The judge decided to imprison the corrupt official for eight years and order him to repay the stolen money.",
+        "tr": "Hâkim, yolsuzluk yapan yetkiliyi sekiz yıl hapse atmaya ve çalınan parayı geri ödemesine hükmetmeye karar verdi.",
+        "highlight": "imprison"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Ceza kararlarını anlatırken 'imprisonment' ismiyle birlikte fiil biçimini bilmek cümle çeşitliliği sağlar.",
+      "ieltsHow": "Writing Task 2'de suçluların hapsedilmesi gerektiğini tartışırken, Reading'de mahkeme haberlerinde ve Speaking Part 3'te cezalar hakkında konuşurken geçer.",
+      "usageNote": "Bir kişiyi hukuki cezanın parçası olarak hapishaneye koymayı anlatan resmî fiildir; genellikle «imprison somebody for a crime» ve «be imprisoned for five years» gibi edilgen yapıyla kullanılır.",
+      "usageExamples": [
+        "imprison the corrupt official",
+        "imprisoned for five years",
+        "wrongly imprisoned for murder"
+      ],
+      "synonyms": [
+        {
+          "word": "incarcerate",
+          "tr": "hapse atmak"
+        },
+        {
+          "word": "jail",
+          "tr": "hapsetmek, hapse atmak"
+        },
+        {
+          "word": "lock up",
+          "tr": "kilit altına almak"
+        },
+        {
+          "word": "detain",
+          "tr": "gözaltına almak"
+        },
+        {
+          "word": "confine",
+          "tr": "kapalı tutmak"
+        }
+      ],
+      "caution": "«Imprison» mahkemece suçlu bulunan birinin ceza olarak hapse konulmasını anlatır; «detain» daha çok soruşturma veya göç kontrolü gibi geçici alıkoymayı, «confine» ise hapsetmekten farklı olarak bir kişiyi ya da şeyi sınırlı bir alanda tutmayı ifade eder. «Incarcerate» resmî ve teknik bir eşdeğeridir; gündelik ve net anlatımda «imprison» ya da «jail» tercih edilir.",
+      "ieltsExample": "Courts should imprison violent offenders only after considering whether community service could better prevent reoffending."
+    },
+    {
+      "id": "offend",
+      "word": "offend",
+      "pos": "FİİL",
+      "trMeaning": "gücendirmek, incitmek, kızdırmak",
+      "trExplanation": "Birinin duygularını kırmak, onu kızdırmak ya da ona saygısızlık etmek anlamına gelir.",
+      "enDefinition": "to upset, hurt, or anger someone by saying or doing something rude or unpleasant",
+      "example": {
+        "en": "The comedian's jokes about religion offended several members of the audience.",
+        "tr": "Komedyenin din hakkındaki şakaları izleyicilerin bir kısmını gücendirdi.",
+        "highlight": "offended"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "İfade özgürlüğü ve nezaket tartışmalarında birinin duygularını kırma eylemini doğal biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Speaking Part 3'te mizah ve sansür üzerine konuşurken, Listening'de günlük diyaloglarda ve Writing Task 2'de medya içeriği tartışmalarında geçer.",
+      "usageNote": "Birinin duygularını kırmak veya onu kızdırmak anlamındaki fiildir; «offend someone» ve «be offended by something» yapılarıyla, en sık edilgen «offended» biçimiyle kullanılır.",
+      "usageExamples": [
+        "offend religious sensibilities",
+        "be offended by his jokes",
+        "unintentionally offend the audience"
+      ],
+      "synonyms": [
+        {
+          "word": "insult",
+          "tr": "hakaret etmek"
+        },
+        {
+          "word": "upset",
+          "tr": "üzmek, rahatsız etmek"
+        },
+        {
+          "word": "anger",
+          "tr": "kızdırmak, öfkelendirmek"
+        },
+        {
+          "word": "affront",
+          "tr": "aşağılamak, gücendirmek"
+        },
+        {
+          "word": "antagonize",
+          "tr": "kışkırtmak, düşman etmek"
+        }
+      ],
+      "caution": "«Offend» genellikle kişinin ahlaki veya duygusal değerlerine dokunan sözlerle gücendirmeyi anlatır; «insult» doğrudan aşağılamayı, «anger» ise öfkelendirmeyi vurgular. Şaka, yorum ya da medya içeriğinin tepki uyandırmasını anlatırken «offend» daha geniş ve daha az saldırgan bir fiildir.",
+      "ieltsExample": "Comedians should be free to offend audiences, provided their jokes do not incite hatred or violence."
+    },
+    {
+      "id": "perpetrate",
+      "word": "perpetrate",
+      "pos": "FİİL",
+      "trMeaning": "işlemek, gerçekleştirmek (suç)",
+      "trExplanation": "Bir suçu ya da zarar verici eylemi gerçekleştirmek, onu işlemek anlamına gelir.",
+      "enDefinition": "to carry out or commit a crime, or a harmful or violent act",
+      "example": {
+        "en": "The gang that perpetrated the bank robbery was finally arrested after a long investigation.",
+        "tr": "Banka soygununu gerçekleştiren çete, uzun bir soruşturmanın ardından sonunda yakalandı.",
+        "highlight": "perpetrated"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "'Commit a crime' ifadesinin daha resmi ve ileri düzey karşılığı olarak akademik kelime çeşitliliğini artırır.",
+      "ieltsHow": "Reading'de suç ve hukuk metinlerinde, Writing Task 2'de suçun faillerini anlatırken ve Speaking Part 3'te ciddi suçları tartışırken geçer.",
+      "usageNote": "Genellikle suç, şiddet veya ciddi bir haksızlık gibi olumsuz eylemleri gerçekleştirmeyi anlatan resmî fiildir; «perpetrate a crime/attack/fraud» kalıplarıyla hukuk ve haber dilinde geçer.",
+      "usageExamples": [
+        "perpetrate a violent crime",
+        "perpetrated a large-scale fraud",
+        "those who perpetrate such atrocities"
+      ],
+      "synonyms": [
+        {
+          "word": "commit",
+          "tr": "suç işlemek"
+        },
+        {
+          "word": "carry out",
+          "tr": "gerçekleştirmek, yürütmek"
+        },
+        {
+          "word": "execute",
+          "tr": "icra etmek, uygulamak"
+        },
+        {
+          "word": "inflict",
+          "tr": "acı vermek, çektirmek"
+        },
+        {
+          "word": "wreak",
+          "tr": "zarar vermek, salmak"
+        }
+      ],
+      "caution": "«Perpetrate» neredeyse yalnızca suç, zulüm veya kötü eylemlerle kullanılan ağır ve resmî bir fiildir; «commit» suç için en yaygın ve nötr terimdir, «carry out» ise her türlü plan veya görev için kullanılabilir. Haber ve akademik metinlerde «commit a crime» tekrarından kaçınıp daha güçlü bir ton vermek için «perpetrate» tercih edilir.",
+      "ieltsExample": "The report revealed that the atrocities were perpetrated by soldiers acting under direct orders from their commanders."
+    },
+    {
+      "id": "resent",
+      "word": "resent",
+      "pos": "FİİL",
+      "trMeaning": "gücenmek, içerlemek, kızmak",
+      "trExplanation": "Haksızlığa uğradığı ya da incindiği için birine veya bir şeye içten içe kızmak anlamına gelir.",
+      "enDefinition": "to feel angry or bitter about someone or something because of unfair treatment",
+      "example": {
+        "en": "Many workers resent being asked to do unpaid overtime while their managers leave early.",
+        "tr": "Birçok çalışan, yöneticileri erken çıkarken kendilerinden ücretsiz fazla mesai yapılması istenmesine içerler.",
+        "highlight": "resent"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Adaletsizlik karşısında duyulan kırgınlığı ve öfkeyi ifade ederek sosyal konularda duygu tonunu zenginleştirir.",
+      "ieltsHow": "Speaking Part 3'te iş yeri adaleti veya suçluların cezaya tepkisi üzerine konuşurken, Writing Task 2'de toplumsal huzursuzluk yazılarında geçer.",
+      "usageNote": "Haksızlığa uğradığı için birine ya da bir şeye içten içe kızgınlık duymayı anlatan fiildir; genellikle «resent somebody/something» veya «resent being treated...» yapısıyla, sıfat hâli «resentful» ile kullanılır.",
+      "usageExamples": [
+        "resent being treated unfairly",
+        "deeply resent the criticism",
+        "resent their constant interference"
+      ],
+      "synonyms": [
+        {
+          "word": "begrudge",
+          "tr": "çok görmek, içerlemek"
+        },
+        {
+          "word": "dislike",
+          "tr": "hoşlanmamak, sevmemek"
+        },
+        {
+          "word": "detest",
+          "tr": "nefret etmek"
+        },
+        {
+          "word": "take offence at",
+          "tr": "gücenmek, alınmak"
+        },
+        {
+          "word": "feel bitter about",
+          "tr": "içerlemek, kırgın olmak"
+        }
+      ],
+      "caution": "«Resent» haksızlık veya aşağılanma karşısında duyulan sessiz ve sürekli kızgınlığı anlatır; «dislike» daha hafif ve genel bir hoşlanmamadır, «detest» ise çok daha güçlü bir nefreti ifade eder. Birinin adaletsiz bir muameleye neden içerlediğini açıklarken «resent being...» yapısı en doğal ifadedir.",
+      "ieltsExample": "Many employees resent being monitored constantly, even though managers claim such surveillance improves productivity."
+    },
+    {
+      "id": "sanction",
+      "word": "sanction",
+      "pos": "İSİM",
+      "trMeaning": "yaptırım, ceza, yasaklayıcı önlem",
+      "trExplanation": "İnsanları bir kurala uymaya zorlamak için alınan sert önlem ya da verilen cezadır.",
+      "enDefinition": "a strong official action or punishment used to make people obey a law or rule",
+      "example": {
+        "en": "The international community imposed economic sanctions on the country after it refused to allow inspections.",
+        "tr": "Uluslararası topluluk, ülke denetimlere izin vermeyi reddettikten sonra ona ekonomik yaptırımlar uyguladı.",
+        "highlight": "sanctions"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Resmi ceza ve yaptırımları anlatan bu kelime, uluslararası ilişkiler ve hukuk metinlerinde sık geçer.",
+      "ieltsHow": "Reading'de siyaset ve ekonomi metinlerinde, Writing Task 2'de hukuki yaptırımları tartışırken ve Listening'de haber bültenlerinde geçer.",
+      "usageNote": "Bu derste «yaptırım, ceza» anlamındadır ve genellikle çoğul «sanctions» biçiminde «impose/lift economic sanctions on a country» kalıbıyla kullanılır. Aynı kelimenin resmî onay anlamına da geldiğini unutmamak gerekir.",
+      "usageExamples": [
+        "impose harsh economic sanctions",
+        "lift international trade sanctions",
+        "face tough legal sanctions"
+      ],
+      "synonyms": [
+        {
+          "word": "penalty",
+          "tr": "ceza, yaptırım"
+        },
+        {
+          "word": "punitive measure",
+          "tr": "cezalandırıcı önlem"
+        },
+        {
+          "word": "embargo",
+          "tr": "ambargo, ticari yasak"
+        },
+        {
+          "word": "boycott",
+          "tr": "boykot, dışlama"
+        },
+        {
+          "word": "punishment",
+          "tr": "ceza, karşılık"
+        }
+      ],
+      "caution": "«Sanction» resmî makamların kurala uyulmasını sağlamak için dayattığı yaptırımı anlatır ve çoğunlukla çoğul kullanılır; «penalty» bireysel cezalar için daha genel bir terimdir, «punishment» ise suç karşılığı verilen cezayı vurgular. Uluslararası ilişkilerde devletlere uygulanan ekonomik yaptırımlar için «sanctions», «penalty» yerine daha yerleşik terimdir.",
+      "ieltsExample": "The international community should consider targeted sanctions against officials who violate human rights, rather than punishing ordinary citizens."
+    },
+    {
+      "id": "on-behalf-of",
+      "word": "on behalf of",
+      "pos": "İFADE",
+      "trMeaning": "adına, temsilen, yerine",
+      "trExplanation": "Birinin yerine ya da onu temsilen hareket etmeyi veya söz söylemeyi ifade eder.",
+      "enDefinition": "acting for someone else, or representing that person's interests instead of one's own",
+      "example": {
+        "en": "The lawyer spoke on behalf of the victims' families during the sentencing hearing.",
+        "tr": "Avukat, ceza duruşması sırasında kurbanların aileleri adına söz aldı.",
+        "highlight": "on behalf of"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir grubu veya başka birini temsil ederek konuştuğunu belirtmek için kullanılan doğal ve akıcı bir kalıptır.",
+      "ieltsHow": "Speaking Part 3'te bir görüşü temsilen açıklama yaparken, Writing Task 2'de kurumların adına hareket edenleri anlatırken ve Listening'de resmi konuşmalarda geçer.",
+      "usageNote": "Birinin yerine, onu temsilen veya onun yararına hareket etmeyi anlatan resmî bir edat kalıbıdır; «speak/act/negotiate on behalf of somebody» yapılarıyla geçer.",
+      "usageExamples": [
+        "speak on behalf of victims",
+        "acting on behalf of the company",
+        "negotiate on behalf of clients"
+      ],
+      "synonyms": [
+        {
+          "word": "in the name of",
+          "tr": "adına, hesabına"
+        },
+        {
+          "word": "representing",
+          "tr": "temsilen, vekâleten"
+        },
+        {
+          "word": "as a representative of",
+          "tr": "temsilcisi olarak"
+        },
+        {
+          "word": "for the benefit of",
+          "tr": "yararına, menfaatine"
+        },
+        {
+          "word": "in support of",
+          "tr": "destek amacıyla, lehinde"
+        }
+      ],
+      "caution": "«On behalf of» bir kişi ya da grubu temsilen veya onların adına hareket etmeyi anlatır; «for the benefit of» yalnızca birinin yararına olmayı vurgular ve temsil anlamı taşımaz, «in support of» ise bir fikri veya grubu desteklemeyi belirtir. Resmî bir kurum ya da topluluk adına konuşma yapıldığında «on behalf of» en doğru kalıptır.",
+      "ieltsExample": "The spokesperson, speaking on behalf of the residents' association, demanded that the new airport plan be reconsidered."
+    },
+    {
+      "id": "insane",
+      "word": "insane",
+      "pos": "SIFAT",
+      "trMeaning": "akıl hastası, akıl sağlığı bozuk",
+      "trExplanation": "Akıl sağlığı bozuk olan, ruhsal açıdan hasta olan kişiyi anlatır.",
+      "enDefinition": "seriously mentally ill and unable to understand or control one's own actions",
+      "example": {
+        "en": "The defence claimed that the killer was insane at the time of the crime and could not be held responsible.",
+        "tr": "Savunma, katilin suç anında akıl sağlığının yerinde olmadığını ve bundan sorumlu tutulamayacağını iddia etti.",
+        "highlight": "insane"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Hukuki sorumluluk ve akıl sağlığı tartışmalarında kullanılan bu sıfat, dava temalı metinlerin anlaşılmasını sağlar.",
+      "ieltsHow": "Reading'de mahkeme haberlerinde, Writing Task 2'de akıl sağlığı ve ceza ehliyeti tartışmalarında ve Speaking Part 3'te adalet sistemi üzerine konuşurken geçer.",
+      "usageNote": "Hukukta kişinin suç anında akıl sağlığının yerinde olmadığını ve eyleminden sorumlu tutulamayacağını belirtmek için kullanılan sıfattır; «legally insane», «insane at the time» ve «found insane» kalıplarıyla görülür.",
+      "usageExamples": [
+        "declared legally insane",
+        "insane at the time",
+        "found insane by psychiatrists"
+      ],
+      "synonyms": [
+        {
+          "word": "mentally ill",
+          "tr": "akıl hastası, ruhsal hasta"
+        },
+        {
+          "word": "of unsound mind",
+          "tr": "akıl sağlığı yerinde olmayan"
+        },
+        {
+          "word": "deranged",
+          "tr": "akli dengesi bozuk"
+        },
+        {
+          "word": "psychotic",
+          "tr": "psikotik, gerçeklikten kopuk"
+        },
+        {
+          "word": "demented",
+          "tr": "bunamış, akıl melekeleri zayıf"
+        }
+      ],
+      "caution": "«Insane» hukukta teknik bir ceza ehliyeti kavramı olarak kullanılır ve günlük dilde birini aşağılamak için kullanılmamalıdır; «mentally ill» daha modern, klinik ve saygılı bir terimdir, «of unsound mind» ise hukuk dilinde resmî ehliyetsizlik durumunu anlatır. Tarihî veya hukuki bir dava metninde resmî terim korunurken, güncel sağlık bağlamlarında «mentally ill» tercih edilmelidir.",
+      "ieltsExample": "The defence argued that the defendant was insane when the crime was committed and therefore could not be blamed."
+    },
+    {
+      "id": "elusive",
+      "word": "elusive",
+      "pos": "SIFAT",
+      "trMeaning": "ele geçmez, bulunması zor, yakalanması güç",
+      "trExplanation": "Bulunması, tanımlanması ya da elde edilmesi çok zor olan bir şeyi anlatır.",
+      "enDefinition": "difficult to find, catch, describe, or achieve, often because of being unclear or rare",
+      "example": {
+        "en": "Despite a nationwide manhunt, the elusive thief managed to avoid capture for almost a decade.",
+        "tr": "Ülke çapındaki aramaya rağmen, yakalanması güç hırsız neredeyse on yıl boyunca yakalanmaktan kurtuldu.",
+        "highlight": "elusive"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Zor hedefleri ve ulaşılması güç durumları anlatan bu ileri düzey sıfat, ifade çeşitliliğini ve band puanını artırır.",
+      "ieltsHow": "Reading'de suç ve bilim temalı metinlerde, Writing Task 2'de çözümü zor sorunları tartışırken ve Speaking Part 3'te hedefler hakkında konuşurken geçer.",
+      "usageNote": "Bulunması, yakalanması, tanımlanması ya da elde edilmesi çok zor olan şeyleri veya kişileri niteleyen sıfattır; «elusive criminal», «elusive goal/target» ve «remains elusive» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "elusive criminal evades capture",
+        "remains elusive to researchers",
+        "elusive goal of equality"
+      ],
+      "synonyms": [
+        {
+          "word": "evasive",
+          "tr": "kaçamaklı, sıvışkan"
+        },
+        {
+          "word": "slippery",
+          "tr": "ele avuca sığmayan"
+        },
+        {
+          "word": "hard to catch",
+          "tr": "yakalanması zor"
+        },
+        {
+          "word": "fleeting",
+          "tr": "gelip geçici, kalıcı olmayan"
+        },
+        {
+          "word": "baffling",
+          "tr": "şaşırtıcı, anlaşılmaz"
+        }
+      ],
+      "caution": "«Elusive» aranan ya da ulaşılmak istenen şeyin sürekli olarak elden kaçmasını anlatır; «evasive» daha çok bir kişinin sorulardan kaçamaklı yanıtlarla sıyrılmasını, «slippery» ise yakalanması veya tanımlanması zor olan şeylerin kayganlığını vurgular. Aranan bir suçlu ya da ulaşılması güç bir hedef söz konusuysa «elusive» en isabetli sıfattır.",
+      "ieltsExample": "Despite decades of reform, equal access to quality education remains an elusive goal for many disadvantaged communities."
+    },
+    {
+      "id": "deem",
+      "word": "deem",
+      "pos": "FİİL",
+      "trMeaning": "saymak, addetmek, kabul etmek",
+      "trExplanation": "Bir şeyi belirli bir biçimde düşünmek ya da onun hakkında resmi bir yargıya varmak anlamına gelir.",
+      "enDefinition": "to judge or consider something in a particular way, especially in a formal decision",
+      "example": {
+        "en": "The committee deemed the evidence insufficient and dismissed the case before it reached the high court.",
+        "tr": "Komite kanıtları yetersiz addetti ve dava yüksek mahkemeye ulaşmadan düşürüldü.",
+        "highlight": "deemed"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Resmi ve tarafsız bir yargı bildiren bu fiil, akademik yazıda 'think' ve 'consider' yerine güçlü bir seçenek sunar.",
+      "ieltsHow": "Reading'de hukuk ve yönetim metinlerinde, Writing Task 2'de bir uygulamanın gerekli olup olmadığını değerlendirirken geçer.",
+      "usageNote": "Bir şeyi belirli bir biçimde kabul etmek veya resmî olarak değerlendirmek anlamında kullanılan resmî fiildir; en sık «deem something necessary/inappropriate» ve edilgen «be deemed...» yapısıyla geçer.",
+      "usageExamples": [
+        "deemed necessary by experts",
+        "deemed inappropriate for children",
+        "widely deemed a success"
+      ],
+      "synonyms": [
+        {
+          "word": "regard as",
+          "tr": "olarak saymak, addetmek"
+        },
+        {
+          "word": "consider",
+          "tr": "olarak kabul etmek"
+        },
+        {
+          "word": "judge",
+          "tr": "yargılamak, değerlendirmek"
+        },
+        {
+          "word": "reckon",
+          "tr": "saymak, addetmek"
+        },
+        {
+          "word": "view as",
+          "tr": "olarak görmek"
+        }
+      ],
+      "caution": "«Deem» bir yargıya veya karara resmiyet ve tarafsızlık kazandıran bir fiildir; «consider» daha nötr ve genel bir değerlendirmeyi anlatır, «regard as» ise bir şey hakkındaki kişisel ya da toplumsal algıyı vurgular. Mahkeme, kurul veya resmî rapor gibi bir makamın kararını aktarırken «deem» tercih edilmelidir.",
+      "ieltsExample": "The committee deemed the new safety regulations inadequate and called for a complete review of the inspection system."
+    },
+    {
+      "id": "bully",
+      "word": "bully",
+      "pos": "İSİM",
+      "trMeaning": "zorba, kabadayı, zorbalık eden kimse",
+      "trExplanation": "Başkalarını korkutup tehdit ederek onlara istemedikleri şeyleri yaptıran kişidir.",
+      "enDefinition": "a person who repeatedly frightens or hurts someone weaker and forces them to do things",
+      "example": {
+        "en": "The school introduced a new programme to help pupils who are being targeted by a bully.",
+        "tr": "Okul, bir zorbanın hedefi olan öğrencilere yardım etmek için yeni bir program başlattı.",
+        "highlight": "bully"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Okul ve gençlik sorunlarını anlatırken kullanılan yaygın bir kelime olup günlük konuşmada akıcılık sağlar.",
+      "ieltsHow": "Speaking Part 1'de okul hayatı sorularında, Speaking Part 2'de bir okul anısı anlatırken ve Writing Task 2'de okullarda şiddet konusunu yazarken geçer.",
+      "usageNote": "Başkalarını tekrar tekrar korkutan, tehdit eden ya da inciten kişiyi anlatan isimdir; «a bully at school», «be targeted by a bully» ve «workplace bully» kalıplarıyla geçer, fiil olarak da kullanılabilir.",
+      "usageExamples": [
+        "a bully at school",
+        "confront the workplace bully",
+        "stand up to a bully"
+      ],
+      "synonyms": [
+        {
+          "word": "tormentor",
+          "tr": "eziyet eden kimse"
+        },
+        {
+          "word": "oppressor",
+          "tr": "baskıcı, zorba"
+        },
+        {
+          "word": "tyrant",
+          "tr": "despot, zorba"
+        },
+        {
+          "word": "harasser",
+          "tr": "taciz eden kimse"
+        }
+      ],
+      "caution": "«Bully» özellikle okul, iş yeri veya mahalle gibi gündelik ortamlarda güçlü olanın zayıfı tekrar tekrar korkutup incitmesini anlatır; «tyrant» despotik bir yöneticiyi, «harasser» ise yasal anlamda tacizde bulunan kişiyi ifade eder. Okul ve gençlik sorunlarından söz ederken «bully» en doğal ve anlaşılır terimdir.",
+      "ieltsExample": "Schools should take reports of bullying seriously, because a bully can cause lasting psychological damage to victims."
+    }
+  ]
+}

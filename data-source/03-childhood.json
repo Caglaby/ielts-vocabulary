@@ -1,0 +1,2422 @@
+{
+  "lesson": 3,
+  "id": "childhood",
+  "title": "Childhood",
+  "description": "Vocabulary about family relationships, growing up and the stages of early life.",
+  "words": [
+    {
+      "id": "adolescence",
+      "word": "adolescence",
+      "pos": "İSİM",
+      "trMeaning": "ergenlik, ergenlik dönemi",
+      "trExplanation": "Bir kişinin yetişkinliğe doğru geliştiği yaşam dönemidir.",
+      "enDefinition": "the stage of life when a young person is growing into an adult",
+      "example": {
+        "en": "Many teenagers struggle with confidence during adolescence.",
+        "tr": "Birçok genç, ergenlik döneminde özgüven sorunu yaşar.",
+        "highlight": "adolescence"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Yaşam evrelerini anlatırken psikolojik gelişimi akademik bir dille ifade etmeyi sağlar.",
+      "ieltsHow": "Speaking Part 2'de bir dönemi anlatırken ve Writing Task 2'de gençlik sorunları üzerine yazarken kullanılır.",
+      "usageNote": "Çocuklukla yetişkinlik arasındaki ergenlik dönemini anlatan resmî ve akademik bir isimdir; psikoloji, eğitim ve gençlik sorunları yazılarında kullanılır. Genellikle «during/in adolescence» ve «early adolescence» kalıplarıyla gelir.",
+      "usageExamples": [
+        "during adolescence",
+        "early adolescence",
+        "the challenges of adolescence"
+      ],
+      "synonyms": [
+        {
+          "word": "teenage years",
+          "tr": "ergenlik yılları"
+        },
+        {
+          "word": "youth",
+          "tr": "gençlik, gençlik dönemi"
+        },
+        {
+          "word": "puberty",
+          "tr": "ergenliğe giriş, buluğ"
+        },
+        {
+          "word": "teens",
+          "tr": "ergenlik çağı, 13-19 yaş"
+        },
+        {
+          "word": "growing up",
+          "tr": "büyüme, yetişme süreci"
+        }
+      ],
+      "caution": "«Adolescence» çocukluktan yetişkinliğe geçişteki gelişim dönemini, özellikle psikolojik ve sosyal değişimi anlatan akademik bir terimdir. «Puberty» ise yalnızca bedensel ergenliğe giriş ve hormonal değişim dönemini belirtir, daha dardır. «Teens» ve «teenage years» yaş aralığına gönderme yapan daha gündelik ifadelerdir; «youth» gençlik dönemini ya da gençleri genel olarak kapsar. Gelişim psikolojisi ve gençlik sorunlarını akademik dille tartışırken «adolescence» en isabetli kelimedir.",
+      "ieltsExample": "During adolescence, young people often seek greater independence from their parents while still needing guidance."
+    },
+    {
+      "id": "adulthood",
+      "word": "adulthood",
+      "pos": "İSİM",
+      "trMeaning": "yetişkinlik, yetişkinlik dönemi",
+      "trExplanation": "Bir kişinin yetişkin olduğu yaşam dönemidir.",
+      "enDefinition": "the period of life when someone is fully grown and mature",
+      "example": {
+        "en": "She moved to a new city at the start of adulthood.",
+        "tr": "Yetişkinliğin başında yeni bir şehre taşındı.",
+        "highlight": "adulthood"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Çocukluktan yetişkinliğe geçişi anlatırken dönemler arasında net karşılaştırma yapmayı sağlar.",
+      "ieltsHow": "Speaking Part 2'de bir dönüm noktasını anlatırken ve Writing'de sorumluluk temalı yazılarda kullanılır.",
+      "usageNote": "Bir kişinin tam olgunluğa eriştiği yetişkinlik dönemini anlatan bir isimdir; çocukluk ve ergenlikle karşılaştırma yaparken ya da yaşam dönüm noktalarından söz ederken kullanılır. «In adulthood», «early adulthood», «make the transition to adulthood» ve «reach adulthood» kalıplarıyla gelir.",
+      "usageExamples": [
+        "in early adulthood",
+        "reach adulthood",
+        "the transition to adulthood"
+      ],
+      "synonyms": [
+        {
+          "word": "maturity",
+          "tr": "olgunluk, erginlik"
+        },
+        {
+          "word": "adult life",
+          "tr": "yetişkin yaşamı"
+        },
+        {
+          "word": "full age",
+          "tr": "reşitlik, erginlik yaşı"
+        },
+        {
+          "word": "manhood",
+          "tr": "erkeklik çağı, yetişkinlik"
+        },
+        {
+          "word": "womanhood",
+          "tr": "kadınlık çağı, yetişkinlik"
+        }
+      ],
+      "caution": "«Adulthood» yaşamın yetişkinlik evresini anlatan nötr bir terimdir; «maturity» ise daha çok duygusal ve zihinsel olgunluğu belirtir ve yaşla sınırlı değildir. «Adult life» yetişkin olarak sürdürülen günlük yaşamı ve sorumlulukları vurgular. «Manhood» ve «womanhood» cinsiyete özgü yetişkinlik dönemlerini anlatır, genel bir ifade için uygun değildir. Çocukluktan yetişkinliğe geçişten ya da bir yaşam evresinden söz ederken «adulthood» en doğru terimdir.",
+      "ieltsExample": "Many young adults delay entering full adulthood because of high housing costs and student debt."
+    },
+    {
+      "id": "bond",
+      "word": "bond",
+      "pos": "İSİM",
+      "trMeaning": "bağ, yakın ilişki",
+      "trExplanation": "İki ya da daha fazla kişiyi birbirine bağlayan yakın ilişkidir.",
+      "enDefinition": "a strong close connection that links two or more people",
+      "example": {
+        "en": "Playing together every day created a strong bond between the cousins.",
+        "tr": "Her gün birlikte oynamak, kuzenler arasında güçlü bir bağ oluşturdu.",
+        "highlight": "bond"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Aile ve dostluk ilişkilerini anlatırken duygusal bağları güçlü bir kelimeyle ifade etmeyi sağlar.",
+      "ieltsHow": "Speaking Part 2'de yakın bir aile üyesini anlatırken ve Writing'de aile bağlarının önemi üzerine yazarken kullanılır.",
+      "usageNote": "İki ya da daha fazla kişiyi birbirine bağlayan güçlü, duygusal bağı anlatan bir isimdir; aile ve dostluk ilişkilerini anlatırken kullanılır. «A strong/close bond», «form/build a bond» ve «the bond between X and Y» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a strong bond",
+        "form a close bond",
+        "the bond between parents and children"
+      ],
+      "synonyms": [
+        {
+          "word": "connection",
+          "tr": "bağlantı, bağ"
+        },
+        {
+          "word": "attachment",
+          "tr": "bağlılık, bağlanma"
+        },
+        {
+          "word": "tie",
+          "tr": "bağ, ilişki"
+        },
+        {
+          "word": "relationship",
+          "tr": "ilişki"
+        },
+        {
+          "word": "affinity",
+          "tr": "yakınlık, çekim"
+        }
+      ],
+      "caution": "«Bond» kişiler arasındaki derin, duygusal ve genellikle kalıcı bağı anlatır; «connection» daha genel bir bağlantıyı belirtir ve duygusal derinlik içermeyebilir. «Attachment» psikolojide bir kişiye ya da nesneye bağlanma durumunu anlatır ve daha tekniktir; «tie» ise daha çok aidiyet ve sadakat bağlarını, çoğunlukla «ties» biçiminde ifade eder. Aile üyeleri ya da yakın arkadaşlar arasındaki sıcak ve güçlü duygusal bağı vurgularken «bond» en isabetli kelimedir.",
+      "ieltsExample": "Sharing meals together every evening helped create a strong bond among the family members."
+    },
+    {
+      "id": "brotherhood",
+      "word": "brotherhood",
+      "pos": "İSİM",
+      "trMeaning": "kardeşlik, dostluk",
+      "trExplanation": "İnsanlar arasındaki dostluk ve sadakat duygusudur.",
+      "enDefinition": "friendship, loyalty and a sense of unity among people",
+      "example": {
+        "en": "The soldiers spoke proudly of the brotherhood they shared.",
+        "tr": "Askerler paylaştıkları kardeşlik bağından gururla söz etti.",
+        "highlight": "brotherhood"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Grup dayanışması ve sadakat gibi soyut kavramları anlatmayı kolaylaştırır.",
+      "ieltsHow": "Speaking Part 2'de güçlü bir grup deneyimini anlatırken ve Reading'de topluluk metinlerinde geçer.",
+      "usageNote": "İnsanlar arasındaki dayanışma, sadakat ve kardeşçe birlik duygusunu anlatan soyut bir isimdir; tarihî, edebî ya da topluluk anlatılarında geçer. Genellikle «a sense of brotherhood» ve «the brotherhood of» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a sense of brotherhood",
+        "the spirit of brotherhood",
+        "the brotherhood of soldiers"
+      ],
+      "synonyms": [
+        {
+          "word": "camaraderie",
+          "tr": "yoldaşlık, arkadaşlık"
+        },
+        {
+          "word": "fellowship",
+          "tr": "dostluk, birlik"
+        },
+        {
+          "word": "comradeship",
+          "tr": "yoldaşlık, silah arkadaşlığı"
+        },
+        {
+          "word": "fraternity",
+          "tr": "kardeşlik, birlik"
+        },
+        {
+          "word": "solidarity",
+          "tr": "dayanışma"
+        }
+      ],
+      "caution": "«Brotherhood» birlikte zorluk yaşayan ya da ortak bir amacı paylaşan insanlar arasındaki kardeşçe bağ ve dayanışmayı anlatır; genellikle erkek grupları ya da manevi bir birlik çağrışımı taşır. «Camaraderie» ve «comradeship» daha çok günlük arkadaşlık ve yoldaşlık havasını belirtir; «solidarity» ise ortak bir hak ya da amaç için dayanışmayı vurgular. «Brotherhood» daha kapsamlı, duygusal ve bazen törensel bir tondadır; askerler, inanç grupları ya da halklar arasındaki birliği anlatırken bu kelime daha etkileyicidir.",
+      "ieltsExample": "The soldiers described a deep sense of brotherhood forged during their months of shared hardship."
+    },
+    {
+      "id": "character",
+      "word": "character",
+      "pos": "İSİM",
+      "trMeaning": "karakter, kişilik özelliği",
+      "trExplanation": "Bir kişiyi ya da yeri diğerlerinden ayıran nitelikler bütünüdür.",
+      "enDefinition": "the mix of qualities that makes a person or place different from others",
+      "example": {
+        "en": "Experiences in childhood shape a person's character.",
+        "tr": "Çocukluk dönemindeki deneyimler bir kişinin karakterini şekillendirir.",
+        "highlight": "character"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kişilik ve gelişim tartışmalarında temel bir akademik kavram olarak işe yarar.",
+      "ieltsHow": "Writing Task 2'de doğa mı yetiştirme mi tartışmasında ve Speaking Part 3'te kişilik sorularında kullanılır.",
+      "usageNote": "Bir kişiyi ya da yeri diğerlerinden ayıran ahlaki ve kişisel niteliklerin bütününü anlatan bir isimdir; karakter gelişimi ve kişilik tartışmalarında kullanılır. «Shape/build a person's character» ve «strength of character» kalıplarıyla sık geçer.",
+      "usageExamples": [
+        "shape a child's character",
+        "strength of character",
+        "a person of good character"
+      ],
+      "synonyms": [
+        {
+          "word": "personality",
+          "tr": "kişilik, şahsiyet"
+        },
+        {
+          "word": "nature",
+          "tr": "mizaç, doğa"
+        },
+        {
+          "word": "disposition",
+          "tr": "huy, eğilim"
+        },
+        {
+          "word": "temperament",
+          "tr": "mizaç, yaradılış"
+        },
+        {
+          "word": "moral fibre",
+          "tr": "ahlaki sağlamlık"
+        }
+      ],
+      "caution": "«Character» bir kişinin özellikle ahlaki yönünü, ilkelerini ve irade gücünü de kapsayan bütünsel nitelikleri anlatır; «personality» ise daha çok kişinin sosyal davranış biçimi, dışa dönüklüğü ya da mizacıdır ve ahlaki bir yargı içermez. «Nature» doğuştan gelen yapıyı, «temperament» ise kalıcı duygusal mizacı belirtir. Bir kişinin dürüstlük, cesaret ve sorumluluk gibi ahlaki niteliklerinden söz ederken «character», gözlemlenebilir davranış ve sosyal tarzı anlatırken «personality» daha doğrudur.",
+      "ieltsExample": "Adversity often reveals a person's true character more clearly than success does."
+    },
+    {
+      "id": "childhood",
+      "word": "childhood",
+      "pos": "İSİM",
+      "trMeaning": "çocukluk, çocukluk dönemi",
+      "trExplanation": "Bir kişinin çocuk olduğu dönemdir.",
+      "enDefinition": "the period of time when someone is a child",
+      "example": {
+        "en": "I spent my childhood in a small village near the coast.",
+        "tr": "Çocukluğumu kıyıya yakın küçük bir köyde geçirdim.",
+        "highlight": "childhood"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Anılardan ve geçmişten söz ederken en sık ihtiyaç duyulan konu kelimesidir.",
+      "ieltsHow": "Speaking Part 1'de memleketinizi anlatırken ve Part 2'de bir çocukluk anını aktarırken kullanılır.",
+      "usageNote": "Bir kişinin çocuk olduğu dönemi ve bu dönemin anılarını anlatan temel bir isimdir; Speaking'de geçmişten söz ederken ve eğitim/aile yazılarında kullanılır. «In childhood», «spend a childhood», «early childhood» ve «a happy childhood» kalıplarıyla gelir.",
+      "usageExamples": [
+        "spend a happy childhood",
+        "early childhood education",
+        "memories of childhood"
+      ],
+      "synonyms": [
+        {
+          "word": "early years",
+          "tr": "ilk yıllar, erken çocukluk"
+        },
+        {
+          "word": "youth",
+          "tr": "gençlik, ilk gençlik"
+        },
+        {
+          "word": "boyhood",
+          "tr": "erkek çocukluk dönemi"
+        },
+        {
+          "word": "girlhood",
+          "tr": "kız çocukluk dönemi"
+        },
+        {
+          "word": "infancy",
+          "tr": "bebeklik dönemi"
+        }
+      ],
+      "caution": "«Childhood» doğumdan ergenliğe kadar olan çocukluk döneminin tamamını anlatır; «infancy» yalnızca bebeklik ve yeni yürümeye başlama dönemidir, çok daha kısadır. «Youth» gençliği, yani ergenlik ve ilk yetişkinlik yıllarını da kapsayabilir. «Boyhood» ve «girlhood» cinsiyete özgüdür. Anılardan, yetiştirilme biçiminden ya da çocuk gelişiminden genel olarak söz ederken «childhood» en kapsamlı ve doğal kelimedir.",
+      "ieltsExample": "A childhood filled with reading and outdoor play can strongly influence later academic success."
+    },
+    {
+      "id": "conflict",
+      "word": "conflict",
+      "pos": "İSİM",
+      "trMeaning": "çatışma, anlaşmazlık",
+      "trExplanation": "Karşıt görüşler ya da ihtiyaçlar arasındaki etkin anlaşmazlıktır.",
+      "enDefinition": "a serious disagreement between people with opposing views or needs",
+      "example": {
+        "en": "Parents can help children solve conflict without shouting.",
+        "tr": "Ebeveynler, çocukların anlaşmazlığı bağırmadan çözmelerine yardımcı olabilir.",
+        "highlight": "conflict"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Anlaşmazlık ve çözüm temalarını tartışırken üst düzey, resmî bir kelime sunar.",
+      "ieltsHow": "Writing Task 2'de aile içi ya da toplumsal anlaşmazlıklar üzerine yazarken ve Speaking Part 3'te ilişkiler konuşulurken kullanılır.",
+      "usageNote": "İnsanlar arasındaki ciddi görüş ayrılığını, anlaşmazlığı ya da çatışmayı anlatan resmî bir isimdir; aile ilişkileri, savaş ve toplumsal sorunlar yazılarında kullanılır. «Resolve/settle a conflict», «conflict between X and Y» ve «conflict resolution» kalıplarıyla gelir.",
+      "usageExamples": [
+        "resolve a conflict",
+        "conflict between siblings",
+        "conflict resolution skills"
+      ],
+      "synonyms": [
+        {
+          "word": "dispute",
+          "tr": "anlaşmazlık, ihtilaf"
+        },
+        {
+          "word": "disagreement",
+          "tr": "görüş ayrılığı"
+        },
+        {
+          "word": "clash",
+          "tr": "çatışma, çekişme"
+        },
+        {
+          "word": "discord",
+          "tr": "uyuşmazlık, nifak"
+        },
+        {
+          "word": "friction",
+          "tr": "sürtüşme, gerginlik"
+        }
+      ],
+      "caution": "«Conflict» taraflar arasındaki ciddi ve genellikle uzun süreli anlaşmazlığı ya da çatışmayı anlatır; «disagreement» daha hafif ve fikir düzeyinde kalan bir görüş ayrılığıdır. «Dispute» özellikle hukukî ya da resmî bir anlaşmazlığı belirtir; «friction» ise kişiler arasındaki gerginlik ve sürtüşmeyi vurgular. «Clash» daha ani ve sert bir karşı karşıya gelmeyi çağrıştırır. Ciddi bir anlaşmazlığı çözmekten ya da silahlı çatışmadan söz ederken «conflict» daha kapsamlı ve resmîdir.",
+      "ieltsExample": "Open communication within families can prevent minor disagreements from developing into serious conflict."
+    },
+    {
+      "id": "fatherhood",
+      "word": "fatherhood",
+      "pos": "İSİM",
+      "trMeaning": "babalık, baba olma",
+      "trExplanation": "Baba olma durumu ya da baba olunan dönemdir.",
+      "enDefinition": "the state or period of being a father",
+      "example": {
+        "en": "He says fatherhood has changed his priorities completely.",
+        "tr": "Babalığın önceliklerini tamamen değiştirdiğini söylüyor.",
+        "highlight": "fatherhood"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Aile rollerini ve ebeveynliğin yaşam üzerindeki etkisini anlatmayı sağlar.",
+      "ieltsHow": "Speaking Part 2'de hayatınızı değiştiren bir olayı anlatırken ve Reading'de aile temalı metinlerde geçer.",
+      "usageNote": "Baba olma durumunu ve baba olarak geçirilen dönemi anlatan bir isimdir; aile rolleri ve ebeveynlik deneyimleri anlatılırken kullanılır. «The joys/challenges of fatherhood» ve «prepare for fatherhood» kalıplarıyla gelir; anne karşılığı «motherhood»dur.",
+      "usageExamples": [
+        "the challenges of fatherhood",
+        "prepare for fatherhood",
+        "the joys of fatherhood"
+      ],
+      "synonyms": [
+        {
+          "word": "paternity",
+          "tr": "babalık, soydan babalık"
+        },
+        {
+          "word": "parenthood",
+          "tr": "ebeveynlik"
+        },
+        {
+          "word": "fathering",
+          "tr": "babalık etme"
+        },
+        {
+          "word": "being a father",
+          "tr": "baba olma"
+        },
+        {
+          "word": "father role",
+          "tr": "baba rolü"
+        }
+      ],
+      "caution": "«Fatherhood» baba olma durumunu ve baba olarak yaşanan dönemi anlatır; «paternity» ise daha çok hukukî bağlamda babalığın soybağı yönünü belirtir («paternity leave» gibi) ve duygusal-yaşamsal deneyimi vurgulamaz. «Parenthood» hem anne hem babalığı kapsar; «fathering» ise babalık etme eylem ve pratiğine odaklanır. Baba olmanın kişisel ve duygusal dönüşümünü anlatırken «fatherhood» en doğal terimdir.",
+      "ieltsExample": "Modern fatherhood involves far more hands-on childcare than it did in previous generations."
+    },
+    {
+      "id": "instinct",
+      "word": "instinct",
+      "pos": "İSİM",
+      "trMeaning": "içgüdü, doğal dürtü",
+      "trExplanation": "İnsanların ya da hayvanların düşünmeden ve öğrenmeden doğal olarak tepki verme biçimidir.",
+      "enDefinition": "a natural way of behaving or reacting without needing to learn or think",
+      "example": {
+        "en": "Her instinct told her the child was in danger.",
+        "tr": "İçgüdüsü ona çocuğun tehlikede olduğunu söyledi.",
+        "highlight": "instinct"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Doğuştan gelen davranışları açıklarken doğa ve yetiştirme tartışmalarında güçlü bir kavram sunar.",
+      "ieltsHow": "Reading'de psikoloji ve biyoloji metinlerinde ve Speaking Part 3'te insan davranışı sorularında geçer.",
+      "usageNote": "İnsanların ya da hayvanların düşünmeden, öğrenmeden doğal olarak gösterdiği tepki ve eğilimi anlatan bir isimdir; biyoloji, psikoloji ve doğa-yetiştirme tartışmalarında kullanılır. «Natural instinct», «trust/follow one's instincts» ve «by instinct» kalıplarıyla gelir.",
+      "usageExamples": [
+        "natural instinct",
+        "trust your instincts",
+        "survival instinct"
+      ],
+      "synonyms": [
+        {
+          "word": "intuition",
+          "tr": "sezgi, içe doğuş"
+        },
+        {
+          "word": "impulse",
+          "tr": "dürtü, itki"
+        },
+        {
+          "word": "gut feeling",
+          "tr": "içten gelen his"
+        },
+        {
+          "word": "reflexive tendency",
+          "tr": "refleks eğilimi"
+        },
+        {
+          "word": "innate drive",
+          "tr": "doğuştan gelen dürtü"
+        }
+      ],
+      "caution": "«Instinct» doğuştan gelen, öğrenilmemiş ve genellikle türün tamamında görülen doğal davranış eğilimidir; «intuition» ise deneyim ve bilinçaltı öğrenmelerden beslenen sezgisel kavrayıştır, doğuştan olmak zorunda değildir. «Impulse» ani ve çoğu zaman kontrolsüz bir dürtüdür, olumsuz bir ton taşıyabilir. «Gut feeling» gündelik konuşmada sezgiyi anlatır. Biyolojik ve doğuştan gelen davranışları bilimsel dille açıklarken «instinct» en isabetli terimdir.",
+      "ieltsExample": "Some psychologists argue that the instinct to imitate others plays a key role in language learning."
+    },
+    {
+      "id": "interaction",
+      "word": "interaction",
+      "pos": "İSİM",
+      "trMeaning": "etkileşim, iletişim",
+      "trExplanation": "İki ya da daha fazla kişinin veya şeyin birbiriyle iletişim kurduğu durumdur.",
+      "enDefinition": "an occasion when people or things communicate with or respond to each other",
+      "example": {
+        "en": "Regular interaction with other children builds social skills.",
+        "tr": "Diğer çocuklarla düzenli etkileşim, sosyal becerileri geliştirir.",
+        "highlight": "interaction"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Sosyal gelişim ve iletişim temalarını akademik bir dille anlatmayı kolaylaştırır.",
+      "ieltsHow": "Writing Task 2'de sosyalleşme ve teknoloji üzerine yazarken, Speaking Part 3'te iletişim sorularında kullanılır.",
+      "usageNote": "İki ya da daha fazla kişi veya şeyin birbirini etkilediği iletişim ve karşılıklı ilişki durumunu anlatan resmî bir isimdir; sosyal gelişim, eğitim ve teknoloji yazılarında kullanılır. «Social interaction», «interaction with/between» ve «face-to-face interaction» kalıplarıyla gelir.",
+      "usageExamples": [
+        "social interaction",
+        "interaction with peers",
+        "face-to-face interaction"
+      ],
+      "synonyms": [
+        {
+          "word": "communication",
+          "tr": "iletişim"
+        },
+        {
+          "word": "contact",
+          "tr": "temas, irtibat"
+        },
+        {
+          "word": "interplay",
+          "tr": "karşılıklı etkileşim"
+        },
+        {
+          "word": "engagement",
+          "tr": "etkileşim, katılım"
+        },
+        {
+          "word": "exchange",
+          "tr": "karşılıklı alışveriş"
+        }
+      ],
+      "caution": "«Interaction» kişilerin ya da şeylerin karşılıklı olarak birbirini etkilemesini ve birbirine tepki vermesini anlatır; «communication» daha çok bilgi, düşünce ya da duygu aktarımına odaklanır. «Contact» sürekli bir ilişki değil, kısa süreli temas ya da bağlantıyı belirtir. «Interplay» ise genellikle soyut etkenlerin karşılıklı etkisini anlatır. Çocukların akranlarıyla oynayarak sosyalleşmesini anlatırken «interaction» en kapsamlı ve doğru kelimedir.",
+      "ieltsExample": "Children need regular interaction with their peers to develop empathy and communication skills."
+    },
+    {
+      "id": "motherhood",
+      "word": "motherhood",
+      "pos": "İSİM",
+      "trMeaning": "annelik, anne olma",
+      "trExplanation": "Anne olma ya da anne olunan dönemdir.",
+      "enDefinition": "the period or condition of being a mother and raising a child",
+      "example": {
+        "en": "Many women say motherhood is both joyful and exhausting.",
+        "tr": "Birçok kadın anneliğin hem sevinçli hem de yorucu olduğunu söyler.",
+        "highlight": "motherhood"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Ebeveynliğin zorluklarını ve ödüllerini dengeli biçimde anlatmayı sağlar.",
+      "ieltsHow": "Speaking Part 2'de bir aile deneyimini anlatırken ve Writing'de ebeveynlik rolleri tartışılırken kullanılır.",
+      "usageNote": "Anne olma durumunu ve annelik dönemini anlatan bir isimdir; ebeveynlik zorlukları, kariyer dengesi ve aile rolleri tartışmalarında kullanılır. «The joys/challenges of motherhood», «enter motherhood» ve «combine motherhood and work» kalıplarıyla gelir.",
+      "usageExamples": [
+        "the challenges of motherhood",
+        "prepare for motherhood",
+        "combine motherhood and work"
+      ],
+      "synonyms": [
+        {
+          "word": "maternity",
+          "tr": "annelik, analık"
+        },
+        {
+          "word": "parenthood",
+          "tr": "ebeveynlik"
+        },
+        {
+          "word": "mothering",
+          "tr": "annelik etme, çocuk büyütme"
+        },
+        {
+          "word": "being a mother",
+          "tr": "anne olma"
+        },
+        {
+          "word": "maternal role",
+          "tr": "annelik rolü"
+        }
+      ],
+      "caution": "«Motherhood» anne olma durumunu ve bu rolün kişisel deneyimini anlatır; «maternity» ise daha çok hukukî ve tıbbî bağlamda anneliğe ilişkin durumları belirtir («maternity leave»). «Parenthood» her iki ebeveyni kapsar, cinsiyet belirtmez; «mothering» ise annelik etme pratiğine ve bakım emeğine vurgu yapar. Anneliğin sevinçleri, zorlukları ve kimlik üzerindeki etkisi gibi deneyimlerden söz ederken «motherhood» en doğal terimdir.",
+      "ieltsExample": "Many women struggle to balance the demands of motherhood with their professional ambitions."
+    },
+    {
+      "id": "nature",
+      "word": "nature",
+      "pos": "İSİM",
+      "trMeaning": "yapı, öz, nitelik",
+      "trExplanation": "Bir şeyin türü ya da temel özelliğidir.",
+      "enDefinition": "the basic character or main quality of something",
+      "example": {
+        "en": "It is in a child's nature to ask endless questions.",
+        "tr": "Sonsuz sorular sormak bir çocuğun doğasında vardır.",
+        "highlight": "nature"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir olgunun temel niteliğini açıklarken soyut anlamda kullanılan önemli bir kelimedir.",
+      "ieltsHow": "Reading'de akademik metinlerde ve Writing Task 2'de bir konunun doğasını tartışırken geçer.",
+      "usageNote": "Bir kişinin ya da şeyin doğuştan gelen temel karakterini, özünü anlatan soyut bir isimdir; ayrıca doğa/çevre anlamına da gelir ve bağlamdan ayırt edilmesi gerekir. «It is in someone's nature to», «human nature» ve «the nature of something» kalıplarıyla gelir.",
+      "usageExamples": [
+        "human nature",
+        "it is in a child's nature",
+        "the nature of the problem"
+      ],
+      "synonyms": [
+        {
+          "word": "essence",
+          "tr": "öz, esas"
+        },
+        {
+          "word": "character",
+          "tr": "karakter, nitelik"
+        },
+        {
+          "word": "disposition",
+          "tr": "huy, eğilim"
+        },
+        {
+          "word": "makeup",
+          "tr": "yapı, bileşim"
+        },
+        {
+          "word": "fundamental quality",
+          "tr": "temel nitelik"
+        }
+      ],
+      "caution": "Bu anlamıyla «nature» bir şeyin doğuştan gelen ya da temel karakterini belirtir; «essence» ise bir şeyi o şey yapan özü, en saf niteliği vurgular ve daha felsefîdir. «Character» bir kişinin ahlaki niteliklerini ya da bir şeyin ayırt edici özelliğini anlatır. «Disposition» daha çok kişinin kalıcı huy ve eğilimini belirtir. «Nature» ayrıca orman, deniz gibi doğal dünya anlamına gelir; bu yüzden «the nature of X» kalıbında kullanıldığında X'in temel niteliği anlamına geldiğini bağlamdan çıkarmak gerekir.",
+      "ieltsExample": "The nature of modern work has changed dramatically because of artificial intelligence and automation."
+    },
+    {
+      "id": "resemblance",
+      "word": "resemblance",
+      "pos": "İSİM",
+      "trMeaning": "benzerlik, benzeyiş",
+      "trExplanation": "İki ya da daha fazla şeyin birbirine benzeme biçimidir.",
+      "enDefinition": "a way in which two or more people or things look or seem alike",
+      "example": {
+        "en": "There is a clear resemblance between the sisters.",
+        "tr": "Kız kardeşler arasında açık bir benzerlik var.",
+        "highlight": "resemblance"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Fiziksel ya da karakter benzerliklerini anlatırken 'look like'dan daha etkili bir isim sunar.",
+      "ieltsHow": "Speaking Part 2'de bir aile üyesini anlatırken ve Listening'de betimleme sorularında geçer.",
+      "usageNote": "İki ya da daha fazla kişi veya şeyin birbirine benzeme biçimini anlatan resmî bir isimdir; fiziksel ya da karakter benzerliğini betimlerken kullanılır. «A resemblance between/to», «bear a resemblance to» ve «a strong resemblance» kalıplarıyla gelir.",
+      "usageExamples": [
+        "bear a resemblance to",
+        "a strong resemblance",
+        "physical resemblance"
+      ],
+      "synonyms": [
+        {
+          "word": "similarity",
+          "tr": "benzerlik"
+        },
+        {
+          "word": "likeness",
+          "tr": "benzerlik, suret"
+        },
+        {
+          "word": "affinity",
+          "tr": "yakınlık, benzerlik"
+        },
+        {
+          "word": "parallel",
+          "tr": "paralellik, benzerlik"
+        },
+        {
+          "word": "kinship",
+          "tr": "hısımlık, yakın benzerlik"
+        }
+      ],
+      "caution": "«Resemblance» özellikle görünüş, yüz hatları ya da karakter bakımından iki şeyin birbirine benzemesini anlatır; «similarity» daha genel bir benzerlik terimidir ve her konuda kullanılabilir. «Likeness» bir kişinin görünüşüne ya da portresine benzerliği de kapsar. «Affinity» ise daha çok doğal bir yakınlık ve çekim hissini belirtir. İnsanların, özellikle akrabaların birbirine fiziksel ya da karakter olarak benzediğini vurgularken «resemblance» en isabetli ve doğal terimdir.",
+      "ieltsExample": "Although the two brothers look different, there is a clear resemblance in their voices and gestures."
+    },
+    {
+      "id": "rivalry",
+      "word": "rivalry",
+      "pos": "İSİM",
+      "trMeaning": "rekabet, çekişme",
+      "trExplanation": "İnsanların ya da kurumların aynı şey için birbiriyle yarıştığı durumdur.",
+      "enDefinition": "a situation where people or groups compete for the same goal or prize",
+      "example": {
+        "en": "Fierce rivalry between the two schools continues every year.",
+        "tr": "İki okul arasındaki çekişmeli rekabet her yıl devam ediyor.",
+        "highlight": "rivalry"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Rekabet ilişkilerini ve nedenlerini tartışırken kullanışlı, ileri düzey bir kelimedir.",
+      "ieltsHow": "Reading'de spor ve iş dünyası metinlerinde ve Speaking Part 3'te rekabet sorularında geçer.",
+      "usageNote": "İnsanların ya da grupların aynı amaç, ödül ya da üstünlük için birbiriyle yarıştığı çekişmeli ilişkiyi anlatan bir isimdir; spor, okul ve iş dünyası metinlerinde geçer. «Fierce/intense rivalry», «rivalry between/with» ve «sibling rivalry» kalıplarıyla gelir.",
+      "usageExamples": [
+        "fierce rivalry",
+        "rivalry between two teams",
+        "intense sibling rivalry"
+      ],
+      "synonyms": [
+        {
+          "word": "competition",
+          "tr": "rekabet, yarışma"
+        },
+        {
+          "word": "contest",
+          "tr": "yarışma, rekabet"
+        },
+        {
+          "word": "clash",
+          "tr": "çekişme, çatışma"
+        },
+        {
+          "word": "antagonism",
+          "tr": "düşmanlık, karşıtlık"
+        },
+        {
+          "word": "contention",
+          "tr": "çekişme, tartışma"
+        }
+      ],
+      "caution": "«Rivalry» iki taraf arasındaki uzun süreli, kişisel ya da duygusal yönü olan çekişmeyi anlatır; «competition» ise daha nötr ve genel bir rekabet terimidir, pazar ekonomisinde de kullanılır. «Contest» genellikle belirli kuralları olan bir yarışmayı belirtir. «Antagonism» açık bir düşmanlık ve karşıtlık duygusudur, «rivalry» değil. İki okul, takım ya da kardeş arasındaki süregelen ve tutkulu çekişmeyi anlatırken «rivalry» daha renkli ve isabetlidir.",
+      "ieltsExample": "The intense rivalry between the two local football clubs divides the town into opposing camps."
+    },
+    {
+      "id": "sibling",
+      "word": "sibling",
+      "pos": "İSİM",
+      "trMeaning": "kardeş, aynı anne babanın çocuğu",
+      "trExplanation": "Aynı anne babadan olan erkek ya da kız kardeştir.",
+      "enDefinition": "a brother or sister sharing at least one parent with you",
+      "example": {
+        "en": "My younger sibling always borrowed my clothes.",
+        "tr": "Küçük kardeşim her zaman kıyafetlerimi ödünç alırdı.",
+        "highlight": "sibling"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kardeşlerden söz ederken cinsiyet belirtmeyen, akademik ve doğal bir kelime sunar.",
+      "ieltsHow": "Speaking'de ailenizi anlatırken ve Listening'de aile yapısıyla ilgili konuşmalarda geçer.",
+      "usageNote": "Aynı anne babadan ya da en az bir ortak ebeveynden olan kız ya da erkek kardeşi anlatan, cinsiyet belirtmeyen resmî bir isimdir; aile yapısı ve psikoloji metinlerinde kullanılır. «A younger/older sibling», «siblings» ve «sibling relationships» kalıplarıyla gelir.",
+      "usageExamples": [
+        "younger sibling",
+        "sibling relationships",
+        "three siblings"
+      ],
+      "synonyms": [
+        {
+          "word": "brother or sister",
+          "tr": "erkek ya da kız kardeş"
+        },
+        {
+          "word": "brother",
+          "tr": "erkek kardeş"
+        },
+        {
+          "word": "sister",
+          "tr": "kız kardeş"
+        },
+        {
+          "word": "relative",
+          "tr": "akraba"
+        },
+        {
+          "word": "kin",
+          "tr": "hısım, akraba"
+        }
+      ],
+      "caution": "«Sibling» kardeşlerin cinsiyetini belirtmeden ya da kardeş ilişkisinden genel olarak söz ederken kullanılan resmî ve nötr terimdir; «brother» ve «sister» ise cinsiyet belirtir ve gündelik anlatıda daha sıcaktır. «Relative» ve «kin» çok daha geniş bir akrabalık ağı anlamına gelir, yalnızca kardeşleri değil. Psikoloji, sosyoloji ve eğitim metinlerinde kardeş ilişkilerini genel olarak anlatırken «sibling» en uygun kelimedir; günlük sohbette «my brother» ya da «my sister» daha doğaldır.",
+      "ieltsExample": "Studies show that sibling relationships can shape social skills as strongly as friendships do."
+    },
+    {
+      "id": "temperament",
+      "word": "temperament",
+      "pos": "İSİM",
+      "trMeaning": "mizaç, huy",
+      "trExplanation": "Bir kişinin davranışlarını kalıcı olarak etkileyen doğal yapısıdır.",
+      "enDefinition": "a person's natural character, especially as it steadily shapes their behaviour",
+      "example": {
+        "en": "The twins look identical but have completely different temperaments.",
+        "tr": "İkizler birbirinin aynısı görünüyor ama mizaçları tamamen farklı.",
+        "highlight": "temperaments"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Kişilik ve davranış farklılıklarını betimlerken ileri düzey ve isabetli bir kelime kullanmayı sağlar.",
+      "ieltsHow": "Reading'de psikoloji metinlerinde ve Speaking Part 3'te kişilik ve doğuştan gelen özellikler tartışılırken kullanılır.",
+      "usageNote": "Bir kişinin davranışlarını ve duygusal tepkilerini kalıcı olarak etkileyen doğuştan gelen mizacını anlatan psikolojik bir isimdir. «A calm/quiet/sociable temperament», «have a temperament» ve «by temperament» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a calm temperament",
+        "an artistic temperament",
+        "different temperaments"
+      ],
+      "synonyms": [
+        {
+          "word": "disposition",
+          "tr": "mizaç, huy"
+        },
+        {
+          "word": "nature",
+          "tr": "doğa, yapı"
+        },
+        {
+          "word": "makeup",
+          "tr": "kişilik yapısı"
+        },
+        {
+          "word": "personality",
+          "tr": "kişilik"
+        },
+        {
+          "word": "character",
+          "tr": "karakter"
+        }
+      ],
+      "caution": "«Temperament» kişinin doğuştan gelen, kalıcı duygusal ve davranışsal yapısını, özellikle sakinlik, hareketlilik, sosyallik gibi eğilimlerini anlatır; «personality» ise deneyim ve çevreyle şekillenen daha geniş kişilik bütünüdür. «Character» ahlaki nitelikleri öne çıkarır; «mood» ise geçici bir ruh hâlidir ve «temperament» ile karıştırılmamalıdır. «Disposition» mizaca yakın olmakla birlikte daha çok belirli bir duruma yönelik eğilimi de belirtir. Doğuştan ve kalıcı davranış eğilimlerini vurgularken «temperament» en isabetli terimdir.",
+      "ieltsExample": "Even identical twins can have very different temperaments, which suggests that environment also matters."
+    },
+    {
+      "id": "ties",
+      "word": "ties",
+      "pos": "İSİM",
+      "trMeaning": "bağlar, ilişkiler",
+      "trExplanation": "İnsanların başkalarına ya da yerlere karşı derin bağlılık duygusudur.",
+      "enDefinition": "strong feelings of connection and loyalty to people or places",
+      "example": {
+        "en": "Even after moving abroad, she kept close ties with her hometown.",
+        "tr": "Yurt dışına taşındıktan sonra bile memleketiyle yakın bağlarını korudu.",
+        "highlight": "ties"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Kökler ve aidiyet duygusundan söz ederken güçlü ve doğal bir ifade sunar.",
+      "ieltsHow": "Speaking Part 2'de memleketinizi anlatırken ve Reading'de göç temalı metinlerde geçer.",
+      "usageNote": "İnsanların ailelerine, memleketlerine ya da kültürlerine duyduğu bağlılık ve aidiyet bağlarını anlatan, genellikle çoğul kullanılan bir isimdir; göç ve köken anlatılarında geçer. «Close/strong ties», «ties with/to» ve «family ties» kalıplarıyla gelir.",
+      "usageExamples": [
+        "close family ties",
+        "maintain ties with home",
+        "strong cultural ties"
+      ],
+      "synonyms": [
+        {
+          "word": "bonds",
+          "tr": "bağlar, duygusal bağlar"
+        },
+        {
+          "word": "connections",
+          "tr": "bağlantılar, ilişkiler"
+        },
+        {
+          "word": "links",
+          "tr": "bağlar, bağlantılar"
+        },
+        {
+          "word": "attachments",
+          "tr": "bağlılıklar"
+        },
+        {
+          "word": "allegiance",
+          "tr": "bağlılık, sadakat"
+        }
+      ],
+      "caution": "«Ties» bir kişiyi başka insanlara, yerlere ya da kurumlara bağlayan, aidiyet ve sadakat içeren bağları anlatır ve neredeyse her zaman çoğul kullanılır. «Bonds» daha duygusal ve sıcak bir bağ çağrışımı taşır; «connections» iş ya da tanışıklık ağı gibi daha geniş anlamlara gelebilir. «Links» daha nötr ve geneldir. Kökler, memleket ve aile aidiyeti gibi duygusal bağlılıkları vurgularken «ties» en doğal terimdir.",
+      "ieltsExample": "Many migrants maintain strong ties with their homeland by celebrating traditional festivals and speaking their native language."
+    },
+    {
+      "id": "upbringing",
+      "word": "upbringing",
+      "pos": "İSİM",
+      "trMeaning": "yetiştirilme, terbiye",
+      "trExplanation": "Bir kişinin çocukken nasıl davranıldığı ve eğitildiğidir.",
+      "enDefinition": "the way a person is raised, treated and taught as a child",
+      "example": {
+        "en": "A loving upbringing can give children lasting confidence.",
+        "tr": "Sevgi dolu bir yetiştirilme, çocuklara kalıcı bir özgüven kazandırabilir.",
+        "highlight": "upbringing"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Aile etkisini ve çocukluk deneyimlerini tek kelimeyle, akademik biçimde anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de doğa mı yetiştirme mi tartışmasında ve Speaking Part 3'te aile sorularında kullanılır.",
+      "usageNote": "Bir kişinin çocukken nasıl yetiştirildiğini, eğitildiğini ve büyütüldüğünü anlatan bir isimdir; aile etkisi ve doğa-yetiştirme tartışmalarında kullanılır. «A strict/loving/stable upbringing», «have a good upbringing» ve «background and upbringing» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a loving upbringing",
+        "a strict upbringing",
+        "family background and upbringing"
+      ],
+      "synonyms": [
+        {
+          "word": "rearing",
+          "tr": "büyütme, yetiştirme"
+        },
+        {
+          "word": "nurture",
+          "tr": "yetiştirme, bakım"
+        },
+        {
+          "word": "socialization",
+          "tr": "toplumsallaşma"
+        },
+        {
+          "word": "early training",
+          "tr": "çocukluk eğitimi"
+        },
+        {
+          "word": "childhood environment",
+          "tr": "çocukluk ortamı"
+        }
+      ],
+      "caution": "«Upbringing» çocukluğun yalnızca geçtiği dönemi değil, ailenin çocuğu nasıl büyütüp eğittiğini, ona hangi değerleri aşıladığını anlatır; bu yüzden «childhood» ile karıştırılmamalıdır. «Rearing» ve «nurture» daha teknik ya da edebî terimlerdir («child-rearing» sık kullanılır) ve yetiştirme sürecine odaklanır. «Childhood environment» ise çocuğun içinde büyüdüğü ortamı vurgular. Bir kişinin değerlerini, davranış kalıplarını aileden nasıl edindiğini anlatırken «upbringing» en doğal ve kapsamlı kelimedir.",
+      "ieltsExample": "A supportive upbringing can help children develop resilience in the face of future difficulties."
+    },
+    {
+      "id": "extended-family",
+      "word": "extended family",
+      "pos": "İFADE",
+      "trMeaning": "geniş aile",
+      "trExplanation": "Anne baba ve çocukların yanı sıra büyükanne, büyükbaba, hala, amca gibi akrabaları da kapsayan ailedir.",
+      "enDefinition": "a family group that includes grandparents, aunts, uncles and other relatives",
+      "example": {
+        "en": "Weekends were always busy because our extended family lived nearby.",
+        "tr": "Geniş ailemiz yakında oturduğu için hafta sonları her zaman yoğun geçerdi.",
+        "highlight": "extended family"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Aile yapılarını karşılaştırırken doğru ve isabetli bir terim kullanmayı sağlar.",
+      "ieltsHow": "Speaking Part 1'de ailenizi anlatırken ve Part 2'de bir aile geleneğini betimlerken kullanılır.",
+      "usageNote": "Anne baba ve çocukların yanı sıra büyükanne, büyükbaba, hala, amca, kuzen gibi akrabaları da kapsayan geniş aile yapısını anlatan bir ifadedir. «Visit the extended family», «extended family members» ve «live with extended family» kalıplarıyla gelir; karşıtı «immediate family» ya da «nuclear family»dir.",
+      "usageExamples": [
+        "visit the extended family",
+        "extended family members",
+        "live with extended family"
+      ],
+      "synonyms": [
+        {
+          "word": "wider family",
+          "tr": "daha geniş aile"
+        },
+        {
+          "word": "kinship group",
+          "tr": "akrabalık grubu"
+        },
+        {
+          "word": "clan",
+          "tr": "klan, büyük aile"
+        },
+        {
+          "word": "relatives",
+          "tr": "akrabalar"
+        },
+        {
+          "word": "relations",
+          "tr": "hısımlar, akrabalar"
+        }
+      ],
+      "caution": "«Extended family» büyükanne-büyükbaba, amca, hala ve kuzenleri kapsayan geniş akrabalık ağını anlatır; «immediate family» ya da «nuclear family» ise yalnızca anne-baba ve çocuklardan oluşan çekirdek aileyi belirtir. «Relatives» ailenin dışındaki tüm akrabaları kapsar ama aynı çatı altında bir aile grubu çağrışımı taşımaz; «clan» ise daha geniş, soy temelli ve bazen olumsuz bir yapıyı çağrıştırabilir. Aile yapılarını karşılaştırırken «extended family» standart ve resmî terimdir.",
+      "ieltsExample": "In many rural communities, the extended family still provides financial and emotional support to its members."
+    },
+    {
+      "id": "family-gathering",
+      "word": "family gathering",
+      "pos": "İFADE",
+      "trMeaning": "aile buluşması, aile toplantısı",
+      "trExplanation": "Aile üyelerinin bir araya geldiği toplantı ya da kutlamadır.",
+      "enDefinition": "an occasion when family members come together for a meal or celebration",
+      "example": {
+        "en": "The wedding turned into a joyful family gathering.",
+        "tr": "Düğün, neşeli bir aile buluşmasına dönüştü.",
+        "highlight": "family gathering"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kutlama ve gelenekleri anlatırken doğal, kalıplaşmış bir ifade sunar.",
+      "ieltsHow": "Speaking Part 2'de katıldığınız bir kutlamayı anlatırken ve Listening'de plan konuşmalarında geçer.",
+      "usageNote": "Aile üyelerinin bir yemek, kutlama ya da bayram gibi vesilelerle bir araya geldiği buluşmayı anlatan doğal bir ifadedir; anı ve gelenek anlatılarında sık geçer. «A joyful family gathering», «attend/hold a family gathering» ve «annual family gathering» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a joyful family gathering",
+        "hold a family gathering",
+        "annual family gathering"
+      ],
+      "synonyms": [
+        {
+          "word": "family reunion",
+          "tr": "aile buluşması, aile toplanması"
+        },
+        {
+          "word": "get-together",
+          "tr": "toplantı, buluşma"
+        },
+        {
+          "word": "celebration",
+          "tr": "kutlama"
+        },
+        {
+          "word": "family occasion",
+          "tr": "aile etkinliği"
+        },
+        {
+          "word": "feast",
+          "tr": "ziyafet, şölen"
+        }
+      ],
+      "caution": "«Family gathering» ailenin bir yemek ya da kutlama için bir araya gelmesini anlatan geniş ve nötr bir ifadedir; «family reunion» ise genellikle uzun süre ayrı kalmış aile üyelerinin daha özel, planlı bir buluşmasıdır. «Get-together» daha gündelik ve kısa süreli, arkadaş ya da aile toplanmaları için kullanılabilir. «Feast» yemeğin bolluğuna odaklanır. Sıradan ama sıcak bir aile buluşmasını anlatırken «family gathering» en doğal ve kapsayıcı ifadedir.",
+      "ieltsExample": "Every New Year, our family gathering brings together relatives from three different cities."
+    },
+    {
+      "id": "immediate-family",
+      "word": "immediate family",
+      "pos": "İFADE",
+      "trMeaning": "çekirdek aile, en yakın aile",
+      "trExplanation": "Anne baba, eş ve çocuklar gibi en yakın akrabalardır.",
+      "enDefinition": "the closest relatives, such as parents, children, a husband or wife",
+      "example": {
+        "en": "Only our immediate family was invited to the small ceremony.",
+        "tr": "Küçük törene yalnızca en yakın ailemiz davet edildi.",
+        "highlight": "immediate family"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Aile bireylerini sınıflandırırken geniş aileden farkını net biçimde ortaya koyar.",
+      "ieltsHow": "Speaking Part 1'de aile üyelerinizi sayarken ve Part 2'de bir aile olayını anlatırken kullanılır.",
+      "usageNote": "Anne baba, eş ve çocuklar gibi kişinin en yakın akrabalarını anlatan bir ifadedir; aile üyelerini sınıflandırırken kullanılır. «Member of the immediate family», «immediate family members» ve «only immediate family» kalıplarıyla gelir.",
+      "usageExamples": [
+        "immediate family members",
+        "a member of the immediate family",
+        "invite immediate family only"
+      ],
+      "synonyms": [
+        {
+          "word": "nuclear family",
+          "tr": "çekirdek aile"
+        },
+        {
+          "word": "close family",
+          "tr": "yakın aile"
+        },
+        {
+          "word": "next of kin",
+          "tr": "en yakın hısım"
+        },
+        {
+          "word": "household",
+          "tr": "ev halkı, hane"
+        },
+        {
+          "word": "immediate relatives",
+          "tr": "en yakın akrabalar"
+        }
+      ],
+      "caution": "«Immediate family» kişinin eşini, anne babasını ve çocuklarını kapsayan en yakın aile çevresini anlatır; «extended family» ise bunların dışındaki büyükanne, amca, kuzen gibi akrabaları kapsar. «Nuclear family» daha çok ebeveyn ve çocuklardan oluşan hane yapısına işaret eder ve eşi ya da büyükanneyi kapsamayabilir; «next of kin» ise hukukî ve acil durumlarda kullanılan en yakın akraba terimidir. Davet, izin ya da acil durum gibi bağlamlarda kimlerin en yakın aile sayıldığını belirtmek için «immediate family» en doğru ifadedir.",
+      "ieltsExample": "The hospital allows only immediate family members to visit patients in the intensive care unit."
+    },
+    {
+      "id": "maternal-instinct",
+      "word": "maternal instinct",
+      "pos": "İFADE",
+      "trMeaning": "annelik içgüdüsü",
+      "trExplanation": "Bir annenin çocuğuna karşı doğal olarak belirli şekilde davranma eğilimidir.",
+      "enDefinition": "the natural tendency of a mother to protect and care for her child",
+      "example": {
+        "en": "When the baby cried, her maternal instinct woke her at once.",
+        "tr": "Bebek ağladığında annelik içgüdüsü onu hemen uyandırdı.",
+        "highlight": "maternal instinct"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Biyoloji ve ebeveynlik tartışmalarında içerik fikrini isabetle ifade etmeyi sağlar.",
+      "ieltsHow": "Reading'de psikoloji metinlerinde ve Speaking Part 3'te ebeveynlik doğası tartışılırken geçer.",
+      "usageNote": "Bir annenin çocuğunu koruma ve ona bakma yönündeki doğal eğilimini anlatan bir ifadedir; biyoloji, psikoloji ve ebeveynlik tartışmalarında geçer. «A strong maternal instinct» ve «trust/follow one's maternal instinct» kalıplarıyla gelir; genellikle «the maternal instinct» ya da «her maternal instinct» biçiminde kullanılır.",
+      "usageExamples": [
+        "a strong maternal instinct",
+        "trust her maternal instinct",
+        "the maternal instinct to protect"
+      ],
+      "synonyms": [
+        {
+          "word": "motherly instinct",
+          "tr": "annelik içgüdüsü"
+        },
+        {
+          "word": "maternal drive",
+          "tr": "annelik dürtüsü"
+        },
+        {
+          "word": "protective instinct",
+          "tr": "koruma içgüdüsü"
+        },
+        {
+          "word": "nurturing instinct",
+          "tr": "besleyip büyütme içgüdüsü"
+        },
+        {
+          "word": "parental instinct",
+          "tr": "ebeveynlik içgüdüsü"
+        }
+      ],
+      "caution": "«Maternal instinct» özellikle annenin çocuğunu koruma ve bakma yönündeki doğal eğilimini anlatır; «parental instinct» ise hem anne hem babayı kapsayan daha genel bir ifadedir. «Protective instinct» yalnızca koruma boyutunu öne çıkarır, bakım ve şefkat boyutunu değil. «Motherly instinct» maternal instinct ile neredeyse eşanlamlıdır ama daha gündelik ve duygusal bir tondadır. Annenin çocuğuna yönelik doğuştan geldiği varsayılan koruma ve bakım dürtüsünü anlatırken «maternal instinct» en yaygın ve isabetli terimdir.",
+      "ieltsExample": "Some researchers question whether maternal instinct is purely biological or largely shaped by culture."
+    },
+    {
+      "id": "sibling-rivalry",
+      "word": "sibling rivalry",
+      "pos": "İFADE",
+      "trMeaning": "kardeş rekabeti",
+      "trExplanation": "Kardeşler arasındaki rekabet ve kavgalardır.",
+      "enDefinition": "competition, jealousy and arguments between brothers and sisters",
+      "example": {
+        "en": "Sibling rivalry is common, especially when children are close in age.",
+        "tr": "Özellikle yaşları birbirine yakın çocuklarda kardeş rekabeti yaygındır.",
+        "highlight": "Sibling rivalry"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Aile içi ilişkileri ve anlaşmazlıkları anlatırken konuya özgü ileri düzey bir ifade kullanmayı sağlar.",
+      "ieltsHow": "Speaking Part 2'de kardeş ilişkinizi anlatırken ve Writing'de aile dinamikleri üzerine yazarken kullanılır.",
+      "usageNote": "Kardeşler arasındaki kıskançlık, rekabet ve kavgaları anlatan konuya özgü bir ifadedir; gelişim psikolojisi ve aile ilişkileri metinlerinde kullanılır. «Intense sibling rivalry» ve «sibling rivalry between brothers and sisters» kalıplarıyla gelir; genellikle tanımlık almadan tekil bir kavram gibi kullanılır.",
+      "usageExamples": [
+        "intense sibling rivalry",
+        "sibling rivalry between brothers",
+        "sibling rivalry over parental attention"
+      ],
+      "synonyms": [
+        {
+          "word": "brother-sister competition",
+          "tr": "kardeş rekabeti"
+        },
+        {
+          "word": "family competition",
+          "tr": "aile içi rekabet"
+        },
+        {
+          "word": "sibling conflict",
+          "tr": "kardeş çatışması"
+        },
+        {
+          "word": "jealousy between siblings",
+          "tr": "kardeşler arası kıskançlık"
+        },
+        {
+          "word": "sibling discord",
+          "tr": "kardeş anlaşmazlığı"
+        }
+      ],
+      "caution": "«Sibling rivalry» yalnızca kardeşler arasındaki rekabeti ve kıskançlığı anlatan özel bir terimdir; «sibling conflict» daha geniş bir ifade olup her türlü ciddi anlaşmazlık ve kavgayı kapsar. «Competition» genel rekabeti belirtir, aile bağını içermez. «Jealousy» ise tek bir duyguyu anlatır, rekabet ve çekişme boyutunu değil. Kardeşlerin ebeveyn ilgisi ya da başarı için birbiriyle yarışmasını anlatırken «sibling rivalry» en kesin ve akademik terimdir.",
+      "ieltsExample": "Sibling rivalry often decreases once brothers and sisters reach adulthood and live independently."
+    },
+    {
+      "id": "stable-upbringing",
+      "word": "stable upbringing",
+      "pos": "İFADE",
+      "trMeaning": "güvenli ve sağlam yetiştirme",
+      "trExplanation": "Çocuklukta güvenli, huzurlu ve destekleyici bir aile ortamına sahip olmadır.",
+      "enDefinition": "a childhood in a safe, secure and supportive family environment",
+      "example": {
+        "en": "A stable upbringing helps children feel secure at school.",
+        "tr": "Güvenli bir aile ortamında yetişmek, çocukların okulda kendini güvende hissetmesine yardımcı olur.",
+        "highlight": "stable upbringing"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Çocuk gelişimi konusundaki yazılarda güçlü ve kalıcı bir ifade olarak puanı yükseltir.",
+      "ieltsHow": "Writing Task 2'de aile ve eğitim başarısı arasındaki ilişkiyi yazarken ve Speaking Part 3'te kullanılır.",
+      "usageNote": "Çocuğun güvenli, huzurlu ve destekleyici bir aile ortamında büyütülmesini anlatan güçlü bir ifadedir; eğitim başarısı, çocuk gelişimi ve suç oranları tartışmalarında kullanılır. «Provide a stable upbringing» ve «a secure and stable upbringing» kalıplarıyla gelir.",
+      "usageExamples": [
+        "provide a stable upbringing",
+        "a stable family upbringing",
+        "a secure and stable upbringing"
+      ],
+      "synonyms": [
+        {
+          "word": "secure upbringing",
+          "tr": "güvenli yetiştirme"
+        },
+        {
+          "word": "stable home environment",
+          "tr": "sağlam aile ortamı"
+        },
+        {
+          "word": "supportive upbringing",
+          "tr": "destekleyici yetiştirme"
+        },
+        {
+          "word": "settled childhood",
+          "tr": "huzurlu çocukluk"
+        },
+        {
+          "word": "firm foundations",
+          "tr": "sağlam temeller"
+        }
+      ],
+      "caution": "«Stable upbringing» çocuğun maddi ve duygusal açıdan güvenli, düzenli, destekleyici bir ortamda büyütülmesini vurgular; yalnızca sevgi dolu olmayı değil, istikrar ve güvenceyi de içerir. «Supportive upbringing» daha çok duygusal destek ve teşvike odaklanır, istikrar boyutunu zayıf bırakır. «Settled childhood» daha çok yerleşik düzen ve huzuru anlatır. Bir çocuğun gelişimi ve okul başarısı üzerinde istikrarlı aile ortamının etkisini vurgularken «stable upbringing» en isabetli ifadedir.",
+      "ieltsExample": "Children with a stable upbringing are more likely to perform well at school and form healthy relationships."
+    },
+    {
+      "id": "striking-resemblance",
+      "word": "striking resemblance",
+      "pos": "İFADE",
+      "trMeaning": "çarpıcı benzerlik",
+      "trExplanation": "Çok dikkat çekici ve etkileyici bir benzerliktir.",
+      "enDefinition": "a similarity that is very obvious and impressive",
+      "example": {
+        "en": "The boy bears a striking resemblance to his grandfather.",
+        "tr": "Çocuk, büyükbabasına çarpıcı bir benzerlik taşıyor.",
+        "highlight": "striking resemblance"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Betimleme yaparken sıradan ifadelerin yerine güçlü bir kelime grubu kullanmayı sağlar.",
+      "ieltsHow": "Speaking Part 2'de bir kişiyi betimlerken ve Reading'de insan betimlemeleri içeren metinlerde geçer.",
+      "usageNote": "Çok belirgin ve dikkat çeken benzerliği anlatan güçlü bir ifadedir; özellikle fiziksel görünüş ya da karakter benzerliklerini betimlerken kullanılır. En yaygın kalıp «bear a striking resemblance to»dur; «there is a striking resemblance between X and Y» de kullanılır.",
+      "usageExamples": [
+        "bear a striking resemblance to",
+        "a striking resemblance between them",
+        "a striking physical resemblance"
+      ],
+      "synonyms": [
+        {
+          "word": "remarkable likeness",
+          "tr": "dikkat çekici benzerlik"
+        },
+        {
+          "word": "uncanny similarity",
+          "tr": "şaşırtıcı benzerlik"
+        },
+        {
+          "word": "close resemblance",
+          "tr": "yakın benzerlik"
+        },
+        {
+          "word": "unmistakable likeness",
+          "tr": "apaçık benzerlik"
+        },
+        {
+          "word": "strong similarity",
+          "tr": "güçlü benzerlik"
+        }
+      ],
+      "caution": "«Striking resemblance» yalnızca benzerliğin varlığını değil, bu benzerliğin çarpıcı ve gözden kaçmayacak ölçüde güçlü olduğunu vurgular; «resemblance» tek başına daha nötrdür ve zayıf bir benzerliği de anlatabilir. «Uncanny similarity» ise benzerliğin neredeyse tekinsiz, açıklanamaz derecede olduğunu ima eder. «Close resemblance» güçlü bir benzerliği belirtir ama «striking»taki hayret ve vurgu tonu yoktur. Bir kişinin bir akrabasıyla ya da küçüklük fotoğrafıyla dikkat çekici benzerliğini anlatırken «striking resemblance» en etkileyici ifadedir.",
+      "ieltsExample": "The young pianist bears a striking resemblance to her famous grandmother, not only in appearance but also in style."
+    },
+    {
+      "id": "close-knit",
+      "word": "close-knit",
+      "pos": "SIFAT",
+      "trMeaning": "sıkı bağlı, kenetlenmiş",
+      "trExplanation": "Herkesin birbirini desteklediği sıkı bir grubu anlatır.",
+      "enDefinition": "describes a group whose members support each other strongly",
+      "example": {
+        "en": "We grew up in a close-knit community where neighbours helped each other.",
+        "tr": "Komşuların birbirine yardım ettiği sıkı bağlı bir toplulukta büyüdük.",
+        "highlight": "close-knit"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Topluluk ve aile bağlarını betimlerken ileri düzey, akılda kalıcı bir sıfat sunar.",
+      "ieltsHow": "Speaking Part 2'de bir topluluğu ya da aileyi anlatırken ve Writing'de topluluk değerleri üzerine yazarken kullanılır.",
+      "usageNote": "Üyeleri birbirine sıkı bağlarla bağlı ve birbirini destekleyen grupları anlatan bir sıfattır; genellikle «a close-knit family/community/team» kalıbıyla gelir. İnsan grupları için kullanılır, tek kişi için değil.",
+      "usageExamples": [
+        "a close-knit family",
+        "a close-knit community",
+        "grow up in a close-knit village"
+      ],
+      "synonyms": [
+        {
+          "word": "tightly bonded",
+          "tr": "sıkı bağlı"
+        },
+        {
+          "word": "cohesive",
+          "tr": "kenetlenmiş, bütünleşik"
+        },
+        {
+          "word": "united",
+          "tr": "birbirine bağlı, birlik"
+        },
+        {
+          "word": "tight",
+          "tr": "sıkı, samimi"
+        },
+        {
+          "word": "supportive",
+          "tr": "destekleyici"
+        }
+      ],
+      "caution": "«Close-knit» bir grubun üyeleri arasındaki karşılıklı güveni, dayanışmayı ve desteği anlatır ve yalnızca insan toplulukları için kullanılır; «cohesive» daha resmî ve sosyolojik bir terimdir, bir grubun birlik ve uyum içinde olmasını vurgular. «Tight» grup bağlamında daha gündelik ve kısa bir ifadedir. «United» ise ortak bir amaç ya da tehdit karşısında birlik olmayı belirtir. Bir aile, mahalle ya da kasabanın sıcak, dayanışmacı yapısını betimlerken «close-knit» en canlı ve doğal sıfattır.",
+      "ieltsExample": "Growing up in a close-knit neighbourhood taught me the value of helping others without expecting anything in return."
+    },
+    {
+      "id": "maternal",
+      "word": "maternal",
+      "pos": "SIFAT",
+      "trMeaning": "anneye özgü, anaç",
+      "trExplanation": "Bir annenin çocuğuna davrandığı gibi davranan ya da duygusal olarak anneye ait olan anlamındadır.",
+      "enDefinition": "relating to a mother or showing the caring feelings of a mother",
+      "example": {
+        "en": "Her maternal grandmother taught her to sew.",
+        "tr": "Anneannesi ona dikiş dikmeyi öğretti.",
+        "highlight": "maternal"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Akrabalık bağlarını anne tarafından tanımlarken kullanılan temel bir sıfattır.",
+      "ieltsHow": "Speaking Part 2'de aile üyelerini tanıtırken ve Reading'de aile yapısı metinlerinde geçer.",
+      "usageNote": "Anneye ilişkin ya da annelikle ilgili anlamına gelen, genellikle isimden önce gelen resmî bir sıfattır; aile ağacı, sağlık ve ebeveynlik metinlerinde kullanılır. «Maternal grandparents», «maternal instinct» ve «maternal health» kalıplarıyla gelir; babanın tarafı için «paternal» kullanılır.",
+      "usageExamples": [
+        "maternal grandparents",
+        "maternal instinct",
+        "maternal health care"
+      ],
+      "synonyms": [
+        {
+          "word": "motherly",
+          "tr": "anaç, anne gibi"
+        },
+        {
+          "word": "on the mother's side",
+          "tr": "anne tarafından"
+        },
+        {
+          "word": "motherlike",
+          "tr": "anne gibi, anneye benzer"
+        },
+        {
+          "word": "nurturing",
+          "tr": "şefkatle büyüten, besleyici"
+        },
+        {
+          "word": "protective",
+          "tr": "koruyucu, kollayıcı"
+        }
+      ],
+      "caution": "«Maternal» resmî ve tarafsız bir sıfattır; hem biyolojik ya da hukukî anlamda anneye ait (maternal grandparents = anneanne ve dede) hem de anne gibi şefkatli anlamına gelir. «Motherly» ise yalnızca şefkatli, koruyucu, anaç davranışı betimler ve akrabalık bağı anlamında kullanılmaz («motherly grandmother» anne tarafındaki büyükanne demek değildir). «On the mother's side» akrabalık için gündelik bir ifadedir. Aile bağı ya da tıbbî/resmî bağlam söz konusuysa «maternal», sıcak ve duygusal bir betimleme yaparken «motherly» tercih edilir.",
+      "ieltsExample": "The study found that maternal nutrition during pregnancy strongly affects a child's long-term health."
+    },
+    {
+      "id": "parental",
+      "word": "parental",
+      "pos": "SIFAT",
+      "trMeaning": "ebeveyne ait, anne babayla ilgili",
+      "trExplanation": "Anne baba olmayla ya da ebeveynlere ilişkin anlamındadır.",
+      "enDefinition": "connected with parents or the role of being a parent",
+      "example": {
+        "en": "Parental support is vital for a child's progress at school.",
+        "tr": "Ebeveyn desteği, bir çocuğun okuldaki gelişimi için hayati önem taşır.",
+        "highlight": "Parental"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Eğitim ve aile sorumluluğu tartışmalarında resmî ve akademik bir sıfat sunar.",
+      "ieltsHow": "Writing Task 2'de ebeveynlerin eğitimdeki rolü üzerine yazarken ve Speaking Part 3'te kullanılır.",
+      "usageNote": "Anne ve babayla, ebeveynlik rolüyle ilgili anlamına gelen resmî bir sıfattır; eğitim, aile sorumluluğu ve çocuk hakları metinlerinde sık geçer. «Parental support/involvement/control», «parental leave» ve «parental responsibility» kalıplarıyla gelir; isimden önce kullanılır.",
+      "usageExamples": [
+        "parental support",
+        "parental involvement in education",
+        "parental leave"
+      ],
+      "synonyms": [
+        {
+          "word": "familial",
+          "tr": "ailevi, aileye özgü"
+        },
+        {
+          "word": "parenting",
+          "tr": "ebeveynliğe ilişkin"
+        },
+        {
+          "word": "caregiving",
+          "tr": "bakım sağlayan"
+        },
+        {
+          "word": "nurturing",
+          "tr": "şefkatle yetiştiren"
+        },
+        {
+          "word": "supportive",
+          "tr": "destekleyici"
+        }
+      ],
+      "caution": "«Parental» hem anneyi hem babayı kapsayan resmî ve hukukî bir sıfattır («parental leave» = ebeveyn izni); «maternal» yalnızca anneye, «paternal» yalnızca babaya özgüdür. «Familial» daha geniş anlamda aileye, soya ve kalıtıma ilişkin her şeyi kapsar, yalnızca ebeveyn rolünü değil. «Nurturing» ise şefkatli besleme ve destekleme davranışını betimler. Eğitimde aile katılımı, izinler ve yasal sorumluluklar gibi resmî bağlamlarda «parental» en doğru sıfattır.",
+      "ieltsExample": "Active parental involvement in school activities tends to improve children's motivation and attendance."
+    },
+    {
+      "id": "rewarding",
+      "word": "rewarding",
+      "pos": "SIFAT",
+      "trMeaning": "tatmin edici, ödüllendirici",
+      "trExplanation": "Tatmin edici ya da yararlı olan bir şeyi anlatır.",
+      "enDefinition": "giving you satisfaction and a sense of value or benefit",
+      "example": {
+        "en": "Raising children is challenging yet deeply rewarding.",
+        "tr": "Çocuk büyütmek zorlayıcı ama yine de son derece tatmin edicidir.",
+        "highlight": "rewarding"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir deneyimin olumlu sonuçlarını değerlendirirken 'good'dan daha güçlü bir sıfat sunar.",
+      "ieltsHow": "Speaking Part 2'de anlamlı bir deneyimi anlatırken ve Writing'de ebeveynlik ya da kariyer tartışılırken kullanılır.",
+      "usageNote": "Kişiye tatmin, anlam ve içsel ödül duygusu veren bir işi, deneyimi ya da çabayı anlatan olumlu bir sıfattır. «A rewarding career/experience», «challenging yet rewarding» ve «deeply rewarding» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a rewarding career",
+        "challenging yet rewarding",
+        "a deeply rewarding experience"
+      ],
+      "synonyms": [
+        {
+          "word": "fulfilling",
+          "tr": "tatmin edici, anlamlı"
+        },
+        {
+          "word": "gratifying",
+          "tr": "memnuniyet verici"
+        },
+        {
+          "word": "satisfying",
+          "tr": "tatmin edici"
+        },
+        {
+          "word": "worthwhile",
+          "tr": "zahmete değer, değerli"
+        },
+        {
+          "word": "enriching",
+          "tr": "zenginleştirici"
+        }
+      ],
+      "caution": "«Rewarding» bir işin ya da deneyimin emeğe değer, kişiye tatmin ve fayda sağlayan bir karşılığı olduğunu anlatır; «fulfilling» daha çok içsel anlam ve kendini gerçekleştirme duygusunu vurgular. «Profitable» yalnızca maddi kazanç sağlayan anlamına gelir ve manevi tatmini kapsamaz. «Satisfying» benzerdir ama daha çok anlık ya da somut bir memnuniyeti belirtir. «Worthwhile» ise harcanan zaman ve çabaya değer olmayı vurgular. Bir mesleğin ya da gönüllü çalışmanın zorluklarına rağmen verdiği tatmini dengeli biçimde anlatırken «rewarding» en doğal ve güçlü sıfattır.",
+      "ieltsExample": "Although volunteering in a shelter is tiring, it is one of the most rewarding experiences I have had."
+    },
+    {
+      "id": "accommodate",
+      "word": "accommodate",
+      "pos": "FİİL",
+      "trMeaning": "barındırmak, yerleştirmek",
+      "trExplanation": "Birine uyumak, yaşamak ya da oturmak için yer sağlamaktır.",
+      "enDefinition": "to provide someone with a place to stay, live or sit",
+      "example": {
+        "en": "The school can accommodate up to 500 pupils.",
+        "tr": "Okul 500 öğrenciye kadar barındırabilir.",
+        "highlight": "accommodate"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Tesislerin kapasitesini ve konaklama olanaklarını anlatan metinleri anlamayı kolaylaştırır.",
+      "ieltsHow": "Listening'de otel ya da kampüs tanıtımlarında ve Reading'de tesis açıklamalarında geçer.",
+      "usageNote": "Bir yere belirli sayıda insanı almak, barındırmak ya da onlara yer sağlamak anlamına gelen resmî bir fiildir; tesis kapasiteleri, konaklama ve kampüs tanıtımlarında kullanılır. «Accommodate up to X people/students», «accommodate guests» ve «be accommodated in» kalıplarıyla gelir; ayrıca bir isteği karşılamak anlamında «accommodate someone's needs» biçiminde de kullanılır.",
+      "usageExamples": [
+        "accommodate up to 500 students",
+        "accommodate guests",
+        "accommodate different needs"
+      ],
+      "synonyms": [
+        {
+          "word": "house",
+          "tr": "barındırmak, yer sağlamak"
+        },
+        {
+          "word": "hold",
+          "tr": "kapasite olarak almak"
+        },
+        {
+          "word": "shelter",
+          "tr": "barınak sağlamak"
+        },
+        {
+          "word": "lodge",
+          "tr": "yerleştirmek, konaklatmak"
+        },
+        {
+          "word": "take in",
+          "tr": "kabul edip barındırmak"
+        }
+      ],
+      "caution": "«Accommodate» bir mekânın ya da kurumun belirli sayıda kişiye yer sağlayabilmesini anlatır; «hold» daha çok bir salonun ya da kabın fiziksel kapasitesini belirtir ve genellikle binalar için kullanılmaz. «House» bir kurumun ya da binanın içinde barındırmayı vurgular; «shelter» ise koruma ve barınak sağlamayı, genellikle zor durumdaki insanlar için anlatır. «Lodge» kısa süreli konaklatmadır. Bir okulun, otelin ya da kampüsün kaç kişiyi alabileceğini resmî dille belirtirken «accommodate» en doğru fiildir.",
+      "ieltsExample": "The new student residence can accommodate up to eight hundred undergraduates in single rooms."
+    },
+    {
+      "id": "adopt",
+      "word": "adopt",
+      "pos": "FİİL",
+      "trMeaning": "evlat edinmek",
+      "trExplanation": "Başkasının çocuğunu aileye alıp yasal ebeveyni olmaktır.",
+      "enDefinition": "to take another person's child into your family as your legal child",
+      "example": {
+        "en": "They decided to adopt a child after years of waiting.",
+        "tr": "Yıllarca bekledikten sonra bir çocuk evlat edinmeye karar verdiler.",
+        "highlight": "adopt"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Aile kurma biçimlerini ve yasal süreçleri anlatırken doğru fiili kullanmayı sağlar.",
+      "ieltsHow": "Speaking Part 2'de bir aile hikâyesini anlatırken, Reading'de aile ve hukuk metinlerinde geçer.",
+      "usageNote": "Başkasının çocuğunu yasal olarak kendi çocuğu olarak aileye almak anlamına gelen bir fiildir; aile kurma, evlat edinme süreçleri ve hukuk metinlerinde kullanılır. «Adopt a child», «adopt a baby» ve «be adopted by» kalıplarıyla gelir; ayrıca bir yöntemi benimsemek anlamında da yaygındır («adopt a new approach»).",
+      "usageExamples": [
+        "adopt a child",
+        "adopt a baby",
+        "decide to adopt"
+      ],
+      "synonyms": [
+        {
+          "word": "take in",
+          "tr": "evine alıp büyütmek"
+        },
+        {
+          "word": "foster",
+          "tr": "geçici bakım vermek"
+        },
+        {
+          "word": "take as one's own",
+          "tr": "kendi çocuğu gibi benimsemek"
+        },
+        {
+          "word": "raise",
+          "tr": "büyütmek, yetiştirmek"
+        },
+        {
+          "word": "take under one's wing",
+          "tr": "kanadı altına almak"
+        }
+      ],
+      "caution": "«Adopt» yasal bir süreçle çocuğu kalıcı olarak kendi evladı yapmayı anlatır; «foster» ise çocuğu geçici bir süre, yasal velayet devri olmadan bakmayı belirtir. «Take in» daha gündelik ve genel bir ifadedir, yasal evlat edinmeyi zorunlu olarak kapsamaz. «Raise» ise çocuğu büyütmek anlamına gelir ve biyolojik ebeveynler için de kullanılır. Yasal evlat edinme sürecinden söz ederken «adopt», geçici koruyucu ailelikten söz ederken «foster» kullanılmalıdır.",
+      "ieltsExample": "Couples who cannot have biological children may choose to adopt a child from a local orphanage."
+    },
+    {
+      "id": "break-down",
+      "word": "break down",
+      "pos": "İFADE",
+      "trMeaning": "bozulmak, çökmek",
+      "trExplanation": "Bir ilişkinin, anlaşmanın ya da sürecin sona ermesi veya çökmesidir.",
+      "enDefinition": "to fail or stop continuing, as a relationship or discussion does",
+      "example": {
+        "en": "Talks between the two families broke down over money.",
+        "tr": "İki aile arasındaki görüşmeler para yüzünden çıkmaza girdi.",
+        "highlight": "broke down"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "İlişkilerin ya da süreçlerin başarısız olmasını anlatan güçlü bir phrasal verb sunar.",
+      "ieltsHow": "Speaking Part 3'te ilişkiler konuşulurken ve Writing'de anlaşmazlık nedenlerini yazarken kullanılır.",
+      "usageNote": "Görüşmelerin, ilişkilerin ya da müzakerelerin başarısız olup sona ermesi anlamına gelen bir phrasal verb'dir; «break down» biçiminde kullanılır ve isim hâli «breakdown»dır. «Talks/negotiations broke down», «a breakdown in communication» ve «the marriage broke down» kalıplarıyla gelir.",
+      "usageExamples": [
+        "talks broke down",
+        "negotiations break down",
+        "communication breaks down"
+      ],
+      "synonyms": [
+        {
+          "word": "collapse",
+          "tr": "çökmek, başarısız olmak"
+        },
+        {
+          "word": "fail",
+          "tr": "başarısız olmak"
+        },
+        {
+          "word": "fall apart",
+          "tr": "dağılmak, çökmek"
+        },
+        {
+          "word": "stall",
+          "tr": "tıkanmak, duraksamak"
+        },
+        {
+          "word": "come to a halt",
+          "tr": "durma noktasına gelmek"
+        }
+      ],
+      "caution": "«Break down» görüşme, müzakere ya da ilişkinin bir noktada tıkanıp başarısız olmasını anlatır; «collapse» daha ani ve tam bir çöküşü belirtir. «Stall» ise sürecin ilerleyemeyip askıda kalmasını vurgular, henüz tamamen sona ermemiş olabilir. «Fall apart» daha duygusal ve gündelik bir tondadır, evlilik ya da dostluk gibi ilişkilerde sık kullanılır. Resmî görüşmelerin sonuçsuz kalmasını anlatırken «break down» en yaygın ve doğal phrasal verb'dir; isim hâli olan «breakdown» ile karıştırılmamalıdır.",
+      "ieltsExample": "Negotiations between the two governments broke down after neither side agreed to reduce tariffs."
+    },
+    {
+      "id": "endure",
+      "word": "endure",
+      "pos": "FİİL",
+      "trMeaning": "dayanmak, katlanmak, sürmek",
+      "trExplanation": "Zor bir duruma katlanmak ya da uzun süre devam etmek anlamındadır.",
+      "enDefinition": "to bear a difficult situation or to continue for a long time",
+      "example": {
+        "en": "Her parents endured many hardships to give her a good education.",
+        "tr": "Ailesi ona iyi bir eğitim verebilmek için birçok zorluğa katlandı.",
+        "highlight": "endured"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Zorluklara dayanma ve fedakârlığı anlatırken güçlü, ileri düzey bir fiil sunar.",
+      "ieltsHow": "Writing'de aile fedakârlıkları üzerine yazarken ve Reading'de anı temalı metinlerde geçer.",
+      "usageNote": "Zor, acı verici ya da uzun süren bir duruma dayanmak, katlanmak anlamına gelen güçlü ve resmî bir fiildir; ayrıca uzun süre varlığını sürdürmek anlamında geçişsiz olarak da kullanılır («the memory endures»). «Endure hardship/pain/humiliation» ve «endure for decades» kalıplarıyla gelir.",
+      "usageExamples": [
+        "endure great hardship",
+        "endure pain silently",
+        "a tradition that endures"
+      ],
+      "synonyms": [
+        {
+          "word": "withstand",
+          "tr": "karşı koymak, dayanmak"
+        },
+        {
+          "word": "bear",
+          "tr": "katlanmak, tahammül etmek"
+        },
+        {
+          "word": "tolerate",
+          "tr": "tahammül etmek, kaldırmak"
+        },
+        {
+          "word": "put up with",
+          "tr": "katlanmak, göz yummak"
+        },
+        {
+          "word": "survive",
+          "tr": "hayatta kalmak, atlatmak"
+        }
+      ],
+      "caution": "«Endure» uzun süreli, ağır ve çoğunlukla kaçınılmaz bir zorluğa sabırla dayanmayı anlatır ve resmî, edebî bir ton taşır; «put up with» gündelik dildedir ve rahatsız edici ama genellikle daha hafif şeylere katlanmayı belirtir. «Withstand» özellikle bir güce, baskıya ya da saldırıya karşı dayanmayı vurgular («withstand an earthquake»). «Tolerate» ise bir şeyi kabul edilebilir bulmayı ya da tahammül etmeyi anlatır. Uzun yıllar süren yoksulluk, acı ya da zorluklara sabırla katlanmayı anlatırken «endure» en güçlü ve isabetli fiildir.",
+      "ieltsExample": "Many immigrant families endured years of poverty and discrimination while building a better life for their children."
+    },
+    {
+      "id": "establish",
+      "word": "establish",
+      "pos": "FİİL",
+      "trMeaning": "kurmak, ilişki kurmak",
+      "trExplanation": "Bir kişi, şirket ya da kurumla iletişim veya ilişki başlatmaktır.",
+      "enDefinition": "to begin a relationship or communication with a person or organization",
+      "example": {
+        "en": "The centre helps young people establish friendships in a new city.",
+        "tr": "Merkez, gençlerin yeni bir şehirde arkadaşlık kurmasına yardımcı oluyor.",
+        "highlight": "establish"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "İlişki ve güven kurmayı anlatan resmî, akademik bir fiil seçeneği sunar.",
+      "ieltsHow": "Writing Task 2'de sosyal ilişkiler ve güven üzerine yazarken ve Reading'de kurum metinlerinde geçer.",
+      "usageNote": "Bir ilişki, güven, iletişim ya da bir kurum başlatmak, kurmak anlamına gelen resmî bir fiildir; bu derste özellikle «establish friendships/trust/relationships» kalıplarıyla insan ilişkileri bağlamında kullanılır. «Establish a relationship with», «establish contact» ve «establish a reputation» kalıplarıyla gelir.",
+      "usageExamples": [
+        "establish friendships",
+        "establish trust with parents",
+        "establish a good relationship"
+      ],
+      "synonyms": [
+        {
+          "word": "build",
+          "tr": "inşa etmek, kurmak"
+        },
+        {
+          "word": "create",
+          "tr": "oluşturmak, yaratmak"
+        },
+        {
+          "word": "forge",
+          "tr": "güçlü bağ kurmak"
+        },
+        {
+          "word": "set up",
+          "tr": "kurmak, oluşturmak"
+        },
+        {
+          "word": "initiate",
+          "tr": "başlatmak"
+        }
+      ],
+      "caution": "«Establish» bir ilişkiyi, güveni ya da kurumu sağlam ve kalıcı biçimde başlatmak anlamına gelen resmî bir fiildir; «build» ilişkiyi zamanla adım adım geliştirmeyi vurgular («build trust»). «Forge» güçlü, genellikle zorluklara göğüs gererek kurulan bir bağ için edebî bir tondadır. «Set up» bir kurum ya da sistem kurmak için daha gündelik bir fiildir; «initiate» ise yalnızca süreci başlatmayı belirtir, kalıcılık vurgusu yapmaz. «Establish a relationship» akademik ve resmî metinlerde tercih edilen kalıptır; samimi bir anlatımda «build» daha doğal olabilir.",
+      "ieltsExample": "Moving to a new country is difficult for children, who must establish new friendships from scratch."
+    },
+    {
+      "id": "have-something-in-common",
+      "word": "have something in common",
+      "pos": "İFADE",
+      "trMeaning": "ortak bir yönü olmak",
+      "trExplanation": "Biriyle ilgi, deneyim ya da özellik paylaşmaktır.",
+      "enDefinition": "to share interests, experiences or qualities with another person",
+      "example": {
+        "en": "Although they look different, the brothers have a lot in common.",
+        "tr": "Görünüşleri farklı olsa da kardeşlerin pek çok ortak yönü var.",
+        "highlight": "have a lot in common"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "İnsanlar arasındaki benzerlikleri doğal ve akıcı bir kalıpla anlatmayı sağlar.",
+      "ieltsHow": "Speaking'de arkadaşlıklarınızı ve aile üyelerinizle benzerliklerinizi anlatırken sıkça kullanılır.",
+      "usageNote": "İki ya da daha fazla kişinin paylaştığı ilgi, deneyim ya da özelliği anlatan çok yaygın bir ifadedir; genellikle «have a lot/something/nothing in common (with somebody)» biçiminde kullanılır. «Something» yerine «a lot», «little», «nothing» gibi sözcükler gelir.",
+      "usageExamples": [
+        "have a lot in common",
+        "have nothing in common",
+        "have little in common with"
+      ],
+      "synonyms": [
+        {
+          "word": "share interests",
+          "tr": "ilgi alanlarını paylaşmak"
+        },
+        {
+          "word": "share similarities",
+          "tr": "benzerlikleri paylaşmak"
+        },
+        {
+          "word": "be alike",
+          "tr": "birbirine benzemek"
+        },
+        {
+          "word": "have shared traits",
+          "tr": "ortak özellikler taşımak"
+        },
+        {
+          "word": "be on the same wavelength",
+          "tr": "aynı frekansta olmak"
+        }
+      ],
+      "caution": "«Have something in common» kişilerin ya da şeylerin paylaştığı benzerlik ya da ortak noktayı anlatır; «share interests» yalnızca ilgi alanlarına, «be alike» ise genel benzeyişe odaklanır ve ortaklık vurgusu taşımaz. «Have shared traits» daha çok biyoloji ya da psikolojide ortak özellikleri belirtmek için kullanılır. «Be on the same wavelength» anlaşma ve uyum vurgusu yapar, her türlü ortak yönü kapsamaz. İki kişinin ortak bir yönü olduğunu ya da hiç benzemediğini doğal ve akıcı bir biçimde söylemek için bu kalıp en uygun seçimdir.",
+      "ieltsExample": "Although the two cousins have little in common, they have built a surprisingly close friendship."
+    },
+    {
+      "id": "inherit",
+      "word": "inherit",
+      "pos": "FİİL",
+      "trMeaning": "kalıtımla almak, miras almak",
+      "trExplanation": "Bir niteliği ya da eğilimi anne baba ya da atalardan genetik olarak almaktır.",
+      "enDefinition": "to receive a quality or trait genetically from your parents or ancestors",
+      "example": {
+        "en": "She seems to have inherited her father's musical talent.",
+        "tr": "Babasının müzik yeteneğini kalıtımla almış gibi görünüyor.",
+        "highlight": "inherited"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Genetik ve aile etkisi tartışmalarında doğa-yetiştirme konusunu anlatmak için temel fiildir.",
+      "ieltsHow": "Writing Task 2'de yeteneklerin doğuştan mı öğrenilerek mi geldiğini tartışırken ve Speaking Part 3'te kullanılır.",
+      "usageNote": "Bir niteliği, hastalığı ya da eğilimi anne babadan ya da atalardan genetik olarak almak anlamına gelen bir fiildir; ayrıca ölümden sonra mülk ya da para miras almak anlamında da kullanılır. «Inherit a trait/condition/talent from somebody» ve «inherit money/property» kalıplarıyla gelir; bu derste genetik anlamı öne çıkar.",
+      "usageExamples": [
+        "inherit a genetic condition",
+        "inherit a talent from one's father",
+        "inherit a family trait"
+      ],
+      "synonyms": [
+        {
+          "word": "be born with",
+          "tr": "doğuştan sahip olmak"
+        },
+        {
+          "word": "take after",
+          "tr": "bir ebeveyne çekmek, benzemek"
+        },
+        {
+          "word": "receive genetically",
+          "tr": "genetik olarak almak"
+        },
+        {
+          "word": "carry down",
+          "tr": "kuşaktan kuşağa aktarmak"
+        },
+        {
+          "word": "be passed down",
+          "tr": "aktarılmak, devredilmek"
+        }
+      ],
+      "caution": "«Inherit» genetik bir özelliğin anne babadan çocuğa geçmesini anlatır; «be born with» ise doğuştan sahip olunan her türlü özellik ya da durumu kapsar ve genetik geçiş zorunlu değildir. «Take after» bir kişinin bir ebeveyne ya da akrabaya görünüş veya karakter olarak benzemesini anlatır, genetik mekanizmaya gönderme yapmaz. «Be passed down» gelenek, eşya ya da hikâyelerin kuşaktan kuşağa aktarılması için kullanılır. Bir hastalığın ya da yeteneğin anne babadan genetik yolla geçtiğini vurgularken «inherit» en kesin ve bilimsel fiildir.",
+      "ieltsExample": "Scientists believe that some people inherit a greater risk of heart disease from their parents."
+    },
+    {
+      "id": "chaotic",
+      "word": "chaotic",
+      "pos": "SIFAT",
+      "trMeaning": "kaotik, düzensiz",
+      "trExplanation": "Planı ve düzeni olmayan, karışık bir şeyi anlatır.",
+      "enDefinition": "messy, disorganized and lacking any clear order",
+      "example": {
+        "en": "Mornings in our house were chaotic when we were children.",
+        "tr": "Çocukken evimizde sabahlar kaotik geçerdi.",
+        "highlight": "chaotic"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Karışık ve düzensiz durumları betimlerken canlı ve etkileyici bir sıfat sunar.",
+      "ieltsHow": "Speaking Part 2'de yoğun ya da düzensiz bir durumu anlatırken ve Listening'de günlük hayat betimlemelerinde geçer.",
+      "usageNote": "Planı, düzeni ya da öngörülebilirliği olmayan, karışık ve kontrolsüz durumları anlatan güçlü olumsuz bir sıfattır; günlük hayat ve organizasyon betimlemelerinde kullanılır. «A chaotic household/situation», «chaotic mornings» ve «completely chaotic» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a chaotic household",
+        "chaotic mornings",
+        "a chaotic schedule"
+      ],
+      "synonyms": [
+        {
+          "word": "disorganized",
+          "tr": "düzensiz, dağınık"
+        },
+        {
+          "word": "disorderly",
+          "tr": "derbeder, karmakarışık"
+        },
+        {
+          "word": "tumultuous",
+          "tr": "çalkantılı, karışık"
+        },
+        {
+          "word": "hectic",
+          "tr": "telaşlı, yoğun"
+        },
+        {
+          "word": "messy",
+          "tr": "dağınık, karışık"
+        }
+      ],
+      "caution": "«Chaotic» bir durumun tamamen düzensiz, kontrolsüz ve öngörülemez olduğunu anlatır; «disorganized» ise sadece düzen eksikliğini belirtir ve daha hafif, nötr bir terimdir. «Hectic» çok yoğun ve telaşlı ama yine de bir şekilde yürüyen bir programı anlatır; «chaotic» ise kontrolün kaybolduğunu ima eder. «Tumultuous» daha çok duygusal ya da toplumsal çalkantılar için edebî bir tondadır. Bir evin sabahlarının gürültülü, dağınık ve kontrolsüz olduğunu canlı biçimde betimlerken «chaotic» en etkili sıfattır.",
+      "ieltsExample": "Without clear rules, the classroom quickly becomes chaotic and very little learning takes place."
+    },
+    {
+      "id": "nurture",
+      "word": "nurture",
+      "pos": "FİİL",
+      "trMeaning": "büyütmek, beslemek, geliştirmek",
+      "trExplanation": "Bir çocuğu beslemek, bakmak ya da birinin gelişmesine yardım etmektir.",
+      "enDefinition": "to care for and raise a child, or help something develop",
+      "example": {
+        "en": "Parents try to nurture their children's curiosity and confidence.",
+        "tr": "Ebeveynler, çocuklarının merakını ve özgüvenini geliştirmeye çalışır.",
+        "highlight": "nurture"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Doğa-yetiştirme tartışmasının anahtar kelimesidir ve eğitim yazılarında güçlü bir fiil sağlar.",
+      "ieltsHow": "Writing Task 2'de yeteneklerin geliştirilmesi konusunda ve Speaking Part 3'te çocuk gelişimi sorularında kullanılır.",
+      "usageNote": "Bir çocuğu sevgiyle büyütmek, beslemek, geliştirmek ya da bir yeteneği, duyguyu destekleyip geliştirmek anlamına gelen resmî bir fiildir; doğa-yetiştirme tartışmasının anahtar kelimesidir («nature versus nurture»). «Nurture a child», «nurture talent/creativity/relationships» kalıplarıyla gelir.",
+      "usageExamples": [
+        "nurture a child's curiosity",
+        "nurture talent",
+        "nature versus nurture"
+      ],
+      "synonyms": [
+        {
+          "word": "foster",
+          "tr": "desteklemek, geliştirmek"
+        },
+        {
+          "word": "cultivate",
+          "tr": "geliştirmek, yetiştirmek"
+        },
+        {
+          "word": "nourish",
+          "tr": "beslemek, geliştirmek"
+        },
+        {
+          "word": "rear",
+          "tr": "büyütmek, yetiştirmek"
+        },
+        {
+          "word": "encourage",
+          "tr": "teşvik etmek, yüreklendirmek"
+        }
+      ],
+      "caution": "«Nurture» hem çocuğu sevgi ve özenle büyütmeyi hem de bir yeteneği, ilişkiyi ya da olumlu bir duyguyu bilinçli olarak besleyip geliştirmeyi anlatır; «foster» daha çok bir ortamın ya da kurumun bir şeyi teşvik edip geliştirmesini belirtir («foster creativity»). «Cultivate» bir beceriyi ya da ilişkiyi zamanla özenle geliştirmeye, «rear» ise özellikle çocuk büyütmenin fiziksel ve pratik yönüne vurgu yapar. Bir çocuğun içsel potansiyelini sevgiyle destekleyip büyütmeyi anlatırken «nurture» en sıcak ve kapsamlı fiildir.",
+      "ieltsExample": "Schools should nurture students' creativity rather than focus only on exam results."
+    },
+    {
+      "id": "alike",
+      "word": "alike",
+      "pos": "SIFAT",
+      "trMeaning": "benzer, birbirine benzeyen",
+      "trExplanation": "Birbirine benzer olan şeyleri ya da kişileri anlatır.",
+      "enDefinition": "similar to each other in appearance or character",
+      "example": {
+        "en": "The brothers are alike in both looks and personality.",
+        "tr": "Kardeşler hem görünüşte hem de kişilikte birbirine benzer.",
+        "highlight": "alike"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "İki şeyin benzerliğini tek kelimeyle ve doğal biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Speaking Part 2'de kişi karşılaştırırken ve Reading'de betimleme metinlerinde geçer.",
+      "usageNote": "İki ya da daha fazla kişinin ya da şeyin birbirine benzediğini anlatan, genellikle «be/look/sound alike» biçiminde yüklemden sonra gelen bir sıfattır. İki özne arasındaki benzerliği belirtir («The brothers are alike»); isimden önce kullanılmaz («alike brothers» denmez). Ayrıca «young and old alike» gibi kalıplarda hepsi, istisnasız anlamında zarf olarak da kullanılır.",
+      "usageExamples": [
+        "the brothers look alike",
+        "be alike in character",
+        "young and old alike"
+      ],
+      "synonyms": [
+        {
+          "word": "similar",
+          "tr": "benzer"
+        },
+        {
+          "word": "like each other",
+          "tr": "birbirine benzeyen"
+        },
+        {
+          "word": "akin",
+          "tr": "benzer, yakın"
+        },
+        {
+          "word": "comparable",
+          "tr": "benzer, kıyaslanabilir"
+        },
+        {
+          "word": "look-alike",
+          "tr": "tıpatıp benzeyen"
+        }
+      ],
+      "caution": "«Alike» yalnızca yüklem konumunda kullanılır («They are alike»), isimden önce getirilemez; «similar» ise hem «similar tastes» gibi isimden önce hem de «similar to» kalıbıyla kullanılabilir. «Akin» daha çok soy, nitelik ya da duygu bakımından yakınlığı anlatan edebî bir tondadır. «Identical» ise tamamen aynı olmayı belirtir ve «alike»ten daha güçlüdür. İki kişinin görünüş ya da karakter olarak birbirine benzediğini kısa ve doğal biçimde söylemek istediğinde «alike» en uygun kelimedir.",
+      "ieltsExample": "Although the two sisters look alike, their personalities are completely different."
+    },
+    {
+      "id": "play-a-role",
+      "word": "play a role",
+      "pos": "İFADE",
+      "trMeaning": "rol oynamak, etkili olmak",
+      "trExplanation": "Bir şeyde önemli ölçüde yer almak ya da etkili olmaktır.",
+      "enDefinition": "to be involved in something in a way that matters",
+      "example": {
+        "en": "Teachers play a key role in shaping children's attitudes to learning.",
+        "tr": "Öğretmenler, çocukların öğrenmeye karşı tutumlarını şekillendirmede kilit bir rol oynar.",
+        "highlight": "play a key role"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Neden ve etki ilişkisi kurarken akademik yazıda sık kullanılan güçlü bir kalıptır.",
+      "ieltsHow": "Writing Task 2'de eğitim ve aile etkisini açıklarken ve Speaking Part 3'te etkenleri tartışırken kullanılır.",
+      "usageNote": "Bir şeyde önemli ölçüde etkili olmak ya da katkıda bulunmak anlamına gelen akademik bir kalıptır; genellikle «play a key/crucial/vital role in (doing) something» biçiminde gelir. «In» edatıyla kullanılır ve «in»den sonra isim ya da -ing fiili gelir.",
+      "usageExamples": [
+        "play a key role in",
+        "play a vital role in education",
+        "play an important role"
+      ],
+      "synonyms": [
+        {
+          "word": "be instrumental in",
+          "tr": "etkili olmak, aracı olmak"
+        },
+        {
+          "word": "contribute to",
+          "tr": "katkıda bulunmak"
+        },
+        {
+          "word": "have an influence on",
+          "tr": "etkisi olmak"
+        },
+        {
+          "word": "be a major factor in",
+          "tr": "önemli etken olmak"
+        },
+        {
+          "word": "shape",
+          "tr": "şekillendirmek, biçimlendirmek"
+        }
+      ],
+      "caution": "«Play a role» bir etkenin sonuç üzerindeki önemli katkısını anlatır ve genellikle «key», «vital», «crucial» gibi pekiştiricilerle güçlendirilir; «contribute to» daha nötr ve genel bir katkıyı belirtir. «Be instrumental in» bir kişinin bir başarıda belirleyici aracı olduğunu vurgular. «Have an influence on» etki boyutunu öne çıkarır ama katkı ve rol vurgusu daha zayıftır. Neden-sonuç ilişkisini akademik bir dille kurmak ve bir etkenin önemini vurgulamak istediğinde «play a key role in» en güçlü ve doğal kalıptır.",
+      "ieltsExample": "Parents play a crucial role in shaping their children's attitudes towards healthy eating."
+    },
+    {
+      "id": "relate-to-somebody",
+      "word": "relate to somebody",
+      "pos": "İFADE",
+      "trMeaning": "birini anlayabilmek, bağ kurabilmek",
+      "trExplanation": "Birini anlayıp onunla dostça bir ilişki kurabilmektir.",
+      "enDefinition": "to understand someone and form a friendly connection with them",
+      "example": {
+        "en": "Good parents try to relate to their children's worries.",
+        "tr": "İyi ebeveynler, çocuklarının endişelerini anlamaya çalışır.",
+        "highlight": "relate to"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Empati ve iletişim becerilerini anlatırken doğal ve ileri düzey bir phrasal verb sunar.",
+      "ieltsHow": "Speaking Part 2'de güçlü bir ilişkiyi anlatırken ve Writing'de aile iletişimi üzerine yazarken kullanılır.",
+      "usageNote": "Birini anlayıp onunla duygusal bir bağ kurabilmek, kendini onun yerine koyabilmek anlamına gelen bir phrasal verb'dir; «relate to somebody/something» biçiminde kullanılır. Genellikle «find it easy/hard to relate to» ve «relate to children/teenagers» kalıplarıyla gelir.",
+      "usageExamples": [
+        "relate to teenagers",
+        "find it hard to relate to",
+        "relate to children's feelings"
+      ],
+      "synonyms": [
+        {
+          "word": "empathize with",
+          "tr": "empati kurmak"
+        },
+        {
+          "word": "identify with",
+          "tr": "kendini yakın hissetmek"
+        },
+        {
+          "word": "understand",
+          "tr": "anlamak"
+        },
+        {
+          "word": "connect with",
+          "tr": "bağ kurmak"
+        },
+        {
+          "word": "sympathize with",
+          "tr": "halden anlamak"
+        }
+      ],
+      "caution": "«Relate to somebody» birini anlamanın yanı sıra onunla sıcak, dostça bir bağ kurmayı da içerir; «understand» yalnızca zihinsel olarak anlamayı belirtir, duygusal bağ içermez. «Empathize with» kişinin duygularını paylaşmayı ve kendini onun yerine koymayı vurgular; «identify with» ise bir kişi ya da karakterle kendini özdeşleştirmeyi anlatır. «Connect with» daha genel bir bağ kurma ifadesidir. Bir ebeveynin ya da öğretmenin çocuğun dünyasına girip onunla gerçek bir bağ kurabilmesini anlatırken «relate to» en isabetli ifadedir.",
+      "ieltsExample": "Adults sometimes find it difficult to relate to teenagers who spend hours on social media."
+    },
+    {
+      "id": "paddling-pool",
+      "word": "paddling pool",
+      "pos": "İFADE",
+      "trMeaning": "sığ çocuk havuzu, şişme havuz",
+      "trExplanation": "Küçük çocukların içinde güvenle oynayabildiği sığ havuzdur.",
+      "enDefinition": "a shallow pool where young children can safely play in water",
+      "example": {
+        "en": "The children spent the whole afternoon splashing in the paddling pool.",
+        "tr": "Çocuklar bütün öğleden sonrayı sığ havuzda su sıçratarak geçirdi.",
+        "highlight": "paddling pool"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Çocukluk anılarını somut ayrıntılarla betimlerken zengin bir kelime hazinesi gösterir.",
+      "ieltsHow": "Speaking Part 2'de bir çocukluk anısını anlatırken ve Listening'de tatil planlarında geçebilir.",
+      "usageNote": "Küçük çocukların içinde güvenle oynayabileceği, genellikle şişme ya da sığ bir çocuk havuzunu anlatan somut bir ifadedir; çocukluk anılarını anlatırken ayrıntılı bir betimleme sunar. «Splash in a paddling pool» ve «a paddling pool in the garden» kalıplarıyla gelir; Amerikan İngilizcesinde «kiddie pool» daha yaygındır.",
+      "usageExamples": [
+        "splash in a paddling pool",
+        "a paddling pool in the garden",
+        "fill up the paddling pool"
+      ],
+      "synonyms": [
+        {
+          "word": "kiddie pool",
+          "tr": "çocuk havuzu"
+        },
+        {
+          "word": "wading pool",
+          "tr": "sığ çocuk havuzu"
+        },
+        {
+          "word": "inflatable pool",
+          "tr": "şişme havuz"
+        },
+        {
+          "word": "shallow pool",
+          "tr": "sığ havuz"
+        },
+        {
+          "word": "splash pool",
+          "tr": "oyun havuzu"
+        }
+      ],
+      "caution": "«Paddling pool» özellikle küçük çocukların ayakta ya da oturarak güvenle oynayabileceği kadar sığ, genellikle bahçeye kurulan küçük havuzu anlatır ve Birleşik Krallık'ta yaygındır; «kiddie pool» Amerikan İngilizcesindeki karşılığıdır. «Wading pool» da benzer sığ havuzdur ve ABD'de belediyeye ait sığ havuzlar için de kullanılır. «Swimming pool» ise yüzme amacı taşıyan, daha derin ve genellikle daha büyük havuzları belirtir. Bahçedeki şişme çocuk havuzundan söz ederken «paddling pool» en doğru ve canlı ifadedir.",
+      "ieltsExample": "On hot summer days, my brother and I spent hours splashing in our plastic paddling pool."
+    },
+    {
+      "id": "sophisticated",
+      "word": "sophisticated",
+      "pos": "SIFAT",
+      "trMeaning": "gelişmiş, karmaşık; kültürlü, deneyimli",
+      "trExplanation": "Çok karmaşık ve gelişmiş ya da toplumun inceliklerini iyi bilen anlamındadır.",
+      "enDefinition": "highly developed and complex, or showing knowledge of the world and culture",
+      "example": {
+        "en": "At twelve he already had sophisticated tastes in music and art.",
+        "tr": "On iki yaşında müzik ve sanatta zaten incelikli bir zevke sahipti.",
+        "highlight": "sophisticated"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Hem teknoloji hem de kültürel olgunluk için kullanılan çok yönlü, ileri düzey bir sıfattır.",
+      "ieltsHow": "Reading'de bilim ve sanat metinlerinde ve Writing Task 2'de teknoloji ya da eğitim yazılarında geçer.",
+      "usageNote": "Hem çok gelişmiş, karmaşık (teknoloji, sistem, yöntem) hem de kültürlü, incelikli, dünyayı tanıyan (kişi, zevk, tarz) anlamlarında kullanılan olumlu bir sıfattır. «A sophisticated system/technology», «sophisticated tastes» ve «highly sophisticated» kalıplarıyla gelir; hangi anlamda olduğu bağlamdan anlaşılır.",
+      "usageExamples": [
+        "a highly sophisticated system",
+        "sophisticated technology",
+        "sophisticated tastes in art"
+      ],
+      "synonyms": [
+        {
+          "word": "advanced",
+          "tr": "gelişmiş, ileri"
+        },
+        {
+          "word": "complex",
+          "tr": "karmaşık, girift"
+        },
+        {
+          "word": "intricate",
+          "tr": "karmaşık, ince işçilikli"
+        },
+        {
+          "word": "refined",
+          "tr": "rafine, incelikli"
+        },
+        {
+          "word": "cultivated",
+          "tr": "kültürlü, yetişmiş"
+        }
+      ],
+      "caution": "«Sophisticated» teknolojide çok gelişmiş ve karmaşık, insanda ise zevk sahibi, kültürlü ve deneyimli anlamına gelir ve her iki anlamda da olumlu bir değer yükler. «Complex» yalnızca karmaşıklığı belirtir, gelişmişlik ya da incelik övgüsü taşımaz hatta olumsuz olabilir («overly complex»). «Advanced» gelişmişlik düzeyine odaklanır, incelik ve kültür boyutunu kapsamaz. «Refined» daha çok zevk ve davranış inceliğini vurgular. Bir sistemin hem gelişmiş hem de ince işleyişli olduğunu ya da bir çocuğun yaşına göre olgun ve kültürlü zevklerini övmek istediğinde «sophisticated» en isabetli sıfattır.",
+      "ieltsExample": "Modern spacecraft rely on highly sophisticated computer systems to navigate safely through space."
+    },
+    {
+      "id": "tone",
+      "word": "tone",
+      "pos": "İSİM",
+      "trMeaning": "ton, hava, üslup",
+      "trExplanation": "Bir kişinin, durumun ya da konuşmanın genel karakteri ya da tutumudur.",
+      "enDefinition": "the general attitude, mood or character of something",
+      "example": {
+        "en": "Her tone changed from anger to calm as we talked.",
+        "tr": "Konuştukça ses tonu öfkeden sakinliğe döndü.",
+        "highlight": "tone"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Konuşmacının tutumunu ve metnin havasını kavramaya yönelik sorularda kritik bir kelimedir.",
+      "ieltsHow": "Listening'de konuşmacı tutumu sorularında ve Reading'de yazarın üslubunu anlamada geçer.",
+      "usageNote": "Bir kişinin ses tonunu, konuşma tarzını ya da bir metnin, durumun genel havasını ve tutumunu anlatan çok yönlü bir isimdir. «In a calm/friendly tone», «the tone of the conversation/letter», «set the tone for» ve «tone of voice» kalıplarıyla gelir.",
+      "usageExamples": [
+        "a calm tone of voice",
+        "set the tone for",
+        "the tone of the conversation"
+      ],
+      "synonyms": [
+        {
+          "word": "mood",
+          "tr": "ruh hâli, atmosfer"
+        },
+        {
+          "word": "atmosphere",
+          "tr": "atmosfer, hava"
+        },
+        {
+          "word": "timbre",
+          "tr": "ses tınısı"
+        },
+        {
+          "word": "manner",
+          "tr": "tarz, üslup"
+        },
+        {
+          "word": "tenor",
+          "tr": "gidişat, genel hava"
+        }
+      ],
+      "caution": "«Tone» hem sesin duygusal niteliğini (sıcak, sert, sakin bir ton) hem de bir metnin ya da ortamın genel havasını ve tutumunu anlatır; «mood» daha çok bir kişinin ya da topluluğun geçici ruh hâlini belirtir. «Atmosphere» bir mekânın ya da ortamın genel hissini vurgular, konuşmacının tutumunu değil. «Timbre» sesin yalnızca fiziksel tınısını anlatan teknik bir terimdir. Bir konuşmacının ses tonundan ya da bir metnin üslubundan söz ederken «tone» en doğru ve kapsamlı kelimedir.",
+      "ieltsExample": "The teacher's gentle tone encouraged even the shyest students to share their opinions."
+    },
+    {
+      "id": "competency",
+      "word": "competency",
+      "pos": "İSİM",
+      "trMeaning": "yetkinlik, yeterlilik",
+      "trExplanation": "Bir işi yapmak için gereken önemli beceridir.",
+      "enDefinition": "an important skill or ability needed to do a job well",
+      "example": {
+        "en": "The course builds basic competencies in communication and teamwork.",
+        "tr": "Kurs, iletişim ve takım çalışmasında temel yetkinlikler kazandırır.",
+        "highlight": "competencies"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Beceri ve iş yeterliliği temalı metinlerde resmî ve akademik bir terim sunar.",
+      "ieltsHow": "Reading'de eğitim ve iş metinlerinde, Listening'de kurs tanıtımlarında geçer.",
+      "usageNote": "Bir işi ya da görevi iyi yapmak için gereken beceri ve yetkinliği anlatan resmî bir isimdir; eğitim, iş ve mesleki gelişim metinlerinde genellikle çoğul «competencies» biçiminde geçer. «Core/key competencies», «build/develop competencies» ve «competency in» kalıplarıyla gelir.",
+      "usageExamples": [
+        "core competencies",
+        "develop key competencies",
+        "communication competency"
+      ],
+      "synonyms": [
+        {
+          "word": "skill",
+          "tr": "beceri, hüner"
+        },
+        {
+          "word": "competence",
+          "tr": "yetkinlik, yeterlik"
+        },
+        {
+          "word": "proficiency",
+          "tr": "ustalık, yeterlik"
+        },
+        {
+          "word": "capability",
+          "tr": "kapasite, yetenek"
+        },
+        {
+          "word": "aptitude",
+          "tr": "kabiliyet, yatkınlık"
+        }
+      ],
+      "caution": "«Competency» iş ya da eğitim bağlamında gözlemlenebilir ve ölçülebilir bir beceri birimini anlatır ve genellikle çoğul kullanılır; «competence» ise bir işi etkili biçimde yapabilme yetkinliğini bütün olarak, çoğunlukla sayılamaz bir isim olarak belirtir. «Skill» daha genel ve gündeliktir; «proficiency» bir beceride ulaşılan yüksek ustalık düzeyini vurgular. «Capability» ise daha geniş bir kapasite ya da potansiyeli anlatır. İş ilanlarında ya da eğitim programlarında aranan belirli beceri kalemlerini sıralarken «competencies» en resmî ve isabetli terimdir.",
+      "ieltsExample": "The course is designed to help unemployed adults develop the core competencies employers expect."
+    },
+    {
+      "id": "coordinate",
+      "word": "coordinate",
+      "pos": "FİİL",
+      "trMeaning": "koordine etmek, düzenlemek",
+      "trExplanation": "Ayrı kişilerin ya da işlerin birlikte uyum içinde çalışmasını sağlamaktır.",
+      "enDefinition": "to organize separate people or tasks so they work well together",
+      "example": {
+        "en": "She had to coordinate the schedules of ten families for the event.",
+        "tr": "Etkinlik için on ailenin programını koordine etmesi gerekiyordu.",
+        "highlight": "coordinate"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Organizasyon ve işbirliği temalarını anlatan dinleme ve yazma görevlerinde işe yarar.",
+      "ieltsHow": "Listening'de proje planlama konuşmalarında ve Writing Task 2'de ekip çalışması üzerine yazarken kullanılır.",
+      "usageNote": "Farklı kişilerin, ekiplerin ya da görevlerin uyum içinde birlikte çalışmasını organize etmek, düzenlemek anlamına gelen resmî bir fiildir. «Coordinate a project/event», «coordinate efforts/activities» ve «coordinate with somebody» kalıplarıyla gelir; isim hâli «coordination»dur.",
+      "usageExamples": [
+        "coordinate a project",
+        "coordinate with local schools",
+        "coordinate rescue efforts"
+      ],
+      "synonyms": [
+        {
+          "word": "organize",
+          "tr": "düzenlemek, organize etmek"
+        },
+        {
+          "word": "orchestrate",
+          "tr": "ustaca düzenlemek, yönetmek"
+        },
+        {
+          "word": "synchronize",
+          "tr": "eşgüdümlemek, eşzamanlamak"
+        },
+        {
+          "word": "harmonize",
+          "tr": "uyumlamak, uyumlu kılmak"
+        },
+        {
+          "word": "manage",
+          "tr": "yönetmek, idare etmek"
+        }
+      ],
+      "caution": "«Coordinate» farklı parçaların ya da kişilerin birlikte uyum içinde işlemesini sağlamayı anlatır ve işbirliği vurgusu taşır; «organize» daha genel bir düzenleme ve hazırlık yapmayı belirtir, karşılıklı uyum boyutunu zorunlu kılmaz. «Orchestrate» birçok unsuru ustaca ve genellikle arka planda yönetmeyi ima eden daha edebî bir fiildir. «Manage» ise yetki ve sorumluluk sahibi olmayı vurgular. Birden fazla tarafın programını, emeğini ya da kaynağını ortak bir amaç için uyumlu hâle getirmekten söz ederken «coordinate» en isabetli fiildir.",
+      "ieltsExample": "Volunteers coordinated their efforts to deliver food and medicine to isolated villages after the flood."
+    },
+    {
+      "id": "recruitment",
+      "word": "recruitment",
+      "pos": "İSİM",
+      "trMeaning": "işe alma, personel alımı",
+      "trExplanation": "Bir şirkete ya da kuruma yeni çalışanlar alma sürecidir.",
+      "enDefinition": "the process of finding and hiring new people to work for an organization",
+      "example": {
+        "en": "The company's recruitment process includes two interviews.",
+        "tr": "Şirketin işe alım süreci iki mülakatı içeriyor.",
+        "highlight": "recruitment"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "İşe alım ve istihdam süreçlerini anlatan metinlerde sık geçen resmî bir kelimedir.",
+      "ieltsHow": "Listening'de iş ilanı konuşmalarında, Reading'de şirket metinlerinde ve Writing'de istihdam yazılarında geçer.",
+      "usageNote": "Bir kuruma yeni çalışan bulma, seçme ve işe alma sürecinin tamamını anlatan resmî bir isimdir; insan kaynakları, iş ilanları ve istihdam metinlerinde geçer. «The recruitment process», «recruitment agency» ve «recruitment and selection» kalıplarıyla gelir; eylem hâli «recruit» fiilidir.",
+      "usageExamples": [
+        "the recruitment process",
+        "a recruitment agency",
+        "recruitment and selection"
+      ],
+      "synonyms": [
+        {
+          "word": "hiring",
+          "tr": "işe alma"
+        },
+        {
+          "word": "staffing",
+          "tr": "personel sağlama, kadrolama"
+        },
+        {
+          "word": "talent acquisition",
+          "tr": "yetenek kazanımı"
+        },
+        {
+          "word": "employment",
+          "tr": "istihdam"
+        },
+        {
+          "word": "enlistment",
+          "tr": "kaydetme, askere alma"
+        }
+      ],
+      "caution": "«Recruitment» yeni çalışan bulma ve işe alma sürecinin bütününü anlatan resmî terimdir, özellikle ilan verme, mülakat ve seçme aşamalarını kapsar; «hiring» ise daha çok son kararı verip işe başlatma anını ve ABD'de daha yaygın gündelik iş dilini belirtir. «Staffing» bir kurumun kadrolarını genel olarak doldurma ve personel planlamasıdır; «talent acquisition» günümüzde daha stratejik, uzun vadeli işe alım anlayışını vurgular. «Employment» ise çalışma ilişkisinin kendisini ve istihdamı anlatır, işe alma sürecini değil. Bir şirketin yeni personel bulma sürecinden söz ederken «recruitment» en kesin terimdir.",
+      "ieltsExample": "A fair and transparent recruitment process helps organizations attract a wider range of candidates."
+    },
+    {
+      "id": "hand-down-something",
+      "word": "hand down something",
+      "pos": "İFADE",
+      "trMeaning": "miras bırakmak, devretmek",
+      "trExplanation": "Artık ihtiyaç duymadığınız bir şeyi ailenin daha genç bir üyesine vermek ya da ölümden sonra ona bırakmaktır.",
+      "enDefinition": "to pass something to a younger family member, often after death",
+      "example": {
+        "en": "My grandmother handed down her wedding ring to my mother.",
+        "tr": "Büyükannem nikâh yüzüğünü anneme devretti.",
+        "highlight": "handed down"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Aile geleneklerini ve kuşaklar arası aktarımı anlatırken doğal ve anlamlı bir phrasal verb sunar.",
+      "ieltsHow": "Speaking Part 2'de değerli bir eşyanızı ya da aile geleneğinizi anlatırken ve Reading'de aile metinlerinde geçer.",
+      "usageNote": "Bir eşyayı, geleneği ya da bilgiyi ailenin daha genç bir üyesine, genellikle kuşaktan kuşağa aktarmak anlamına gelen ayrılabilir bir phrasal verb'dir. «Hand down something to somebody» ya da «hand something down to somebody» biçiminde kullanılır; edilgen hâli «be handed down» ve sıfat hâli «handed-down» (miras kalan) çok yaygındır.",
+      "usageExamples": [
+        "hand down a family recipe",
+        "handed down through generations",
+        "hand down traditional stories"
+      ],
+      "synonyms": [
+        {
+          "word": "pass down",
+          "tr": "aktarmak, devretmek"
+        },
+        {
+          "word": "bequeath",
+          "tr": "miras bırakmak, vasiyet etmek"
+        },
+        {
+          "word": "pass on",
+          "tr": "devretmek, aktarmak"
+        },
+        {
+          "word": "transmit",
+          "tr": "aktarmak, iletmek"
+        },
+        {
+          "word": "give as an heirloom",
+          "tr": "aile yadigârı olarak vermek"
+        }
+      ],
+      "caution": "«Hand down» bir eşyanın, geleneğin ya da bilginin aile içinde ya da kuşaklar boyunca aktarılmasını anlatır ve gündelik ama sıcak bir tondadır; «bequeath» ise bir vasiyetnameyle ölümden sonra mal bırakmayı belirten resmî hukukî bir fiildir. «Pass down» ve «pass on» neredeyse eşanlamlıdır, «pass on» ayrıca bir mesajı ya da hastalığı iletmek anlamına da gelir. «Transmit» daha çok bilgi, sinyal ya da hastalık aktarımı için teknik bağlamda kullanılır. Bir büyükanne-ninenin yüzüğünü, yemek tarifini ya da hikâyesini genç kuşağa aktarmasını anlatırken «hand down» en doğal ve duygusal fiildir.",
+      "ieltsExample": "My grandmother handed down her traditional recipes to my mother and later to me."
+    },
+    {
+      "id": "enrol",
+      "word": "enrol",
+      "pos": "FİİL",
+      "trMeaning": "kayıt yaptırmak, yazılmak",
+      "trExplanation": "Resmî olarak bir kuruma üye ya da bir kursa öğrenci olarak kayıt olmaktır.",
+      "enDefinition": "to officially register as a member of an institution or a student on a course",
+      "example": {
+        "en": "She enrolled in a photography course at the community centre.",
+        "tr": "Toplum merkezinde bir fotoğrafçılık kursuna kayıt yaptırdı.",
+        "highlight": "enrolled"
+      },
+      "ieltsSections": [
+        "LISTENING",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Eğitim ve kurs kayıtlarıyla ilgili dinleme ve okuma görevlerinde sık gereken bir fiildir.",
+      "ieltsHow": "Listening'de kurs başvurusu diyaloglarında, Speaking'de eğitim planlarınızı anlatırken geçer.",
+      "usageNote": "Resmî olarak bir kursa, okula ya da kuruma öğrenci/üye olarak kaydını yaptırmak anlamına gelen resmî bir fiildir; genellikle «enrol in/on a course/school» ve «enrol for a class» kalıplarıyla kullanılır. İngiliz yazımı «enrol» (enrolled, enrolling), Amerikan yazımı «enroll»dur; edilgen hâli «be enrolled in» çok yaygındır.",
+      "usageExamples": [
+        "enrol in a course",
+        "enrol on a photography class",
+        "enrol at a local college"
+      ],
+      "synonyms": [
+        {
+          "word": "register",
+          "tr": "kayıt yaptırmak"
+        },
+        {
+          "word": "sign up",
+          "tr": "kaydolmak, yazılmak"
+        },
+        {
+          "word": "enlist",
+          "tr": "kaydolmak, katılmak"
+        },
+        {
+          "word": "matriculate",
+          "tr": "üniversiteye kaydolmak"
+        },
+        {
+          "word": "join",
+          "tr": "katılmak, üye olmak"
+        }
+      ],
+      "caution": "«Enrol» bir eğitim programına ya da resmî bir kuruma kalıcı olarak kaydını yaptırmayı anlatır; «register» daha genel bir kayıt işlemidir (bir etkinliğe, ankete ya da derse ön kayıt gibi) ve her zaman bir programa başlamayı içermez. «Sign up» gündelik ve genellikle çevrimiçi ya da kısa süreli kayıtlar için kullanılır. «Matriculate» yalnızca üniversiteye kabul edilip kaydolmayı belirten çok resmî bir terimdir. Bir kursa, okula ya da üniversiteye resmî kayıt yaptırmaktan söz ederken «enrol» en doğru ve yaygın fiildir.",
+      "ieltsExample": "She decided to enrol in an evening course to improve her accounting skills."
+    }
+  ]
+}

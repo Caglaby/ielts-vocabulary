@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#221e33"/>
+      <stop offset="55%" stop-color="#332b4f"/>
+      <stop offset="100%" stop-color="#191626"/>
+    </linearGradient>
+    <radialGradient id="skylight" cx="50%" cy="6%" r="65%">
+      <stop offset="0%" stop-color="#e7dcff" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#9e87c7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#221e33" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4e353d"/>
+      <stop offset="50%" stop-color="#7c5652"/>
+      <stop offset="100%" stop-color="#452f37"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b243f"/>
+      <stop offset="100%" stop-color="#171422"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#wall)"/>
+  <rect width="640" height="320" fill="url(#skylight)"/>
+  <!-- Skylight arches -->
+  <g fill="none" stroke="#d2c3ff" stroke-opacity="0.24" stroke-width="2">
+    <path d="M90 300 Q 320 -30 550 300"/>
+    <path d="M140 300 Q 320 15 500 300"/>
+    <path d="M190 300 Q 320 60 450 300"/>
+  </g>
+  <!-- Skylight sunlit window -->
+  <ellipse cx="320" cy="48" rx="145" ry="38" fill="#efe7ff" opacity="0.28"/>
+  <path d="M210 38 Q320 -6 430 38" fill="none" stroke="#ffffff" stroke-opacity="0.32" stroke-width="2"/>
+  <!-- Floor -->
+  <polygon points="0,300 640,300 640,400 0,400" fill="url(#floor)"/>
+  <!-- Perspective light pool -->
+  <polygon points="220,300 420,300 500,400 140,400" fill="#d2c3ff" opacity="0.08"/>
+  <!-- Curved library mezzanine tiers left -->
+  <g>
+    <path d="M0 120 Q 130 140 205 182 L 205 212 Q 130 174 0 154 Z" fill="url(#wood)"/>
+    <path d="M0 184 Q 145 204 225 238 L 225 268 Q 145 236 0 218 Z" fill="url(#wood)"/>
+    <path d="M0 248 Q 160 264 245 292 L 245 310 Q 160 286 0 274 Z" fill="#3e2a33"/>
+  </g>
+  <!-- Curved library mezzanine tiers right -->
+  <g>
+    <path d="M640 120 Q 510 140 435 182 L 435 212 Q 510 174 640 154 Z" fill="url(#wood)"/>
+    <path d="M640 184 Q 495 204 415 238 L 415 268 Q 495 236 640 218 Z" fill="url(#wood)"/>
+    <path d="M640 248 Q 480 264 395 292 L 395 310 Q 480 286 640 274 Z" fill="#3e2a33"/>
+  </g>
+  <!-- Subtle warm shelf glow lines -->
+  <g stroke="#f4cfa8" stroke-opacity="0.45" stroke-width="2" fill="none">
+    <path d="M12 152 Q 124 170 200 208"/>
+    <path d="M12 216 Q 138 232 220 264"/>
+    <path d="M628 152 Q 516 170 440 208"/>
+    <path d="M628 216 Q 502 232 420 264"/>
+  </g>
+  <!-- Back arch bookshelves -->
+  <path d="M250 300 L250 185 A70 70 0 0 1 390 185 L390 300 Z" fill="#181526" stroke="#856fb0" stroke-opacity="0.32" stroke-width="2"/>
+  <g stroke="#b79bc8" stroke-opacity="0.28" stroke-width="2">
+    <line x1="264" y1="205" x2="376" y2="205"/>
+    <line x1="260" y1="230" x2="380" y2="230"/>
+    <line x1="260" y1="255" x2="380" y2="255"/>
+    <line x1="260" y1="280" x2="380" y2="280"/>
+  </g>
+  <!-- Study table & glowing reading lamps -->
+  <rect x="246" y="328" width="148" height="10" rx="3" fill="#5e4047"/>
+  <rect x="262" y="338" width="8" height="36" fill="#2c2030"/>
+  <rect x="370" y="338" width="8" height="36" fill="#2c2030"/>
+  <circle cx="288" cy="316" r="18" fill="#f7d7ae" opacity="0.22"/>
+  <rect x="282" y="315" width="12" height="5" rx="2" fill="#f7d7ae"/>
+  <line x1="288" y1="320" x2="288" y2="328" stroke="#c8badf" stroke-width="2"/>
+  <circle cx="352" cy="316" r="18" fill="#f7d7ae" opacity="0.22"/>
+  <rect x="346" y="315" width="12" height="5" rx="2" fill="#f7d7ae"/>
+  <line x1="352" y1="320" x2="352" y2="328" stroke="#c8badf" stroke-width="2"/>
+</svg>

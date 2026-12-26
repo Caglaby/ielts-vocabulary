@@ -1,0 +1,3001 @@
+{
+  "lesson": 7,
+  "id": "fuels-and-energy",
+  "title": "Fuels & Energy",
+  "description": "Vocabulary about fuels, energy sources, consumption and environmental conservation for IELTS.",
+  "words": [
+    {
+      "id": "biofuel",
+      "word": "biofuel",
+      "pos": "İSİM",
+      "trMeaning": "biyoyakıt, organik yakıt",
+      "trExplanation": "Bitki ve organik atıklar gibi canlı kaynaklardan üretilen yakıt türüdür.",
+      "enDefinition": "a fuel produced from plants, crops or organic waste rather than fossil sources",
+      "example": {
+        "en": "Many countries are investing in biofuel as a cleaner alternative to petrol.",
+        "tr": "Birçok ülke, petrole daha temiz bir alternatif olarak biyoyakıta yatırım yapıyor.",
+        "highlight": "biofuel"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Çevre ve enerji konulu metinlerde yenilenebilir yakıtları anlatırken metne akademik bir terim kazandırır.",
+      "ieltsHow": "Writing Task 2'de fosil yakıt alternatiflerini tartışırken ve Reading'de enerji kaynaklarıyla ilgili pasajlarda geçer.",
+      "usageNote": "Genellikle çevre, enerji ve tarım konulu akademik metinlerde sayılabilir isim olarak kullanılır; «produce biofuel», «biofuel crops», «invest in biofuels» gibi kalıplarla sık geçer.",
+      "usageExamples": [
+        "produce biofuel from crops",
+        "biofuel crops",
+        "invest in biofuels"
+      ],
+      "synonyms": [
+        {
+          "word": "renewable fuel",
+          "tr": "yenilenebilir yakıt"
+        },
+        {
+          "word": "organic fuel",
+          "tr": "organik yakıt"
+        },
+        {
+          "word": "plant-based fuel",
+          "tr": "bitki bazlı yakıt"
+        },
+        {
+          "word": "biodiesel",
+          "tr": "biyodizel yakıt"
+        },
+        {
+          "word": "clean fuel",
+          "tr": "temiz yakıt"
+        }
+      ],
+      "caution": "«Biofuel» canlı kaynaklardan üretilen her tür yakıtı kapsayan genel terimdir; «biodiesel» yalnızca bitkisel ve hayvansal yağlardan elde edilen dizel türüdür. «Organic fuel» günlük dilde daha az kullanılır ve teknik bir terim sayılmaz; akademik yazıda özgül anlam gerekiyorsa «biofuel» tercih edilir.",
+      "ieltsExample": "Tax breaks for biofuel production could reduce transport emissions in the long term."
+    },
+    {
+      "id": "crisis",
+      "word": "crisis",
+      "pos": "İSİM",
+      "trMeaning": "kriz, bunalım",
+      "trExplanation": "Bir sistemi etkileyen ciddi ve tehlikeli sıkıntı dönemidir.",
+      "enDefinition": "a serious, dangerous period of trouble or difficulty affecting a system or group",
+      "example": {
+        "en": "The energy crisis forced the government to rethink its reliance on imported gas.",
+        "tr": "Enerji krizi, hükümeti ithal gaza bağımlılığını yeniden düşünmeye zorladı.",
+        "highlight": "crisis"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Küresel bir sorunu güçlü ve etkili bir isimle anlatarak yazıya akademik ağırlık katar.",
+      "ieltsHow": "Writing Task 2'de sorun temelli kompozisyonlarda ve Reading'de ekonomi veya enerji haberlerinde kullanılır.",
+      "usageNote": "Ekonomi, enerji ve çevre gibi alanlarda ciddi sorun dönemlerini anlatırken «energy crisis», «climate crisis», «face a crisis» kalıplarıyla kullanılır; çoğulu «crises» olur.",
+      "usageExamples": [
+        "face an energy crisis",
+        "tackle a climate crisis",
+        "a deepening economic crisis"
+      ],
+      "synonyms": [
+        {
+          "word": "emergency",
+          "tr": "acil durum"
+        },
+        {
+          "word": "catastrophe",
+          "tr": "büyük felaket"
+        },
+        {
+          "word": "crunch",
+          "tr": "darboğaz, sıkışıklık"
+        },
+        {
+          "word": "turning point",
+          "tr": "dönüm noktası"
+        },
+        {
+          "word": "predicament",
+          "tr": "çıkmaz durum"
+        }
+      ],
+      "caution": "«Crisis» bir sistemin işleyişini tehdit eden tehlikeli bir dönemi anlatır; «emergency» daha ani ve acil müdahale gerektiren olaylar içindir. «Crunch» daha çok «energy crunch» gibi ekonomi bağlamında kullanılan yarı resmî bir nüans taşır; resmî ve geniş kapsamlı yazılarda «crisis» daha güvenilir bir seçimdir.",
+      "ieltsExample": "The housing crisis in major cities has pushed rents far beyond average incomes."
+    },
+    {
+      "id": "fossil-fuel",
+      "word": "fossil fuel",
+      "pos": "İSİM",
+      "trMeaning": "fosil yakıt",
+      "trExplanation": "Kömür, petrol ve doğal gaz gibi toprak altında milyonlarca yılda oluşan yakıtlardır.",
+      "enDefinition": "coal, oil or natural gas formed underground over millions of years from dead organisms",
+      "example": {
+        "en": "Burning fossil fuel is the main cause of rising global temperatures.",
+        "tr": "Fosil yakıt yakmak, küresel sıcaklıklardaki artışın başlıca nedenidir.",
+        "highlight": "fossil fuel"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Çevre yazılarının temel kavramını doğru ve akademik biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de iklim değişikliği ve enerji bağımlılığı üzerine yazarken sıkça kullanılır.",
+      "usageNote": "Genellikle çoğul «fossil fuels» biçiminde kullanılır; «burn fossil fuels», «fossil fuel dependence», «phase out fossil fuels» kalıpları yaygındır.",
+      "usageExamples": [
+        "burn fossil fuels",
+        "fossil fuel dependence",
+        "phase out fossil fuels"
+      ],
+      "synonyms": [
+        {
+          "word": "hydrocarbon fuel",
+          "tr": "hidrokarbon yakıtı"
+        },
+        {
+          "word": "non-renewable energy",
+          "tr": "yenilenemez enerji"
+        },
+        {
+          "word": "coal and oil",
+          "tr": "kömür ve petrol"
+        },
+        {
+          "word": "conventional fuel",
+          "tr": "geleneksel yakıt"
+        },
+        {
+          "word": "polluting fuel",
+          "tr": "kirletici yakıt"
+        }
+      ],
+      "caution": "«Fossil fuel» kömür, petrol ve doğal gazı topluca ifade eden kesin terimdir; «non-renewable energy» ise nükleer gibi fosil olmayan ama tükenen kaynakları da kapsar. Yalnızca kömür, petrol ve gaz üçlüsünü kastediyorsanız «fossil fuel», daha geniş tükenebilir kaynak sınıfı için «non-renewable energy» uygundur.",
+      "ieltsExample": "Many governments still subsidise fossil fuel projects despite their Paris climate commitments."
+    },
+    {
+      "id": "hybrid",
+      "word": "hybrid",
+      "pos": "İSİM",
+      "trMeaning": "hibrit araç",
+      "trExplanation": "Hem benzinli motoru hem de elektrikli motoru bulunan taşıttır.",
+      "enDefinition": "a car powered by two sources, typically a petrol engine and an electric motor",
+      "example": {
+        "en": "A hybrid uses less petrol in city traffic because its electric motor takes over at low speeds.",
+        "tr": "Hibrit araç, şehir trafiğinde daha az benzin harcar çünkü düşük hızlarda elektrikli motoru devreye girer.",
+        "highlight": "hybrid"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 1",
+        "READING"
+      ],
+      "ieltsWhy": "Çevre dostu ulaşım çözümlerinden bahsederken somut örnek vermeyi kolaylaştırır.",
+      "ieltsHow": "Writing Task 2'de araç kullanımı ve kirlilik konularında, Speaking'de ise teknoloji sohbetlerinde geçer.",
+      "usageNote": "Taşıt bağlamında «a hybrid» veya «hybrid car» olarak kullanılır; «switch to a hybrid», «hybrid vehicles», «petrol-electric hybrid» kalıpları yaygındır.",
+      "usageExamples": [
+        "switch to a hybrid",
+        "buy a hybrid car",
+        "hybrid vehicles"
+      ],
+      "synonyms": [
+        {
+          "word": "hybrid car",
+          "tr": "hibrit araç"
+        },
+        {
+          "word": "hybrid vehicle",
+          "tr": "hibrit taşıt"
+        },
+        {
+          "word": "dual-powered car",
+          "tr": "çift güçlü araç"
+        },
+        {
+          "word": "petrol-electric car",
+          "tr": "benzinli-elektrikli araç"
+        },
+        {
+          "word": "eco-car",
+          "tr": "çevre dostu araç"
+        }
+      ],
+      "caution": "«Hybrid» kelimesi genel İngilizcede «melez, karışım» anlamına da gelir; ulaşım bağlamında tek başına kullanıldığında «hibrit araç» kastedilir. Netlik için «hybrid car» ya da «hybrid vehicle» demek, «dual-powered car» gibi az kullanılan ifadelerden daha doğal ve akademiktir.",
+      "ieltsExample": "Sales of hybrids have risen steadily as fuel prices and emission rules tighten."
+    },
+    {
+      "id": "petrol",
+      "word": "petrol",
+      "pos": "İSİM",
+      "trMeaning": "benzin, petrol",
+      "trExplanation": "Petrolden elde edilen ve araç motorlarını çalıştırmak için kullanılan sıvı yakıttır.",
+      "enDefinition": "a liquid fuel refined from crude oil and used mainly in car engines",
+      "example": {
+        "en": "The price of petrol rose sharply after the supply shortage.",
+        "tr": "Arz kıtlığından sonra benzin fiyatı keskin biçimde yükseldi.",
+        "highlight": "petrol"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Günlük enerji tüketimini anlatırken doğru ve yaygın kullanılan temel kelimeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de araç ve yakıt politikalarını tartışırken, Reading'de ekonomi metinlerinde karşına çıkar.",
+      "usageNote": "İngiliz İngilizcesinde benzin anlamında sayılamayan isim olarak «unleaded petrol», «petrol prices», «run on petrol» kalıplarıyla kullanılır; Amerikan İngilizcesindeki karşılığı «gasoline» veya «gas»tır.",
+      "usageExamples": [
+        "petrol prices",
+        "unleaded petrol",
+        "run on petrol"
+      ],
+      "synonyms": [
+        {
+          "word": "gasoline",
+          "tr": "benzin (ABD İngilizcesi)"
+        },
+        {
+          "word": "gas",
+          "tr": "benzin (günlük ABD)"
+        },
+        {
+          "word": "petroleum",
+          "tr": "petrol hammaddesi"
+        },
+        {
+          "word": "fuel",
+          "tr": "sıvı yakıt"
+        },
+        {
+          "word": "crude oil",
+          "tr": "ham petrol"
+        }
+      ],
+      "caution": "«Petrol» İngiliz İngilizcesinde işlenmiş benzin için kullanılır; «petroleum» ve «crude oil» ise işlenmemiş ham petrolü ifade eder. «Gas» ve «gasoline» Amerikan İngilizcesine özgüdür; IELTS'te İngiliz İngilizcesi tercih ediyorsanız «petrol» en güvenli seçimdir.",
+      "ieltsExample": "Raising petrol taxes is often proposed as a way to discourage private car use."
+    },
+    {
+      "id": "resource",
+      "word": "resource",
+      "pos": "İSİM",
+      "trMeaning": "kaynak, doğal kaynak",
+      "trExplanation": "Bir işi yapmak veya bir ihtiyacı karşılamak için kullanılabilen madde ya da olanaktır.",
+      "enDefinition": "a natural or available supply that people use to meet their needs",
+      "example": {
+        "en": "Fresh water is a precious resource that must be managed carefully.",
+        "tr": "Tatlı su, dikkatle yönetilmesi gereken değerli bir kaynaktır.",
+        "highlight": "resource"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Kaynakların sınırlılığı gibi temel bir IELTS argümanını net biçimde kurmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de kaynak yönetimi yazılarında ve Speaking Part 3'te çevre sorularında sık kullanılır.",
+      "usageNote": "Çoğunlukla çoğul «natural resources» biçiminde geçer; «scarce resources», «allocate resources», «a valuable resource» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "natural resources",
+        "scarce resources",
+        "allocate scarce resources"
+      ],
+      "synonyms": [
+        {
+          "word": "asset",
+          "tr": "değerli varlık"
+        },
+        {
+          "word": "reserve",
+          "tr": "doğal rezerv"
+        },
+        {
+          "word": "supply",
+          "tr": "kullanılabilir stok"
+        },
+        {
+          "word": "raw material",
+          "tr": "ham madde"
+        },
+        {
+          "word": "source of wealth",
+          "tr": "zenginlik kaynağı"
+        }
+      ],
+      "caution": "«Resource» doğrudan kullanılabilen her türlü kaynağı kapsar; «reserve» genellikle henüz çıkarılmamış, depolanmış doğal kaynakları anlatır. «Asset» ise parasal değeri olan mal varlığı için kullanılan daha çok ekonomi ve finans dilidir; doğa ve enerji bağlamında «resource» tercih edilmelidir.",
+      "ieltsExample": "Effective management of water resources is vital for cities in dry regions."
+    },
+    {
+      "id": "turbine",
+      "word": "turbine",
+      "pos": "İSİM",
+      "trMeaning": "türbin, enerji makinesi",
+      "trExplanation": "Akan su veya gazın gücüyle dönen kanatlı çarkı bulunan ve enerji üreten makinedir.",
+      "enDefinition": "a machine with rotating blades that spins from moving water, gas or steam to create power",
+      "example": {
+        "en": "The turbine converts the force of falling water into electricity.",
+        "tr": "Türbin, düşen suyun gücünü elektriğe dönüştürür.",
+        "highlight": "turbine"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Enerji üretim süreçlerini anlatan metinlerde teknik ayrıntıları doğru anlamayı sağlar.",
+      "ieltsHow": "Reading'de yenilenebilir enerji pasajlarında ve Listening'de ders anlatımlarında geçebilir.",
+      "usageNote": "Enerji üretimi bağlamında teknik bir isimdir; «wind turbine», «steam turbine», «turbine blades» gibi kalıplarla kullanılır.",
+      "usageExamples": [
+        "wind turbine",
+        "steam turbine",
+        "turbine blades"
+      ],
+      "synonyms": [
+        {
+          "word": "generator",
+          "tr": "elektrik jeneratörü"
+        },
+        {
+          "word": "power unit",
+          "tr": "güç ünitesi"
+        },
+        {
+          "word": "rotary engine",
+          "tr": "döner motor"
+        },
+        {
+          "word": "rotor",
+          "tr": "türbin rotoru"
+        },
+        {
+          "word": "water wheel",
+          "tr": "su çarkı"
+        }
+      ],
+      "caution": "«Turbine» hareket eden su, buhar veya gazın enerjisini dönme hareketine çeviren makinedir; «generator» bu hareketi elektriğe dönüştüren ayrı bir bileşendir. Teknik metinlerde ikisi karıştırılmamalı; dönen çarktan söz ediyorsanız «turbine», elektrik üreten bölümden söz ediyorsanız «generator» denmelidir.",
+      "ieltsExample": "Each wind turbine can supply enough electricity for several hundred homes."
+    },
+    {
+      "id": "disposable-2",
+      "word": "disposable",
+      "pos": "SIFAT",
+      "trMeaning": "tek kullanımlık",
+      "trExplanation": "Kullanıldıktan sonra atılması amacıyla üretilmiş olan şeydir.",
+      "enDefinition": "made to be used once and then thrown away rather than kept",
+      "example": {
+        "en": "Disposable coffee cups create a huge amount of unnecessary waste.",
+        "tr": "Tek kullanımlık kahve bardakları çok büyük miktarda gereksiz atık oluşturur.",
+        "highlight": "Disposable"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Tüketim alışkanlıklarını ve çevre sorunlarını anlatırken isabetli ve akademik bir sıfat sunar.",
+      "ieltsHow": "Writing Task 2'de atık ve tüketim konularında, Reading'de çevre metinlerinde kullanılır.",
+      "usageNote": "Genellikle isimden önce gelir: «disposable cups», «disposable nappies», «disposable products». Atık ve tüketim eleştirisi bağlamlarında sık geçer.",
+      "usageExamples": [
+        "disposable coffee cups",
+        "disposable products",
+        "disposable nappies"
+      ],
+      "synonyms": [
+        {
+          "word": "single-use",
+          "tr": "tek kullanımlık"
+        },
+        {
+          "word": "throwaway",
+          "tr": "kullanıp atılan"
+        },
+        {
+          "word": "expendable",
+          "tr": "feda edilebilir"
+        },
+        {
+          "word": "one-use",
+          "tr": "bir kez kullanımlık"
+        },
+        {
+          "word": "non-reusable",
+          "tr": "yeniden kullanılamaz"
+        }
+      ],
+      "caution": "«Disposable» ürünün kullanıldıktan sonra atılmak üzere tasarlandığını belirtir; «throwaway» daha konuşma diline yakındır ama aynı anlamı taşır. «Expendable» ise «vazgeçilebilir, feda edilebilir» anlamına gelir ve ürünlerden çok insan veya kaynak bağlamında kullanılır; çevre yazılarında netlik için «disposable» ya da «single-use» tercih edin.",
+      "ieltsExample": "Banning disposable plastic packaging would cut household waste dramatically, according to campaigners."
+    },
+    {
+      "id": "drastic",
+      "word": "drastic",
+      "pos": "SIFAT",
+      "trMeaning": "köklü, çok sert",
+      "trExplanation": "Ani, ciddi ve aşırı derecede büyük olan değişikliği tanımlar.",
+      "enDefinition": "extremely large, sudden and severe in effect or scale",
+      "example": {
+        "en": "Scientists warn that drastic cuts in carbon emissions are needed immediately.",
+        "tr": "Bilim insanları, karbon salınımında köklü kesintilerin derhal yapılması gerektiği konusunda uyarıyor.",
+        "highlight": "drastic"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir değişimin büyüklüğünü güçlü biçimde vurgulayarak argümanın etkisini artırır.",
+      "ieltsHow": "Writing Task 2'de çözüm önerileri sunarken ve Speaking Part 3'te önlemlerden bahsederken kullanılır.",
+      "usageNote": "Genellikle önlem, değişiklik ve kesinti gibi isimlerle kullanılır: «drastic measures», «drastic cuts», «drastic reduction». Güçlü bir vurgu sıfatıdır.",
+      "usageExamples": [
+        "drastic measures",
+        "drastic cuts in emissions",
+        "take drastic action"
+      ],
+      "synonyms": [
+        {
+          "word": "radical",
+          "tr": "köklü, radikal"
+        },
+        {
+          "word": "severe",
+          "tr": "çok şiddetli"
+        },
+        {
+          "word": "far-reaching",
+          "tr": "geniş kapsamlı"
+        },
+        {
+          "word": "extreme",
+          "tr": "aşırı uçta"
+        },
+        {
+          "word": "sweeping",
+          "tr": "kapsamlı, geniş"
+        }
+      ],
+      "caution": "«Drastic» ani ve sert müdahale vurgusu taşır; «radical» ise daha çok kökten değişim anlamındadır ve mecazi olarak olumlu ya da nötr olabilir. «Extreme» aşırılık ve uç nokta çağrışımı yapar; bir önlemin gerekliliğini vurgularken «drastic», yöntemin kökten değiştiğini anlatırken «radical» daha isabetlidir.",
+      "ieltsExample": "Without drastic reductions in industrial output, the country cannot meet its emissions target."
+    },
+    {
+      "id": "rechargeable",
+      "word": "rechargeable",
+      "pos": "SIFAT",
+      "trMeaning": "şarj edilebilir",
+      "trExplanation": "Elektriği depolayıp yeniden doldurulabilen pil veya cihazı tanımlar.",
+      "enDefinition": "able to be filled with electricity again and used repeatedly",
+      "example": {
+        "en": "Rechargeable batteries help reduce the number of old cells thrown away.",
+        "tr": "Şarj edilebilir piller, atılan eski pil sayısını azaltmaya yardımcı olur.",
+        "highlight": "Rechargeable"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Günlük çevre dostu alışkanlıkları anlatmak için pratik ve doğal bir sıfat sağlar.",
+      "ieltsHow": "Speaking Part 1'de alışkanlıklar ve teknoloji sorularında, Writing'de atık azaltma konusunda kullanılabilir.",
+      "usageNote": "Pil ve elektronik cihazlarla kullanılan sıfattır: «rechargeable batteries», «a rechargeable device» kalıpları yaygındır.",
+      "usageExamples": [
+        "rechargeable batteries",
+        "a rechargeable device",
+        "rechargeable battery pack"
+      ],
+      "synonyms": [
+        {
+          "word": "reusable",
+          "tr": "yeniden kullanılabilir"
+        },
+        {
+          "word": "refillable",
+          "tr": "yeniden doldurulabilir"
+        },
+        {
+          "word": "renewable",
+          "tr": "yenilenebilir enerji"
+        },
+        {
+          "word": "cordless",
+          "tr": "kablosuz cihaz"
+        },
+        {
+          "word": "long-life",
+          "tr": "uzun ömürlü"
+        }
+      ],
+      "caution": "«Rechargeable» yalnızca elektrikle yeniden doldurulabilen piller ve cihazlar için kullanılır; «reusable» tekrar kullanılabilen her türlü ürünü kapsar. «Refillable» ise sıvı veya kartuşla yeniden doldurulan şişe ve kalem gibi şeyler içindir; elektrikle şarj edilen piller için daima «rechargeable» denmelidir.",
+      "ieltsExample": "Schools could encourage pupils to use rechargeable batteries instead of throwing away hundreds of ordinary ones."
+    },
+    {
+      "id": "unleaded",
+      "word": "unleaded",
+      "pos": "SIFAT",
+      "trMeaning": "kurşunsuz (benzin)",
+      "trExplanation": "İçinde sağlığa zararlı kurşun maddesi bulunmayan benzini tanımlar.",
+      "enDefinition": "describes petrol that does not contain lead, a harmful metal",
+      "example": {
+        "en": "Modern cars are designed to run only on unleaded petrol.",
+        "tr": "Modern arabalar yalnızca kurşunsuz benzinle çalışacak şekilde tasarlanmıştır.",
+        "highlight": "unleaded"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Yakıt türleriyle ilgili ayrıntılı okuma ve dinleme sorularını doğru anlamayı kolaylaştırır.",
+      "ieltsHow": "Reading'de çevre mevzuatı metinlerinde, Listening'de benzin istasyonu diyaloglarında geçebilir.",
+      "usageNote": "Neredeyse yalnızca «unleaded petrol» ya da kısaca «unleaded» biçiminde yakıt anlamında kullanılır; kurşun içermeyen benzin için tercih edilir.",
+      "usageExamples": [
+        "unleaded petrol",
+        "fill up with unleaded",
+        "unleaded fuel"
+      ],
+      "synonyms": [
+        {
+          "word": "lead-free",
+          "tr": "kurşunsuz (genel)"
+        },
+        {
+          "word": "lead-free petrol",
+          "tr": "kurşunsuz benzin"
+        },
+        {
+          "word": "low-lead",
+          "tr": "az kurşunlu"
+        },
+        {
+          "word": "cleaner fuel",
+          "tr": "daha temiz yakıt"
+        },
+        {
+          "word": "unleaded fuel",
+          "tr": "kurşunsuz yakıt"
+        }
+      ],
+      "caution": "«Unleaded» kurşun metalinin tamamen çıkarıldığını belirtir; «lead-free» aynı anlamda daha genel bir terimdir ve gıda ya da oyuncak gibi ürünlerde de kullanılır. «Low-lead» ise kurşunun azaltıldığını ama tamamen kaldırılmadığını ima eder; benzin türü kastedildiğinde «unleaded petrol» en kesin ifadedir.",
+      "ieltsExample": "Since unleaded petrol replaced leaded fuel, urban lead pollution has fallen substantially."
+    },
+    {
+      "id": "conserve",
+      "word": "conserve",
+      "pos": "FİİL",
+      "trMeaning": "korumak, tasarruf etmek",
+      "trExplanation": "Bir şeyi zarar görmekten veya boşa harcanmaktan koruyarak elde tutmaktır.",
+      "enDefinition": "to protect something from waste or damage so it remains available",
+      "example": {
+        "en": "Turning off lights when leaving a room helps conserve electricity.",
+        "tr": "Bir odadan çıkarken ışıkları kapatmak, elektrikten tasarruf etmeye yardımcı olur.",
+        "highlight": "conserve"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Enerji tasarrufu gibi çözüm odaklı fikirleri akademik bir fiille ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de önlem yazılarında ve Speaking Part 3'te çevre koruma sorularında kullanılır.",
+      "usageNote": "Resmî ve akademik bir fiildir; enerji, su, doğa ve kaynaklarla kullanılır: «conserve energy», «conserve water», «conserve natural resources».",
+      "usageExamples": [
+        "conserve energy",
+        "conserve water",
+        "conserve natural resources"
+      ],
+      "synonyms": [
+        {
+          "word": "preserve",
+          "tr": "muhafaza etmek"
+        },
+        {
+          "word": "safeguard",
+          "tr": "güvence altına almak"
+        },
+        {
+          "word": "sustain",
+          "tr": "sürdürülebilir kılmak"
+        },
+        {
+          "word": "economise on",
+          "tr": "tasarruf etmek"
+        },
+        {
+          "word": "protect",
+          "tr": "zarardan korumak"
+        }
+      ],
+      "caution": "«Conserve» kaynağı boşa harcamadan elde tutmak anlamına gelir; «preserve» ise bozulmadan korumak için özel önlemler almak, özellikle tarihî eser, gıda veya doğal alanlar için kullanılır. Enerji ve su tüketimini azaltmaktan söz ederken «conserve», bir şeyi olduğu gibi korumaktan söz ederken «preserve» daha doğrudur.",
+      "ieltsExample": "Simple habits such as showering briefly can conserve substantial amounts of water in drought-prone cities."
+    },
+    {
+      "id": "counter",
+      "word": "counter",
+      "pos": "FİİL",
+      "trMeaning": "karşı koymak, önlemek",
+      "trExplanation": "Kötü bir şeyi engellemek ya da etkisini azaltmak için harekete geçmektir.",
+      "enDefinition": "to take action that opposes or reduces the harmful effects of something",
+      "example": {
+        "en": "Higher taxes on fuel are often used to counter excessive car use.",
+        "tr": "Akaryakıt üzerindeki yüksek vergiler genellikle aşırı araç kullanımına karşı koymak için kullanılır.",
+        "highlight": "counter"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir soruna karşı alınan önlemleri kısa ve güçlü biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de olumsuz eğilimlere karşı politikaları anlatırken ve Reading'de haber metinlerinde geçer.",
+      "usageNote": "Resmî ve akademik bağlamda bir olumsuz eğilime karşı önlem almak anlamında geçişli fiildir: «counter a trend», «counter the effects of», «counter rising costs». Genellikle soyut isimlerle kullanılır.",
+      "usageExamples": [
+        "counter a trend",
+        "counter the effects of inflation",
+        "counter negative publicity"
+      ],
+      "synonyms": [
+        {
+          "word": "counteract",
+          "tr": "etkisiz hâle getirmek"
+        },
+        {
+          "word": "offset",
+          "tr": "dengeleyip gidermek"
+        },
+        {
+          "word": "oppose",
+          "tr": "karşı çıkmak"
+        },
+        {
+          "word": "resist",
+          "tr": "direnç göstermek"
+        },
+        {
+          "word": "ward off",
+          "tr": "savuşturmak, uzak tutmak"
+        }
+      ],
+      "caution": "«Counter» bir etkiye karşı dengeleyici önlem almayı vurgular; «oppose» ve «resist» daha çok bir fikre ya da güce aktif olarak karşı çıkmak, direnmek anlamındadır. «Offset» ise olumsuz etkiyi eşdeğer olumlu bir etkiyle dengelemektir; bir eğilimi durdurmak için politika önleminden söz ediliyorsa «counter» daha genel ve uygundur.",
+      "ieltsExample": "Stricter fuel standards are needed to counter the health risks of urban air pollution."
+    },
+    {
+      "id": "deplete",
+      "word": "deplete",
+      "pos": "FİİL",
+      "trMeaning": "tüketmek, azaltmak",
+      "trExplanation": "Bir kaynağın miktarını zamanla önemli ölçüde azaltmaktır.",
+      "enDefinition": "to use up a resource gradually until its supply is greatly reduced",
+      "example": {
+        "en": "If we continue to deplete natural resources, future generations will suffer.",
+        "tr": "Doğal kaynakları tüketmeye devam edersek gelecek nesiller bundan zarar görecektir.",
+        "highlight": "deplete"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kaynakların tükenmesi fikrini akademik ve kesin bir dille anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de doğal kaynaklar üzerine yazarken ve Reading'de çevre pasajlarında karşına çıkar.",
+      "usageNote": "Doğal kaynak, rezerv, enerji, ozon tabakası gibi sınırlı şeylerle kullanılan resmî bir fiildir: «deplete resources», «deplete reserves», «severely depleted».",
+      "usageExamples": [
+        "deplete natural resources",
+        "deplete fish stocks",
+        "severely depleted reserves"
+      ],
+      "synonyms": [
+        {
+          "word": "exhaust",
+          "tr": "tamamen tüketmek"
+        },
+        {
+          "word": "drain",
+          "tr": "kuruyana kadar çekmek"
+        },
+        {
+          "word": "use up",
+          "tr": "tüketip bitirmek"
+        },
+        {
+          "word": "diminish",
+          "tr": "giderek azaltmak"
+        },
+        {
+          "word": "draw down",
+          "tr": "rezervi azaltmak"
+        }
+      ],
+      "caution": "«Deplete» kaynağın zamanla ciddi ölçüde azalmasını anlatır, tamamen bitmesini şart koşmaz; «exhaust» ise kaynağın tamamen tükenmesini vurgular. «Diminish» yalnızca azalmayı söyler ve bir kaynağın tükenme tehlikesini yansıtmaz; kaynakların geri dönüşsüz azalmasından söz ederken «deplete» en güçlü ve isabetli seçenektir.",
+      "ieltsExample": "Overfishing has depleted marine stocks faster than many species can recover."
+    },
+    {
+      "id": "emit",
+      "word": "emit",
+      "pos": "FİİL",
+      "trMeaning": "yaymak, salmak",
+      "trExplanation": "Ortama gaz, ışık, ses veya koku gibi bir şeyin çıkmasını sağlamaktır.",
+      "enDefinition": "to release gas, light, sound or heat into the surrounding air",
+      "example": {
+        "en": "Coal-fired power stations emit large quantities of carbon dioxide.",
+        "tr": "Kömürle çalışan elektrik santralleri büyük miktarlarda karbondioksit salar.",
+        "highlight": "emit"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Kirlilik ve iklim yazılarında neden-sonuç ilişkisini akademik biçimde kurmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de sera gazı salınımını anlatırken ve Reading'de bilimsel metinlerde sık geçer.",
+      "usageNote": "Gaz, ısı, ışık veya sesin ortama salınmasını anlatan bilimsel ve akademik fiildir: «emit carbon dioxide», «emit greenhouse gases», «emit radiation».",
+      "usageExamples": [
+        "emit carbon dioxide",
+        "emit greenhouse gases",
+        "emit harmful pollutants"
+      ],
+      "synonyms": [
+        {
+          "word": "release",
+          "tr": "salıvermek, serbest bırakmak"
+        },
+        {
+          "word": "discharge",
+          "tr": "deşarj etmek"
+        },
+        {
+          "word": "give off",
+          "tr": "dışarı yaymak"
+        },
+        {
+          "word": "radiate",
+          "tr": "ışın yaymak"
+        },
+        {
+          "word": "spew out",
+          "tr": "püskürtüp saçmak"
+        }
+      ],
+      "caution": "«Emit» nötr ve teknik bir dildir; «release» daha geneldir ve her türlü salıverme için kullanılır. «Spew out» ise büyük miktarda, kontrolsüz ve zararlı salınımı anlatan olumsuz ve daha gazetecil bir ifadedir; resmî IELTS yazılarında «emit» veya «discharge» tercih edilmelidir.",
+      "ieltsExample": "Older factories emit far more sulphur dioxide per unit of output than modern ones."
+    },
+    {
+      "id": "expend",
+      "word": "expend",
+      "pos": "FİİL",
+      "trMeaning": "harcamak (zaman, para, enerji)",
+      "trExplanation": "Bir iş için zaman, para ya da çaba ayırıp kullanmaktır.",
+      "enDefinition": "to use up time, money, energy or effort on a particular activity",
+      "example": {
+        "en": "We must not expend all our energy on projects that bring no benefit.",
+        "tr": "Hiçbir faydası olmayan projelere tüm enerjimizi harcamamalıyız.",
+        "highlight": "expend"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Harcama ve çaba kavramlarını resmî ve akademik bir tonla ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de enerji veya kaynak harcamasını anlatırken, Reading'de ekonomi metinlerinde geçer.",
+      "usageNote": "Resmî yazı dilinde zaman, para, enerji veya çaba harcamak anlamında kullanılan geçişli fiildir: «expend resources on», «expend considerable effort», «energy expended».",
+      "usageExamples": [
+        "expend considerable effort",
+        "expend resources on research",
+        "energy expended"
+      ],
+      "synonyms": [
+        {
+          "word": "spend",
+          "tr": "para harcamak"
+        },
+        {
+          "word": "consume",
+          "tr": "enerji tüketmek"
+        },
+        {
+          "word": "use up",
+          "tr": "kaynağı tüketmek"
+        },
+        {
+          "word": "devote",
+          "tr": "amaç için ayırmak"
+        },
+        {
+          "word": "disburse",
+          "tr": "ödeme yapmak"
+        }
+      ],
+      "caution": "«Expend» resmî ve akademik tondadır; «spend» para ve zaman için günlük dildedir, «consume» ise enerji ve malzeme tüketimini vurgular. Enerji ya da çabanın bir amaç uğruna harcanmasını akademik biçimde anlatmak istediğinizde «expend», sıradan günlük harcamalar için «spend» kullanın.",
+      "ieltsExample": "Governments that expend vast sums on road expansion often neglect public transport."
+    },
+    {
+      "id": "outweigh",
+      "word": "outweigh",
+      "pos": "FİİL",
+      "trMeaning": "ağır basmak, daha önemli olmak",
+      "trExplanation": "Bir şeyin başka bir şeye kıyasla daha önemli ya da daha fazla olmasıdır.",
+      "enDefinition": "to be more important or greater in value than something else",
+      "example": {
+        "en": "For many commuters, the cost of a hybrid still outweighs its environmental benefits.",
+        "tr": "Birçok şehir içi yolcu için hibrit aracın maliyeti hâlâ çevresel faydalarından daha ağır basıyor.",
+        "highlight": "outweighs"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "İki unsur arasında karşılaştırma yaparken güçlü ve dengeli bir argüman kurmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de avantaj-dezavantaj kompozisyonlarında ve Speaking Part 3'te fikirleri tartarken kullanılır.",
+      "usageNote": "İki şeyi karşılaştırırken birinin diğerinden daha önemli ya da ağır olduğunu söylemek için kullanılır: «benefits outweigh the costs», «far outweigh», «clearly outweigh».",
+      "usageExamples": [
+        "benefits outweigh the costs",
+        "far outweigh the risks",
+        "outweigh all other considerations"
+      ],
+      "synonyms": [
+        {
+          "word": "exceed",
+          "tr": "sayıca aşmak"
+        },
+        {
+          "word": "overshadow",
+          "tr": "gölgede bırakmak"
+        },
+        {
+          "word": "surpass",
+          "tr": "üstün gelmek"
+        },
+        {
+          "word": "take precedence over",
+          "tr": "öncelik taşımak"
+        },
+        {
+          "word": "eclipse",
+          "tr": "geride bırakmak"
+        }
+      ],
+      "caution": "«Outweigh» iki etkenin ağırlığını karşılaştırır ve genellikle soyut değerlerle (fayda, maliyet, risk) kullanılır; «exceed» ise ölçülebilir bir sayı veya sınırı aşmak anlamındadır. «Take precedence over» daha çok kural ve öncelik sırası bildirir; bir faydanın maliyetten daha ağır bastığını söylerken «outweigh» en doğal tercihtir.",
+      "ieltsExample": "In my view, the long-term advantages of congestion charging clearly outweigh its short-term costs."
+    },
+    {
+      "id": "offset",
+      "word": "offset",
+      "pos": "FİİL",
+      "trMeaning": "dengelemek, telafi etmek",
+      "trExplanation": "Bir şeyin olumsuz etkisini ters yönde eşit bir etkiyle gidermektir.",
+      "enDefinition": "to balance out a negative effect by causing an equal opposite one",
+      "example": {
+        "en": "Some airlines ask passengers to pay extra to offset their carbon emissions.",
+        "tr": "Bazı havayolu şirketleri, karbon salınımlarını dengelemeleri için yolculardan ekstra ücret ödemelerini istiyor.",
+        "highlight": "offset"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir olumsuzluğu dengeleme fikrini kısa ve ileri düzey bir fiille anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de çevresel önlemleri tartışırken ve Reading'de iş dünyası metinlerinde geçer.",
+      "usageNote": "Bir olumsuz etkiyi eşdeğer bir olumlu etkiyle dengelemek anlamında resmî fiildir: «offset carbon emissions», «offset the cost», «offset losses».",
+      "usageExamples": [
+        "offset carbon emissions",
+        "offset the cost of",
+        "offset rising travel expenses"
+      ],
+      "synonyms": [
+        {
+          "word": "counterbalance",
+          "tr": "dengeleyici olmak"
+        },
+        {
+          "word": "compensate for",
+          "tr": "telafi etmek"
+        },
+        {
+          "word": "neutralize",
+          "tr": "etkisini yok etmek"
+        },
+        {
+          "word": "cancel out",
+          "tr": "birbirini sıfırlamak"
+        },
+        {
+          "word": "make up for",
+          "tr": "açığı kapatmak"
+        }
+      ],
+      "caution": "«Offset» genellikle ölçülebilir bir olumsuz etkinin (karbon salınımı, maliyet) eşdeğer bir olumlu etkiyle dengelenmesini anlatır; «compensate for» ise kişiye ödenen tazminat ya da bir kaybın telafisi için daha yaygındır. «Cancel out» etkilerin birbirini tamamen sıfırladığını vurgular; kısmi dengeleme için «offset» daha uygundur.",
+      "ieltsExample": "Companies often plant trees to offset the emissions generated by their flights and deliveries."
+    },
+    {
+      "id": "make-up-for-something",
+      "word": "make up for something",
+      "pos": "İFADE",
+      "trMeaning": "telafi etmek, gidermek",
+      "trExplanation": "Kötü bir durumun etkisini iyi bir şeyle dengeli biçimde telafi etmektir.",
+      "enDefinition": "to replace the bad effects of something with something positive as compensation",
+      "example": {
+        "en": "Planting trees cannot fully make up for the damage caused by burning oil.",
+        "tr": "Ağaç dikmek, petrol yakmanın yol açtığı zararı tamamen telafi edemez.",
+        "highlight": "make up for"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Telafi etme anlamını doğal bir phrasal verb ile ifade ederek konuşma ve yazıda akıcılığı artırır.",
+      "ieltsHow": "Speaking Part 3'te ödünlerden bahsederken ve Writing Task 2'de çözümleri tartışırken kullanılır.",
+      "usageNote": "Olumsuz bir durumu olumlu bir şeyle telafi etmek anlamında yaygın phrasal verb'dir; «make up for the loss», «make up for lost time», «more than make up for» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "make up for lost time",
+        "make up for a shortfall",
+        "make up for the damage"
+      ],
+      "synonyms": [
+        {
+          "word": "compensate for",
+          "tr": "telafi etmek"
+        },
+        {
+          "word": "offset",
+          "tr": "dengelemek, karşılamak"
+        },
+        {
+          "word": "atone for",
+          "tr": "bedelini ödemek"
+        },
+        {
+          "word": "redeem",
+          "tr": "durumu kurtarmak"
+        },
+        {
+          "word": "balance out",
+          "tr": "dengeye kavuşturmak"
+        }
+      ],
+      "caution": "«Make up for» daha çok kişisel veya somut kayıpları (kaçırılan zaman, eksik para, yapılan zarar) telafi etmek için günlük ve doğal bir ifadedir; «atone for» ise ahlaki bir suçun bedelini ödemek anlamı taşır. «Offset» daha teknik ve ölçülebilir etkiler içindir; genel telafi anlatımında «make up for» en akıcı seçenektir.",
+      "ieltsExample": "Better public transport alone cannot make up for the loss of green space caused by new roads."
+    },
+    {
+      "id": "tidy-up",
+      "word": "tidy up",
+      "pos": "İFADE",
+      "trMeaning": "toparlamak, düzenlemek",
+      "trExplanation": "Bir odayı veya çalışma alanını temizleyip eşyalarını yerine koymaktır.",
+      "enDefinition": "to put a room or an area back in order and remove mess",
+      "example": {
+        "en": "Try to tidy up the kitchen before you leave the house.",
+        "tr": "Evden çıkmadan önce mutfağı toparlamaya çalış.",
+        "highlight": "tidy up"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Günlük ev düzeniyle ilgili doğal ve akıcı bir ifade kullanmanı sağlar.",
+      "ieltsHow": "Speaking Part 1'de ev ve alışkanlıklar hakkında konuşurken, Listening'de günlük diyaloglarda geçer.",
+      "usageNote": "Günlük ve yarı resmî dilde bir odayı ya da yeri düzenlemek için kullanılan phrasal verb'dir; «tidy up the kitchen», «tidy up after yourself» kalıplarıyla geçer. Ayrılabilir bir fiildir: «tidy it up».",
+      "usageExamples": [
+        "tidy up the kitchen",
+        "tidy up after dinner",
+        "tidy up the mess"
+      ],
+      "synonyms": [
+        {
+          "word": "clear up",
+          "tr": "etrafı toplamak"
+        },
+        {
+          "word": "straighten up",
+          "tr": "düzene sokmak"
+        },
+        {
+          "word": "declutter",
+          "tr": "fazlalıkları atmak"
+        },
+        {
+          "word": "put in order",
+          "tr": "düzenli hâle getirmek"
+        },
+        {
+          "word": "clean up",
+          "tr": "temizlik yapmak"
+        }
+      ],
+      "caution": "«Tidy up» eşyaları yerine koyup alanı düzenlemeyi anlatır, hijyen için temizlik yapmayı değil; «clean up» ise yıkama, silme, süpürme gibi temizlik işlerini vurgular. «Declutter» daha çok gereksiz eşyalardan kalıcı olarak kurtulmayı anlatır; günlük toparlama için «tidy up» en doğal ifadedir.",
+      "ieltsExample": "I always tidy up my desk before starting work because a clear space helps me concentrate."
+    },
+    {
+      "id": "forth",
+      "word": "forth",
+      "pos": "ZARF",
+      "trMeaning": "dışarıya, ileriye doğru",
+      "trExplanation": "Bir yerden veya noktadan dışarı ya da ileri doğru hareketi anlatır.",
+      "enDefinition": "forward or outward from a particular starting point, especially in movement",
+      "example": {
+        "en": "The ship sailed forth into the open sea at dawn.",
+        "tr": "Gemi şafakta açık denize doğru yola çıktı.",
+        "highlight": "forth"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Edebi ve resmî metinlerdeki yön ve hareket anlatımlarını doğru kavramayı sağlar.",
+      "ieltsHow": "Reading'de öykü ve tarihî metinlerde, özellikle back and forth gibi kalıplarda karşına çıkar.",
+      "usageNote": "Edebî ve resmî metinlerde ileri ya da dışarı doğru hareketi anlatır; en sık «back and forth», «and so forth», «bring forth» gibi kalıplarda karşımıza çıkar. Günlük konuşmada tek başına nadiren kullanılır.",
+      "usageExamples": [
+        "back and forth",
+        "bring forth new ideas",
+        "and so forth"
+      ],
+      "synonyms": [
+        {
+          "word": "forward",
+          "tr": "ileri doğru"
+        },
+        {
+          "word": "onward",
+          "tr": "öne doğru"
+        },
+        {
+          "word": "outward",
+          "tr": "dışarı doğru"
+        },
+        {
+          "word": "ahead",
+          "tr": "ileriye doğru"
+        },
+        {
+          "word": "out into the open",
+          "tr": "açığa doğru"
+        }
+      ],
+      "caution": "«Forth» tek başına kullanıldığında edebî bir ton taşır; «forward» ise hem günlük hem akademik dilde yön bildirmek için standarttır. «Onward» özellikle yolculuk ve zaman içinde ilerlemeyi anlatır; «back and forth» gibi kalıp ifadeler dışında modern düz yazıda «forward» tercih edilmelidir.",
+      "ieltsExample": "In the novel, the boat drifts back and forth across the river throughout the night."
+    },
+    {
+      "id": "clutter",
+      "word": "clutter",
+      "pos": "İSİM",
+      "trMeaning": "dağınıklık, karışıklık",
+      "trExplanation": "Bir yerde gereksiz eşyaların birikmesiyle oluşan düzensiz kalabalıktır.",
+      "enDefinition": "an untidy collection of things filling a space and making it look messy",
+      "example": {
+        "en": "Excessive clutter in the home makes it harder to find things you need.",
+        "tr": "Evdeki aşırı dağınıklık, ihtiyaç duyduğun şeyleri bulmayı zorlaştırır.",
+        "highlight": "clutter"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Ev ve çalışma alanı düzenini anlatan konuşmalarda kelime çeşitliliğini artırır.",
+      "ieltsHow": "Speaking Part 1 ve Part 2'de ev veya oda tarif ederken, Listening'de günlük sohbetlerde geçer.",
+      "usageNote": "Genellikle sayılamayan isim olarak «excessive clutter», «a clutter of papers», «clear the clutter» kalıplarıyla kullanılır. Ev, oda, masa gibi mekânlardaki gereksiz eşya yığınını anlatır.",
+      "usageExamples": [
+        "excessive clutter",
+        "clear the clutter",
+        "a clutter of papers"
+      ],
+      "synonyms": [
+        {
+          "word": "mess",
+          "tr": "dağınık ortam"
+        },
+        {
+          "word": "jumble",
+          "tr": "karışık yığın"
+        },
+        {
+          "word": "litter",
+          "tr": "yere atılmış çöp"
+        },
+        {
+          "word": "disorder",
+          "tr": "düzensizlik hâli"
+        },
+        {
+          "word": "odds and ends",
+          "tr": "ufak tefek eşyalar"
+        }
+      ],
+      "caution": "«Clutter» bir yeri dolduran gereksiz ama çoğunlukla işe yarar eşyaların oluşturduğu dağınıklıktır; «mess» ise daha genel ve olumsuz bir dağınıklık ya da pislik anlamı taşır. «Litter» yere atılmış çöp anlamına gelir; evdeki eşya yığılmasını anlatırken «clutter» çok daha isabetlidir.",
+      "ieltsExample": "Removing clutter from small apartments can make them feel considerably larger and calmer."
+    },
+    {
+      "id": "needlessly",
+      "word": "needlessly",
+      "pos": "ZARF",
+      "trMeaning": "gereksiz yere, boşuna",
+      "trExplanation": "Bir şeyin gerekli olmadığı hâlde yapılmasını anlatan zarftır.",
+      "enDefinition": "in an unnecessary way, without a real reason or purpose",
+      "example": {
+        "en": "Leaving appliances on standby wastes electricity needlessly.",
+        "tr": "Cihazları bekleme modunda bırakmak gereksiz yere elektrik israfına yol açar.",
+        "highlight": "needlessly"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Gereksiz israfı vurgulayarak eleştirel bir ton yakalamayı ve akıcılığı artırmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de tüketim eleştirilerinde ve Speaking Part 3'te çevre tartışmalarında kullanılır.",
+      "usageNote": "Bir eylemin gereksiz yapıldığını vurgulayan olumsuz nüanslı zarftır; genellikle fiilden önce gelir: «needlessly waste», «needlessly expensive», «needlessly complicated».",
+      "usageExamples": [
+        "needlessly waste water",
+        "needlessly expensive",
+        "needlessly complicated process"
+      ],
+      "synonyms": [
+        {
+          "word": "unnecessarily",
+          "tr": "gereksiz biçimde"
+        },
+        {
+          "word": "pointlessly",
+          "tr": "boşu boşuna"
+        },
+        {
+          "word": "wastefully",
+          "tr": "israf ederek"
+        },
+        {
+          "word": "gratuitously",
+          "tr": "hiç gereği yokken"
+        },
+        {
+          "word": "without cause",
+          "tr": "sebepsiz yere"
+        }
+      ],
+      "caution": "«Needlessly» bir şeyin gerçekten gerekli olmadığını vurgular; «pointlessly» ise ayrıca sonuçsuz, anlamsız olduğu yargısını taşır. «Wastefully» yalnızca kaynak israfını anlatır; gereksizlik vurgusu yapıp israf çağrışımı da istiyorsanız «needlessly» daha dengeli bir zarftır.",
+      "ieltsExample": "Households that leave devices on standby needlessly increase both their bills and national energy demand."
+    },
+    {
+      "id": "zap",
+      "word": "zap",
+      "pos": "FİİL",
+      "trMeaning": "mikrodalgada ısıtmak",
+      "trExplanation": "Bir yemeği mikrodalga fırında çok kısa sürede ısıtmak veya pişirmektir.",
+      "enDefinition": "to heat or cook food quickly in a microwave oven",
+      "example": {
+        "en": "I usually zap my lunch in the microwave instead of using the oven.",
+        "tr": "Öğle yemeğimi fırını kullanmak yerine genellikle mikrodalgada ısıtırım.",
+        "highlight": "zap"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Günlük yaşamı anlatan samimi ve doğal bir fiil kullanarak konuşmada akıcılık kazandırır.",
+      "ieltsHow": "Speaking Part 1'de yemek ve mutfak alışkanlıklarından bahsederken, Listening'de günlük diyaloglarda geçer.",
+      "usageNote": "Mikrodalgada hızlıca ısıtma anlamında gayriresmî ve konuşma diline özgü bir fiildir; «zap some leftovers», «zap it in the microwave» gibi kullanılır. Akademik yazıda tercih edilmez.",
+      "usageExamples": [
+        "zap some leftovers",
+        "zap it in the microwave",
+        "zap a quick meal"
+      ],
+      "synonyms": [
+        {
+          "word": "heat up",
+          "tr": "hızlıca ısıtmak"
+        },
+        {
+          "word": "warm up",
+          "tr": "ılık hâle getirmek"
+        },
+        {
+          "word": "microwave",
+          "tr": "mikrodalgada pişirmek"
+        },
+        {
+          "word": "reheat",
+          "tr": "yeniden ısıtmak"
+        },
+        {
+          "word": "cook quickly",
+          "tr": "hızlıca pişirmek"
+        }
+      ],
+      "caution": "«Zap» son derece gayriresmîdir ve IELTS Writing'de uygun değildir; Speaking Part 1 gibi doğal sohbetlerde kullanılabilir. «Microwave» fiil olarak nötr ve her ortamda geçerlidir; «warm up» ve «heat up» ise hem fırın hem mikrodalga için genel ısıtmayı anlatır.",
+      "ieltsExample": "When I am in a hurry, I simply zap some leftovers in the microwave."
+    },
+    {
+      "id": "tumble-dryer",
+      "word": "tumble dryer",
+      "pos": "İSİM",
+      "trMeaning": "çamaşır kurutma makinesi",
+      "trExplanation": "Yıkanmış giysileri sıcak havayla kurutan elektrikli ev aletidir.",
+      "enDefinition": "an electrical machine that dries washed clothes with hot air",
+      "example": {
+        "en": "Using a tumble dryer for every load adds greatly to household energy bills.",
+        "tr": "Her çamaşır yükü için kurutma makinesi kullanmak evin enerji faturalarını büyük ölçüde artırır.",
+        "highlight": "tumble dryer"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Ev enerjisi tüketimini somut bir örnekle anlatmayı kolaylaştıran faydalı bir bileşik isimdir.",
+      "ieltsHow": "Speaking Part 1'de ev aletleri sorularında ve Writing Task 1'de elektrik tüketimi grafiklerini anlatırken kullanılır.",
+      "usageNote": "Ev aleti bağlamında sayılabilir isimdir; «use a tumble dryer», «a tumble dryer consumes», «energy-hungry tumble dryer» gibi kalıplarla kullanılır. Amerikan İngilizcesinde «dryer» daha yaygındır.",
+      "usageExamples": [
+        "use a tumble dryer",
+        "energy-hungry tumble dryer",
+        "a tumble dryer consumes"
+      ],
+      "synonyms": [
+        {
+          "word": "clothes dryer",
+          "tr": "çamaşır kurutma makinesi"
+        },
+        {
+          "word": "dryer",
+          "tr": "kurutma makinesi"
+        },
+        {
+          "word": "spin dryer",
+          "tr": "santrifüj kurutucu"
+        },
+        {
+          "word": "drying machine",
+          "tr": "tamburlu kurutucu"
+        },
+        {
+          "word": "laundry dryer",
+          "tr": "çamaşır kurutucusu"
+        }
+      ],
+      "caution": "«Tumble dryer» giysileri sıcak havayla döndürerek kurutan tamburlu makineyi ifade eder; «spin dryer» ise suyu santrifüjle sızdıran başka bir alettir. Günlük dilde «dryer» kısaltması yaygındır ama enerji tüketimi gibi Writing Task 1 bağlamlarında netlik için «tumble dryer» demek daha kesindir.",
+      "ieltsExample": "Drying clothes on a line instead of using a tumble dryer significantly reduces household electricity consumption."
+    },
+    {
+      "id": "round-trip",
+      "word": "round trip",
+      "pos": "İSİM",
+      "trMeaning": "gidiş-dönüş yolculuğu",
+      "trExplanation": "Bir yerden başka bir yere gidip aynı noktaya geri dönmeyi kapsayan yolculuktur.",
+      "enDefinition": "a journey to a destination and back to the place where you started",
+      "example": {
+        "en": "Her daily round trip to the office takes nearly two hours.",
+        "tr": "Onun her günkü ofis gidiş-dönüş yolculuğu neredeyse iki saat sürüyor.",
+        "highlight": "round trip"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "WRITING TASK 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Ulaşım ve yolculuk giderlerini anlatırken doğal ve yaygın bir ifade sunar.",
+      "ieltsHow": "Speaking Part 1'de yolculuk alışkanlıklarını anlatırken ve Writing Task 1'de ulaşım verilerini yorumlarken kullanılır.",
+      "usageNote": "Bir yere gidip aynı noktaya dönmeyi kapsayan yolculuktur; «a round trip to», «daily round trip», «round-trip ticket» kalıpları yaygındır. Sıfat olarak tire ile yazılır: «round-trip fare».",
+      "usageExamples": [
+        "a daily round trip",
+        "make a round trip",
+        "round-trip ticket"
+      ],
+      "synonyms": [
+        {
+          "word": "return journey",
+          "tr": "gidiş-dönüş yolculuğu"
+        },
+        {
+          "word": "there and back",
+          "tr": "gidip gelme"
+        },
+        {
+          "word": "circular route",
+          "tr": "döngüsel güzergâh"
+        },
+        {
+          "word": "out-and-back trip",
+          "tr": "gidip dönülen yolculuk"
+        },
+        {
+          "word": "commute",
+          "tr": "günlük gidiş-geliş"
+        }
+      ],
+      "caution": "«Round trip» gidilen ve aynı noktaya dönülen tüm yolculuğu anlatır; «return journey» ve «return ticket» İngiliz İngilizcesinde özellikle tek yönlü olanın karşıtı olarak kullanılır. «Commute» ise ev ile iş arasındaki düzenli günlük yolculuktur; tatil ya da tek seferlik gidiş-dönüşler için «round trip» daha doğrudur.",
+      "ieltsExample": "A daily round trip of ninety minutes leaves many commuters with little time for family life."
+    },
+    {
+      "id": "myth",
+      "word": "myth",
+      "pos": "İSİM",
+      "trMeaning": "efsane, yanlış inanış",
+      "trExplanation": "Yaygın olarak inanılan ancak gerçekte doğru olmayan düşüncedir.",
+      "enDefinition": "a widely held belief that is actually false or mistaken",
+      "example": {
+        "en": "It is a common myth that electric cars are always more polluting than petrol ones.",
+        "tr": "Elektrikli arabaların benzinli olanlardan her zaman daha çok kirlilik yarattığı yaygın bir yanlış inanıştır.",
+        "highlight": "myth"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Yanlış inanışları çürüten güçlü bir argüman kurmayı ve eleştirel düşünceyi göstermeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de yaygın kanıları çürütürken ve Speaking Part 3'te toplumsal algıları tartışırken kullanılır.",
+      "usageNote": "Yaygın ama yanlış olan inanışları anlatır: «a common myth», «dispel a myth», «it is a myth that». Argüman çürütme kalıplarında sık geçer.",
+      "usageExamples": [
+        "a common myth",
+        "dispel a popular myth",
+        "it is a myth that"
+      ],
+      "synonyms": [
+        {
+          "word": "misconception",
+          "tr": "yaygın yanlış kanı"
+        },
+        {
+          "word": "false belief",
+          "tr": "yanlış inanış"
+        },
+        {
+          "word": "fallacy",
+          "tr": "mantık yanılgısı"
+        },
+        {
+          "word": "old wives' tale",
+          "tr": "halk hurafesi"
+        },
+        {
+          "word": "illusion",
+          "tr": "yanıltıcı algı"
+        }
+      ],
+      "caution": "«Myth» bir toplumda yaygın olarak paylaşılan yanlış inanışı anlatır; «misconception» bireysel ya da yaygın yanlış anlamalar için daha nötr ve akademiktir. «Legend» ise çoğunlukla doğruluğu kanıtlanmamış eski bir öyküdür; bilimsel veya toplumsal bir yanlış inancı çürütürken «myth» ya da «misconception» tercih edilmelidir.",
+      "ieltsExample": "It is a myth that immigration inevitably drives up unemployment in host countries."
+    },
+    {
+      "id": "flick-something-on-off",
+      "word": "flick something on/off",
+      "pos": "İFADE",
+      "trMeaning": "bir şeyi açmak/kapatmak",
+      "trExplanation": "Bir düğmeyi çevirerek elektrikli bir cihazı çalıştırmak ya da durdurmaktır.",
+      "enDefinition": "to press or move a switch so that an electrical device starts or stops",
+      "example": {
+        "en": "It only takes a second to flick off a light you no longer need.",
+        "tr": "Artık ihtiyaç duymadığın bir ışığı söndürmek sadece bir saniye sürer.",
+        "highlight": "flick off"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Elektrikli cihazları açıp kapatmayı doğal ve akıcı bir phrasal verb ile anlatmayı sağlar.",
+      "ieltsHow": "Speaking Part 1'de enerji tasarrufu alışkanlıklarından bahsederken ve Listening'de günlük diyaloglarda geçer.",
+      "usageNote": "Elektrikli bir cihazı düğmesiyle hızlıca açıp kapatmayı anlatan yarı resmî phrasal verb'dir. Nesne iki parça arasına girer: «flick the lights off», «flick on the kettle».",
+      "usageExamples": [
+        "flick the lights off",
+        "flick on the kettle",
+        "flick off the television"
+      ],
+      "synonyms": [
+        {
+          "word": "switch on/off",
+          "tr": "düğmeyle açıp kapatmak"
+        },
+        {
+          "word": "turn on/off",
+          "tr": "çevirip açıp kapatmak"
+        },
+        {
+          "word": "power down",
+          "tr": "cihazı kapatmak"
+        },
+        {
+          "word": "shut off",
+          "tr": "gücünü kesmek"
+        },
+        {
+          "word": "toggle",
+          "tr": "açık-kapalı yapmak"
+        }
+      ],
+      "caution": "«Flick on/off» cihazın düğmesine hafif ve çabuk bir hareketle bastırmayı ima eden doğal, yarı resmî bir ifadedir; «switch on/off» daha nötr ve teknik, «turn on/off» en genel kullanımdır. Akademik yazıda «switch off» ya da «turn off» tercih edilirken enerji tasarrufu sohbetlerinde «flick off» akıcılık katar.",
+      "ieltsExample": "My father always reminds us to flick off the lights whenever we leave a room."
+    },
+    {
+      "id": "windmill",
+      "word": "windmill",
+      "pos": "İSİM",
+      "trMeaning": "yel değirmeni",
+      "trExplanation": "Rüzgârla dönen kanatları sayesinde elektrik üreten ya da tahıl öğüten yapıdır.",
+      "enDefinition": "a structure whose sails turn in the wind to generate power or grind grain",
+      "example": {
+        "en": "The traditional windmill on the hill is now used to generate electricity for the village.",
+        "tr": "Tepedeki geleneksel yel değirmeni artık köye elektrik üretmek için kullanılıyor.",
+        "highlight": "windmill"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Geleneksel ve yenilenebilir enerji kaynaklarını anlatan metinlerde temel bir kavramı ifade eder.",
+      "ieltsHow": "Reading'de tarih ve enerji temalı pasajlarda, Listening'de kültür ve çevre konuşmalarında geçer.",
+      "usageNote": "Tarihî yapılar ve geleneksel enerji kaynakları bağlamında kullanılan sayılabilir isimdir; «traditional windmill», «windmill sails», «windmill on the hill» kalıpları yaygındır.",
+      "usageExamples": [
+        "a traditional windmill",
+        "windmill sails",
+        "windmill on the hill"
+      ],
+      "synonyms": [
+        {
+          "word": "wind turbine",
+          "tr": "rüzgâr türbini"
+        },
+        {
+          "word": "wind pump",
+          "tr": "rüzgâr pompası"
+        },
+        {
+          "word": "flour mill",
+          "tr": "un değirmeni"
+        },
+        {
+          "word": "tower mill",
+          "tr": "kule değirmen"
+        },
+        {
+          "word": "wind-powered mill",
+          "tr": "rüzgâr güçlü değirmen"
+        }
+      ],
+      "caution": "«Windmill» rüzgârla çalışan geleneksel yapıyı, özellikle tahıl öğüten değirmeni anlatır; modern elektrik üreten «wind turbine» ile karıştırılmamalıdır. Tarihî kırsal yapı ya da geleneksel kültür anlatılıyorsa «windmill», elektrik santrali bağlamında «wind turbine» denmelidir.",
+      "ieltsExample": "Visitors can still see the sails of the old windmill turning beside the canal."
+    },
+    {
+      "id": "supplies",
+      "word": "supplies",
+      "pos": "İSİM",
+      "trMeaning": "erzak, ihtiyaç malzemeleri",
+      "trExplanation": "İnsanların günlük yaşamda gereksinim duyduğu yiyecek ve temel ürünlerdir.",
+      "enDefinition": "food and everyday items that people need and keep in stock",
+      "example": {
+        "en": "Relief teams delivered food supplies to families affected by the flood.",
+        "tr": "Yardım ekipleri, selden etkilenen ailelere gıda malzemeleri ulaştırdı.",
+        "highlight": "supplies"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Temel ihtiyaç maddelerini anlatırken çoğul kullanımıyla doğal ve kesin bir anlam kazandırır.",
+      "ieltsHow": "Reading'de yardım ve lojistik haberlerinde, Listening'de alışveriş ve kıtlık diyaloglarında geçer.",
+      "usageNote": "Genellikle çoğul kullanılır ve yiyecek, ilaç, yakıt gibi stoklanan temel ihtiyaç malzemelerini anlatır: «food supplies», «medical supplies», «run out of supplies».",
+      "usageExamples": [
+        "food supplies",
+        "medical supplies",
+        "run out of supplies"
+      ],
+      "synonyms": [
+        {
+          "word": "provisions",
+          "tr": "seyahat erzakı"
+        },
+        {
+          "word": "stock",
+          "tr": "mevcut stok"
+        },
+        {
+          "word": "rations",
+          "tr": "sınırlı tayın"
+        },
+        {
+          "word": "essentials",
+          "tr": "temel ihtiyaçlar"
+        },
+        {
+          "word": "stores",
+          "tr": "depolanmış malzeme"
+        }
+      ],
+      "caution": "«Supplies» tedarik edilip stoklanan malzemeleri anlatır; «provisions» özellikle yolculuk ya da kıtlık için ayrılmış yiyecek stoğudur. «Rations» ise kişi başına belirlenmiş sınırlı payı ifade eder; genel ihtiyaç malzemelerinden söz ederken «supplies» en geniş ve nötr terimdir.",
+      "ieltsExample": "After the earthquake, helicopters dropped medical supplies and clean water into isolated villages."
+    },
+    {
+      "id": "commonplace",
+      "word": "commonplace",
+      "pos": "SIFAT",
+      "trMeaning": "sıradan, yaygın",
+      "trExplanation": "Artık olağan sayılan, sık görülen veya alışılmış olan şeydir.",
+      "enDefinition": "ordinary and very common, no longer seen as unusual or special",
+      "example": {
+        "en": "Solar panels have become commonplace on the roofs of suburban houses.",
+        "tr": "Güneş panelleri, banliyölerdeki evlerin çatılarında olağan hâle geldi.",
+        "highlight": "commonplace"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir şeyin artık yaygınlaştığını anlatan akademik ve doğal bir sıfat sunar.",
+      "ieltsHow": "Writing Task 2'de teknoloji ve toplumsal değişimi tartışırken ve Reading'de güncel makalelerde geçer.",
+      "usageNote": "«It is commonplace to...», «become commonplace», «increasingly commonplace» kalıplarıyla kullanılan resmî sıfat; bir şeyin artık sıradan ve yaygın olduğunu anlatır.",
+      "usageExamples": [
+        "become increasingly commonplace",
+        "it is commonplace to see",
+        "far from commonplace"
+      ],
+      "synonyms": [
+        {
+          "word": "widespread",
+          "tr": "çok yaygın"
+        },
+        {
+          "word": "ubiquitous",
+          "tr": "her yerde mevcut"
+        },
+        {
+          "word": "routine",
+          "tr": "günlük olağan iş"
+        },
+        {
+          "word": "ordinary",
+          "tr": "sıradan, olağan"
+        },
+        {
+          "word": "prevalent",
+          "tr": "toplumda yaygın"
+        }
+      ],
+      "caution": "«Commonplace» bir şeyin sıradanlığını ve artık dikkat çekmediğini vurgular; «widespread» ise coğrafi ya da toplumsal yaygınlığı ölçer ve sıradanlık yargısı taşımaz. «Ubiquitous» neredeyse her yerde aynı anda bulunma anlamıyla daha güçlüdür; teknolojik yaygınlaşmayı abartmadan anlatmak için «commonplace» daha dengelidir.",
+      "ieltsExample": "Online grocery shopping has become commonplace among middle-class families in large cities."
+    },
+    {
+      "id": "diesel",
+      "word": "diesel",
+      "pos": "İSİM",
+      "trMeaning": "dizel, mazot",
+      "trExplanation": "Kamyon ve otobüs gibi ağır araçlarda kullanılan yoğun bir yakıt türüdür.",
+      "enDefinition": "a heavy oil-based fuel burned in the engines of trucks, buses and some cars",
+      "example": {
+        "en": "Older diesel vehicles produce high levels of harmful exhaust fumes.",
+        "tr": "Eski dizel araçlar yüksek düzeyde zararlı egzoz dumanı üretir.",
+        "highlight": "diesel"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Farklı yakıt türlerini karşılaştırırken kesin ve doğru kelime kullanımı sağlar.",
+      "ieltsHow": "Reading'de çevre ve ulaşım metinlerinde, Listening'de araç ve yakıt konuşmalarında geçer.",
+      "usageNote": "Ağır yakıt türünü anlatan sayılamayan isimdir; «diesel fuel», «diesel engine», «diesel vehicles», «run on diesel» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "diesel engine",
+        "diesel vehicles",
+        "run on diesel"
+      ],
+      "synonyms": [
+        {
+          "word": "diesel fuel",
+          "tr": "dizel yakıt"
+        },
+        {
+          "word": "diesel oil",
+          "tr": "mazot yağı"
+        },
+        {
+          "word": "heavy fuel oil",
+          "tr": "ağır yakıt"
+        },
+        {
+          "word": "gas oil",
+          "tr": "gaz yağı"
+        },
+        {
+          "word": "compression-ignition fuel",
+          "tr": "sıkıştırma ateşlemeli yakıt"
+        }
+      ],
+      "caution": "«Diesel» hem yakıtı hem de bu yakıtla çalışan motor tipini niteleyen bir kelimedir: «diesel engine». «Petrol» benzindir ve hafif araçlarda kullanılır; ikisini eşanlamlı sanmayın. «Heavy fuel oil» ise gemilerde ve sanayide kullanılan çok daha ağır bir yakıtı ifade eder.",
+      "ieltsExample": "Switching the city's buses from diesel to electricity would improve air quality significantly."
+    },
+    {
+      "id": "lexical",
+      "word": "lexical",
+      "pos": "SIFAT",
+      "trMeaning": "sözcüksel, kelime dağarcığına ait",
+      "trExplanation": "Kelimelerle ya da bir dilin sözcük dağarcığıyla ilgili olan şeydir.",
+      "enDefinition": "connected with words, their meanings or the vocabulary of a language",
+      "example": {
+        "en": "A wide lexical range is essential for a high score in IELTS writing.",
+        "tr": "IELTS yazma bölümünde yüksek puan için geniş bir kelime dağarcığı aralığı şarttır.",
+        "highlight": "lexical"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "IELTS puanlama kriterlerinden biri olan kelime dağarcığını doğrudan ifade eden teknik bir terimdir.",
+      "ieltsHow": "Writing ve Speaking'de dil kullanımını değerlendirirken ve Speaking Part 3'te dil öğrenimini tartışırken kullanılır.",
+      "usageNote": "Dilbilim ve IELTS değerlendirme bağlamına özgü teknik sıfattır; «lexical range», «lexical resource», «lexical knowledge», «lexical items» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "lexical range",
+        "lexical resource",
+        "lexical items"
+      ],
+      "synonyms": [
+        {
+          "word": "vocabulary-related",
+          "tr": "kelime dağarcığıyla ilgili"
+        },
+        {
+          "word": "word-level",
+          "tr": "sözcük düzeyinde"
+        },
+        {
+          "word": "semantic",
+          "tr": "anlam bilimsel"
+        },
+        {
+          "word": "linguistic",
+          "tr": "dilbilimsel açıdan"
+        },
+        {
+          "word": "verbal",
+          "tr": "sözel ifadeye ait"
+        }
+      ],
+      "caution": "«Lexical» doğrudan kelime dağarcığı ve sözcüklerle ilgili teknik bir terimdir; «verbal» ise sözlü iletişimi ya da fiillerle ilgiliyi anlatır ve çok daha geniştir. «Semantic» anlam bilimiyle ilgilidir, kelime hazinesinin genişliğini değil; IELTS puanlama ölçütü olan kelime çeşitliliğinden söz ederken «lexical» gerekli ve kesin terimdir.",
+      "ieltsExample": "Candidates who demonstrate a broad lexical resource generally achieve higher scores in Writing."
+    },
+    {
+      "id": "abuzz",
+      "word": "abuzz",
+      "pos": "SIFAT",
+      "trMeaning": "hareketli, vızıldayan, kaynayan",
+      "trExplanation": "Bir yerin gürültülü ve yoğun bir etkinlikle canlı olduğunu anlatır.",
+      "enDefinition": "full of lively noise, movement and excited activity",
+      "example": {
+        "en": "The whole city was abuzz with talk of the new clean energy project.",
+        "tr": "Bütün şehir, yeni temiz enerji projesinin dedikodularıyla çalkalanıyordu.",
+        "highlight": "abuzz"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Bir yerin canlı ve heyecanlı atmosferini betimleyerek kelime çeşitliliğini ve akıcılığı artırır.",
+      "ieltsHow": "Speaking Part 2'de bir yer veya etkinlik anlatırken, Reading'de haber ve öykü metinlerinde geçer.",
+      "usageNote": "Bir yerin heyecanlı hareketlilik ve konuşmalarla canlı olduğunu anlatan sıfattır; neredeyse her zaman «abuzz with» edatıyla ve yüklem konumunda kullanılır: «the city was abuzz with rumours».",
+      "usageExamples": [
+        "abuzz with excitement",
+        "the city was abuzz",
+        "abuzz with rumours"
+      ],
+      "synonyms": [
+        {
+          "word": "bustling",
+          "tr": "hareketli, canlı"
+        },
+        {
+          "word": "buzzing",
+          "tr": "vızıldayan, kaynayan"
+        },
+        {
+          "word": "lively",
+          "tr": "neşeli, canlı"
+        },
+        {
+          "word": "humming",
+          "tr": "uğuldayan kalabalık"
+        },
+        {
+          "word": "teeming",
+          "tr": "insanla kaynaşan"
+        }
+      ],
+      "caution": "«Abuzz» bir yerin özellikle dedikodu, heyecan ya da beklentiyle kaynadığını anlatır ve «with» ile kullanılır; «bustling» ise insan kalabalığı ve ticari hareketlilik için daha genel bir betimlemedir. Sıradan kalabalık bir pazar için «bustling», heyecanlı bir atmosfer için «abuzz» tercih edin.",
+      "ieltsExample": "The whole campus was abuzz with excitement on the morning the results were announced."
+    },
+    {
+      "id": "hurdle",
+      "word": "hurdle",
+      "pos": "İSİM",
+      "trMeaning": "engel, güçlük",
+      "trExplanation": "İlerleme kaydetmeden önce aşılması gereken bir sorundur.",
+      "enDefinition": "a difficulty that must be overcome before progress can be made",
+      "example": {
+        "en": "High installation costs remain the biggest hurdle to the wider use of solar power.",
+        "tr": "Yüksek kurulum maliyetleri, güneş enerjisinin daha yaygın kullanımının önündeki en büyük engel olmayı sürdürüyor.",
+        "highlight": "hurdle"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir sorunun aşılması gereken bir engel olduğunu anlatan etkili ve akademik bir isimdir.",
+      "ieltsHow": "Writing Task 2'de sorun-çözüm yazılarında ve Speaking Part 3'te zorluklardan bahsederken kullanılır.",
+      "usageNote": "İlerlemeyi engelleyen ve aşılması gereken güçlüğü anlatır; «a major hurdle», «overcome a hurdle», «the biggest hurdle to» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "overcome a major hurdle",
+        "the biggest hurdle to",
+        "clear a legal hurdle"
+      ],
+      "synonyms": [
+        {
+          "word": "obstacle",
+          "tr": "karşılaşılan engel"
+        },
+        {
+          "word": "impediment",
+          "tr": "ilerlemeyi ketleyen engel"
+        },
+        {
+          "word": "stumbling block",
+          "tr": "başlıca engel"
+        },
+        {
+          "word": "barrier",
+          "tr": "sistemik bariyer"
+        },
+        {
+          "word": "snag",
+          "tr": "küçük aksilik"
+        }
+      ],
+      "caution": "«Hurdle» aşılması gereken bir güçlük ya da engel anlamında daha çok süreç ve ilerleme bağlamında kullanılır; «barrier» ise fiziksel ya da sistemik bir engel (dil bariyeri, ticaret bariyeri) için yaygındır. «Snag» küçük ve geçici bir aksilik anlamı taşır; büyük yapısal güçlükler için «hurdle» ya da «obstacle» daha uygundur.",
+      "ieltsExample": "Securing funding remains the main hurdle for small firms hoping to develop green technology."
+    },
+    {
+      "id": "derivative",
+      "word": "derivative",
+      "pos": "SIFAT",
+      "trMeaning": "türev, özgün olmayan",
+      "trExplanation": "Niteliğini başka bir şeyden alan, tamamen özgün olmayan şeydir.",
+      "enDefinition": "copied or developed from another source rather than being original",
+      "example": {
+        "en": "Critics dismissed the film as a derivative work that borrowed heavily from older classics.",
+        "tr": "Eleştirmenler, filmi eski klasiklerden yoğun biçimde ödünç alan türev bir yapıt olarak görüp küçümsedi.",
+        "highlight": "derivative"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Özgünlük ve taklit üzerine yorum yaparken ileri düzey bir sıfat kullanmanı sağlar.",
+      "ieltsHow": "Reading'de eleştiri ve sanat metinlerinde, Writing Task 2'de özgünlük tartışmalarında geçebilir.",
+      "usageNote": "Sanat, edebiyat, tasarım veya fikirlerin özgünlükten yoksun olduğunu eleştirel bir tonla anlatan sıfattır; «derivative work», «highly derivative» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a derivative work",
+        "highly derivative film",
+        "derivative of earlier styles"
+      ],
+      "synonyms": [
+        {
+          "word": "imitative",
+          "tr": "taklitçi, öykünen"
+        },
+        {
+          "word": "unoriginal",
+          "tr": "özgün olmayan"
+        },
+        {
+          "word": "copied",
+          "tr": "kopyalanmış, aktarılmış"
+        },
+        {
+          "word": "second-hand",
+          "tr": "başkasından aktarılmış"
+        },
+        {
+          "word": "formulaic",
+          "tr": "kalıplaşmış, basmakalıp"
+        }
+      ],
+      "caution": "«Derivative» bir eserin başka bir kaynaktan türediğini ve özgünlükten yoksun olduğunu ima eder, çoğunlukla eleştirel bir tondadır; «imitative» ise birini taklit etmeyi doğrudan vurgular. «Formulaic» kalıplaşmış yapıyı anlatır ama başka bir kaynaktan türemeyi şart koşmaz; kaynak bağımlılığını vurgulamak için «derivative» daha isabetlidir.",
+      "ieltsExample": "Some critics regard modern sequels as derivative, arguing that they merely recycle old plots."
+    },
+    {
+      "id": "ponder",
+      "word": "ponder",
+      "pos": "FİİL",
+      "trMeaning": "derin derin düşünmek",
+      "trExplanation": "Bir konu üzerinde dikkatlice ve uzun süre düşünmektir.",
+      "enDefinition": "to spend time thinking carefully and seriously about a question or idea",
+      "example": {
+        "en": "Policymakers continue to ponder how to balance energy security with climate goals.",
+        "tr": "Politika yapıcılar, enerji güvenliğini iklim hedefleriyle nasıl dengeleyeceklerini derinlemesine düşünmeye devam ediyor.",
+        "highlight": "ponder"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Bir konu üzerinde derinlemesine düşünmeyi anlatan güçlü ve akademik bir fiil sunar.",
+      "ieltsHow": "Speaking Part 3'te karmaşık sorulara cevap verirken ve Writing Task 2'de politika tartışmalarında kullanılabilir.",
+      "usageNote": "Bir soru ya da fikir üzerinde dikkatle ve uzun süre düşünmeyi anlatan resmî fiildir; «ponder a question», «ponder over», «ponder whether to» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "ponder a difficult question",
+        "ponder over the future",
+        "ponder whether to invest"
+      ],
+      "synonyms": [
+        {
+          "word": "contemplate",
+          "tr": "derinlemesine düşünmek"
+        },
+        {
+          "word": "reflect on",
+          "tr": "üzerine düşünmek"
+        },
+        {
+          "word": "mull over",
+          "tr": "kafa yormak"
+        },
+        {
+          "word": "deliberate",
+          "tr": "etraflıca tartmak"
+        },
+        {
+          "word": "muse",
+          "tr": "dalıp düşünmek"
+        }
+      ],
+      "caution": "«Ponder» bir konuyu karara varmadan önce zihinde uzun uzun tartmak anlamına gelir; «contemplate» daha çok bir olasılığı ciddi biçimde düşünmeyi, «reflect on» ise geçmişe dönüp değerlendirmeyi anlatır. «Mull over» daha az resmîdir; akademik ve politika metinlerinde «ponder» güçlü bir seçenektir.",
+      "ieltsExample": "Economists continue to ponder why productivity has stagnated despite rapid technological progress."
+    },
+    {
+      "id": "advocate",
+      "word": "advocate",
+      "pos": "İSİM",
+      "trMeaning": "savunucu, destekleyici",
+      "trExplanation": "Bir fikri veya davayı alenen savunan kişidir.",
+      "enDefinition": "a person who publicly supports a particular cause, policy or idea",
+      "example": {
+        "en": "She is a passionate advocate of renewable energy in rural communities.",
+        "tr": "O, kırsal topluluklarda yenilenebilir enerjinin tutkulu bir savunucusudur.",
+        "highlight": "advocate"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir görüşü savunan kişileri veya kişinin kendisini akademik bir dille ifade etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de görüş kompozisyonlarında ve Reading'de toplumsal tartışma metinlerinde sık geçer.",
+      "usageNote": "Bir dava, politika ya da fikri alenen destekleyen kişiyi anlatır; «an advocate of/for», «a strong advocate of», «a leading advocate» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a strong advocate of",
+        "an advocate for change",
+        "a leading advocate"
+      ],
+      "synonyms": [
+        {
+          "word": "supporter",
+          "tr": "genel destekçi"
+        },
+        {
+          "word": "proponent",
+          "tr": "resmî savunucu"
+        },
+        {
+          "word": "champion",
+          "tr": "öncü savunucu"
+        },
+        {
+          "word": "campaigner",
+          "tr": "kampanya yürütücü"
+        },
+        {
+          "word": "exponent",
+          "tr": "fikir temsilcisi"
+        }
+      ],
+      "caution": "«Advocate» bir fikri kamusal alanda bilinçli biçimde savunan kişidir; «supporter» daha pasif bir taraftar olabileceği gibi özel hayatta da kullanılır. «Proponent» genellikle teorik ya da politik bir öneriyi destekleyen kişi için resmî yazıda iyi bir eşanlamlıdır; güçlü kamusal savunuculuk için «advocate» daha isabetlidir.",
+      "ieltsExample": "She has become a leading advocate of car-free city centres across Europe."
+    },
+    {
+      "id": "premise",
+      "word": "premise",
+      "pos": "FİİL",
+      "trMeaning": "dayandırmak, temel almak",
+      "trExplanation": "Bir argümanı ya da teoriyi belirli bir düşünce üzerine kurmaktır.",
+      "enDefinition": "to base an argument, theory or claim on a particular idea",
+      "example": {
+        "en": "The whole strategy is premised on the assumption that oil prices will stay low.",
+        "tr": "Tüm strateji, petrol fiyatlarının düşük kalacağı varsayımına dayandırılmıştır.",
+        "highlight": "premised"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir argümanın temel varsayımını ileri düzey bir fiille ifade ederek yazıya akademik derinlik katar.",
+      "ieltsHow": "Writing Task 2'de güçlü bir tez cümlesi kurarken ve Reading'de akademik makalelerde karşına çıkar.",
+      "usageNote": "Genellikle geçmiş ortacı biçiminde «be premised on» kalıbıyla kullanılır: «the argument is premised on the assumption that». Bir tezi belirli bir varsayıma dayandırmak anlamındadır.",
+      "usageExamples": [
+        "be premised on an assumption",
+        "premised on the belief that",
+        "a theory premised on"
+      ],
+      "synonyms": [
+        {
+          "word": "base",
+          "tr": "temel almak"
+        },
+        {
+          "word": "ground",
+          "tr": "dayanak yapmak"
+        },
+        {
+          "word": "found",
+          "tr": "üzerine kurmak"
+        },
+        {
+          "word": "build on",
+          "tr": "temelinden kurmak"
+        },
+        {
+          "word": "rest on",
+          "tr": "dayanak oluşturmak"
+        }
+      ],
+      "caution": "«Premise» fiili neredeyse yalnızca «be premised on» edilgen kalıbıyla kullanılır ve bir argümanın varsayımsal temelini vurgular; «base» ise «base A on B» biçiminde çok daha genel ve nötrdür. «Rest on» bir şeyin doğrudan bir temele dayandığını söyler ama failin niyetini belirtmez; resmî akademik argüman çözümlemelerinde «be premised on» daha kesindir.",
+      "ieltsExample": "The policy is premised on the belief that higher fines will deter reckless drivers."
+    },
+    {
+      "id": "appraisal",
+      "word": "appraisal",
+      "pos": "İSİM",
+      "trMeaning": "değerlendirme, kıymet takdiri",
+      "trExplanation": "Bir şeyin değerini ya da niteliğini ayrıntılı biçimde değerlendirme işidir.",
+      "enDefinition": "a careful assessment of the value, quality or performance of something",
+      "example": {
+        "en": "A critical appraisal of the project revealed several weaknesses in its budget.",
+        "tr": "Projenin eleştirel bir değerlendirmesi, bütçesinde birkaç zayıf nokta olduğunu ortaya koydu.",
+        "highlight": "appraisal"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir şeyin değerlendirilmesini anlatan resmî ve akademik bir isim sağlar.",
+      "ieltsHow": "Writing Task 2'de politika değerlendirmelerinde, Reading'de rapor ve inceleme metinlerinde geçer.",
+      "usageNote": "Bir şeyin değer, nitelik ya da performansının ayrıntılı ve resmî biçimde değerlendirilmesini anlatır: «a critical appraisal», «performance appraisal», «an appraisal of the policy».",
+      "usageExamples": [
+        "a critical appraisal",
+        "performance appraisal",
+        "an appraisal of the policy"
+      ],
+      "synonyms": [
+        {
+          "word": "assessment",
+          "tr": "genel değerlendirme"
+        },
+        {
+          "word": "evaluation",
+          "tr": "ayrıntılı değerlendirme"
+        },
+        {
+          "word": "valuation",
+          "tr": "parasal kıymet takdiri"
+        },
+        {
+          "word": "review",
+          "tr": "eleştirel inceleme"
+        },
+        {
+          "word": "estimate",
+          "tr": "yaklaşık tahmin"
+        }
+      ],
+      "caution": "«Appraisal» özellikle değer, performans ya da niteliğin uzman gözüyle resmî değerlendirmesini anlatır ve genellikle yazılı rapor niteliği taşır; «assessment» daha genel bir değerlendirme terimidir. «Valuation» ise neredeyse yalnızca parasal değer biçmeyle ilgilidir; sanat ya da politika gibi alanlarda eleştirel değerlendirme için «appraisal» doğru seçimdir.",
+      "ieltsExample": "A balanced appraisal of the new tax must consider both its revenue and its social costs."
+    },
+    {
+      "id": "derived",
+      "word": "derived",
+      "pos": "SIFAT",
+      "trMeaning": "türetilmiş, kaynaklı",
+      "trExplanation": "Başka bir şeyden kaynaklanan ya da ondan elde edilen şeydir.",
+      "enDefinition": "originating from or produced by something else as its source",
+      "example": {
+        "en": "Biodiesel is a fuel derived from vegetable oils and animal fats.",
+        "tr": "Biyodizel, bitkisel yağlardan ve hayvansal yağlardan elde edilen bir yakıttır.",
+        "highlight": "derived"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir kaynağın nereden geldiğini veya neyden üretildiğini akademik biçimde anlatmayı sağlar.",
+      "ieltsHow": "Reading'de bilimsel ve teknik metinlerde, Writing Task 1'de süreç tanımlarında kullanılır.",
+      "usageNote": "Bir şeyin başka bir kaynaktan elde edildiğini anlatan sıfattır; en sık «be derived from» edilgen kalıbıyla kullanılır: «fuel derived from plants», «products derived from oil».",
+      "usageExamples": [
+        "derived from plants",
+        "products derived from oil",
+        "a word derived from Latin"
+      ],
+      "synonyms": [
+        {
+          "word": "obtained from",
+          "tr": "den elde edilen"
+        },
+        {
+          "word": "sourced from",
+          "tr": "den kaynaklanan"
+        },
+        {
+          "word": "extracted from",
+          "tr": "den çıkarılan"
+        },
+        {
+          "word": "descended from",
+          "tr": "den türeyen"
+        },
+        {
+          "word": "originating in",
+          "tr": "den köken alan"
+        }
+      ],
+      "caution": "«Derived» bir şeyin başka bir kaynaktan üretildiğini ya da türetildiğini nötr biçimde söyler; «extracted from» ise fiziksel olarak çıkarılmayı vurgular ve madencilik ya da kimya bağlamına daha yakındır. «Descended from» daha çok canlı türleri, diller ve soylar için kullanılır; bir ürünün hammaddesini belirtmek için «derived from» en doğal kalıptır.",
+      "ieltsExample": "Many plastics commonly used in packaging are derived from crude oil."
+    },
+    {
+      "id": "rapeseed",
+      "word": "rapeseed",
+      "pos": "İSİM",
+      "trMeaning": "kanola, kolza tohumu",
+      "trExplanation": "Sarı çiçekleri olan, yağ ve hayvan yemi üretmek için yetiştirilen bir bitkidir.",
+      "enDefinition": "a yellow-flowering plant grown for its oil, used in cooking and fuel",
+      "example": {
+        "en": "Oil pressed from rapeseed is increasingly used to make biodiesel.",
+        "tr": "Kanola tohumundan sıkılan yağ, biyodizel yapımında giderek daha fazla kullanılıyor.",
+        "highlight": "rapeseed"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Biyoyakıt üretiminde kullanılan bitkiler hakkındaki pasajları ve örnekleri doğru anlamayı sağlar.",
+      "ieltsHow": "Reading'de tarım ve yenilenebilir enerji metinlerinde, Listening'de ders anlatımlarında geçebilir.",
+      "usageNote": "Kanola bitkisini ve tohumunu anlatan sayılamayan isim olarak «rapeseed oil», «rapeseed crops», «grown for rapeseed» kalıplarıyla tarım ve biyoyakıt metinlerinde geçer.",
+      "usageExamples": [
+        "rapeseed oil",
+        "rapeseed crops",
+        "grown for rapeseed"
+      ],
+      "synonyms": [
+        {
+          "word": "canola",
+          "tr": "kanola bitkisi"
+        },
+        {
+          "word": "oilseed rape",
+          "tr": "kolza bitkisi"
+        },
+        {
+          "word": "rapeseed plant",
+          "tr": "tohumluk kanola"
+        },
+        {
+          "word": "brassica crop",
+          "tr": "kolza familyası bitkisi"
+        },
+        {
+          "word": "colza",
+          "tr": "kolza tohumu"
+        }
+      ],
+      "caution": "«Rapeseed» özellikle Avrupa'da kullanılan bitkisel isimdir; «canola» ise Kanadalı ıslah edilmiş çeşit ve bu çeşidin yağı için kullanılır. «Oilseed rape» tarımsal istatistiklerde yaygındır; günlük ve mutfak bağlamında «rapeseed oil» ya da «canola oil» daha anlaşılırdır.",
+      "ieltsExample": "Farmers in the region now grow rapeseed mainly to supply the growing biodiesel industry."
+    },
+    {
+      "id": "burden",
+      "word": "burden",
+      "pos": "İSİM",
+      "trMeaning": "yük, ağır yük",
+      "trExplanation": "Taşınması zor olan ağır bir şeyi veya mecazen sıkıntı veren sorumluluğu anlatır.",
+      "enDefinition": "a heavy load, or a difficult responsibility that causes worry or strain",
+      "example": {
+        "en": "Rising energy bills place a heavy financial burden on low-income families.",
+        "tr": "Artan enerji faturaları, düşük gelirli ailelere ağır bir mali yük getiriyor.",
+        "highlight": "burden"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir sorunun insanlar üzerindeki olumsuz yükünü güçlü bir isimle vurgulamayı sağlar.",
+      "ieltsHow": "Writing Task 2'de ekonomik ve toplumsal sorunları anlatırken ve Speaking Part 3'te sık kullanılır.",
+      "usageNote": "Maddi ya da manevi ağır yükü anlatır; «a heavy burden», «place a burden on», «financial burden», «ease the burden» kalıplarıyla sık kullanılır.",
+      "usageExamples": [
+        "a heavy financial burden",
+        "place a burden on",
+        "ease the burden on families"
+      ],
+      "synonyms": [
+        {
+          "word": "load",
+          "tr": "ağır yük"
+        },
+        {
+          "word": "strain",
+          "tr": "baskı, zorlanma"
+        },
+        {
+          "word": "onus",
+          "tr": "sorumluluk yükü"
+        },
+        {
+          "word": "hardship",
+          "tr": "maddi sıkıntı"
+        },
+        {
+          "word": "pressure",
+          "tr": "baskı altında kalma"
+        }
+      ],
+      "caution": "«Burden» bir kişi ya da sisteme yüklenen kalıcı ve ağır bir sorumluluk ya da mali yüktür; «load» fiziksel yükün yanı sıra mecazen iş yükü anlamına gelir. «Onus» ise sorumluluğun kime düştüğünü hukuki ya da mantıksal bir dille vurgular; mali ve toplumsal yükten söz ederken «burden» daha geniş kullanılır.",
+      "ieltsExample": "Elderly citizens without adequate pensions often become a financial burden on their adult children."
+    },
+    {
+      "id": "disruption",
+      "word": "disruption",
+      "pos": "İSİM",
+      "trMeaning": "kesinti, aksama",
+      "trExplanation": "Bir sistemin veya sürecin olağan işleyişinin kesintiye uğramasıdır.",
+      "enDefinition": "an interruption or disturbance in the normal running of a system or activity",
+      "example": {
+        "en": "A sudden power cut caused major disruption to train services across the region.",
+        "tr": "Ani bir elektrik kesintisi, bölgedeki tren seferlerinde büyük aksamaya neden oldu.",
+        "highlight": "disruption"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir sistemdeki kesintinin yarattığı olumsuz etkiyi akademik bir isimle ifade etmeyi sağlar.",
+      "ieltsHow": "Reading'de altyapı ve enerji haberlerinde, Writing Task 2'de teknolojik değişimi tartışırken kullanılır.",
+      "usageNote": "Bir sistemin, hizmetin veya sürecin olağan işleyişinin kesintiye uğramasını anlatır: «cause disruption to», «major disruption», «power disruption», «minimise disruption».",
+      "usageExamples": [
+        "cause major disruption to",
+        "minimise disruption",
+        "a power disruption"
+      ],
+      "synonyms": [
+        {
+          "word": "interruption",
+          "tr": "kısa kesinti"
+        },
+        {
+          "word": "disturbance",
+          "tr": "düzeni bozma"
+        },
+        {
+          "word": "upheaval",
+          "tr": "büyük altüst oluş"
+        },
+        {
+          "word": "breakdown",
+          "tr": "sistem arızası"
+        },
+        {
+          "word": "interference",
+          "tr": "dış müdahale"
+        }
+      ],
+      "caution": "«Disruption» özellikle hizmetlerin, ulaşımın ve teknolojik sistemlerin aksamasını anlatır; «interruption» kısa süreli bir kesintidir. «Upheaval» ise toplumsal ya da siyasi köklü karışıklığı ifade eder; bir hizmetteki somut aksamayı anlatırken «disruption» daha isabetlidir.",
+      "ieltsExample": "Heavy snowfall caused severe disruption to rail and bus services across the northern region."
+    },
+    {
+      "id": "immense",
+      "word": "immense",
+      "pos": "SIFAT",
+      "trMeaning": "muazzam, devasa",
+      "trExplanation": "Boyut, miktar veya derece bakımından son derece büyük olan şeydir.",
+      "enDefinition": "extremely large in size, amount or degree",
+      "example": {
+        "en": "Building a completely carbon-free grid will require immense investment.",
+        "tr": "Tamamen karbonsuz bir elektrik şebekesi kurmak muazzam bir yatırım gerektirecek.",
+        "highlight": "immense"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir şeyin büyüklüğünü güçlü ve akademik bir sıfatla vurgulayarak yazının etkisini artırır.",
+      "ieltsHow": "Writing Task 2'de yatırım ve kaynak tartışmalarında ve Speaking Part 3'te ölçü belirtirken kullanılır.",
+      "usageNote": "Boyut, miktar ya da derece bakımından olağanüstü büyüklüğü vurgulayan güçlü sıfattır; «immense pressure», «immense investment», «immense potential» kalıpları yaygındır.",
+      "usageExamples": [
+        "immense pressure",
+        "immense potential",
+        "immense investment in infrastructure"
+      ],
+      "synonyms": [
+        {
+          "word": "enormous",
+          "tr": "olağanüstü büyük"
+        },
+        {
+          "word": "vast",
+          "tr": "alanı geniş"
+        },
+        {
+          "word": "colossal",
+          "tr": "devasa büyüklükte"
+        },
+        {
+          "word": "tremendous",
+          "tr": "çok büyük, muazzam"
+        },
+        {
+          "word": "huge",
+          "tr": "kocaman boyutta"
+        }
+      ],
+      "caution": "«Immense» büyüklüğün yanı sıra hayranlık ya da etkilenme tonu taşır; «huge» en genel ve nötr sözcüktür. «Vast» daha çok alan, arazi ve kapsam genişliğini vurgular; baskı, yatırım ve potansiyel gibi soyut isimlerle «immense» daha doğal bir eşdizimdir.",
+      "ieltsExample": "The transition to renewable energy will demand immense cooperation between governments and private investors."
+    },
+    {
+      "id": "sobering",
+      "word": "sobering",
+      "pos": "SIFAT",
+      "trMeaning": "ciddi düşündüren, endişe verici",
+      "trExplanation": "İnsanı ciddi ve düşünceli kılan, kaygı verici bir gerçeği anlatır.",
+      "enDefinition": "making people feel serious and thoughtful because of a worrying truth",
+      "example": {
+        "en": "The report paints a sobering picture of the damage caused by unchecked emissions.",
+        "tr": "Rapor, denetimsiz salınımların yol açtığı zarara dair ciddi düşündüren bir tablo çiziyor.",
+        "highlight": "sobering"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Olumsuz bir gerçeği ciddi bir tonda aktararak yazıya duygusal derinlik ve inandırıcılık katar.",
+      "ieltsHow": "Writing Task 2'de çevre sorunlarının ciddiyetini vurgularken ve Reading'de rapor temelli metinlerde geçer.",
+      "usageNote": "Üzücü ya da kaygı verici bir gerçeğin insanı ciddi düşünmeye sevk ettiğini anlatan sıfattır; genellikle isimden önce gelir: «a sobering thought», «a sobering statistic», «sobering news».",
+      "usageExamples": [
+        "a sobering thought",
+        "a sobering statistic",
+        "sobering reminder of the risks"
+      ],
+      "synonyms": [
+        {
+          "word": "alarming",
+          "tr": "endişe verici"
+        },
+        {
+          "word": "grim",
+          "tr": "acı gerçekçi"
+        },
+        {
+          "word": "humbling",
+          "tr": "alçakgönüllü kılan"
+        },
+        {
+          "word": "disquieting",
+          "tr": "huzursuz edici"
+        },
+        {
+          "word": "depressing",
+          "tr": "moral bozucu"
+        }
+      ],
+      "caution": "«Sobering» bir gerçeğin şok edici ya da panik yaratıcı değil, sakin ve ciddi bir düşünceye sevk ettiğini vurgular; «alarming» ise korku ve aciliyet çağrışımı yapar. «Grim» durumun kendisinin kasvetli olduğunu söyler; bir istatistiğin ya da haberin düşündürücü etkisini anlatırken «sobering» daha nüanslıdır.",
+      "ieltsExample": "The latest figures on childhood asthma offer a sobering reminder of the cost of urban traffic."
+    },
+    {
+      "id": "wean",
+      "word": "wean",
+      "pos": "FİİL",
+      "trMeaning": "bağımlılığından kurtarmak",
+      "trExplanation": "Birini alışkanlığından, bağımlılığından ya da annesütünden kademeli olarak uzaklaştırmaktır.",
+      "enDefinition": "to gradually make someone stop depending on a habit, substance or source",
+      "example": {
+        "en": "Governments are trying to wean the economy off coal and oil.",
+        "tr": "Hükümetler, ekonomiyi kömür ve petrole olan bağımlılığından kurtarmaya çalışıyor.",
+        "highlight": "wean"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir bağımlılıktan kademeli olarak kurtulma fikrini ileri düzey ve doğal bir fiille anlatmayı sağlar.",
+      "ieltsHow": "Writing Task 2'de enerji politikaları üzerine yazarken ve Reading'de ekonomi metinlerinde karşına çıkar.",
+      "usageNote": "Birini ya da bir sistemi bağımlı olduğu bir şeyden kademeli olarak uzaklaştırmak anlamında kullanılır; neredeyse her zaman «wean somebody/something off/from something» kalıbıyla geçer.",
+      "usageExamples": [
+        "wean the economy off coal",
+        "wean consumers off petrol",
+        "wean society from fossil fuels"
+      ],
+      "synonyms": [
+        {
+          "word": "detach from",
+          "tr": "bağımlılıktan koparmak"
+        },
+        {
+          "word": "break dependence on",
+          "tr": "bağımlılığı kırmak"
+        },
+        {
+          "word": "phase out",
+          "tr": "kademeli kaldırmak"
+        },
+        {
+          "word": "free from",
+          "tr": "bağımlılıktan kurtarmak"
+        },
+        {
+          "word": "discourage from",
+          "tr": "kullanımdan caydırmak"
+        }
+      ],
+      "caution": "«Wean» birinin ya da bir sistemin bir kaynağa olan bağımlılığını kademeli ve bilinçli biçimde azaltmayı anlatır; «phase out» ise bir şeyi aşamalı olarak tamamen kaldırmayı söyler ve nesne olarak doğrudan kaynağı alır. «Discourage from» yalnızca caydırmayı ifade eder; bağımlılıktan kurtarma sürecinin tamamını anlatmak için «wean off» en isabetli fiildir.",
+      "ieltsExample": "A carbon tax could help wean households off cheap but highly polluting fuels."
+    },
+    {
+      "id": "ongoing",
+      "word": "ongoing",
+      "pos": "SIFAT",
+      "trMeaning": "süregelen, devam eden",
+      "trExplanation": "Hâlâ devam etmekte olan, bitmemiş olay ya da süreçtir.",
+      "enDefinition": "still happening or continuing at the present time, without stopping",
+      "example": {
+        "en": "The ongoing debate over nuclear power divides scientists and the public alike.",
+        "tr": "Nükleer enerji üzerine süregelen tartışma, bilim insanlarını ve halkı da ikiye bölüyor.",
+        "highlight": "ongoing"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Hâlâ sürmekte olan bir süreci akademik bir sıfatla doğru biçimde nitelemeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de güncel tartışmaları anlatırken ve Reading'de araştırma metinlerinde sık geçer.",
+      "usageNote": "Hâlâ sürmekte olan bir süreç, tartışma ya da araştırmayı niteleyen sıfattır; «ongoing debate», «ongoing research», «ongoing project», «ongoing support» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "ongoing debate",
+        "ongoing research",
+        "ongoing support for renewables"
+      ],
+      "synonyms": [
+        {
+          "word": "continuing",
+          "tr": "hâlâ süregelen"
+        },
+        {
+          "word": "current",
+          "tr": "şu anki, güncel"
+        },
+        {
+          "word": "in progress",
+          "tr": "devam eden süreç"
+        },
+        {
+          "word": "sustained",
+          "tr": "kesintisiz sürdürülen"
+        },
+        {
+          "word": "unfolding",
+          "tr": "gelişmeye devam eden"
+        }
+      ],
+      "caution": "«Ongoing» bir sürecin bitmediğini ve hâlâ sürdüğünü nötr biçimde belirtir; «continuing» aynı anlama daha yakın ve biraz daha geneldir. «Current» yalnızca şu anda geçerli olanı anlatır, geleceğe uzanım ima etmez; devam eden bir araştırma ya da tartışmayı vurgulamak için «ongoing» daha güçlüdür.",
+      "ieltsExample": "The ongoing debate about nuclear energy is unlikely to be settled in the near future."
+    },
+    {
+      "id": "destruction",
+      "word": "destruction",
+      "pos": "İSİM",
+      "trMeaning": "yıkım, tahribat",
+      "trExplanation": "Bir şeye çok büyük zarar verilmesi ya da tamamen yok edilmesi sürecidir.",
+      "enDefinition": "the act or process of damaging something so badly that it is ruined",
+      "example": {
+        "en": "The destruction of rainforests releases huge amounts of stored carbon.",
+        "tr": "Yağmur ormanlarının yıkımı, depolanmış büyük miktarda karbonu açığa çıkarıyor.",
+        "highlight": "destruction"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Çevresel zararın boyutunu güçlü bir isimle vurgulayarak argümanı etkili kılar.",
+      "ieltsHow": "Writing Task 2'de çevre sorunları yazılarında ve Speaking Part 3'te doğanın korunması sorularında kullanılır.",
+      "usageNote": "Bir şeye çok büyük ve çoğunlukla geri dönüşü zor zarar verilmesini anlatır; «environmental destruction», «habitat destruction», «the destruction of forests» kalıpları yaygındır.",
+      "usageExamples": [
+        "environmental destruction",
+        "habitat destruction",
+        "the destruction of rainforests"
+      ],
+      "synonyms": [
+        {
+          "word": "devastation",
+          "tr": "geniş yıkım"
+        },
+        {
+          "word": "ruin",
+          "tr": "çöküş, harabiyet"
+        },
+        {
+          "word": "damage",
+          "tr": "kısmi zarar"
+        },
+        {
+          "word": "demolition",
+          "tr": "yapı yıkımı"
+        },
+        {
+          "word": "annihilation",
+          "tr": "tamamen yok etme"
+        }
+      ],
+      "caution": "«Destruction» bir şeyin büyük ölçüde yok edilmesini anlatır; «damage» ise kısmi ve onarılabilir zararı ifade eder ve çok daha geneldir. «Devastation» çok geniş alanlara yayılan, duygusal olarak daha güçlü bir yıkımı vurgular; doğal habitatların yok edilmesi gibi süreçlerde «destruction» en nötr ve akademik terimdir.",
+      "ieltsExample": "The destruction of coastal wetlands has left many cities more vulnerable to flooding."
+    },
+    {
+      "id": "conservationist",
+      "word": "conservationist",
+      "pos": "İSİM",
+      "trMeaning": "doğa korumacısı",
+      "trExplanation": "Hayvanları, bitkileri ve doğal alanları korumak için çalışan kişidir.",
+      "enDefinition": "someone who works to protect nature, wildlife and natural resources",
+      "example": {
+        "en": "The conservationist argued that building the dam would destroy rare wildlife habitats.",
+        "tr": "Doğa korumacısı, barajın yapılmasının nadir yaban hayatı yaşam alanlarını yok edeceğini savundu.",
+        "highlight": "conservationist"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Çevre savunuculuğunu bir kişi üzerinden anlatmaya imkân veren isabetli bir unvan ismidir.",
+      "ieltsHow": "Reading'de çevre haberlerinde ve Speaking Part 2'de ilham veren bir kişiyi anlatırken kullanılabilir.",
+      "usageNote": "Doğayı, yaban hayatını ve doğal kaynakları korumak için çalışan kişiyi anlatır; «a leading conservationist», «wildlife conservationist», «conservationist groups» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a leading conservationist",
+        "wildlife conservationist",
+        "conservationist groups"
+      ],
+      "synonyms": [
+        {
+          "word": "environmentalist",
+          "tr": "çevre aktivisti"
+        },
+        {
+          "word": "preservationist",
+          "tr": "tarihî koruma yanlısı"
+        },
+        {
+          "word": "ecologist",
+          "tr": "çevre bilimci"
+        },
+        {
+          "word": "nature campaigner",
+          "tr": "doğa kampanyacısı"
+        },
+        {
+          "word": "guardian of nature",
+          "tr": "doğa koruyucusu"
+        }
+      ],
+      "caution": "«Conservationist» doğal alanların, türlerin ve kaynakların pratik korunması için çalışan kişidir; «environmentalist» ise kirlilik, iklim ve çevre politikaları gibi daha geniş konuları savunan aktivistleri de kapsar. «Ecologist» bir bilim insanıdır; saha koruma çalışmalarını yürüten kişi için «conservationist» daha kesindir.",
+      "ieltsExample": "The conservationist spent thirty years restoring native forests along the river valley."
+    },
+    {
+      "id": "dire",
+      "word": "dire",
+      "pos": "SIFAT",
+      "trMeaning": "vahim, çok ciddi",
+      "trExplanation": "Son derece kötü, ciddi ve acil müdahale gerektiren durumdur.",
+      "enDefinition": "extremely serious, urgent or worrying, especially in a bad situation",
+      "example": {
+        "en": "Experts warn that the world is in dire need of a rapid shift to clean energy.",
+        "tr": "Uzmanlar, dünyanın temiz enerjiye hızlı bir geçişe acilen ihtiyaç duyduğu konusunda uyarıyor.",
+        "highlight": "dire"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir durumun ne kadar acil ve vahim olduğunu güçlü bir sıfatla vurgulamayı sağlar.",
+      "ieltsHow": "Writing Task 2'de acil çözüm gerektiren sorunları anlatırken ve Reading'de haber metinlerinde geçer.",
+      "usageNote": "Genellikle durum, ihtiyaç, sonuç ve uyarı isimleriyle kullanılan güçlü sıfattır: «dire need», «dire consequences», «in dire straits», «dire warning».",
+      "usageExamples": [
+        "in dire need of",
+        "dire consequences",
+        "a dire warning"
+      ],
+      "synonyms": [
+        {
+          "word": "desperate",
+          "tr": "çaresiz, vahim"
+        },
+        {
+          "word": "critical",
+          "tr": "kritik eşikte"
+        },
+        {
+          "word": "grave",
+          "tr": "çok ciddi, ağır"
+        },
+        {
+          "word": "grim",
+          "tr": "kasvetli, kötümser"
+        },
+        {
+          "word": "calamitous",
+          "tr": "felaket getiren"
+        }
+      ],
+      "caution": "«Dire» özellikle bir ihtiyacın ya da durumun aciliyetini ve ciddiyetini vurgular; «critical» daha teknik ve nötr bir kritik eşik anlamı taşır. «Grave» resmî ve ağırbaşlı bir tonla tehlikeyi bildirir; «in dire need» gibi kalıplaşmış ifadelerde ise «dire» en doğal ve güçlü seçimdir.",
+      "ieltsExample": "Rural clinics are in dire need of trained staff and basic medical equipment."
+    },
+    {
+      "id": "prospect",
+      "word": "prospect",
+      "pos": "İSİM",
+      "trMeaning": "olasılık, ihtimal; manzara",
+      "trExplanation": "Bir şeyin gerçekleşme olasılığını ya da geniş bir alana bakışı ifade eder.",
+      "enDefinition": "the possibility that something will happen, or a wide view of an area",
+      "example": {
+        "en": "The prospect of cheaper solar power encourages many families to switch to renewable energy.",
+        "tr": "Daha ucuz güneş enerjisi olasılığı, birçok aileyi yenilenebilir enerjiye geçmeye teşvik ediyor.",
+        "highlight": "prospect"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Bir olasılıktan veya gelecekteki beklentiden akademik bir dille söz etmeyi sağlar.",
+      "ieltsHow": "Writing Task 2'de gelecekteki gelişmeleri tartışırken, Speaking Part 3'te tahminlerden bahsederken ve Reading'de geçer.",
+      "usageNote": "Gelecekte bir şeyin olma olasılığını anlatır; «the prospect of», «job prospects», «future prospects», «a realistic prospect» kalıplarıyla kullanılır. Çoğul «prospects» gelecekteki fırsatları ve başarı şansını ifade eder.",
+      "usageExamples": [
+        "the prospect of promotion",
+        "job prospects",
+        "the prospect of cheaper energy"
+      ],
+      "synonyms": [
+        {
+          "word": "likelihood",
+          "tr": "gerçekleşme olasılığı"
+        },
+        {
+          "word": "possibility",
+          "tr": "genel ihtimal"
+        },
+        {
+          "word": "outlook",
+          "tr": "geleceğe bakış"
+        },
+        {
+          "word": "expectation",
+          "tr": "beklenti, umut"
+        },
+        {
+          "word": "chance",
+          "tr": "şans, ihtimal"
+        }
+      ],
+      "caution": "«Prospect» özellikle arzu edilen ya da kaygı verici bir gelecek olasılığını anlatır ve genellikle «the prospect of doing» kalıbıyla gelir; «possibility» daha nötr ve geneldir. «Outlook» ise bir bütün olarak geleceğe bakışı (ekonomik görünüm gibi) ifade eder; tek bir olayın olasılığı için «prospect» daha uygundur.",
+      "ieltsExample": "The prospect of well-paid jobs attracts many young graduates to the capital."
+    },
+    {
+      "id": "fleet",
+      "word": "fleet",
+      "pos": "İSİM",
+      "trMeaning": "araç filosu",
+      "trExplanation": "Bir kişinin ya da kuruluşun yönetimindeki toplu araç, uçak veya gemi grubudur.",
+      "enDefinition": "a group of buses, planes, ships or vehicles owned and operated by one organization",
+      "example": {
+        "en": "The city plans to replace its entire bus fleet with electric vehicles within ten years.",
+        "tr": "Şehir, tüm otobüs filosunu on yıl içinde elektrikli araçlarla değiştirmeyi planlıyor.",
+        "highlight": "fleet"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Toplu taşıma veya araç gruplarını tek kelimeyle, kesin ve akademik biçimde ifade etmeyi sağlar.",
+      "ieltsHow": "Reading'de ulaşım ve şirket haberlerinde, Writing Task 2'de toplu taşıma politikalarında geçer.",
+      "usageNote": "Bir kuruluşun sahip olduğu araç, gemi ya da uçak grubunu anlatır; «a fleet of buses», «vehicle fleet», «bus fleet», «fleet management» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a fleet of buses",
+        "the city's vehicle fleet",
+        "fleet management"
+      ],
+      "synonyms": [
+        {
+          "word": "vehicle group",
+          "tr": "araç grubu"
+        },
+        {
+          "word": "armada",
+          "tr": "savaş gemi filosu"
+        },
+        {
+          "word": "flotilla",
+          "tr": "küçük gemi filosu"
+        },
+        {
+          "word": "squadron",
+          "tr": "hava filosu"
+        },
+        {
+          "word": "vehicle pool",
+          "tr": "ortak araç havuzu"
+        }
+      ],
+      "caution": "«Fleet» tek bir işletmenin ya da kurumun yönetimindeki toplu taşıtları anlatır; «armada» ve «flotilla» yalnızca gemi grupları için geçerlidir. «Squadron» ise hava kuvvetlerindeki uçak birlikleri için kullanılır; kara ulaşımındaki otobüs, kamyon ya da taksi gruplarından söz ederken «fleet» dışındaki seçenekler yanıltıcıdır.",
+      "ieltsExample": "Several delivery companies have pledged to electrify their entire fleet by the end of the decade."
+    },
+    {
+      "id": "algae",
+      "word": "algae",
+      "pos": "İSİM",
+      "trMeaning": "algler, su yosunları",
+      "trExplanation": "Genellikle suda veya su kenarında yetişen, yaprak ve kökü olmayan basit canlılardır.",
+      "enDefinition": "simple, usually tiny water plants without real roots or leaves",
+      "example": {
+        "en": "Scientists are growing algae in tanks to produce oil for alternative fuels.",
+        "tr": "Bilim insanları, alternatif yakıtlar için yağ üretmek amacıyla tanklarda alg yetiştiriyor.",
+        "highlight": "algae"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Biyoteknoloji ve yenilenebilir enerjiyle ilgili bilimsel pasajları anlamayı kolaylaştırır.",
+      "ieltsHow": "Reading'de bilim ve çevre temalı metinlerde, Listening'de üniversite derslerinde geçebilir.",
+      "usageNote": "Çoğul biçimli bilimsel addır (tekil «alga»); «algae grown in tanks», «algae-based fuel», «bloom of algae» kalıplarıyla biyoteknoloji başta olmak üzere bilimsel metinlerde geçer.",
+      "usageExamples": [
+        "algae-based fuel",
+        "algae grown in tanks",
+        "a bloom of algae"
+      ],
+      "synonyms": [
+        {
+          "word": "seaweed",
+          "tr": "deniz yosunu"
+        },
+        {
+          "word": "microalgae",
+          "tr": "mikroskobik algler"
+        },
+        {
+          "word": "blue-green algae",
+          "tr": "mavi-yeşil algler"
+        },
+        {
+          "word": "aquatic plants",
+          "tr": "su bitkileri"
+        },
+        {
+          "word": "kelp",
+          "tr": "kahverengi yosun"
+        }
+      ],
+      "caution": "«Algae» çoğunlukla tek hücreli mikrobik su organizmalarını da kapsayan geniş bir bilimsel terimdir; «seaweed» ise denizde yaşayan büyük, makroskobik yosunlar için günlük dilde kullanılır. «Kelp» yalnızca bir yosun türüdür; yakıt üretimi için tanklarda yetiştirilen organizmalardan söz edilirken «algae» en doğru terimdir.",
+      "ieltsExample": "Researchers argue that algae could provide a sustainable source of fuel for aviation."
+    },
+    {
+      "id": "order-of-magnitude",
+      "word": "order of magnitude",
+      "pos": "İFADE",
+      "trMeaning": "büyüklük mertebesi, on kat fark",
+      "trExplanation": "Bir sayının ya da miktarın yaklaşık büyüklüğünü, genellikle on katlık farkı ifade eder.",
+      "enDefinition": "the approximate scale or size of a number, measured in factors of ten",
+      "example": {
+        "en": "The cost of the new reactor is an order of magnitude higher than early estimates.",
+        "tr": "Yeni reaktörün maliyeti, ilk tahminlerden bir büyüklük mertebesi, yani yaklaşık on kat daha yüksek.",
+        "highlight": "order of magnitude"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Veriler arasındaki büyük farkı ileri düzey bir ifadeyle tanımlayarak yazıya akademik kesinlik kazandırır.",
+      "ieltsHow": "Writing Task 1'de grafik ve tablo yorumlarken, Writing Task 2'de ölçek karşılaştırmalarında kullanılır.",
+      "usageNote": "Bilimsel ve istatistiksel bağlamda bir sayının ya da miktarın yaklaşık on katlık farkını anlatan kalıptır; «by an order of magnitude», «an order of magnitude higher» biçimlerinde kullanılır.",
+      "usageExamples": [
+        "an order of magnitude higher",
+        "by an order of magnitude",
+        "an order of magnitude difference"
+      ],
+      "synonyms": [
+        {
+          "word": "factor of ten",
+          "tr": "on katlık çarpan"
+        },
+        {
+          "word": "tenfold difference",
+          "tr": "on katlık fark"
+        },
+        {
+          "word": "rough scale",
+          "tr": "yaklaşık ölçek"
+        },
+        {
+          "word": "approximate scale",
+          "tr": "yaklaşık büyüklük"
+        },
+        {
+          "word": "tenfold gap",
+          "tr": "on katlık uçurum"
+        }
+      ],
+      "caution": "«Order of magnitude» bir miktarın on katlık kaba ölçeğini anlatır ve teknik bir kesinlik taşır; «factor of ten» aynı on katı daha doğrudan söyler ama akademik ölçek vurgusu daha zayıftır. Sıradan bir çok büyük fark için kullanılırsa yanıltıcı olabilir; yaklaşık on katlık bir sıçramayı kastediyorsanız bu kalıp uygundur.",
+      "ieltsExample": "The energy required to heat the old building was an order of magnitude greater than expected."
+    },
+    {
+      "id": "entrepreneur",
+      "word": "entrepreneur",
+      "pos": "İSİM",
+      "trMeaning": "girişimci, iş kuran kişi",
+      "trExplanation": "Kendi işini kurarak para kazanmayı hedefleyen kişidir.",
+      "enDefinition": "a person who starts their own business, often taking financial risks",
+      "example": {
+        "en": "A young entrepreneur developed a cheap solar lamp for rural villages.",
+        "tr": "Genç bir girişimci, kırsal köyler için ucuz bir güneş lambası geliştirdi.",
+        "highlight": "entrepreneur"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "İş dünyası, yenilik ve ekonomi temalı sorularda güçlü ve yaygın bir kelime sağlar.",
+      "ieltsHow": "Writing Task 2'de girişimcilik ve ekonomi yazılarında, Speaking Part 3'te iş hayatı sorularında kullanılır.",
+      "usageNote": "Kendi işini kuran, genellikle risk alan kişiyi anlatır; «a young entrepreneur», «tech entrepreneur», «entrepreneurial spirit» kalıplarıyla ekonomi ve iş metinlerinde kullanılır.",
+      "usageExamples": [
+        "a young entrepreneur",
+        "a tech entrepreneur",
+        "entrepreneurial spirit"
+      ],
+      "synonyms": [
+        {
+          "word": "founder",
+          "tr": "işletme kurucusu"
+        },
+        {
+          "word": "business owner",
+          "tr": "işletme sahibi"
+        },
+        {
+          "word": "start-up owner",
+          "tr": "girişim sahibi"
+        },
+        {
+          "word": "innovator",
+          "tr": "yenilikçi kişi"
+        },
+        {
+          "word": "businessman",
+          "tr": "iş insanı"
+        }
+      ],
+      "caution": "«Entrepreneur» özellikle yeni bir iş kurup risk alarak büyüten, yenilikçi kişiyi vurgular; «founder» yalnızca bir kurumun kurucusu olan kişidir ve risk vurgusu taşımaz. «Businessman» çok genel ve cinsiyet çağrışımı nedeniyle daha az tercih edilir; yeni girişim kuran kişi için «entrepreneur» en isabetli sözcüktür.",
+      "ieltsExample": "A local entrepreneur turned unwanted coffee grounds into a profitable fertiliser business."
+    },
+    {
+      "id": "scheme",
+      "word": "scheme",
+      "pos": "İSİM",
+      "trMeaning": "plan, program, düzenleme",
+      "trExplanation": "Bir şeyi yapmak ya da düzenlemek için hazırlanan ayrıntılı plan veya sistemdir.",
+      "enDefinition": "an official plan or organized system for achieving a particular purpose",
+      "example": {
+        "en": "The government launched a scheme to help homeowners install insulation.",
+        "tr": "Hükümet, ev sahiplerinin yalıtım yapmasına yardımcı olacak bir program başlattı.",
+        "highlight": "scheme"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Resmî bir plan veya programı anlatırken İngiliz İngilizcesine uygun isabetli bir isim sağlar.",
+      "ieltsHow": "Reading'de hükümet programlarıyla ilgili metinlerde, Listening'de duyurularda ve Writing'de politika önerirken geçer.",
+      "usageNote": "Resmî kurumların belirli bir amaç için başlattığı organize plan veya programı anlatır; «a government scheme», «pension scheme», «a scheme to do something», «funding scheme» kalıpları İngiliz İngilizcesinde çok yaygındır.",
+      "usageExamples": [
+        "a government scheme",
+        "a recycling scheme",
+        "a scheme to help homeowners"
+      ],
+      "synonyms": [
+        {
+          "word": "programme",
+          "tr": "resmî program"
+        },
+        {
+          "word": "initiative",
+          "tr": "yeni girişim"
+        },
+        {
+          "word": "plan",
+          "tr": "resmî plan"
+        },
+        {
+          "word": "project",
+          "tr": "uygulama projesi"
+        },
+        {
+          "word": "policy",
+          "tr": "kamu politikası"
+        }
+      ],
+      "caution": "İngiliz İngilizcesinde «scheme» nötr bir resmî plan veya program anlamındadır ve olumsuz bir çağrışım taşımaz; Amerikan İngilizcesinde ise genellikle hile ve dolap anlamına gelir. Bu yüzden IELTS'te İngiliz İngilizcesi bağlamında resmî programları anlatırken «scheme» doğaldır; ABD bağlamında okuyucuyu yanıltmamak için «programme» ya da «initiative» tercih edilebilir.",
+      "ieltsExample": "A new government scheme offers interest-free loans for installing solar panels and insulation."
+    },
+    {
+      "id": "feat",
+      "word": "feat",
+      "pos": "İSİM",
+      "trMeaning": "başarı, büyük başarı",
+      "trExplanation": "Büyük çaba ve beceri gerektiren olağanüstü bir başarıdır.",
+      "enDefinition": "an impressive achievement requiring great skill, effort or courage",
+      "example": {
+        "en": "Powering the entire island with wind energy was a remarkable feat of engineering.",
+        "tr": "Tüm adaya rüzgâr enerjisiyle elektrik sağlamak, mühendislik açısından olağanüstü bir başarıydı.",
+        "highlight": "feat"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Etkileyici bir başarıyı övmek için güçlü ve akademik bir isim sağlar.",
+      "ieltsHow": "Speaking Part 2'de bir başarıyı anlatırken ve Reading'de bilim ve mühendislik haberlerinde geçer.",
+      "usageNote": "Büyük beceri, çaba ya da cesaret gerektiren etkileyici bir başarıyı anlatır; «a remarkable feat», «a feat of engineering», «accomplish a feat» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "a remarkable feat of engineering",
+        "accomplish an impressive feat",
+        "a feat of endurance"
+      ],
+      "synonyms": [
+        {
+          "word": "accomplishment",
+          "tr": "kişisel başarı"
+        },
+        {
+          "word": "achievement",
+          "tr": "genel başarı"
+        },
+        {
+          "word": "exploit",
+          "tr": "cesur başarı"
+        },
+        {
+          "word": "triumph",
+          "tr": "büyük zafer"
+        },
+        {
+          "word": "deed",
+          "tr": "yiğitçe iş"
+        }
+      ],
+      "caution": "«Feat» fiziksel cesaret ya da büyük teknik beceri gerektiren olağanüstü bir başarıyı vurgular; «achievement» daha genel ve nötr bir başarı terimidir. «Accomplishment» kişisel gelişim ya da tamamlanan bir hedefi anlatır; mühendislik ya da keşif gibi çarpıcı işler için «feat» daha etkileyicidir.",
+      "ieltsExample": "Completing the suspension bridge in under three years was a remarkable feat of engineering."
+    },
+    {
+      "id": "dim",
+      "word": "dim",
+      "pos": "SIFAT",
+      "trMeaning": "loş, soluk, zayıf",
+      "trExplanation": "Işığı zayıf olan veya mecazen parlak olmayan, sönük şeydir.",
+      "enDefinition": "not bright, with little light, or not giving much hope or promise",
+      "example": {
+        "en": "Replacing dim bulbs with LED lights can lower household electricity use.",
+        "tr": "Loş ampulleri LED ışıklarla değiştirmek evlerde elektrik kullanımını düşürebilir.",
+        "highlight": "dim"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Işık ve mecazen umut gibi konularda çok yönlü, doğal bir sıfat kullanmanı sağlar.",
+      "ieltsHow": "Speaking Part 2'de bir yeri betimlerken, Reading'de mecazi anlamıyla ve Listening'de günlük diyaloglarda geçer.",
+      "usageNote": "Işık ve parlaklığın az olduğunu ya da mecazen bir umudun zayıf olduğunu anlatan sıfattır; «dim light», «dim bulbs», «a dim hope», «dim prospects» kalıplarıyla kullanılır.",
+      "usageExamples": [
+        "dim light",
+        "dim bulbs",
+        "dim prospects for growth"
+      ],
+      "synonyms": [
+        {
+          "word": "faint",
+          "tr": "soluk, zayıf"
+        },
+        {
+          "word": "gloomy",
+          "tr": "kasvetli, loş"
+        },
+        {
+          "word": "shadowy",
+          "tr": "gölgeli, karanlık"
+        },
+        {
+          "word": "dull",
+          "tr": "donuk, sönük"
+        },
+        {
+          "word": "poor",
+          "tr": "zayıf, düşük"
+        }
+      ],
+      "caution": "«Dim» ışığın ya da parlaklığın az olduğunu anlatır, karanlık demekten daha hafiftir; «dark» tamamen ışıksız olmayı ifade eder. Mecazen «dim prospects» umutların zayıflığını vurgular; «gloomy» ise daha güçlü bir karamsarlık tonu taşır. Ampul ve ışık kaynağı için «dim», atmosfer için «gloomy» tercih edilmelidir.",
+      "ieltsExample": "Energy-efficient lamps are significantly brighter than the dim bulbs they replaced."
+    },
+    {
+      "id": "not-go-anywhere",
+      "word": "not go anywhere",
+      "pos": "İFADE",
+      "trMeaning": "ilerleme kaydetmemek, bir yere varamamak",
+      "trExplanation": "Bir tartışmanın ya da çabanın hiçbir ilerleme sağlayamamasıdır.",
+      "enDefinition": "to make no progress at all despite effort or discussion",
+      "example": {
+        "en": "Without international cooperation, climate talks will not go anywhere.",
+        "tr": "Uluslararası işbirliği olmadan iklim görüşmeleri bir yere varamayacak.",
+        "highlight": "not go anywhere"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Bir tartışmanın ilerlemediğini veya sonuçsuz kaldığını doğal ve etkili bir deyimle anlatır.",
+      "ieltsHow": "Speaking Part 3'te sorunların neden çözülmediğini anlatırken ve Writing Task 2'de etkisiz politikaları eleştirirken kullanılır.",
+      "usageNote": "Bir tartışma, plan ya da çabanın hiç ilerleme kaydetmediğini anlatan olumsuz phrasal ifadedir; «the talks will not go anywhere», «this argument is not going anywhere» biçimlerinde kullanılır.",
+      "usageExamples": [
+        "the talks will not go anywhere",
+        "the discussion is not going anywhere",
+        "this plan is not going anywhere"
+      ],
+      "synonyms": [
+        {
+          "word": "make no progress",
+          "tr": "ilerleme kaydetmemek"
+        },
+        {
+          "word": "get nowhere",
+          "tr": "bir yere varamamak"
+        },
+        {
+          "word": "stall",
+          "tr": "tıkanıp kalmak"
+        },
+        {
+          "word": "lead nowhere",
+          "tr": "sonuçsuz kalmak"
+        },
+        {
+          "word": "go round in circles",
+          "tr": "aynı yerde dönmek"
+        }
+      ],
+      "caution": "«Not go anywhere» resmî bir sürecin ya da tartışmanın ilerlemediğini günlük ama doğal bir dille söyler; «stall» sürecin geçici olarak durduğunu, «go round in circles» ise aynı noktaların tekrarlandığını vurgular. Akademik bir paragrafta «make no progress» daha resmîdir; Speaking'de ise «not go anywhere» akıcı ve etkilidir.",
+      "ieltsExample": "Without concrete targets and funding, international climate negotiations will not go anywhere."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>firstapp · IELTS Academic Band 8+ Kelime Kartları</title>
+  <meta name="description" content="IELTS Academic Band 8 ve üstünü hedefleyenler için İngilizce-Türkçe destekli, sesli telaffuzlu ve bağlam odaklı akademik kelime öğrenme uygulaması." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar" aria-label="Ana menü">
+      <div class="brand" role="button" tabindex="0" id="brandHome">
+        <div class="brand-icon">
+          <img data-icon="logo" src="assets/dark/logo.svg" width="20" height="20" alt="firstapp" />
+        </div>
+        <span class="brand-name">firstapp</span>
+      </div>
+
+      <nav class="nav-group" aria-label="Çalışma alanı">
+        <div class="nav-label">ÇALIŞMA ALANI</div>
+        <button class="nav-item active" data-view="cards" type="button">
+          <img data-icon="cards" src="assets/dark/cards.svg" width="18" height="18" alt="" />
+          <span>Kelime kartları</span>
+        </button>
+        <button class="nav-item" data-view="sets" type="button">
+          <img data-icon="stack" src="assets/dark/stack.svg" width="18" height="18" alt="" />
+          <span>Kelime setleri</span>
+        </button>
+        <button class="nav-item" data-view="saved" type="button">
+          <img data-icon="save" src="assets/dark/save.svg" width="18" height="18" alt="" />
+          <span>Kaydedilenler</span>
+          <span class="nav-count" id="savedNavCount">0</span>
+        </button>
+        <button class="nav-item" data-view="progress" type="button">
+          <img data-icon="chart" src="assets/dark/chart.svg" width="18" height="18" alt="" />
+          <span>İlerleme</span>
+        </button>
+      </nav>
+
+      <div class="goal-card">
+        <div class="goal-tag">
+          <img data-icon="target" src="assets/dark/target.svg" width="17" height="17" alt="" />
+          <span>IELTS ACADEMIC</span>
+        </div>
+        <div class="goal-title">Band 8.0+</div>
+        <p class="goal-desc">Akademik kelime hedefi</p>
+        <div class="goal-mini-bar" aria-hidden="true">
+          <div class="goal-mini-fill" id="sidebarGoalFill" style="width: 0%"></div>
+        </div>
+        <div class="goal-mini-meta" id="sidebarGoalText">0 / 1035 kelime tamamlandı</div>
+      </div>
+
+      <div class="audio-pref-card">
+        <div class="pref-label">TELAFFUZ AKSANI</div>
+        <div class="segmented" role="group" aria-label="Telaffuz aksanı">
+          <button type="button" class="seg-btn active" data-accent="en-GB">UK</button>
+          <button type="button" class="seg-btn" data-accent="en-US">US</button>
+        </div>
+        <div class="pref-label" style="margin-top: 4px;">OKUMA HIZI</div>
+        <div class="segmented" role="group" aria-label="Okuma hızı">
+          <button type="button" class="seg-btn active" data-rate="0.95">Normal</button>
+          <button type="button" class="seg-btn" data-rate="0.72">Yavaş</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="workspace">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="brand mobile-brand" id="mobileBrandHome">
+            <div class="brand-icon">
+              <img data-icon="logo" src="assets/dark/logo.svg" width="20" height="20" alt="firstapp" />
+            </div>
+            <span class="brand-name">firstapp</span>
+          </div>
+          <div class="breadcrumb">
+            <span class="bc-muted">Çalışma alanı</span>
+            <img data-icon="chev" src="assets/dark/chev.svg" width="13" height="13" alt="" />
+            <span class="bc-current" id="breadcrumbCurrent">Kelime kartları</span>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="pill-btn" id="langModeBtn" type="button" title="Dil görünümünü değiştir">
+            <img data-icon="lang" src="assets/dark/lang.svg" width="17" height="17" alt="" />
+            <span id="langModeLabel">EN / TR</span>
+          </button>
+          <button class="pill-btn" id="themeToggleBtn" type="button" title="Tema değiştir" aria-label="Tema değiştir">
+            <img id="themeToggleIcon" src="assets/dark/sun.svg" width="17" height="17" alt="" />
+            <span class="theme-label" id="themeToggleLabel">Açık tema</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Scrollable Session Content -->
+      <main class="content">
+        <!-- VIEW 1: FLASHCARDS -->
+        <section class="view active" id="view-cards" aria-label="Kelime kartları">
+          <div class="session-header">
+            <div class="eyebrow">
+              <img data-icon="dot" src="assets/dark/dot.svg" width="6" height="6" alt="" />
+              <span>IELTS ACADEMIC &nbsp;/&nbsp; BAND 8+</span>
+            </div>
+            <h1 class="page-title">Kelime kartları</h1>
+            <p class="page-subtitle">Akademik kelimeleri bağlam içinde, doğru nüans ve sınav stratejisiyle öğren.</p>
+          </div>
+
+          <div class="study-single">
+            <!-- Primary Flashcard Column -->
+            <div class="card-column">
+              <!-- Set progress -->
+              <div class="set-progress-bar">
+                <div class="set-progress-row">
+                  <button class="set-switcher-btn" id="setSwitcherBtn" type="button" title="Set değiştir">
+                    <span id="currentSetTitle">Accommodation</span>
+                    <img data-icon="chev" src="assets/dark/chev.svg" width="12" height="12" alt="" class="chev-down" />
+                  </button>
+                  <div class="progress-meta">
+                    <span class="card-counter" id="cardCounter">01 / 88</span>
+                  </div>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="setProgressFill" style="width: 2%"></div>
+                </div>
+              </div>
+
+              <!-- Flashcard Stage (no 3D rotation) -->
+              <div class="card-stage" id="cardStage">
+                <div class="flashcard" id="flashcard" tabindex="0" aria-live="polite">
+                  <!-- FRONT FACE -->
+                  <div class="card-face card-front" id="cardFront">
+                    <div class="card-top-row">
+                      <div class="front-badges">
+                        <span class="face-pill">ÖN YÜZ &nbsp;/&nbsp; EN → TR</span>
+                        <span class="pos-tag" id="frontPos">İSİM</span>
+                      </div>
+                      <button class="icon-chip" id="saveCardBtn" type="button" title="Kaydedilenlere ekle" aria-label="Kaydedilenlere ekle">
+                        <img data-icon="save" src="assets/dark/save.svg" width="16" height="16" alt="" />
+                      </button>
+                    </div>
+
+                    <!-- Compact Word Header -->
+                    <div class="word-hero">
+                      <div class="word-hero-text">
+                        <div class="word-line">
+                          <h2 class="word-title" id="frontWord">balcony</h2>
+                        </div>
+                        <div class="ipa-audio-row">
+                          <button class="audio-btn" id="speakWordBtn" type="button" aria-label="Kelimenin okunuşunu dinle">
+                            <img data-icon="volume" src="assets/dark/volume.svg" width="16" height="16" alt="" />
+                            <span>Dinle</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Turkish Explanation + English Definition on Front -->
+                    <div class="tr-block" id="frontTrBlock">
+                      <div class="tr-block-label">TÜRKÇE AÇIKLAMA</div>
+                      <div class="tr-meaning" id="frontTrMeaning">balkon</div>
+                      <p class="tr-desc" id="frontTrDesc">Bir binanın üst katındaki duvar veya korkulukla çevrili dış alan.</p>
+                      <div class="en-def-sub" id="frontEnDefWrap">
+                        <span class="en-def-label">ENGLISH DEFINITION</span>
+                        <p class="en-def-text" id="frontEnDef">A raised outdoor area attached to the outside wall of a building, usually above ground level.</p>
+                      </div>
+                    </div>
+                    <button class="reveal-hint-btn" id="revealTrBtn" type="button" hidden>
+                      Türkçe açıklamayı göster
+                    </button>
+
+                    <!-- Example English Sentence + Audio + Turkish Translation on Front -->
+                    <div class="front-example" id="frontExample">
+                      <div class="front-example-head">
+                        <div class="example-title-wrap">
+                          <img data-icon="quote" src="assets/dark/quote.svg" width="15" height="15" alt="" />
+                          <span>ÖRNEK CÜMLE</span>
+                        </div>
+                        <button class="audio-icon-btn" id="speakExampleBtn" type="button" title="Örnek cümleyi dinle" aria-label="Örnek cümleyi dinle">
+                          <img data-icon="volume-sm" src="assets/dark/volume-sm.svg" width="16" height="16" alt="" />
+                          <span>Cümleyi dinle</span>
+                        </button>
+                      </div>
+                      <p class="example-en" id="frontExampleEn">The apartment has a small balcony overlooking the park.</p>
+                      <p class="example-tr" id="frontExampleTr">Dairenin parka bakan küçük bir balkonu var.</p>
+                    </div>
+
+                    <!-- Flip Bar -->
+                    <button class="flip-bar" id="flipToBackBtn" type="button">
+                      <img data-icon="flip" src="assets/dark/flip.svg" width="17" height="17" alt="" />
+                      <span>Kartı çevir · IELTS analizi</span>
+                    </button>
+                  </div>
+
+                  <!-- BACK FACE -->
+                  <div class="card-face card-back" id="cardBack" hidden>
+                    <div class="card-top-row">
+                      <div class="front-badges">
+                        <span class="face-pill">ARKA YÜZ &nbsp;/&nbsp; IELTS</span>
+                        <span class="pos-tag" id="backBandTag">BAND 8.0+</span>
+                      </div>
+                      <div class="back-word-mini">
+                        <span class="mini-word" id="backMiniWord">balcony</span>
+                        <button class="audio-icon-btn compact" id="speakWordBackBtn" type="button" aria-label="Kelimeyi dinle">
+                          <img data-icon="volume-sm" src="assets/dark/volume-sm.svg" width="15" height="15" alt="" />
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="back-scroll-area">
+                      <!-- Usage -->
+                      <div class="back-panel study-panel" id="backUsagePanel">
+                        <h3 class="study-panel-title">KULLANIM</h3>
+                        <p class="panel-text" id="backUsageNote"></p>
+                        <p class="usage-examples" id="backUsageExamples"></p>
+                      </div>
+
+                      <!-- Synonyms -->
+                      <div class="back-panel study-panel" id="backSynonymsPanel">
+                        <h3 class="study-panel-title">BENZER KELİMELER</h3>
+                        <ul class="synonym-list" id="backSynonyms"></ul>
+                      </div>
+
+                      <!-- Caution / Nuance -->
+                      <div class="back-panel study-panel" id="backCautionPanel">
+                        <h3 class="study-panel-title">DİKKAT</h3>
+                        <p class="panel-text" id="backCaution"></p>
+                      </div>
+
+                      <!-- Why Important for IELTS -->
+                      <div class="back-panel study-panel ielts-panel" id="backIeltsPanel">
+                        <h3 class="study-panel-title">IELTS İÇİN NEDEN ÖNEMLİ?</h3>
+                        <p class="panel-text" id="backIeltsWhy"></p>
+                        <p class="panel-text-sm" id="backIeltsHow"></p>
+                        <p class="ielts-example" id="backIeltsExample"></p>
+                      </div>
+                    </div>
+
+                    <!-- Flip Back Bar -->
+                    <button class="flip-bar" id="flipToFrontBtn" type="button">
+                      <img data-icon="flip" src="assets/dark/flip.svg" width="17" height="17" alt="" />
+                      <span>Ön yüze dön</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Navigation & Recall Buttons -->
+              <div class="action-bar">
+                <button class="nav-arrow-btn" id="prevCardBtn" type="button" title="Önceki kart" aria-label="Önceki kart">
+                  ‹
+                </button>
+                <button class="action-btn secondary" id="reviewBtn" type="button">
+                  <img data-icon="flip-btn" src="assets/dark/flip-btn.svg" width="16" height="16" alt="" />
+                  <span>Tekrar et</span>
+                </button>
+                <button class="action-btn primary" id="knowBtn" type="button">
+                  <img data-icon="check" src="assets/dark/check.svg" width="16" height="16" alt="" />
+                  <span>Hatırladım</span>
+                </button>
+                <button class="nav-arrow-btn" id="nextCardBtn" type="button" title="Sonraki kart" aria-label="Sonraki kart">
+                  ›
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 2: SETS -->
+        <section class="view" id="view-sets" aria-label="Kelime setleri">
+          <div class="session-header">
+            <div class="eyebrow">
+              <img data-icon="dot" src="assets/dark/dot.svg" width="6" height="6" alt="" />
+              <span>MODÜLLER &nbsp;/&nbsp; 6 DERS</span>
+            </div>
+            <h1 class="page-title">Kelime setleri</h1>
+            <p class="page-subtitle">IELTS Topic-Wise Writing Band 8 temalarından seçilmiş yüksek puanlı akademik kelime grupları.</p>
+          </div>
+
+          <div class="sets-grid" id="setsGrid"></div>
+        </section>
+
+        <!-- VIEW 3: SAVED -->
+        <section class="view" id="view-saved" aria-label="Kaydedilenler">
+          <div class="session-header">
+            <div class="eyebrow">
+              <img data-icon="dot" src="assets/dark/dot.svg" width="6" height="6" alt="" />
+              <span>KİŞİSEL LİSTE</span>
+            </div>
+            <h1 class="page-title">Kaydedilenler</h1>
+            <p class="page-subtitle">Tekrar gözden geçirmek için işaretlediğin yüksek değerli akademik kelimeler.</p>
+          </div>
+
+          <div id="savedListContainer"></div>
+        </section>
+
+        <!-- VIEW 4: PROGRESS -->
+        <section class="view" id="view-progress" aria-label="İlerleme">
+          <div class="session-header">
+            <div class="eyebrow">
+              <img data-icon="dot" src="assets/dark/dot.svg" width="6" height="6" alt="" />
+              <span>PERFORMANS ÖZETİ</span>
+            </div>
+            <h1 class="page-title">İlerleme</h1>
+            <p class="page-subtitle">Kelime hakimiyetin tarayıcında otomatik olarak saklanır.</p>
+          </div>
+
+          <div class="stats-grid" id="statsGrid"></div>
+          <div class="progress-sets-panel" id="progressSetsPanel"></div>
+          <div class="progress-actions-row">
+            <button class="action-btn secondary danger-btn" id="resetProgressBtn" type="button">
+              İlerlemeyi sıfırla
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="Mobil gezinme">
+    <button class="bottom-nav-item active" data-view="cards" type="button">
+      <img data-icon="cards" src="assets/dark/cards.svg" width="18" height="18" alt="" />
+      <span>Kartlar</span>
+    </button>
+    <button class="bottom-nav-item" data-view="sets" type="button">
+      <img data-icon="stack" src="assets/dark/stack.svg" width="18" height="18" alt="" />
+      <span>Setler</span>
+    </button>
+    <button class="bottom-nav-item" data-view="saved" type="button">
+      <img data-icon="save" src="assets/dark/save.svg" width="18" height="18" alt="" />
+      <span>Kayıtlar</span>
+    </button>
+    <button class="bottom-nav-item" data-view="progress" type="button">
+      <img data-icon="chart" src="assets/dark/chart.svg" width="18" height="18" alt="" />
+      <span>İlerleme</span>
+    </button>
+  </nav>
+
+  <!-- Set Quick Picker Modal -->
+  <div class="modal-backdrop" id="setPickerModal" hidden>
+    <div class="modal-content picker-modal" role="dialog" aria-modal="true" aria-label="Set seç">
+      <div class="picker-head">
+        <h3>Kelime seti seç</h3>
+        <button class="modal-close inline" id="closePickerBtn" type="button" aria-label="Kapat">×</button>
+      </div>
+      <div class="picker-list" id="pickerList"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

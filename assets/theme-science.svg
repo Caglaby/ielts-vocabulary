@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="labBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171b2d"/>
+      <stop offset="52%" stop-color="#27304d"/>
+      <stop offset="100%" stop-color="#181626"/>
+    </linearGradient>
+    <radialGradient id="windowLight" cx="76%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#c9d6ff" stop-opacity="0.44"/>
+      <stop offset="50%" stop-color="#8b7dc7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#171b2d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="liquidA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ee6c2"/>
+      <stop offset="100%" stop-color="#357d7d"/>
+    </linearGradient>
+    <linearGradient id="liquidB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d2c3ff"/>
+      <stop offset="100%" stop-color="#624b9e"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#labBg)"/>
+  <rect width="640" height="400" fill="url(#windowLight)"/>
+  <!-- Tall lab window mullions -->
+  <g stroke="#b8c6f2" stroke-opacity="0.18" stroke-width="2" fill="none">
+    <rect x="380" y="24" width="224" height="250" rx="8"/>
+    <line x1="492" y1="24" x2="492" y2="274"/>
+    <line x1="380" y1="148" x2="604" y2="148"/>
+  </g>
+  <!-- Subtle molecular network backdrop -->
+  <g stroke="#d2c3ff" stroke-opacity="0.22" stroke-width="1.5">
+    <line x1="88" y1="90" x2="148" y2="122"/>
+    <line x1="148" y1="122" x2="210" y2="86"/>
+    <line x1="148" y1="122" x2="148" y2="184"/>
+    <line x1="210" y1="86" x2="272" y2="118"/>
+    <line x1="148" y1="184" x2="218" y2="214"/>
+  </g>
+  <g fill="#d2c3ff" opacity="0.52">
+    <circle cx="88" cy="90" r="6"/>
+    <circle cx="148" cy="122" r="9"/>
+    <circle cx="210" cy="86" r="5"/>
+    <circle cx="148" cy="184" r="6"/>
+    <circle cx="272" cy="118" r="7"/>
+    <circle cx="218" cy="214" r="5"/>
+  </g>
+  <!-- Lab bench surface -->
+  <rect x="0" y="294" width="640" height="106" fill="#151420"/>
+  <rect x="0" y="292" width="640" height="3" fill="#c9c2df" opacity="0.28"/>
+  <!-- Erlenmeyer Flask 1 -->
+  <g>
+    <path d="M168 188 L194 188 L194 222 L236 300 Q240 310 228 310 L134 310 Q122 310 126 300 L168 222 Z" fill="#b8b3d6" fill-opacity="0.14" stroke="#e4deff" stroke-opacity="0.52" stroke-width="2.5"/>
+    <path d="M148 264 L214 264 L232 298 Q235 306 225 306 L137 306 Q127 306 130 298 Z" fill="url(#liquidA)" opacity="0.78"/>
+    <circle cx="170" cy="282" r="4" fill="#d9fff0" opacity="0.7"/>
+    <circle cx="192" cy="274" r="3" fill="#d9fff0" opacity="0.6"/>
+    <line x1="162" y1="188" x2="200" y2="188" stroke="#e4deff" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Volumetric Beaker 2 -->
+  <g>
+    <rect x="278" y="200" width="96" height="110" rx="10" fill="#d2c3ff" fill-opacity="0.12" stroke="#e4deff" stroke-opacity="0.55" stroke-width="2.5"/>
+    <path d="M282 246 Q326 238 370 246 L370 298 Q370 306 360 306 L292 306 Q282 306 282 298 Z" fill="url(#liquidB)" opacity="0.78"/>
+    <g stroke="#f3f0fa" stroke-opacity="0.4" stroke-width="1.5">
+      <line x1="292" y1="226" x2="310" y2="226"/>
+      <line x1="292" y1="252" x2="316" y2="252"/>
+      <line x1="292" y1="278" x2="310" y2="278"/>
+    </g>
+  </g>
+  <!-- Botanical leaf specimen tube -->
+  <g>
+    <rect x="424" y="160" width="38" height="150" rx="19" fill="#d2c3ff" fill-opacity="0.11" stroke="#e4deff" stroke-opacity="0.5" stroke-width="2.5"/>
+    <path d="M443 292 C443 246 443 206 443 182" stroke="#8ee6c2" stroke-width="2.5" fill="none"/>
+    <path d="M443 246 C428 238 424 222 436 218 C442 224 443 236 443 246 Z" fill="#8ee6c2" opacity="0.8"/>
+    <path d="M443 224 C458 214 462 198 449 196 C444 202 443 214 443 224 Z" fill="#a8f0d3" opacity="0.8"/>
+  </g>
+  <!-- Bench reflections -->
+  <ellipse cx="181" cy="322" rx="52" ry="6" fill="#63d1b4" opacity="0.24"/>
+  <ellipse cx="326" cy="322" rx="48" ry="6" fill="#b79df5" opacity="0.24"/>
+</svg>

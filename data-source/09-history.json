@@ -1,0 +1,2856 @@
+{
+  "lesson": 9,
+  "id": "history",
+  "title": "History",
+  "description": "Key vocabulary for discussing archaeology, ancient civilizations and historical periods in IELTS.",
+  "words": [
+    {
+      "id": "archaeologist",
+      "word": "archaeologist",
+      "pos": "İSİM",
+      "trMeaning": "Arkeolog, kazı bilimci",
+      "trExplanation": "Geçmişte yaşamış insanların kalıntılarını, araç ve yapılarını inceleyen bilim insanı.",
+      "enDefinition": "A researcher who examines ancient objects, graves and buildings to understand past societies.",
+      "example": {
+        "en": "The archaeologist discovered several ancient tools beneath the old temple.",
+        "tr": "Arkeolog, eski tapınağın altında birkaç antik alet keşfetti.",
+        "highlight": "archaeologist"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Tarih ve arkeoloji metinlerinde sık geçtiği için okuma sorularında bağlamı hızla kavramanızı sağlar.",
+      "ieltsHow": "Reading bölümündeki tarih temalı makalelerde ve Speaking Part 3'te geçmiş uygarlıklar üzerine konuşurken kullanabilirsiniz.",
+      "usageNote": "Akademik ve haber metinlerinde sayılabilir bir isim olarak «an archaeologist», «a team of archaeologists» kalıplarıyla kullanılır. «Archaeology» alan adı ve «archaeological» sıfatıyla birlikte sık görülür.",
+      "usageExamples": [
+        "a team of archaeologists",
+        "marine archaeologist",
+        "archaeologists uncovered ancient tombs"
+      ],
+      "synonyms": [
+        {
+          "word": "excavator",
+          "tr": "kazı uzmanı"
+        },
+        {
+          "word": "prehistorian",
+          "tr": "tarih öncesi uzmanı"
+        },
+        {
+          "word": "archaeological researcher",
+          "tr": "kazıbilim araştırmacısı"
+        },
+        {
+          "word": "antiquarian",
+          "tr": "eski eser bilgini"
+        }
+      ],
+      "caution": "«Paleontologist» fosil ve dinozor gibi eski canlı kalıntılarını inceleyen paleontologdur; «archaeologist» ise insan ürünü kalıntıları inceler. «Antiquarian» eski eser meraklısı anlamına gelip günümüzde eskimiş bir terimdir; «excavator» kazı yapan kişiyi vurgular ama iş makinesi anlamına da gelir. Bilim insanını resmi olarak adlandırmak için «archaeologist» en net seçimdir.",
+      "ieltsExample": "Archaeologists have uncovered pottery that sheds light on trade routes in ancient Egypt."
+    },
+    {
+      "id": "era",
+      "word": "era",
+      "pos": "İSİM",
+      "trMeaning": "Dönem, çağ",
+      "trExplanation": "Belirli olaylar veya gelişmelerle bilinen uzun zaman dilimi.",
+      "enDefinition": "A length of history marked by specific events, trends or developments.",
+      "example": {
+        "en": "The invention of the internet began a new era in communication.",
+        "tr": "İnternetin icadı iletişimde yeni bir çağ başlattı.",
+        "highlight": "era"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Dönemleri akıcı biçimde adlandırmanıza yardımcı olur ve yazmada sözcük çeşitliliğini artırır.",
+      "ieltsHow": "Writing Task 2'de tarihsel gelişmeleri tartışırken ve Reading'de zaman ifadelerini anlamaya çalışırken karşınıza çıkar.",
+      "usageNote": "Tarihsel dönemleri adlandırmada en yaygın isimlerden biridir; «a new era of», «the digital era», «the post-war era» gibi kalıplarla kullanılır. Hem resmi metinlerde hem günlük konuşmada rahatça geçer.",
+      "usageExamples": [
+        "a new era of",
+        "the digital era",
+        "the post-war era"
+      ],
+      "synonyms": [
+        {
+          "word": "age",
+          "tr": "tarihsel çağ"
+        },
+        {
+          "word": "epoch",
+          "tr": "tarihsel devir"
+        },
+        {
+          "word": "period",
+          "tr": "zaman dilimi"
+        },
+        {
+          "word": "time",
+          "tr": "zaman dönemi"
+        },
+        {
+          "word": "stage",
+          "tr": "gelişme evresi"
+        }
+      ],
+      "caution": "«Era» genellikle belirli bir gelişme ya da olayla damgalanan uzun ve belirgin bir dönemi anlatır; «period» daha nötr ve genel bir dönem ifadesidir. «Epoch» ise daha teknik ve güçlü olup jeolojik ya da tarihsel açıdan keskin bir kırılmayı vurgular; sıradan bir dönemden söz ederken «era» daha doğal ve ölçülüdür.",
+      "ieltsExample": "The industrial revolution marked the beginning of a new era in human history."
+    },
+    {
+      "id": "excavate",
+      "word": "excavate",
+      "pos": "FİİL",
+      "trMeaning": "Kazı yapmak",
+      "trExplanation": "Toprağı kaldırarak altında gömülü eski nesneleri ortaya çıkarmak.",
+      "enDefinition": "To dig up ground carefully in order to uncover buried historical remains.",
+      "example": {
+        "en": "Researchers plan to excavate the site before the new road is built.",
+        "tr": "Araştırmacılar yeni yol yapılmadan önce alanda kazı yapmayı planlıyor.",
+        "highlight": "excavate"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Akademik arkeoloji metinlerinin ana fiillerinden biri olduğu için okuma ve dinleme sorularında anlamayı kolaylaştırır.",
+      "ieltsHow": "Reading'de kazı raporlarında ve Listening'de müze ya da tarihi alan turlarında geçebilir.",
+      "usageNote": "Arkeoloji ve inşaat bağlamlarında geçişli fiil olarak kullanılır: «excavate a site/tomb/trench». Edilgen çatıda «the site was excavated in 1998» kalıbı yaygındır.",
+      "usageExamples": [
+        "excavate an ancient tomb",
+        "excavate the site carefully",
+        "the site was excavated"
+      ],
+      "synonyms": [
+        {
+          "word": "unearth",
+          "tr": "topraktan çıkarıp bulmak"
+        },
+        {
+          "word": "dig up",
+          "tr": "kazıp çıkarmak"
+        },
+        {
+          "word": "uncover",
+          "tr": "ortaya çıkarmak"
+        },
+        {
+          "word": "delve",
+          "tr": "derine inip araştırmak"
+        }
+      ],
+      "caution": "«Unearth» genellikle toprak altından ya da gizli kalmış yerden çıkarılan bulguyu vurgular ve mecazen sır ortaya çıkarmada da kullanılır; «dig up» daha günlük ve genel bir fiildir. «Excavate» ise sistemli, planlı ve bilimsel kazıyı anlatır; «uncover» ortaya çıkarmaya, «excavate» kazının kendisine odaklanır.",
+      "ieltsExample": "Archaeologists must excavate the burial ground carefully before construction work begins."
+    },
+    {
+      "id": "the-middle-ages",
+      "word": "the Middle Ages",
+      "pos": "İSİM",
+      "trMeaning": "Orta Çağ",
+      "trExplanation": "Avrupa'da yaklaşık MS 1000-1500 arasındaki, kralların ve Kilise'nin güçlü olduğu dönem.",
+      "enDefinition": "The European historical period between roughly 1000 and 1500 AD, dominated by kings and the Church.",
+      "example": {
+        "en": "Castles were often built as defensive homes during the Middle Ages.",
+        "tr": "Orta Çağ'da kaleler genellikle savunma amaçlı evler olarak inşa edilirdi.",
+        "highlight": "the Middle Ages"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Tarihsel bir dönemi doğru adlandırmak, konuşma ve yazmada alan bilgisi izlenimi verir.",
+      "ieltsHow": "Reading'de Orta Çağ metinlerinde, Speaking Part 2'de tarihi bir yeri anlatırken ve Writing Task 2'de tarih konulu kompozisyonlarda kullanılır.",
+      "usageNote": "Özel ad olarak daima «the» tanımlığıyla ve çoğul «Ages» biçimiyle kullanılır: «during/in the Middle Ages». Resmi tarih metinlerinde ve sınav yazılarında geçer.",
+      "usageExamples": [
+        "during the Middle Ages",
+        "life in the Middle Ages",
+        "the Middle Ages saw"
+      ],
+      "synonyms": [
+        {
+          "word": "the medieval period",
+          "tr": "Orta Çağ dönemi"
+        },
+        {
+          "word": "medieval times",
+          "tr": "Orta Çağ zamanları"
+        },
+        {
+          "word": "the feudal era",
+          "tr": "feodal dönem"
+        },
+        {
+          "word": "the Dark Ages",
+          "tr": "karanlık çağlar"
+        }
+      ],
+      "caution": "«The Dark Ages» sıklıkla Orta Çağ'ın özellikle erken dönemini kapsar ve geri kalmışlık çağrışımı taşıdığı için bazı tarihçilerce yanıltıcı bulunur. «The feudal era» ise Orta Çağ'ın temel örgütlenmesi olan feodalizme odaklanır; tarafsız ve standart dönem adı için «the Middle Ages» tercih edilmelidir.",
+      "ieltsExample": "Trade and craft guilds played a central role in towns during the Middle Ages."
+    },
+    {
+      "id": "millennium",
+      "word": "millennium",
+      "pos": "İSİM",
+      "trMeaning": "Bin yıllık dönem",
+      "trExplanation": "Tam olarak 1000 yıllık zaman dilimi.",
+      "enDefinition": "A span of one thousand years.",
+      "example": {
+        "en": "The city has been continuously inhabited for more than a millennium.",
+        "tr": "Şehir bin yıldan fazla süredir kesintisiz olarak yerleşim yeri olmuştur.",
+        "highlight": "millennium"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Büyük zaman dilimlerini tek sözcükle ifade ederek yazma ve okumada zaman anlatımını güçlendirir.",
+      "ieltsHow": "Reading'de tarih ve iklim metinlerinde, Writing Task 2'de uzun vadeli değişimleri anlatırken geçer.",
+      "usageNote": "Çoğulu «millennia» olan sayılabilir bir isimdir; «for more than a millennium», «over the past two millennia» gibi süre ifadeleriyle kullanılır. Akademik metinlerde ve tarih yazımında resmi bir tondadır.",
+      "usageExamples": [
+        "for over a millennium",
+        "two millennia of history",
+        "the third millennium"
+      ],
+      "synonyms": [
+        {
+          "word": "thousand years",
+          "tr": "bin yıl"
+        },
+        {
+          "word": "thousand-year stretch",
+          "tr": "bin yıllık süre"
+        },
+        {
+          "word": "ten centuries",
+          "tr": "on yüzyıllık süre"
+        },
+        {
+          "word": "a thousand-year period",
+          "tr": "bin yıllık zaman dilimi"
+        }
+      ],
+      "caution": "«Millennium» tam olarak bin yıllık bir süreyi anlatır; «century» yüz yıllık dönemdir ve «millennium» yerine kullanılırsa abartı olur. «Era» gibi dönem adları ise uzunluğu belirsiz, olaylarla tanımlanan zaman dilimleridir; kesin bin yıllık ölçü için «millennium» en net sözcüktür.",
+      "ieltsExample": "Urban settlements along the river have survived for more than a millennium."
+    },
+    {
+      "id": "pioneer",
+      "word": "pioneer",
+      "pos": "İSİM",
+      "trMeaning": "Öncü, ilk kişi",
+      "trExplanation": "Bir şeyi ilk yapan veya yeni bir alana yol açan kişi.",
+      "enDefinition": "Someone who is among the first to develop a new idea, method or field.",
+      "example": {
+        "en": "Marie Curie is remembered as a pioneer in the study of radioactivity.",
+        "tr": "Marie Curie, radyoaktivite çalışmalarında bir öncü olarak hatırlanır.",
+        "highlight": "pioneer"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "İlkleri ve yenilikçi kişileri anlatan güçlü bir sözcük olarak yazma ve konuşmada puanı yükseltir.",
+      "ieltsHow": "Writing Task 2'de teknoloji ve bilim tartışmalarında, Speaking Part 3'te önemli kişileri anlatırken kullanılabilir.",
+      "usageNote": "Kişileri anlatırken «a pioneer in/of something», «a pioneer of modern medicine» gibi edatlarla kullanılır; «pioneering» sıfat biçimi de sık geçer. Akademik ve biyografik metinlerde takdir tonu taşır.",
+      "usageExamples": [
+        "a pioneer in genetics",
+        "pioneer of modern surgery",
+        "pioneering research"
+      ],
+      "synonyms": [
+        {
+          "word": "innovator",
+          "tr": "yenilikçi kişi"
+        },
+        {
+          "word": "trailblazer",
+          "tr": "çığır açan öncü"
+        },
+        {
+          "word": "pathfinder",
+          "tr": "yol gösteren öncü"
+        },
+        {
+          "word": "forerunner",
+          "tr": "önce gelen selef"
+        },
+        {
+          "word": "groundbreaker",
+          "tr": "çığır açan kimse"
+        }
+      ],
+      "caution": "«Innovator» yeni bir yöntem ya da fikir geliştiren kişiyi vurgular; «pioneer» ise bir alana ilk giren ve başkalarına yol açan kişidir. «Forerunner» genellikle daha sonraki bir şeyin habercisi olan önceki oluşumu anlatır ve kişiler için «pioneer» kadar doğal değildir; «trailblazer» ise daha enerjik ve medyatik bir tondadır.",
+      "ieltsExample": "Ada Lovelace is widely regarded as a pioneer of computer programming."
+    },
+    {
+      "id": "timeline",
+      "word": "timeline",
+      "pos": "İSİM",
+      "trMeaning": "Zaman çizelgesi",
+      "trExplanation": "Olayların hangi sırayla gerçekleştiğini gösteren çizelge.",
+      "enDefinition": "A visual chart that arranges events in the order they occurred.",
+      "example": {
+        "en": "The teacher drew a timeline of major inventions on the board.",
+        "tr": "Öğretmen tahtaya önemli icatların yer aldığı bir zaman çizelgesi çizdi.",
+        "highlight": "timeline"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Olayları kronolojik düzende anlatmayı sağlayarak yazma ve konuşmada tutarlılığı artırır.",
+      "ieltsHow": "Writing Task 1'de süreç anlatımlarında, Speaking Part 2'de bir olayı anlatırken ve Reading'de tarih metinlerinde geçer.",
+      "usageNote": "Bir olay dizisini kronolojik olarak gösteren çizelge ya da bu dizilişin kendisi için kullanılır: «draw a timeline», «on the timeline». Proje planlarında «a timeline for completion» anlamıyla da yaygındır.",
+      "usageExamples": [
+        "a detailed timeline",
+        "draw a timeline",
+        "timeline of events"
+      ],
+      "synonyms": [
+        {
+          "word": "chronology",
+          "tr": "olayların zaman dizini"
+        },
+        {
+          "word": "schedule",
+          "tr": "iş zaman planı"
+        },
+        {
+          "word": "timetable",
+          "tr": "zaman çizelgesi"
+        },
+        {
+          "word": "outline",
+          "tr": "ana hat taslağı"
+        },
+        {
+          "word": "record",
+          "tr": "yazılı kayıt"
+        }
+      ],
+      "caution": "«Chronology» olayların zaman sırasını anlatır ancak görsel çizelge anlamı taşımaz; «schedule» ise işlerin yapılacağı zamanları planlar. Görsel ve tarihsel bir sıralama şemasından söz ederken «timeline», iş planından söz ederken «schedule» daha doğrudur.",
+      "ieltsExample": "The exhibition presents a timeline of key scientific discoveries from 1500 to 1900."
+    },
+    {
+      "id": "chronological",
+      "word": "chronological",
+      "pos": "SIFAT",
+      "trMeaning": "Kronolojik, zaman sıralı",
+      "trExplanation": "En eskiden en yeniye doğru zaman sırasına göre düzenlenmiş.",
+      "enDefinition": "Arranged in the order that things happened, from oldest to newest.",
+      "example": {
+        "en": "Please arrange the historical documents in chronological order.",
+        "tr": "Lütfen tarihi belgeleri kronolojik sıraya göre düzenleyin.",
+        "highlight": "chronological"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 1",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Sıralama bildiren akademik bir sıfat olarak okuma sorularında ve yazmada düzen kurmayı kolaylaştırır.",
+      "ieltsHow": "Writing Task 1'de süreç diyagramlarını anlatırken ve Speaking Part 2'de olayları sırayla aktarırken kullanılır.",
+      "usageNote": "Neredeyse her zaman «order» veya «sequence» isimleriyle «chronological order/sequence» kalıbında kullanılır; zarfı «chronologically» biçimindedir. Akademik ve resmi metinlerde sıralama bildirir.",
+      "usageExamples": [
+        "in chronological order",
+        "chronological sequence of events",
+        "arranged chronologically"
+      ],
+      "synonyms": [
+        {
+          "word": "sequential",
+          "tr": "art arda gelen"
+        },
+        {
+          "word": "in time order",
+          "tr": "zaman sırasına göre"
+        },
+        {
+          "word": "ordered by date",
+          "tr": "tarihe göre sıralı"
+        },
+        {
+          "word": "temporal",
+          "tr": "zamana ait olan"
+        },
+        {
+          "word": "successive",
+          "tr": "birbirini izleyen"
+        }
+      ],
+      "caution": "«Sequential» art arda gelişi vurgular ama mutlaka zamana göre olmak zorunda değildir; numara ya da adım sırası da olabilir. «Temporal» ise «zamana ait» demektir, sıralama bildirmez; en eskiden yeniye zaman sırasını anlatmak için «chronological» en kesin sözcüktür.",
+      "ieltsExample": "The museum displays the artefacts in chronological order, from the Stone Age to the present."
+    },
+    {
+      "id": "consecutive",
+      "word": "consecutive",
+      "pos": "SIFAT",
+      "trMeaning": "Ardışık, üst üste",
+      "trExplanation": "Aralarında kesinti olmadan birbirini izleyen.",
+      "enDefinition": "Following one another without any pause or interruption.",
+      "example": {
+        "en": "The team has won three consecutive matches this season.",
+        "tr": "Takım bu sezon üst üste üç maç kazandı.",
+        "highlight": "consecutive"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Art arda gelen veri ve olayları kısa yoldan ifade ederek veri anlatımında üst düzey sözcük kullanımı sağlar.",
+      "ieltsHow": "Writing Task 1'de grafik eğilimlerini anlatırken ve Reading'de istatistik metinlerinde geçer.",
+      "usageNote": "Genellikle sayı ya da süre bildiren ifadelerden önce gelir: «three consecutive years», «for five consecutive days». Veri ve istatistik anlatımında güçlü, nötr bir sıfattır.",
+      "usageExamples": [
+        "three consecutive years",
+        "five consecutive days",
+        "third consecutive victory"
+      ],
+      "synonyms": [
+        {
+          "word": "successive",
+          "tr": "birbirini izleyen"
+        },
+        {
+          "word": "back-to-back",
+          "tr": "peş peşe gelen"
+        },
+        {
+          "word": "running",
+          "tr": "üst üste olan"
+        },
+        {
+          "word": "continuous",
+          "tr": "kesintisiz süren"
+        },
+        {
+          "word": "in a row",
+          "tr": "arka arkaya"
+        }
+      ],
+      "caution": "«Successive» nötr ve resmi bir eş anlamlıdır; «back-to-back» ve «in a row» daha konuşma diline yakındır. «Continuous» ise arada hiç kesinti olmaksızın süren şeyi anlatır; «consecutive» tekrar eden ama aralıklı olabilen ardışık olay ya da sayılar için kullanılır.",
+      "ieltsExample": "Sales of electric cars increased for the third consecutive year, reaching a record high."
+    },
+    {
+      "id": "imminent",
+      "word": "imminent",
+      "pos": "SIFAT",
+      "trMeaning": "Yakın, eli kulağında",
+      "trExplanation": "Genellikle hoş olmayan bir şeyin çok yakında gerçekleşmesi beklenen.",
+      "enDefinition": "About to happen very soon, often describing something unpleasant.",
+      "example": {
+        "en": "Dark clouds suggested that a heavy storm was imminent.",
+        "tr": "Kara bulutlar şiddetli bir fırtınanın yakın olduğunu gösteriyordu.",
+        "highlight": "imminent"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yakın bir tehlikeyi veya olayı akademik üslupla ifade ederek yazma ve konuşmada sözcük puanını artırır.",
+      "ieltsHow": "Writing Task 2'de çevre ve sağlık sorunlarını tartışırken, Reading'de habere dayalı metinlerde geçer.",
+      "usageNote": "Genellikle «be imminent» ya da «an imminent threat/crisis/danger» kalıplarında geçer; çoğunlukla hoş olmayan, yakın tehlikeli bir olayı anlatır. Resmi, edebi ve habere dayalı metinlerde görülür.",
+      "usageExamples": [
+        "an imminent threat",
+        "imminent danger",
+        "a crisis was imminent"
+      ],
+      "synonyms": [
+        {
+          "word": "impending",
+          "tr": "eli kulağında olan"
+        },
+        {
+          "word": "forthcoming",
+          "tr": "yakında gelecek olan"
+        },
+        {
+          "word": "looming",
+          "tr": "giderek yaklaşan"
+        },
+        {
+          "word": "approaching",
+          "tr": "yaklaşmakta olan"
+        },
+        {
+          "word": "about to happen",
+          "tr": "gerçekleşmek üzere olan"
+        }
+      ],
+      "caution": "«Forthcoming» çoğunlukla nötr bir yakınlık belirtir, örneğin «the forthcoming election»; «imminent» ise kural olarak tehlike ya da kötü bir olayın çok yakın olduğunu ima eder. «Looming» görsel ve ürkütücü bir ton katar; tarafsız gazete dilinde «imminent» daha ölçülüdür.",
+      "ieltsExample": "Scientists warn that an environmental crisis is imminent unless emissions are reduced rapidly."
+    },
+    {
+      "id": "middle-aged",
+      "word": "middle-aged",
+      "pos": "SIFAT",
+      "trMeaning": "Orta yaşlı",
+      "trExplanation": "Orta yaşta olan; ayrıca fazla temkinli, gençlerin enerjisinden yoksun.",
+      "enDefinition": "In the middle stage of life, or acting in a cautious way typical of that age.",
+      "example": {
+        "en": "A middle-aged couple was walking slowly along the beach.",
+        "tr": "Orta yaşlı bir çift sahilde yavaşça yürüyordu.",
+        "highlight": "middle-aged"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "READING"
+      ],
+      "ieltsWhy": "Yaş gruplarını doğal ve kesin biçimde tanımlamayı sağlayarak konuşmada akıcılık kazandırır.",
+      "ieltsHow": "Speaking Part 1 ve 2'de kişileri betimlerken, Reading'de toplumsal yaş gruplarıyla ilgili metinlerde geçer.",
+      "usageNote": "Genellikle «a middle-aged man/woman/couple» gibi isimlerden önce gelir ve nötr, tarafsız bir yaş tanımlamasıdır. Retorik bağlamda «middle-aged attitudes» gibi aşağılayıcı bir ton da kazanabilir.",
+      "usageExamples": [
+        "a middle-aged couple",
+        "middle-aged professionals",
+        "middle-aged population"
+      ],
+      "synonyms": [
+        {
+          "word": "in midlife",
+          "tr": "orta yaş döneminde"
+        },
+        {
+          "word": "of middle years",
+          "tr": "orta yaşlarda olan"
+        },
+        {
+          "word": "forty-something",
+          "tr": "kırk yaşlarında olan"
+        },
+        {
+          "word": "midlife adults",
+          "tr": "orta yaşlı yetişkinler"
+        }
+      ],
+      "caution": "«Forty-something» daha çok konuşma dilinde belirli bir yaş aralığı verir; «in midlife» ise daha resmi ve nötrdür. «Middle-aged» insanları nitelemek için en doğal sıfattır, ancak «middle-aged attitudes» türü küçümseyen kullanımdan kaçınılmalıdır.",
+      "ieltsExample": "Many middle-aged employees are now retraining to keep pace with digital technology."
+    },
+    {
+      "id": "nostalgic",
+      "word": "nostalgic",
+      "pos": "SIFAT",
+      "trMeaning": "Nostaljik, geçmişi özleyen",
+      "trExplanation": "Geçmişte yaşananları hatırlarken hafif hüzün ve mutluluk hisseden.",
+      "enDefinition": "Feeling warm yet slightly sad when remembering happy moments from the past.",
+      "example": {
+        "en": "Old photographs always make my grandparents feel nostalgic.",
+        "tr": "Eski fotoğraflar büyükanne ve büyükbabamı her zaman nostaljik hissettirir.",
+        "highlight": "nostalgic"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Duyguları nüanslı biçimde anlatan güçlü bir sıfat olarak konuşma ve yazmada etkileyici bir dil sunar.",
+      "ieltsHow": "Speaking Part 1 ve 2'de anılarınızı anlatırken, Writing Task 2'de geçmişe özlem temalı kompozisyonlarda kullanılabilir.",
+      "usageNote": "«Feel/be nostalgic about/for something», «a nostalgic look at the past» kalıplarıyla kullanılır; «nostalgia» ismi ve «nostalgically» zarfı türevleridir. Konuşma ve anı anlatımında duygusal bir ton taşır.",
+      "usageExamples": [
+        "feel nostalgic about childhood",
+        "a nostalgic look back",
+        "nostalgic memories"
+      ],
+      "synonyms": [
+        {
+          "word": "wistful",
+          "tr": "hüzünlü özlemle bakan"
+        },
+        {
+          "word": "sentimental",
+          "tr": "aşırı duygusal"
+        },
+        {
+          "word": "reminiscent",
+          "tr": "anıları akla getiren"
+        },
+        {
+          "word": "homesick",
+          "tr": "yurt özlemi çeken"
+        },
+        {
+          "word": "longing",
+          "tr": "özlem dolu olan"
+        }
+      ],
+      "caution": "«Sentimental» genelde aşırı duygusallık ve yapmacıklık çağrışımı taşıyabilir; «nostalgic» ise geçmişe dönük sıcak ama hafif hüzünlü özlemi anlatır. «Reminiscent» bir şeyin başka bir şeyi hatırlatması anlamına gelir ve genellikle «reminiscent of» kalıbıyla kullanılır; kişinin hissettiği duyguyu anlatmak için «nostalgic» daha doğrudur.",
+      "ieltsExample": "Older residents often feel nostalgic about the traditional shops that once lined the high street."
+    },
+    {
+      "id": "prior",
+      "word": "prior",
+      "pos": "SIFAT",
+      "trMeaning": "Önceki, daha önceki",
+      "trExplanation": "Zaman, sıra veya önem bakımından daha önce gelen.",
+      "enDefinition": "Coming earlier in time, sequence or level of importance.",
+      "example": {
+        "en": "No prior experience is required for this beginner course.",
+        "tr": "Bu başlangıç kursu için önceki bir deneyim gerekmiyor.",
+        "highlight": "prior"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "Önceki durumları ve koşulları akademik dille ifade ederek yazmada üst düzey bir sözcük kullanımı sağlar.",
+      "ieltsHow": "Writing Task 2'de prior to kalıbıyla sık kullanılır, Reading'de ise önceki bilgileri ifade ederken karşınıza çıkar.",
+      "usageNote": "Resmi ve akademik bir sıfattır; isimden önce gelerek «prior experience/knowledge/approval» kalıplarını kurar. «Prior to» ise «before» anlamında edat işlevi gören resmi bir kalıptır.",
+      "usageExamples": [
+        "prior experience",
+        "prior to the meeting",
+        "with prior approval"
+      ],
+      "synonyms": [
+        {
+          "word": "previous",
+          "tr": "hemen önceki"
+        },
+        {
+          "word": "earlier",
+          "tr": "daha önceki"
+        },
+        {
+          "word": "preceding",
+          "tr": "bir önce gelen"
+        },
+        {
+          "word": "former",
+          "tr": "eski, önceki"
+        },
+        {
+          "word": "antecedent",
+          "tr": "daha önce var olan"
+        }
+      ],
+      "caution": "«Previous» en yaygın ve nötr karşılıktır; «prior» daha resmi ve çoğunlukla resmi süreç, onay ya da deneyim bağlamlarında tercih edilir. «Former» genellikle artık geçerli olmayan eski bir rol ya da durumu anlatır; «preceding» ise bir metin ya da sıralamada hemen önce gelen öğeyi belirtir.",
+      "ieltsExample": "Applicants with prior experience in customer service will be given preference."
+    },
+    {
+      "id": "time-consuming",
+      "word": "time-consuming",
+      "pos": "SIFAT",
+      "trMeaning": "Zaman alıcı",
+      "trExplanation": "Tamamlanması uzun zaman gerektiren.",
+      "enDefinition": "Needing a large amount of time to finish or complete.",
+      "example": {
+        "en": "Checking every application by hand is a time-consuming process.",
+        "tr": "Her başvuruyu elle kontrol etmek zaman alıcı bir süreçtir.",
+        "highlight": "time-consuming"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Zorluk ve maliyet anlatan bileşik sıfat olarak yazma ve konuşmada doğal bir akademik ifade sağlar.",
+      "ieltsHow": "Writing Task 2'de iş ve teknoloji konularını tartışırken, Speaking Part 3'te günlük görevleri anlatırken kullanılır.",
+      "usageNote": "Bir süreci, görevi ya da işi niteleyen bileşik sıfattır: «a time-consuming task/process». Genellikle isimden önce gelir ve olumsuz ya da eleştirel bir çalar.",
+      "usageExamples": [
+        "a time-consuming process",
+        "time-consuming task",
+        "extremely time-consuming"
+      ],
+      "synonyms": [
+        {
+          "word": "laborious",
+          "tr": "zahmetli ve emek isteyen"
+        },
+        {
+          "word": "tedious",
+          "tr": "sıkıcı ve bıktırıcı"
+        },
+        {
+          "word": "lengthy",
+          "tr": "fazla uzun süren"
+        },
+        {
+          "word": "protracted",
+          "tr": "uzun süreye yayılan"
+        },
+        {
+          "word": "drawn-out",
+          "tr": "uzayıp giden"
+        }
+      ],
+      "caution": "«Tedious» aynı zamanda sıkıcılık ve bıkkınlık çağrışımı taşır; «time-consuming» ise yalnızca çok zaman aldığını söyler ve sıkıcılık iddiası içermez. «Lengthy» doğrudan süre uzunluğunu anlatır; bir işin emek ve zaman maliyetini vurgulamak istediğinizde «time-consuming» daha isabetli bir seçimdir.",
+      "ieltsExample": "Manual data entry is time-consuming, so many firms now rely on automated systems."
+    },
+    {
+      "id": "erode",
+      "word": "erode",
+      "pos": "FİİL",
+      "trMeaning": "Aşındırmak, erozyona uğratmak",
+      "trExplanation": "Yavaş yavaş sürtünerek veya doğal etkilerle yok olmak ya da yok etmek.",
+      "enDefinition": "To wear something away slowly through friction, wind or water.",
+      "example": {
+        "en": "Years of heavy rain have begun to erode the ancient stone walls.",
+        "tr": "Yıllarca süren şiddetli yağmur antik taş duvarları aşındırmaya başladı.",
+        "highlight": "erode"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Çevresel ve toplumsal bozulmayı anlatan güçlü bir fiil olarak okuma sorularında ve yazmada işe yarar.",
+      "ieltsHow": "Reading'de coğrafya ve tarih metinlerinde, Writing Task 2'de erozyon ve kültürel değerlerin aşınması konularında geçer.",
+      "usageNote": "Hem fiziksel hem mecazi anlamda geçişli ya da geçişsiz kullanılabilir: «erode rock», «soil erodes», «erode public trust». «Erosion» ismi ve «eroded» sıfatı sık türevleridir.",
+      "usageExamples": [
+        "erode public trust",
+        "waves erode the coastline",
+        "severely eroded"
+      ],
+      "synonyms": [
+        {
+          "word": "wear away",
+          "tr": "aşındırıp yok etmek"
+        },
+        {
+          "word": "corrode",
+          "tr": "kimyasal yoldan aşındırmak"
+        },
+        {
+          "word": "abrade",
+          "tr": "sürtünmeyle aşındırmak"
+        },
+        {
+          "word": "undermine",
+          "tr": "zayıflatıp sarsmak"
+        },
+        {
+          "word": "deteriorate",
+          "tr": "giderek bozulmak"
+        }
+      ],
+      "caution": "«Corrode» daha çok kimyasal etkiyle, özellikle metalin paslanmasıyla ilgilidir; «erode» su, rüzgâr ve sürtünme gibi doğal etkenlerle yavaş yavaş aşınmayı anlatır. «Undermine» sadece mecazi zayıflatma için kullanılır; fiziksel aşınma ile güven gibi soyut değerlerin aşınmasını birlikte kapsayan fiil «erode»dur.",
+      "ieltsExample": "Repeated scandals have eroded public confidence in the country's political institutions."
+    },
+    {
+      "id": "inter",
+      "word": "inter",
+      "pos": "FİİL",
+      "trMeaning": "Toprağa vermek, gömmek",
+      "trExplanation": "Ölü bir bedeni toprağa vermek, mezara koymak.",
+      "enDefinition": "To place a dead body in a grave or tomb.",
+      "example": {
+        "en": "Archaeologists found the bones of soldiers who were interred nearby.",
+        "tr": "Arkeologlar yakınlarda gömülen askerlerin kemiklerini buldu.",
+        "highlight": "interred"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Akademik ve arkeolojik metinlerde geçen biçimsel bir fiil olarak okuma ve dinlemede anlama becerinizi artırır.",
+      "ieltsHow": "Reading'de mezar ve gömü alanlarıyla ilgili metinlerde, Listening'de tarihi belgesellerde duyabilirsiniz.",
+      "usageNote": "Resmi ve teknik bir fiildir; neredeyse her zaman edilgen çatıda «be interred in/at» biçiminde görülür. Günlük dilde bunun yerine «bury» kullanılır.",
+      "usageExamples": [
+        "interred in a tomb",
+        "interred beside the king",
+        "interred with honour"
+      ],
+      "synonyms": [
+        {
+          "word": "bury",
+          "tr": "toprağa gömmek"
+        },
+        {
+          "word": "entomb",
+          "tr": "anıt mezara koymak"
+        },
+        {
+          "word": "lay to rest",
+          "tr": "toprağa vermek"
+        },
+        {
+          "word": "inhume",
+          "tr": "mezara yerleştirmek"
+        },
+        {
+          "word": "consign to the grave",
+          "tr": "mezara teslim etmek"
+        }
+      ],
+      "caution": "«Bury» günlük dilde hem insan hem eşya için kullanılan genel fiildir; «inter» ise yalnızca ölü bedeni saygılı ve resmi bir dille anlatır. «Entomb» özellikle mezar odasına ya da anıt mezara yerleştirmeyi vurgular; arkeolojik ve resmi metinlerde «interred» daha yaygın ve tarafsızdır.",
+      "ieltsExample": "The remains of several warriors were interred in the burial mound thousands of years ago."
+    },
+    {
+      "id": "predate",
+      "word": "predate",
+      "pos": "FİİL",
+      "trMeaning": "Daha önce var olmak",
+      "trExplanation": "Başka bir şeyden daha önce var olmak veya gerçekleşmiş olmak.",
+      "enDefinition": "To have existed or taken place earlier than something else.",
+      "example": {
+        "en": "These cave paintings predate the invention of writing by thousands of years.",
+        "tr": "Bu mağara resimleri yazının icadından binlerce yıl öncesine dayanır.",
+        "highlight": "predate"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Tarihleri karşılaştırmayı tek fiille ifade ederek kronoloji anlatımında dil çeşitliliği sağlar.",
+      "ieltsHow": "Reading'de tarih metinlerinde ve Speaking Part 3'te geçmiş uygarlıkları karşılaştırırken kullanılabilir.",
+      "usageNote": "Geçişli bir fiildir: «predate something» ya da «predate something by ten years». Akademik tarih ve bilim metinlerinde karşılaştırmalı tarih vermek için kullanılır.",
+      "usageExamples": [
+        "predate the invention of writing",
+        "predate the pyramids",
+        "predate recorded history"
+      ],
+      "synonyms": [
+        {
+          "word": "antedate",
+          "tr": "tarihçe önce gelmek"
+        },
+        {
+          "word": "precede",
+          "tr": "önce gelmek"
+        },
+        {
+          "word": "come before",
+          "tr": "daha önce olmak"
+        },
+        {
+          "word": "be earlier than",
+          "tr": "daha erken olmak"
+        },
+        {
+          "word": "go back further than",
+          "tr": "daha geriye uzanmak"
+        }
+      ],
+      "caution": "«Precede» genel olarak sıralamada ya da zaman çizgisinde önce gelmeyi anlatır; «predate» ise özellikle tarihsel olarak daha eski olduğunu, hatta belirli bir farkla önce var olduğunu belirtir. «Antedate» daha teknik ve seyrek kullanılan bir terimdir; güncel akademik metinlerde «predate» daha doğal tercihtir.",
+      "ieltsExample": "Some stone tools found in the cave predate the earliest known human settlements in Europe."
+    },
+    {
+      "id": "span",
+      "word": "span",
+      "pos": "FİİL",
+      "trMeaning": "Kapsamak, uzanmak",
+      "trExplanation": "Belirli bir zaman dilimi boyunca sürmek veya bir alanı kaplamak.",
+      "enDefinition": "To last for a certain period or stretch across a particular range.",
+      "example": {
+        "en": "Her career spanned nearly forty years in public service.",
+        "tr": "Kariyeri kamu hizmetinde yaklaşık kırk yılı kapsadı.",
+        "highlight": "spanned"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Zaman aralıklarını ve kapsamı akademik dille anlatmayı sağlayarak yazmada sözcük puanını yükseltir.",
+      "ieltsHow": "Writing Task 1'de uzun dönemli grafikleri anlatırken, Reading'de tarihsel süreçleri anlatan metinlerde geçer.",
+      "usageNote": "Geçişli fiil olarak bir dönemin başlangıcı ile bitişi arasını kapsamak anlamına gelir: «span a period/century/decade». «Spanning» katılımcısı da tarih aralığı tanımlarında sık geçer.",
+      "usageExamples": [
+        "span several decades",
+        "span a wide range",
+        "a career spanning forty years"
+      ],
+      "synonyms": [
+        {
+          "word": "cover",
+          "tr": "kapsamına almak"
+        },
+        {
+          "word": "extend over",
+          "tr": "boyunca uzanmak"
+        },
+        {
+          "word": "stretch across",
+          "tr": "baştan başa uzanmak"
+        },
+        {
+          "word": "encompass",
+          "tr": "genişçe kapsamak"
+        },
+        {
+          "word": "range over",
+          "tr": "geniş alana yayılmak"
+        }
+      ],
+      "caution": "«Cover» çok genel bir kapsama fiilidir; «span» genellikle iki uç arasındaki zaman ya da mesafe aralığını tek seferde vurgular. «Encompass» daha çok kapsam ve içerik yönünü öne çıkarır; belirli bir tarih aralığından söz ederken «span» daha doğal ve kesindir.",
+      "ieltsExample": "The study spans twenty years and includes data from over fifty countries."
+    },
+    {
+      "id": "in-time",
+      "word": "in time",
+      "pos": "İFADE",
+      "trMeaning": "Zamanında, vaktinde",
+      "trExplanation": "Bir şeyin olması gereken an için yeterince erken.",
+      "enDefinition": "Before the deadline or early enough for something to happen.",
+      "example": {
+        "en": "We arrived at the station just in time to catch the last train.",
+        "tr": "Son treni yakalamak için istasyona tam zamanında vardık.",
+        "highlight": "in time"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Zamanlama anlatımında sık kullanılan doğal bir ifade olarak konuşmada akıcılık sağlar.",
+      "ieltsHow": "Listening'de zamanlama sorularında ve Speaking Part 1 ve 2'de geç kalmayla ilgili anılarda kullanılabilir.",
+      "usageNote": "«Just in time», «in time for/to do something» kalıplarıyla kullanılan zarf niteliğinde bir ifadedir. Bir son tarihten ya da kaçırılacak bir fırsattan önce yetişmeyi vurgular.",
+      "usageExamples": [
+        "just in time",
+        "in time for dinner",
+        "arrive in time"
+      ],
+      "synonyms": [
+        {
+          "word": "before the deadline",
+          "tr": "son tarihten önce"
+        },
+        {
+          "word": "with time to spare",
+          "tr": "zaman artacak kadar erken"
+        },
+        {
+          "word": "early enough",
+          "tr": "yeterince erken"
+        },
+        {
+          "word": "punctually",
+          "tr": "tam zamanında"
+        },
+        {
+          "word": "on schedule",
+          "tr": "planlanan saatte"
+        }
+      ],
+      "caution": "«On time» tam olarak planlanan saatte olmayı belirtir; «in time» ise bir şeyden önce yetişmeyi, erken davranmayı anlatır. «Punctually» dakiklik vurgusu yapar; kaçırılacak bir fırsata yetişmekten söz ederken «in time» daha doğru tercihtir.",
+      "ieltsExample": "The fire brigade arrived just in time to prevent the flames from spreading."
+    },
+    {
+      "id": "lose-track-of-time",
+      "word": "lose track of time",
+      "pos": "İFADE",
+      "trMeaning": "Zamanın nasıl geçtiğini fark etmemek",
+      "trExplanation": "Saat kaç olduğunun veya ne kadar zaman geçtiğinin farkında olmamak.",
+      "enDefinition": "To be so busy or absorbed that you do not notice the passing hours.",
+      "example": {
+        "en": "I completely lost track of time while reading that fascinating book.",
+        "tr": "O sürükleyici kitabı okurken zamanın nasıl geçtiğini tamamen fark etmedim.",
+        "highlight": "lost track of time"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Günlük yaşamı doğal ve deyimsel bir dille anlatmayı sağlayarak konuşmada sözcük puanını artırır.",
+      "ieltsHow": "Speaking Part 1'de hobiler ve zaman yönetimi hakkında konuşurken ya da Part 2'de bir anıyı anlatırken kullanılabilir.",
+      "usageNote": "«Lose track of time» kalıbı genellikle «completely/so» zarflarıyla ve «while -ing» yan cümleleriyle kullanılır. Günlük ve anlatısal konuşmada deyimsel bir ifadedir.",
+      "usageExamples": [
+        "lose track of time",
+        "completely lose track of time",
+        "lost track of time reading"
+      ],
+      "synonyms": [
+        {
+          "word": "be absorbed in",
+          "tr": "tamamen kendini kaptırmak"
+        },
+        {
+          "word": "be engrossed in",
+          "tr": "dikkatini tamamen vermek"
+        },
+        {
+          "word": "forget the time",
+          "tr": "saatin farkına varmamak"
+        },
+        {
+          "word": "lose a sense of time",
+          "tr": "zaman algısını yitirmek"
+        },
+        {
+          "word": "not notice the hours pass",
+          "tr": "saatlerin geçişini fark etmemek"
+        }
+      ],
+      "caution": "«Be absorbed» ya da «be engrossed» bir şeye yoğunlaşmayı anlatır ama zamanın geçtiğini fark etmeme sonucunu içermez; «lose track of time» bu sonucu açıkça belirtir. «Forget the time» daha basit ve nötrdür; ifadeyi canlı ve deyimsel kılmak için «lose track of time» tercih edilir.",
+      "ieltsExample": "I often lose track of time when I am browsing old photographs online."
+    },
+    {
+      "id": "on-time",
+      "word": "on time",
+      "pos": "İFADE",
+      "trMeaning": "Zamanında, tam vaktinde",
+      "trExplanation": "Planlanan veya doğru olan zamanda, ne erken ne geç.",
+      "enDefinition": "At the exact time arranged or expected, rather than early or late.",
+      "example": {
+        "en": "The meeting started on time despite the heavy traffic.",
+        "tr": "Yoğun trafiğe rağmen toplantı zamanında başladı.",
+        "highlight": "on time"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Zamanlama ve dakiklik anlatımında temel bir ifade olarak konuşma ve dinlemede doğallık kazandırır.",
+      "ieltsHow": "Speaking Part 1'de dakiklik sorularında ve Listening'de toplantı veya ulaşım bilgileri içeren diyaloglarda geçer.",
+      "usageNote": "«Start/arrive/finish on time», «right on time» gibi kalıplarla kullanılan zarf niteliğinde bir ifadedir. Planlanan ya da beklenen saate tam uyulduğunu belirtir; genellikle olumlu ve nötr bir tondadır.",
+      "usageExamples": [
+        "arrive on time",
+        "start right on time",
+        "finish the project on time"
+      ],
+      "synonyms": [
+        {
+          "word": "punctually",
+          "tr": "dakik bir biçimde"
+        },
+        {
+          "word": "on schedule",
+          "tr": "programa uygun olarak"
+        },
+        {
+          "word": "at the appointed time",
+          "tr": "kararlaştırılan saatte"
+        },
+        {
+          "word": "without delay",
+          "tr": "gecikmeden hemen"
+        },
+        {
+          "word": "as planned",
+          "tr": "planlandığı gibi"
+        }
+      ],
+      "caution": "«In time» bir şeyden önce yetişmeyi anlatır ve erken olmayı da kapsayabilir; «on time» ise tam beklenen anda olmayı, ne erken ne geç olmayı belirtir. «Punctually» kişilerin dakikliğini vurgular; toplantı ya da teslimat gibi olaylar için «on time» daha yaygındır.",
+      "ieltsExample": "Trains in Japan are famous for arriving exactly on time, even during bad weather."
+    },
+    {
+      "id": "take-so-long",
+      "word": "take so long",
+      "pos": "İFADE",
+      "trMeaning": "Bu kadar uzun sürmek",
+      "trExplanation": "Bir işi yapmanın çok fazla zaman alması.",
+      "enDefinition": "To require a great deal of time to do or finish.",
+      "example": {
+        "en": "Why does it take so long to get a passport renewed?",
+        "tr": "Pasaportun yenilenmesi neden bu kadar uzun sürüyor?",
+        "highlight": "take so long"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Süreçlerin neden uzadığını doğal biçimde anlatmayı sağlayarak konuşmada akıcılığı destekler.",
+      "ieltsHow": "Speaking'in üç bölümünde de süreçler ve bekleme üzerine konuşurken rahatça kullanılabilir.",
+      "usageNote": "Genellikle «Why does it take so long to...?» sorusunda ya da «it takes so long to do something» kalıbında kullanılır; «so» vurgu eki sürenin uzunluğundan yakınmayı ifade eder. Konuşma diline özgüdür.",
+      "usageExamples": [
+        "take so long to finish",
+        "why does it take so long",
+        "take so long to arrive"
+      ],
+      "synonyms": [
+        {
+          "word": "be very time-consuming",
+          "tr": "çok fazla zaman almak"
+        },
+        {
+          "word": "drag on",
+          "tr": "uzayıp gitmek"
+        },
+        {
+          "word": "be a lengthy process",
+          "tr": "uzun bir süreç olmak"
+        },
+        {
+          "word": "take ages",
+          "tr": "çok uzun sürmek"
+        },
+        {
+          "word": "be prolonged",
+          "tr": "gereğinden çok uzamak"
+        }
+      ],
+      "caution": "«Take ages» İngilizcede daha konuşma diline özgü ve abartılı bir ifadedir; «take so long» ise yakınmayı daha ölçülü biçimde dile getirir. «Drag on» bitmemesi nedeniyle sıkıcı hâle gelen süreçler için kullanılır; resmi bir yazıda «be time-consuming» daha uygun bir seçenektir.",
+      "ieltsExample": "Many citizens wonder why it takes so long to renew a simple identity document."
+    },
+    {
+      "id": "at-the-right-time",
+      "word": "at the right time",
+      "pos": "İFADE",
+      "trMeaning": "Tam doğru zamanda",
+      "trExplanation": "Uygun olan zamanda, en doğru anda.",
+      "enDefinition": "At the most suitable or appropriate moment for something.",
+      "example": {
+        "en": "A supportive teacher can appear at the right time in a student's life.",
+        "tr": "Destekleyici bir öğretmen, bir öğrencinin hayatına tam doğru zamanda girebilir.",
+        "highlight": "at the right time"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Zamanlama ve fırsatları anlatan doğal bir kalıp olarak konuşma ve yazmada etkili bir ifade sunar.",
+      "ieltsHow": "Speaking Part 2'de bir olayı anlatırken, Writing Task 2'de fırsat ve zamanlama konulu kompozisyonlarda kullanılabilir.",
+      "usageNote": "«Appear/arrive/act at the right time» gibi fiillerle kullanılan zarf niteliğinde bir kalıptır; uygunluk ve fırsat vurgusu yapar. Konuşma ve yazıda nötr ve doğal bir ifadedir.",
+      "usageExamples": [
+        "arrive at the right time",
+        "appear at the right time",
+        "strike at the right time"
+      ],
+      "synonyms": [
+        {
+          "word": "at the opportune moment",
+          "tr": "en uygun anda"
+        },
+        {
+          "word": "at an opportune time",
+          "tr": "münasip bir zamanda"
+        },
+        {
+          "word": "at the perfect moment",
+          "tr": "tam kusursuz anda"
+        },
+        {
+          "word": "in the nick of time",
+          "tr": "son anda yetişerek"
+        },
+        {
+          "word": "timely",
+          "tr": "tam zamanında olan"
+        }
+      ],
+      "caution": "«In the nick of time» neredeyse çok geç kalınan, son anda yetişilen durumları anlatır; «at the right time» ise böyle bir aciliyet ima etmez, yalnızca uygunluk ve zamanlama isabetine odaklanır. «Timely» sıfat ya da zarf olarak resmi metinlerde kullanılır; bir eylemin ne zaman yapıldığını doğal biçimde belirtmek için «at the right time» daha uygundur.",
+      "ieltsExample": "Government support can be decisive when it reaches small businesses at the right time."
+    },
+    {
+      "id": "formerly",
+      "word": "formerly",
+      "pos": "ZARF",
+      "trMeaning": "Eskiden, önceden",
+      "trExplanation": "Geçmişte, artık geçerli olmayan bir biçimde.",
+      "enDefinition": "In the past, especially when describing a previous name, state or role.",
+      "example": {
+        "en": "The building was formerly a factory but is now an art gallery.",
+        "tr": "Bina eskiden bir fabrikaydı ama şimdi bir sanat galerisi.",
+        "highlight": "formerly"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Geçmişteki durumları kısa ve biçimsel biçimde anlatarak yazmada sözcük çeşitliliği sağlar.",
+      "ieltsHow": "Reading'de tarihi yerlerin tanıtımında, Speaking Part 2'de bir yeri veya kurumu anlatırken kullanılabilir.",
+      "usageNote": "Resmi ve yazılı bir zarftır; genellikle «formerly known as», «formerly a factory», «was formerly» gibi yapılarda geçmişteki bir adı, rolü ya da durumu belirtir. Cümle başında da kullanılabilir.",
+      "usageExamples": [
+        "formerly known as",
+        "was formerly a factory",
+        "formerly held the title"
+      ],
+      "synonyms": [
+        {
+          "word": "previously",
+          "tr": "önceden olan"
+        },
+        {
+          "word": "once",
+          "tr": "bir zamanlar"
+        },
+        {
+          "word": "in the past",
+          "tr": "geçmişte bir zaman"
+        },
+        {
+          "word": "at one time",
+          "tr": "eskiden bir vakit"
+        },
+        {
+          "word": "heretofore",
+          "tr": "şimdiye değin"
+        }
+      ],
+      "caution": "«Previously» geçmişteki herhangi bir durumu nötr biçimde anlatır ve en yakın eş anlamlıdır; «formerly» ise artık geçerli olmayan bir ad, unvan ya da statüyü resmi bir dille vurgular. «Once» edebi ve hafif nostaljik bir ton taşır; «heretofore» ise hukuk dilinde aşırı resmidir.",
+      "ieltsExample": "The site, formerly an industrial warehouse, has been converted into a public library."
+    },
+    {
+      "id": "stonehenge",
+      "word": "Stonehenge",
+      "pos": "İSİM",
+      "trMeaning": "Stonehenge (antik taş çemberi)",
+      "trExplanation": "İngiltere'nin güneyinde antik çağda inşa edilmiş büyük taşlardan oluşan çember.",
+      "enDefinition": "An ancient monument in southern England consisting of a ring of huge standing stones.",
+      "example": {
+        "en": "Stonehenge attracts thousands of visitors who want to learn about its mysteries.",
+        "tr": "Stonehenge, gizemlerini öğrenmek isteyen binlerce ziyaretçiyi çekiyor.",
+        "highlight": "Stonehenge"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Kültürel miras temalı sorularda özel isim olarak geçtiği için konuyu tanımanızı ve akıcı konuşmanızı sağlar.",
+      "ieltsHow": "Reading ve Listening'de İngiltere tarihiyle ilgili metinlerde geçer, Speaking Part 2'de tarihi bir yer anlatırken örnek olarak kullanılabilir.",
+      "usageNote": "Özel ad olduğu için büyük harfle ve tanımlıksız kullanılır: «at Stonehenge», «Stonehenge was built». Arkeoloji, turizm ve kültürel miras metinlerinde sık geçer.",
+      "usageExamples": [
+        "the mystery of Stonehenge",
+        "Stonehenge was built",
+        "visit Stonehenge"
+      ],
+      "synonyms": [
+        {
+          "word": "prehistoric stone circle",
+          "tr": "tarih öncesi taş çember"
+        },
+        {
+          "word": "Neolithic monument",
+          "tr": "Neolitik dönem anıtı"
+        },
+        {
+          "word": "megalithic site",
+          "tr": "megalitik yapı alanı"
+        },
+        {
+          "word": "ancient stone circle",
+          "tr": "antik taş çemberi"
+        },
+        {
+          "word": "standing-stone monument",
+          "tr": "dikilitaş anıtı"
+        }
+      ],
+      "caution": "«Henge» genel bir terim olarak taş ya da ahşap dikmelerden yapılmış dairesel tarih öncesi yapıları anlatır; «Stonehenge» ise İngiltere'deki belirli anıtın özel adıdır. Genel tanımlamalar «stone circle» ya da «megalithic site» üzerinden yapılabilir, ancak belirli yerden söz ederken her zaman «Stonehenge» kullanılmalıdır.",
+      "ieltsExample": "Theories about how Stonehenge was constructed continue to fascinate archaeologists and visitors alike."
+    },
+    {
+      "id": "pole",
+      "word": "pole",
+      "pos": "İSİM",
+      "trMeaning": "Direk, sırık",
+      "trExplanation": "Genellikle yere dikilerek bir şeyi destekleyen uzun ince ahşap veya metal çubuk.",
+      "enDefinition": "A long slender piece of wood or metal fixed upright to support something.",
+      "example": {
+        "en": "They raised a wooden pole in the centre of the field.",
+        "tr": "Tarlanın ortasına ahşap bir direk diktiler.",
+        "highlight": "pole"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Fiziksel betimleme içeren metinlerde yapıları anlamayı kolaylaştıran temel bir isimdir.",
+      "ieltsHow": "Reading'de yapı ve nesne betimlemelerinde, Listening'de yön tariflerinde geçebilir.",
+      "usageNote": "Genellikle bir şeyi destekleyen uzun, ince ve dikili çubuk için kullanılır: «wooden/steel pole», «telegraph pole», «flagpole». Ayrıca coğrafyada «North/South Pole» ve fizikte «magnetic pole» anlamları vardır.",
+      "usageExamples": [
+        "a wooden pole",
+        "telegraph pole",
+        "a bamboo pole"
+      ],
+      "synonyms": [
+        {
+          "word": "post",
+          "tr": "dikili direk"
+        },
+        {
+          "word": "rod",
+          "tr": "ince metal çubuk"
+        },
+        {
+          "word": "mast",
+          "tr": "gemi direği"
+        },
+        {
+          "word": "shaft",
+          "tr": "uzun ince sırık"
+        },
+        {
+          "word": "pillar",
+          "tr": "kalın taşıyıcı sütun"
+        }
+      ],
+      "caution": "«Post» genellikle yere dikilen ve bir şeyi destekleyen ya da sınır belirleyen daha kalın direği anlatır; «pole» ise daha uzun, ince ve esnek olabilen sırıkları kapsar. «Mast» gemilerde ya da bayrak direklerinde daha teknik bir terimdir; «pillar» ise taştan ya da betondan yapılmış kalın taşıyıcı sütunlar için kullanılır.",
+      "ieltsExample": "Protesters carried banners attached to long wooden poles along the main avenue."
+    },
+    {
+      "id": "ice-age",
+      "word": "ice age",
+      "pos": "İSİM",
+      "trMeaning": "Buzul çağı",
+      "trExplanation": "Geçmişte sıcaklığın çok düşük olduğu, buzulların yayıldığı dönem.",
+      "enDefinition": "A long historical period when global temperatures were extremely cold.",
+      "example": {
+        "en": "Many large animals disappeared at the end of the last ice age.",
+        "tr": "Birçok büyük hayvan son buzul çağının sonunda yok oldu.",
+        "highlight": "ice age"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "İklim ve tarih konulu tartışmalarda kullanılan akademik bir terim olarak alan sözcüğü bilginizi gösterir.",
+      "ieltsHow": "Writing Task 2'de iklim değişikliğiyle karşılaştırma yaparken ve Reading'de dünya tarihi metinlerinde geçer.",
+      "usageNote": "Genellikle «the last ice age», «during the ice age» kalıplarında kullanılan sayılabilir bir isimdir; jeoloji ve iklim tarihi metinlerinde geçer. Sıfat biçimi «ice-age» (ice-age climate) olarak yazılabilir.",
+      "usageExamples": [
+        "the last ice age",
+        "during the ice age",
+        "the end of the ice age"
+      ],
+      "synonyms": [
+        {
+          "word": "glacial period",
+          "tr": "buzul dönemi"
+        },
+        {
+          "word": "glacial epoch",
+          "tr": "buzul devri"
+        },
+        {
+          "word": "period of glaciation",
+          "tr": "buzullaşma dönemi"
+        },
+        {
+          "word": "cold epoch",
+          "tr": "soğuk iklim devri"
+        }
+      ],
+      "caution": "«Glacial period» bilimsel yazıda «ice age» ile eş anlamlıdır ancak «glacial» sözcüğü daha çok buzulun kendisine ve buzul jeolojisine işaret eder. «Cold epoch» ise daha genel ve daha az yaygındır; tarihsel ve genel bir dille son buzul çağından söz ederken «ice age» en anlaşılır terimdir.",
+      "ieltsExample": "Human migration during the last ice age shaped the genetic diversity of modern populations."
+    },
+    {
+      "id": "frenzy",
+      "word": "frenzy",
+      "pos": "İSİM",
+      "trMeaning": "Cinnet, telaşlı heyecan",
+      "trExplanation": "Kontrolsüz bir heyecanın veya telaşın hâkim olduğu durum ya da dönem.",
+      "enDefinition": "A period of wild, uncontrolled excitement or intense activity.",
+      "example": {
+        "en": "Shoppers rushed into the store in a frenzy on Black Friday.",
+        "tr": "Müşteriler Black Friday'de büyük bir telaşla mağazaya koştu.",
+        "highlight": "frenzy"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Yoğun ve kontrolsüz etkinliği güçlü bir isimle anlatarak anlatımı renklendirir ve sözcük puanını artırır.",
+      "ieltsHow": "Reading'de anlatı metinlerinde ve Speaking Part 2'de kalabalık bir olayı betimlerken kullanılabilir.",
+      "usageNote": "Genellikle «in a frenzy», «a frenzy of activity», «media frenzy» gibi kalıplarda kullanılan sayılabilir bir isimdir. Gazete, magazin ve anlatı dilinde kontrolsüz heyecan ya da telaşı vurgular.",
+      "usageExamples": [
+        "a media frenzy",
+        "a frenzy of activity",
+        "in a buying frenzy"
+      ],
+      "synonyms": [
+        {
+          "word": "mania",
+          "tr": "aşırı coşku nöbeti"
+        },
+        {
+          "word": "hysteria",
+          "tr": "panik dolu heyecan"
+        },
+        {
+          "word": "furore",
+          "tr": "coşku fırtınası"
+        },
+        {
+          "word": "craze",
+          "tr": "kısa süreli moda"
+        },
+        {
+          "word": "fever",
+          "tr": "telaşlı hararet"
+        }
+      ],
+      "caution": "«Craze» genellikle kısa süreli bir moda ya da hevesi anlatır; «frenzy» ise daha yoğun, kontrolsüz ve çoğu zaman telaşlı bir etkinlik dönemidir. «Hysteria» abartılı ve panik dolu bir kolektif duyguyu vurgular ve küçümseyen bir ton taşıyabilir; «frenzy» daha nötr ve betimleyicidir.",
+      "ieltsExample": "The sudden release of the new phone triggered a buying frenzy across the country."
+    },
+    {
+      "id": "awe",
+      "word": "awe",
+      "pos": "İSİM",
+      "trMeaning": "Hayranlık, huşu",
+      "trExplanation": "Genellikle korku veya şaşkınlıkla karışan büyük saygı duygusu.",
+      "enDefinition": "A strong feeling of respect mixed with wonder, surprise or slight fear.",
+      "example": {
+        "en": "Standing before the pyramids filled the tourists with awe.",
+        "tr": "Piramitlerin karşısında durmak turistleri hayranlıkla doldurdu.",
+        "highlight": "awe"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Güçlü duyguları tek sözcükle ifade ederek konuşma ve yazmada etkileyici bir dil sağlar.",
+      "ieltsHow": "Speaking Part 2'de etkileyici bir yeri anlatırken ve Reading'de gezi metinlerinde karşınıza çıkar.",
+      "usageNote": "Genellikle «in awe of», «filled with awe», «a sense of awe» kalıplarında kullanılan soyut bir isimdir; sıfatı «awesome», fiili «awe» biçimindedir. Edebi ve betimleyici metinlerde güçlü saygı, hayranlık ve hafif ürperti duygusunu anlatır.",
+      "usageExamples": [
+        "in awe of nature",
+        "a sense of awe",
+        "filled with awe"
+      ],
+      "synonyms": [
+        {
+          "word": "wonder",
+          "tr": "hayranlıkla karışık şaşkınlık"
+        },
+        {
+          "word": "reverence",
+          "tr": "derin saygı duyma"
+        },
+        {
+          "word": "admiration",
+          "tr": "içten hayranlık"
+        },
+        {
+          "word": "amazement",
+          "tr": "büyük şaşkınlık"
+        },
+        {
+          "word": "veneration",
+          "tr": "kutsal saygı duyma"
+        }
+      ],
+      "caution": "«Admiration» hayranlığı anlatır ama korku ya da ürperti içermez; «awe» ise saygıyla birlikte hafif bir korku ya da şaşkınlık taşır. «Reverence» daha çok dinsel ya da kutsal bir saygıyı belirtir; doğa, sanat ya da anıt karşısında duyulan yoğun etkilenmeyi anlatmak için «awe» daha uygun düşer.",
+      "ieltsExample": "Visitors often stand in awe of the colossal statues carved into the temple walls."
+    },
+    {
+      "id": "sketch-something-out",
+      "word": "sketch something out",
+      "pos": "İFADE",
+      "trMeaning": "Ana hatlarıyla anlatmak",
+      "trExplanation": "Bir şeyin ayrıntılarını ana çizgileriyle ortaya koymak.",
+      "enDefinition": "To give a brief outline of the main details of something.",
+      "example": {
+        "en": "The professor sketched out the main stages of the project in a few minutes.",
+        "tr": "Profesör, projenin ana aşamalarını birkaç dakikada ana hatlarıyla anlattı.",
+        "highlight": "sketched out"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir planı ana hatlarıyla anlatmayı sağlayan kullanışlı bir phrasal verb olarak konuşmada üst düzey sözcük puanı kazandırır.",
+      "ieltsHow": "Speaking Part 2 ve 3'te bir planı ya da fikri ana hatlarıyla anlatırken, Writing Task 2'de önerileri özetlerken kullanılabilir.",
+      "usageNote": "Ayrılabilir bir phrasal verb'dir: «sketch out a plan», «sketch the plan out». Bir fikri, planı ya da süreci ayrıntısına girmeden ana çizgileriyle anlatmayı ifade eder; yarı resmi ve konuşma dilinde doğaldır.",
+      "usageExamples": [
+        "sketch out a plan",
+        "sketch out the main points",
+        "sketched out the proposal"
+      ],
+      "synonyms": [
+        {
+          "word": "outline",
+          "tr": "ana hatlarını çıkarmak"
+        },
+        {
+          "word": "summarize",
+          "tr": "kısaca özetlemek"
+        },
+        {
+          "word": "draft",
+          "tr": "taslak hazırlamak"
+        },
+        {
+          "word": "give a rough idea",
+          "tr": "kabaca fikir vermek"
+        },
+        {
+          "word": "map out",
+          "tr": "ayrıntılı planlamak"
+        }
+      ],
+      "caution": "«Outline» tek bir fiille aynı anlamı resmi ve nötr biçimde verir; «sketch out» daha çok konuşma dilinde ve görsel bir taslak çağrışımıyla kullanılır. «Summarize» mevcut ayrıntıları kısaltmayı anlatır; henüz ayrıntısı belirlenmemiş bir planın ana çizgilerini belirtmek için «sketch out» daha isabetlidir.",
+      "ieltsExample": "In the first meeting, the manager sketched out the main goals of the project."
+    },
+    {
+      "id": "posthole",
+      "word": "posthole",
+      "pos": "İSİM",
+      "trMeaning": "Direk çukuru",
+      "trExplanation": "Çit direğini yerleştirmek için toprağa kazılan çukur.",
+      "enDefinition": "A hole dug into the ground to hold a fence post in place.",
+      "example": {
+        "en": "The remains of a wooden fence were traced through a series of postholes.",
+        "tr": "Ahşap bir çitin kalıntıları bir dizi direk çukuru sayesinde izlendi.",
+        "highlight": "postholes"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Arkeoloji temalı metinlerde yapıların nasıl tespit edildiğini anlamayı sağlayan özel bir terimdir.",
+      "ieltsHow": "Reading'de arkeolojik kazı metinlerinde ve Listening'de tarihi alanlarla ilgili derslerde geçebilir.",
+      "usageNote": "Arkeoloji ve inşaat metinlerinde özel bir terimdir; genellikle «a series of postholes», «postholes revealed...» gibi kalıplarla çoğul kullanılır. Ahşap yapıların ya da çitlerin kalıntılarını tespit etmek için kullanılır.",
+      "usageExamples": [
+        "a row of postholes",
+        "postholes revealed a fence",
+        "excavated postholes"
+      ],
+      "synonyms": [
+        {
+          "word": "post hole",
+          "tr": "direk çukuru"
+        },
+        {
+          "word": "post-pit",
+          "tr": "arkeolojik direk çukuru"
+        },
+        {
+          "word": "post socket",
+          "tr": "direk yuvası"
+        },
+        {
+          "word": "stake hole",
+          "tr": "kazık çukuru"
+        },
+        {
+          "word": "timber socket",
+          "tr": "ahşap dikme yuvası"
+        }
+      ],
+      "caution": "«Pit» arkeolojide daha geniş ve farklı amaçlarla kazılmış herhangi bir çukuru anlatabilir; «posthole» ise yalnızca direk taşımak için açılan çukuru belirtir. «Post hole» bitişik olmayan yazımıyla günlük dilde daha yaygındır; arkeolojik metinlerde terim olarak birleşik «posthole» kullanılır.",
+      "ieltsExample": "A line of postholes showed where a wooden fence once stood around the settlement."
+    },
+    {
+      "id": "post",
+      "word": "post",
+      "pos": "İSİM",
+      "trMeaning": "Direk, kazık",
+      "trExplanation": "Genellikle bir şeyi desteklemek veya konum belirtmek için yere dikilen dikey çubuk.",
+      "enDefinition": "An upright stick or pole placed in the ground to support or mark something.",
+      "example": {
+        "en": "He tied the notice to a post near the main gate.",
+        "tr": "Duyuruyu ana kapının yanındaki bir direğe bağladı.",
+        "highlight": "post"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Günlük ve tarihsel betimlemelerde sık geçen çok anlamlı bir isim olarak bağlamı doğru anlamanızı sağlar.",
+      "ieltsHow": "Reading'de yapı betimlemelerinde, Listening'de yön tariflerinde ve Speaking Part 2'de bir yeri anlatırken kullanılabilir.",
+      "usageNote": "Bir şeyi desteklemek ya da sınır belirlemek için yere dikilen direk anlamında kullanılır: «fence post», «gatepost», «lamp post». Ayrıca «iş/makam» ve «posta» gibi yaygın farklı anlamları vardır.",
+      "usageExamples": [
+        "a fence post",
+        "a lamp post",
+        "wooden gate post"
+      ],
+      "synonyms": [
+        {
+          "word": "pole",
+          "tr": "uzun ince direk"
+        },
+        {
+          "word": "pillar",
+          "tr": "mimari taşıyıcı sütun"
+        },
+        {
+          "word": "prop",
+          "tr": "destek direği"
+        },
+        {
+          "word": "picket",
+          "tr": "çit kazığı"
+        },
+        {
+          "word": "column",
+          "tr": "taş sütun"
+        }
+      ],
+      "caution": "«Pole» daha uzun, ince ve sık sık metal ya da ahşap bir sırığı anlatır; «post» ise genellikle yere gömülen ve daha kalın, kısa bir direği belirtir. «Pillar» ve «column» mimari taşıyıcı öğelerdir; çit ya da kapı direği için «post» en doğal sözcüktür.",
+      "ieltsExample": "A wooden post marks the beginning of the ancient track across the moor."
+    },
+    {
+      "id": "ditch",
+      "word": "ditch",
+      "pos": "İSİM",
+      "trMeaning": "Hendek, çukur kanal",
+      "trExplanation": "Yol veya tarla kenarında suyu tutmak ya da uzaklaştırmak için kazılmış dar kanal.",
+      "enDefinition": "A narrow channel dug beside a road or field to carry away water.",
+      "example": {
+        "en": "Rainwater flowed quickly down the ditch beside the farm track.",
+        "tr": "Yağmur suyu çiftlik yolu kenarındaki hendekten hızla aktı.",
+        "highlight": "ditch"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Arazi ve yol betimlemelerinde geçen bu isim, okuma ve dinlemede mekânı görselleştirmenize yardımcı olur.",
+      "ieltsHow": "Reading'de kırsal alan betimlemelerinde ve Listening'de yol ya da hava durumu haberlerinde geçebilir.",
+      "usageNote": "Yol ya da tarla kenarındaki su tahliye kanalı anlamında sayılabilir bir isimdir: «a drainage ditch», «in the ditch». Fiil olarak «terk etmek» anlamı ise günlük ve informal bir kullanımdır.",
+      "usageExamples": [
+        "a drainage ditch",
+        "roadside ditch",
+        "fall into a ditch"
+      ],
+      "synonyms": [
+        {
+          "word": "trench",
+          "tr": "derin hendek"
+        },
+        {
+          "word": "drain",
+          "tr": "tahliye kanalı"
+        },
+        {
+          "word": "gutter",
+          "tr": "yol kenarı oluğu"
+        },
+        {
+          "word": "channel",
+          "tr": "su kanalı"
+        },
+        {
+          "word": "moat",
+          "tr": "kale hendeği"
+        }
+      ],
+      "caution": "«Trench» daha derin ve çoğunlukla askeri ya da kazı amaçlı açılan uzun çukuru anlatır; «ditch» ise yol ya da tarla kenarında su için kazılan kanaldır. «Moat» suyla dolu kale hendeğidir; «gutter» ise bina saçağı ya da yol kenarındaki dar oluğu belirtir.",
+      "ieltsExample": "Heavy rainfall caused the roadside ditch to overflow and flood the nearby fields."
+    },
+    {
+      "id": "carve",
+      "word": "carve",
+      "pos": "FİİL",
+      "trMeaning": "Oymak, yontmak",
+      "trExplanation": "Bir yüzeyi keserek şekil, desen veya yazı oluşturmak.",
+      "enDefinition": "To cut a shape, pattern or words into a hard surface such as stone.",
+      "example": {
+        "en": "Workers used simple tools to carve symbols into the rock.",
+        "tr": "İşçiler kayaya semboller oymak için basit aletler kullandı.",
+        "highlight": "carve"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 1"
+      ],
+      "ieltsWhy": "El sanatları ve üretim süreçlerini anlatan güçlü bir fiil olarak yazma ve konuşmada sözcük çeşitliliği sağlar.",
+      "ieltsHow": "Reading'de tarihi eser metinlerinde, Writing Task 1'de süreç anlatımlarında ve Speaking Part 2'de bir nesneyi betimlerken kullanılabilir.",
+      "usageNote": "Geçişli bir fiildir; «carve something into/out of/from something» kalıplarıyla kullanılır: «carve a statue from marble», «carve initials into a tree». Ayrıca «carve out a career» gibi mecazi kullanımı vardır.",
+      "usageExamples": [
+        "carve a statue from marble",
+        "carve initials into wood",
+        "carve out a career"
+      ],
+      "synonyms": [
+        {
+          "word": "engrave",
+          "tr": "yüzeye yazı işlemek"
+        },
+        {
+          "word": "etch",
+          "tr": "asitle desen işlemek"
+        },
+        {
+          "word": "sculpt",
+          "tr": "heykel yontmak"
+        },
+        {
+          "word": "chisel",
+          "tr": "keskiyle yontmak"
+        },
+        {
+          "word": "whittle",
+          "tr": "tahtayı oyarak biçimlendirmek"
+        }
+      ],
+      "caution": "«Engrave» ve «etch» daha çok bir yüzeye yazı ya da desen işlemeyi anlatır; «carve» ise malzemeyi keserek üç boyutlu biçim ya da oyma oluşturmayı da kapsar. «Sculpt» bir heykel yaratmaya odaklanır; taşa sembol oymak gibi eylemler için «carve» en doğal fiildir.",
+      "ieltsExample": "Ancient craftsmen carved detailed images of hunting scenes into the temple walls."
+    },
+    {
+      "id": "chalk",
+      "word": "chalk",
+      "pos": "İSİM",
+      "trMeaning": "Tebeşir; kireçtaşı",
+      "trExplanation": "Yumuşak, beyaz bir kaya türü.",
+      "enDefinition": "A soft white rock often found in layers beneath the ground.",
+      "example": {
+        "en": "The white cliffs are made mainly of chalk.",
+        "tr": "Beyaz uçurumlar ağırlıklı olarak tebeşirden oluşur.",
+        "highlight": "chalk"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 1",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Coğrafya ve malzeme betimlemelerinde geçen bu isim, akademik okuma ve dinlemede ayrıntı sorularını kolaylaştırır.",
+      "ieltsHow": "Reading'de coğrafya metinlerinde, Listening'de ders anlatımlarında ve Writing Task 1'de süreç diyagramlarında geçebilir.",
+      "usageNote": "Başta jeoloji ve coğrafya olmak üzere «a layer of chalk», «chalk cliffs», «made of chalk» gibi kalıplarla kullanılan sayılamaz bir isimdir (bir parça tebeşir için «a piece of chalk»).",
+      "usageExamples": [
+        "a layer of chalk",
+        "chalk cliffs",
+        "made of chalk"
+      ],
+      "synonyms": [
+        {
+          "word": "limestone",
+          "tr": "kireçtaşı kayaç"
+        },
+        {
+          "word": "calcium carbonate",
+          "tr": "kalsiyum karbonat bileşiği"
+        },
+        {
+          "word": "sedimentary rock",
+          "tr": "tortul kayaç"
+        },
+        {
+          "word": "soft white limestone",
+          "tr": "yumuşak beyaz kireçtaşı"
+        }
+      ],
+      "caution": "«Limestone» kireçtaşının genel adıdır ve çok daha sert türleri kapsar; «chalk» ise bu kayaç ailesinin yumuşak, beyaz ve gözenekli özel bir türüdür. «Calcium carbonate» kimyasal bileşiği belirtir, kaya adı değildir; beyaz uçurumların jeolojik yapısını anlatırken «chalk» daha kesin ve yaygın bir terimdir.",
+      "ieltsExample": "The region's chalk hills were formed from the remains of tiny marine organisms."
+    },
+    {
+      "id": "pasture",
+      "word": "pasture",
+      "pos": "İSİM",
+      "trMeaning": "Otlak, mera",
+      "trExplanation": "Sığır ve koyun gibi hayvanların otlaması için uygun otlarla kaplı arazi.",
+      "enDefinition": "Grassy land where farm animals such as cows and sheep can feed.",
+      "example": {
+        "en": "The sheep were moved to a fresh pasture in early spring.",
+        "tr": "Koyunlar ilkbaharın başında yeni bir otlağa götürüldü.",
+        "highlight": "pasture"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 1",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Tarım ve kırsal yaşamı anlatan bu isim, konuyla ilgili metin ve grafiklerde doğru terim kullanımı sağlar.",
+      "ieltsHow": "Reading'de tarım metinlerinde, Writing Task 1'de arazi kullanımı haritalarında ve Speaking Part 2'de kırsal bir yeri anlatırken kullanılabilir.",
+      "usageNote": "Otlak alan anlamında hem sayılabilir hem sayılamaz isimdir: «a fertile pasture», «cattle pasture», «put the animals out to pasture». Tarım ve kırsal yaşam metinlerinde geçer.",
+      "usageExamples": [
+        "cattle pasture",
+        "a fertile pasture",
+        "put out to pasture"
+      ],
+      "synonyms": [
+        {
+          "word": "meadow",
+          "tr": "ot biçilen çayır"
+        },
+        {
+          "word": "grazing land",
+          "tr": "hayvan otlak arazisi"
+        },
+        {
+          "word": "grassland",
+          "tr": "geniş otlak alanı"
+        },
+        {
+          "word": "range",
+          "tr": "geniş mera arazisi"
+        },
+        {
+          "word": "paddock",
+          "tr": "çitle çevrili otlak"
+        }
+      ],
+      "caution": "«Meadow» daha çok biçilen ot ya da yabani çiçeklerle kaplı çayırı anlatır; «pasture» ise doğrudan hayvan otlatmaya ayrılmış alandır. «Paddock» küçük ve çitle çevrili bir bölümdür; «grassland» geniş bir ekosistem türünü belirtir.",
+      "ieltsExample": "The expansion of cattle pasture has contributed to deforestation in several tropical regions."
+    },
+    {
+      "id": "henge",
+      "word": "henge",
+      "pos": "İSİM",
+      "trMeaning": "Tarih öncesi taş halka",
+      "trExplanation": "Tarih öncesi dönemde büyük taş veya ahşap nesnelerle yapılmış dairesel yapı.",
+      "enDefinition": "A prehistoric circular monument made from large standing stones or wooden posts.",
+      "example": {
+        "en": "Archaeologists believe the henge was used for ceremonies and meetings.",
+        "tr": "Arkeologlar, bu taş halkanın törenler ve toplantılar için kullanıldığına inanıyor.",
+        "highlight": "henge"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Tarih öncesi yapıları anlatan özel bir terim olarak arkeoloji metinlerini anlamanızı kolaylaştırır.",
+      "ieltsHow": "Reading'de tarih öncesi anıtlarla ilgili metinlerde ve Listening'de arkeoloji derslerinde geçebilir.",
+      "usageNote": "Arkeolojiye özgü teknik bir terimdir; genellikle «a henge monument», «the henge was built» gibi kalıplarla geçer ve «Stonehenge» gibi özel adların sonunda görülür. Günlük dilde seyrek kullanılır.",
+      "usageExamples": [
+        "a prehistoric henge",
+        "the henge monument",
+        "a circular henge"
+      ],
+      "synonyms": [
+        {
+          "word": "stone circle",
+          "tr": "dikilitaş çemberi"
+        },
+        {
+          "word": "circular monument",
+          "tr": "dairesel tarih öncesi anıt"
+        },
+        {
+          "word": "megalithic ring",
+          "tr": "megalitik taş halka"
+        },
+        {
+          "word": "ritual enclosure",
+          "tr": "tören amaçlı alan"
+        },
+        {
+          "word": "prehistoric earthwork",
+          "tr": "tarih öncesi toprak yapı"
+        }
+      ],
+      "caution": "«Stone circle» yalnızca taşlardan yapılmış çemberleri anlatır; «henge» ise ahşap dikmelerle kurulmuş ya da toprak setle çevrili dairesel yapıları da kapsar. «Megalithic ring» daha dar bir tanımdır; arkeolojik metinlerde daha genel ve teknik terim olarak «henge» tercih edilir.",
+      "ieltsExample": "The newly discovered henge suggests that prehistoric communities gathered there for seasonal rituals."
+    },
+    {
+      "id": "astronomy",
+      "word": "astronomy",
+      "pos": "İSİM",
+      "trMeaning": "Astronomi, gökbilim",
+      "trExplanation": "Evreni bilimsel olarak inceleyen bilim dalı.",
+      "enDefinition": "The scientific field that studies stars, planets and the wider universe.",
+      "example": {
+        "en": "Ancient farmers relied on astronomy to predict the changing seasons.",
+        "tr": "Antik çiftçiler mevsim değişimlerini öngörmek için astronomiye güvenirdi.",
+        "highlight": "astronomy"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bilim temalı metin ve tartışmalarda doğru alan terimini kullanarak akademik sözcük bilginizi gösterir.",
+      "ieltsHow": "Reading'de bilim tarihi metinlerinde ve Writing Task 2'de bilimsel gelişmeleri tartışırken kullanılabilir.",
+      "usageNote": "Bir bilim dalının adı olduğu için genellikle tanımlıksız tekil kullanılır: «study astronomy», «rely on astronomy». Kişiyi anlatan biçimi «astronomer», sıfatı «astronomical»dur.",
+      "usageExamples": [
+        "study astronomy",
+        "rely on astronomy",
+        "advances in astronomy"
+      ],
+      "synonyms": [
+        {
+          "word": "astrophysics",
+          "tr": "astrofizik dalı"
+        },
+        {
+          "word": "cosmology",
+          "tr": "evren bilimi"
+        },
+        {
+          "word": "space science",
+          "tr": "uzay bilimi"
+        },
+        {
+          "word": "stargazing",
+          "tr": "yıldız gözlemi"
+        },
+        {
+          "word": "planetary science",
+          "tr": "gezegen bilimi"
+        }
+      ],
+      "caution": "«Astrophysics» astronominin içinde yer alan, gök cisimlerinin fiziksel özelliklerini inceleyen daha uzmanlaşmış bir daldır; «astrology» ise burçlarla ilgilenen sözde bilimdir ve karıştırılmamalıdır. «Astronomy» ise gök cisimleri ve evreni bütüncül inceleyen şemsiye terimdir; okul dersi ya da genel bilim dalından söz ederken bu sözcük kullanılır.",
+      "ieltsExample": "Modern astronomy relies on powerful telescopes that capture light from distant galaxies."
+    },
+    {
+      "id": "infer",
+      "word": "infer",
+      "pos": "FİİL",
+      "trMeaning": "Çıkarım yapmak",
+      "trExplanation": "Elde edilen bilgilere dayanarak bir şeyin doğru olduğu sonucuna varmak.",
+      "enDefinition": "To reach a conclusion based on the available evidence rather than direct statements.",
+      "example": {
+        "en": "From the size of the stones, we can infer how they were transported.",
+        "tr": "Taşların büyüklüğünden nasıl taşındıklarına dair çıkarım yapabiliriz.",
+        "highlight": "infer"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Çıkarım yapmayı anlatan akademik bir fiil olarak okuma sorularında ve yazmada üst düzey dil kullanımı sağlar.",
+      "ieltsHow": "Reading'de çıkarım sorularında, Writing Task 2'de sonuç çıkarırken ve Speaking Part 3'te kanıtlardan bahsederken kullanılır.",
+      "usageNote": "Geçişli bir fiildir ve çoğunlukla «infer something from something», «we can infer that...» kalıplarıyla kullanılır. Kanıta dayalı çıkarımı anlatan akademik bir fiildir.",
+      "usageExamples": [
+        "infer from the evidence",
+        "infer a pattern",
+        "we can infer that"
+      ],
+      "synonyms": [
+        {
+          "word": "deduce",
+          "tr": "mantıksal olarak çıkarmak"
+        },
+        {
+          "word": "conclude",
+          "tr": "sonuca varmak"
+        },
+        {
+          "word": "derive",
+          "tr": "türetip çıkarmak"
+        },
+        {
+          "word": "gather",
+          "tr": "sezip çıkarmak"
+        },
+        {
+          "word": "surmise",
+          "tr": "tahmin edip sanmak"
+        }
+      ],
+      "caution": "«Deduce» daha kesin ve mantıksal ispat gerektiren çıkarımlar için kullanılır; «infer» ise eldeki kanıtlardan makul bir sonuca ulaşmayı anlatır ve belirsizlik payı bırakır. «Surmise» tahmin tonu taşır ve daha edebidir; akademik okuma ve yazmada «infer» daha güvenilir bir terimdir.",
+      "ieltsExample": "From the layers of ash, researchers infer that the volcano erupted repeatedly over centuries."
+    },
+    {
+      "id": "nevertheless",
+      "word": "nevertheless",
+      "pos": "ZARF",
+      "trMeaning": "Yine de, buna rağmen",
+      "trExplanation": "Az önce söylenen şeye rağmen, bununla birlikte.",
+      "enDefinition": "Despite what has just been said or mentioned before.",
+      "example": {
+        "en": "The task was difficult; nevertheless, the students completed it on time.",
+        "tr": "Görev zordu; yine de öğrenciler onu zamanında tamamladı.",
+        "highlight": "nevertheless"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Karşıtlık kuran üst düzey bir bağlaç olarak yazmada tutarlılık ve dil bilgisi puanınızı yükseltir.",
+      "ieltsHow": "Writing Task 2'de zıt görüşleri bağlarken ve Speaking Part 3'te fikirler arasında geçiş yaparken kullanılabilir.",
+      "usageNote": "Cümle başında virgülle ya da iki cümle arasında noktalı virgülle kullanılan resmi bir bağlaç zarfıdır: «..., nevertheless, ...». Yazı dilinde özellikle karşıt görüşü sürdürürken tercih edilir.",
+      "usageExamples": [
+        "nevertheless, the plan succeeded",
+        "nevertheless, serious doubts remain",
+        "nevertheless, progress was made"
+      ],
+      "synonyms": [
+        {
+          "word": "nonetheless",
+          "tr": "bununla birlikte"
+        },
+        {
+          "word": "even so",
+          "tr": "buna rağmen"
+        },
+        {
+          "word": "however",
+          "tr": "ne var ki"
+        },
+        {
+          "word": "still",
+          "tr": "yine de"
+        },
+        {
+          "word": "yet",
+          "tr": "buna karşın"
+        }
+      ],
+      "caution": "«However» genellikle cümle başında bir duraklamayla kullanılır ve daha nötr bir karşıtlık kurar; «nevertheless» ise önceki ifadenin doğruluğunu kabul ederek buna rağmen sonucun değiştiğini vurgular. «Nonetheless» neredeyse aynı anlamdadır ancak «nevertheless» kadar sık kullanılmaz; yazılı ve resmi bir üslupta güçlü bir geçiş için «nevertheless» tercih edilir.",
+      "ieltsExample": "The policy faced strong criticism; nevertheless, it significantly reduced carbon emissions."
+    },
+    {
+      "id": "hunter-gatherer",
+      "word": "hunter-gatherer",
+      "pos": "İSİM",
+      "trMeaning": "Avcı-toplayıcı toplum üyesi",
+      "trExplanation": "Çiftçilik yerine avlanarak ve yabani yiyecek toplayarak yaşayan toplumun üyesi.",
+      "enDefinition": "A member of a society that survives by hunting animals and collecting wild plants instead of farming.",
+      "example": {
+        "en": "Stone Age hunter-gatherer communities moved regularly in search of food.",
+        "tr": "Taş Devri avcı-toplayıcı toplulukları yiyecek bulmak için düzenli olarak yer değiştirirdi.",
+        "highlight": "hunter-gatherer"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Tarih öncesi toplumları tanımlayan bu bileşik isim, konuyla ilgili akademik metinlerde hızlı anlama sağlar.",
+      "ieltsHow": "Reading'de insanlık tarihi metinlerinde ve Speaking Part 3'te eski yaşam biçimlerini tartışırken kullanılabilir.",
+      "usageNote": "Tarih öncesi toplumları anlatan bileşik bir isimdir: «hunter-gatherer societies», «hunter-gatherer communities». Bir kişiyi belirtmek için çoğul hâli de yaygındır; sıfat olarak niteleyici biçimde kullanılabilir.",
+      "usageExamples": [
+        "hunter-gatherer societies",
+        "hunter-gatherer communities",
+        "nomadic hunter-gatherers"
+      ],
+      "synonyms": [
+        {
+          "word": "forager",
+          "tr": "yiyecek toplayıcısı"
+        },
+        {
+          "word": "nomad",
+          "tr": "göçebe topluluk üyesi"
+        },
+        {
+          "word": "wild-food gatherer",
+          "tr": "yabani yiyecek toplayıcı"
+        },
+        {
+          "word": "pre-agricultural forager",
+          "tr": "tarım öncesi toplayıcı"
+        }
+      ],
+      "caution": "«Forager» tek sözcüklü en yakın karşılıktır ancak avlanma yönünü tam kapsamaz; «hunter-gatherer» ise hem avcılığı hem toplayıcılığı birlikte belirtir. «Nomad» sadece yer değiştiren yaşam biçimini anlatır ve çoban göçebeleri de kapsar; tarih öncesi avcı-toplayıcı toplumu tanımlarken «hunter-gatherer» daha kesindir.",
+      "ieltsExample": "Hunter-gatherer groups generally had a more varied diet than early farming communities."
+    },
+    {
+      "id": "wear-away",
+      "word": "wear away",
+      "pos": "İFADE",
+      "trMeaning": "Aşınıp gitmek",
+      "trExplanation": "Tekrarlanan kullanım veya sürtünmeyle incelmek ve yok olmak.",
+      "enDefinition": "To become thinner and gradually disappear through repeated rubbing or use.",
+      "example": {
+        "en": "The inscriptions on the gravestones have worn away over the centuries.",
+        "tr": "Mezar taşlarındaki yazılar yüzyıllar boyunca aşınıp gitmiş.",
+        "highlight": "worn away"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 2"
+      ],
+      "ieltsWhy": "Yavaş yavaş yok olmayı anlatan doğal bir phrasal verb olarak yazma ve konuşmada akıcılık sağlar.",
+      "ieltsHow": "Reading'de tarihi yapıların durumunu anlatan metinlerde ve Speaking Part 2'de eski bir yeri betimlerken kullanılabilir.",
+      "usageNote": "Ayrılmayan bir phrasal verb'dir: «the inscription has worn away». Genellikle «worn away» sıfat-fiil biçimiyle aşınmış, yıpranmış yüzeyleri anlatır; yavaş ve sürekli bir aşınmayı vurgular.",
+      "usageExamples": [
+        "slowly wear away",
+        "worn away by rain",
+        "the paint wore away"
+      ],
+      "synonyms": [
+        {
+          "word": "erode",
+          "tr": "aşındırıp yok etmek"
+        },
+        {
+          "word": "fade",
+          "tr": "renk ve yazı solmak"
+        },
+        {
+          "word": "wear down",
+          "tr": "yıpratıp aşındırmak"
+        },
+        {
+          "word": "rub away",
+          "tr": "ovarak aşındırmak"
+        },
+        {
+          "word": "deteriorate",
+          "tr": "giderek bozulmak"
+        }
+      ],
+      "caution": "«Erode» doğal etkenlerle kaya ya da toprağın aşınmasında daha teknik bir fiildir; «wear away» ise kullanım, sürtünme ya da hava koşullarıyla yüzeyin incelip yok olmasını günlük dille anlatır. «Fade» yalnızca renk ya da yazının solmasını belirtir; maddi aşınmayı da kapsamak için «wear away» daha doğrudur.",
+      "ieltsExample": "The names on the war memorial have almost worn away after a century of rain."
+    },
+    {
+      "id": "the-arrival-of-something",
+      "word": "the arrival of something",
+      "pos": "İFADE",
+      "trMeaning": "Bir şeyin ortaya çıkışı",
+      "trExplanation": "Yeni bir fikrin, ürünün vb. ilk kez kullanılmaya başlandığı veya keşfedildiği zaman.",
+      "enDefinition": "The moment when a new idea, invention or product first appears or is discovered.",
+      "example": {
+        "en": "The arrival of the printing press changed how knowledge was shared.",
+        "tr": "Matbaanın ortaya çıkışı, bilginin paylaşılma biçimini değiştirdi.",
+        "highlight": "arrival of"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Yeni gelişmelerin ortaya çıkışını anlatan biçimsel bir kalıp olarak yazmada üst düzey bir ifade sunar.",
+      "ieltsHow": "Writing Task 2'de teknoloji ve toplumsal değişim kompozisyonlarında ve Reading'de tarih metinlerinde sık geçer.",
+      "usageNote": "Yeni bir teknoloji, fikir ya da ürünün ortaya çıkışını anlatan resmi bir isim kalıbıdır: «the arrival of the internet/printing press». Genellikle «with the arrival of» ya da «since the arrival of» yapılarında kullanılır.",
+      "usageExamples": [
+        "the arrival of the internet",
+        "with the arrival of",
+        "since the arrival of electricity"
+      ],
+      "synonyms": [
+        {
+          "word": "the advent of",
+          "tr": "bir şeyin ortaya çıkışı"
+        },
+        {
+          "word": "the emergence of",
+          "tr": "görünür hâle gelişi"
+        },
+        {
+          "word": "the introduction of",
+          "tr": "kullanıma sunulması"
+        },
+        {
+          "word": "the rise of",
+          "tr": "yükselişe geçişi"
+        },
+        {
+          "word": "the coming of",
+          "tr": "gelip çatışı"
+        }
+      ],
+      "caution": "«The advent of» resmi ve edebi bir tondadır ve çoğunlukla önemli tarihsel gelişmeler için kullanılır; «the arrival of» ise daha nötr ve yaygındır. «The introduction of» bir şeyin bilinçli olarak sunulmasını vurgular; kendiliğinden ortaya çıkan teknolojik dönüşümlerden söz ederken «the arrival of» daha isabetli bir seçimdir.",
+      "ieltsExample": "The arrival of mobile payment systems has transformed how people shop in cities."
+    },
+    {
+      "id": "antiquated",
+      "word": "antiquated",
+      "pos": "SIFAT",
+      "trMeaning": "Çağdışı, kullanımdan kalkmış",
+      "trExplanation": "Eski moda ya da modern topluma artık uygun olmayan.",
+      "enDefinition": "Old-fashioned and no longer suitable for modern needs or society.",
+      "example": {
+        "en": "The company replaced its antiquated filing system with cloud software.",
+        "tr": "Şirket, çağdışı dosyalama sistemini bulut yazılımıyla değiştirdi.",
+        "highlight": "antiquated"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Eski ve işlevsiz kalan şeyleri güçlü bir sıfatla anlatarak sözcük puanınızı yükseltir.",
+      "ieltsHow": "Writing Task 2'de eski yöntemleri eleştirirken ve Reading'de teknolojiyle ilgili metinlerde geçer.",
+      "usageNote": "Genellikle yöntem, sistem ya da yasayı eleştirel biçimde niteleyen resmi bir sıfattır: «antiquated laws/systems/equipment». Olumsuz ve hafif aşağılayıcı bir ton taşır.",
+      "usageExamples": [
+        "antiquated laws",
+        "an antiquated system",
+        "hopelessly antiquated"
+      ],
+      "synonyms": [
+        {
+          "word": "outdated",
+          "tr": "güncelliğini yitirmiş"
+        },
+        {
+          "word": "obsolete",
+          "tr": "kullanımdan kalkmış"
+        },
+        {
+          "word": "archaic",
+          "tr": "çok eski, arkaik"
+        },
+        {
+          "word": "old-fashioned",
+          "tr": "eski moda"
+        },
+        {
+          "word": "outmoded",
+          "tr": "terk edilmiş usul"
+        }
+      ],
+      "caution": "«Old-fashioned» daha nötr ve günlük bir sıfattır ve zararsız bir eskilik izlenimi verir; «antiquated» ise artık işe yaramaz ve değiştirilmesi gereken bir şeyi eleştirir. «Archaic» dil, gelenek ya da hukuk alanında çok eski ve kullanılmayan unsurları belirtir; güncel sistemlerin verimsizliğini vurgulamak için «antiquated» daha güçlüdür.",
+      "ieltsExample": "Many hospitals still rely on antiquated record systems that waste staff time."
+    },
+    {
+      "id": "consecutive-2",
+      "word": "consecutive",
+      "pos": "SIFAT",
+      "trMeaning": "Ardışık, üst üste",
+      "trExplanation": "Olayların veya sayıların kesintisiz biçimde birbirini izlemesi.",
+      "enDefinition": "Describing events or numbers that follow each other without any break.",
+      "example": {
+        "en": "Temperatures rose for five consecutive days last week.",
+        "tr": "Geçen hafta sıcaklıklar beş ardışık gün boyunca yükseldi.",
+        "highlight": "consecutive"
+      },
+      "ieltsSections": [
+        "WRITING TASK 1",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Kesintisiz art arda gelen olay ve sayıları ifade ederek veri anlatımında doğruluk ve çeşitlilik sağlar.",
+      "ieltsHow": "Writing Task 1'de üst üste artan değerleri anlatırken ve Reading'de istatistik içeren metinlerde geçer.",
+      "usageNote": "Veri yorumlama ve istatistik bağlamında sayı bildiren ifadelerle kullanılır: «for two consecutive quarters», «a third consecutive rise». Genellikle bir eğilimin kesintisiz sürdüğünü belirtmek için tercih edilir.",
+      "usageExamples": [
+        "for two consecutive quarters",
+        "a third consecutive rise",
+        "consecutive monthly increases"
+      ],
+      "synonyms": [
+        {
+          "word": "successive",
+          "tr": "birbirini izleyen"
+        },
+        {
+          "word": "back-to-back",
+          "tr": "peş peşe gelen"
+        },
+        {
+          "word": "straight",
+          "tr": "üst üste"
+        },
+        {
+          "word": "running",
+          "tr": "art arda gelen"
+        },
+        {
+          "word": "in succession",
+          "tr": "art arda olarak"
+        }
+      ],
+      "caution": "«Successive» en nötr ve resmi eş anlamlıdır; «straight» ve «back-to-back» ise günlük ve konuşma diline özgüdür. «In succession» aynı anlamı edat öbeği olarak verir ancak daha çok resmi yazıda tercih edilir; grafik anlatımında «consecutive» sıfatı cümleye daha kolay yerleşir.",
+      "ieltsExample": "Unemployment fell for four consecutive quarters, reversing the earlier upward trend."
+    },
+    {
+      "id": "engrossed",
+      "word": "engrossed",
+      "pos": "SIFAT",
+      "trMeaning": "Kendini kaptırmış, dalmış",
+      "trExplanation": "Bir şeye tamamen dikkat kesilmiş, ondan başka bir şeyi düşünmeyen.",
+      "enDefinition": "So focused on something that you pay no attention to anything else.",
+      "example": {
+        "en": "She was so engrossed in her book that she missed her station.",
+        "tr": "Kitabına o kadar kendini kaptırmıştı ki durağını kaçırdı.",
+        "highlight": "engrossed"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Bir şeye tamamen dalıp gitmeyi anlatan bu sıfat, betimleyici dil kullanımını güçlendirir.",
+      "ieltsHow": "Reading'de anlatı metinlerinde ve Speaking Part 2'de ilgi çekici bir etkinliği anlatırken kullanılabilir.",
+      "usageNote": "Genellikle «be engrossed in something» kalıbıyla kullanılan sıfattır; «engrossing» ise «ilgi çekici» anlamındadır. Bir kişinin bir şeye tamamen dalıp gitmesini, dış dünyayı fark etmemesini anlatır.",
+      "usageExamples": [
+        "engrossed in a book",
+        "completely engrossed in work",
+        "deeply engrossed in thought"
+      ],
+      "synonyms": [
+        {
+          "word": "absorbed",
+          "tr": "kendini kaptırmış"
+        },
+        {
+          "word": "immersed",
+          "tr": "derinlemesine dalmış"
+        },
+        {
+          "word": "captivated",
+          "tr": "büyülenmiş gibi bağlı"
+        },
+        {
+          "word": "enthralled",
+          "tr": "hayranlıkla kendinden geçmiş"
+        },
+        {
+          "word": "rapt",
+          "tr": "dikkati tamamen dalmış"
+        }
+      ],
+      "caution": "«Absorbed» ve «engrossed» birbirine çok yakındır; «absorbed» daha nötr, «engrossed» ise dikkatin tamamen ele geçirildiğini ve dış dünyanın unutulduğunu daha güçlü biçimde vurgular. «Captivated» ve «enthralled» hayranlık ve çekicilik tonu taşır; sadece odaklanmayı değil, etkilenmeyi de ima eder.",
+      "ieltsExample": "She was so engrossed in her research that she forgot the departmental meeting."
+    },
+    {
+      "id": "plait",
+      "word": "plait",
+      "pos": "FİİL",
+      "trMeaning": "Örgü yapmak",
+      "trExplanation": "Üç veya daha fazla tutam saçı birbirine geçirerek örmek.",
+      "enDefinition": "To weave three or more strands of hair together into a braid.",
+      "example": {
+        "en": "Her grandmother used to plait her hair before school every morning.",
+        "tr": "Büyükannesi her sabah okuldan önce saçını örerdi.",
+        "highlight": "plait"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 1",
+        "SPEAKING PART 2",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Görünüş ve saç betimlemelerinde kullanılan bu fiil, günlük konuşmada doğal ifade çeşitliliği sağlar.",
+      "ieltsHow": "Speaking Part 1 ve 2'de bir kişiyi betimlerken ve Listening'de günlük sohbetlerde geçebilir.",
+      "usageNote": "Genellikle saç için kullanılan geçişli bir fiildir: «plait your hair», «neatly plaited». İsim biçimi «a plait» (örgü) olarak da geçer; ABD İngilizcesinde daha çok «braid» tercih edilir.",
+      "usageExamples": [
+        "plait her hair",
+        "neatly plaited",
+        "plait the strands together"
+      ],
+      "synonyms": [
+        {
+          "word": "braid",
+          "tr": "saç örgüsü yapmak"
+        },
+        {
+          "word": "interweave",
+          "tr": "birbirine geçirmek"
+        },
+        {
+          "word": "weave",
+          "tr": "dokuyarak örmek"
+        },
+        {
+          "word": "twine",
+          "tr": "sarıp bükerek örmek"
+        },
+        {
+          "word": "intertwine",
+          "tr": "birbirine dolamak"
+        }
+      ],
+      "caution": "«Braid» Amerikan İngilizcesinde saç örmek için en yaygın fiildir ve İngiliz İngilizcesinde de anlaşılır; «plait» ise özellikle İngiliz İngilizcesinde yeğlenir. «Weave» daha genel bir dokuma fiilidir ve saç bağlamında «plait» kadar doğal durmaz; «intertwine» ise iki ya da daha fazla şeyin birbirine geçmesini anlatır.",
+      "ieltsExample": "In many rural communities, grandmothers still plait girls' hair with colourful ribbons."
+    },
+    {
+      "id": "bride",
+      "word": "bride",
+      "pos": "İSİM",
+      "trMeaning": "Gelin, yeni evli kadın",
+      "trExplanation": "Evlenmek üzere olan ya da yeni evlenmiş kadın.",
+      "enDefinition": "A woman who is getting married or has just married.",
+      "example": {
+        "en": "The bride wore a simple white dress decorated with lace.",
+        "tr": "Gelin, dantelle süslenmiş sade beyaz bir elbise giydi.",
+        "highlight": "bride"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 2",
+        "LISTENING",
+        "READING"
+      ],
+      "ieltsWhy": "Düğün ve gelenek temalı sorularda temel bir isim olarak akıcı betimleme yapmanızı sağlar.",
+      "ieltsHow": "Speaking Part 2'de bir düğünü anlatırken, Listening'de kutlama diyaloglarında ve Reading'de kültür metinlerinde geçer.",
+      "usageNote": "Düğün gününde ya da yeni evlenmiş kadını anlatan sayılabilir bir isimdir: «the bride wore...», «the bride and groom». Düğün ve gelenek anlatımlarında nötr ve olumlu bir tondadır.",
+      "usageExamples": [
+        "the bride and groom",
+        "a radiant bride",
+        "the bride's dress"
+      ],
+      "synonyms": [
+        {
+          "word": "newlywed",
+          "tr": "yeni evli kişi"
+        },
+        {
+          "word": "bride-to-be",
+          "tr": "evlenecek kadın"
+        },
+        {
+          "word": "fiancée",
+          "tr": "nişanlı kadın"
+        },
+        {
+          "word": "newly married woman",
+          "tr": "yeni evlenmiş kadın"
+        }
+      ],
+      "caution": "«Fiancée» henüz evlenmemiş, nişanlı kadını anlatır; «bride» ise düğün günündeki ya da yeni evlenmiş kadındır. «Newlywed» hem kadın hem erkek için kullanılabilen daha genel bir sözcüktür; düğün bağlamında gelini özellikle belirtmek için «bride» en doğal tercihtir.",
+      "ieltsExample": "The bride chose to wear a traditional embroidered dress made by local artisans."
+    },
+    {
+      "id": "obsess",
+      "word": "obsess",
+      "pos": "FİİL",
+      "trMeaning": "Kafaya takmak, saplantı hâline getirmek",
+      "trExplanation": "Sürekli aynı şeyi veya kişiyi düşünmek, zihninden çıkaramamak.",
+      "enDefinition": "To think about someone or something constantly, often in an unhealthy way.",
+      "example": {
+        "en": "He tends to obsess over small mistakes instead of moving on.",
+        "tr": "Küçük hataları kafaya takmaya meyillidir, bunları geride bırakıp devam etmek yerine.",
+        "highlight": "obsess"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 3",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Aşırı meşguliyeti anlatan bu fiil, davranış ve psikoloji konulu tartışmalarda güçlü bir anlatım sağlar.",
+      "ieltsHow": "Writing Task 2'de teknoloji bağımlılığı gibi konularda ve Reading'de psikoloji metinlerinde kullanılabilir.",
+      "usageNote": "Genellikle «obsess over/about something» kalıbıyla kullanılan geçişsiz bir fiildir; geçişli kullanımda «the idea obsessed him» biçimi daha edebidir. «Obsessed with» sıfat yapısı da çok yaygındır.",
+      "usageExamples": [
+        "obsess over details",
+        "obsess about the past",
+        "obsessed with success"
+      ],
+      "synonyms": [
+        {
+          "word": "fixate on",
+          "tr": "takıntı hâline getirmek"
+        },
+        {
+          "word": "brood over",
+          "tr": "kafaya takıp düşünmek"
+        },
+        {
+          "word": "agonize over",
+          "tr": "kıvranarak düşünmek"
+        },
+        {
+          "word": "be preoccupied with",
+          "tr": "zihnini sürekli meşgul etmek"
+        },
+        {
+          "word": "ruminate on",
+          "tr": "derin derin düşünmek"
+        }
+      ],
+      "caution": "«Fixate on» bir şeye takıntılı biçimde odaklanmayı anlatır ve «obsess» ile çok yakındır; ancak «obsess» giderek artan ve kontrol edilemeyen bir düşünce yükünü ima eder. «Worry about» yalnızca kaygıyı belirtir, takıntı boyutunu kapsamaz; bu yoğunlukta psikolojik bir ton için «obsess» tercih edilir.",
+      "ieltsExample": "Some teenagers obsess over social media likes to the point of neglecting their studies."
+    },
+    {
+      "id": "skull",
+      "word": "skull",
+      "pos": "İSİM",
+      "trMeaning": "Kafatası, baş iskeleti",
+      "trExplanation": "Başın kemikli yapısı.",
+      "enDefinition": "The bony structure that forms and protects the head.",
+      "example": {
+        "en": "A human skull was discovered during the excavation of the burial site.",
+        "tr": "Gömü alanındaki kazı sırasında bir insan kafatası bulundu.",
+        "highlight": "skull"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING"
+      ],
+      "ieltsWhy": "Anatomi ve arkeoloji metinlerinde geçen bu isim, bilimsel betimlemeleri anlamayı kolaylaştırır.",
+      "ieltsHow": "Reading'de kazı ve insan iskeleti metinlerinde, Listening'de bilimsel derslerde geçebilir.",
+      "usageNote": "Başın kemikli yapısını anlatan sayılabilir bir isimdir: «a human skull», «a fractured skull». Anatomi, arkeoloji ve adli tıp metinlerinde nötr bir terim olarak geçer.",
+      "usageExamples": [
+        "a human skull",
+        "fractured skull",
+        "skull and crossbones"
+      ],
+      "synonyms": [
+        {
+          "word": "cranium",
+          "tr": "beyni saran kafatası"
+        },
+        {
+          "word": "braincase",
+          "tr": "beyin kutusu kemiği"
+        },
+        {
+          "word": "head",
+          "tr": "baş bölgesi"
+        },
+        {
+          "word": "cranial skeleton",
+          "tr": "kafatası iskeleti"
+        }
+      ],
+      "caution": "«Cranium» anatomide kafatasının beyni çevreleyen kemik yapısını belirtir ve yüz kemiklerini dışarıda bırakabilir; «skull» ise alt çene dâhil başın tüm iskeletini kapsar. «Head» günlük dilde bedenin tamamını anlatır; bilimsel ve arkeolojik bir betimlemede «skull» daha kesin ve tarafsızdır.",
+      "ieltsExample": "The excavation team unearthed a complete human skull dating back to the Bronze Age."
+    },
+    {
+      "id": "oral-diseases",
+      "word": "oral diseases",
+      "pos": "İSİM",
+      "trMeaning": "Ağız hastalıkları",
+      "trExplanation": "Ağız ve dişlerde ortaya çıkan rahatsızlıklar.",
+      "enDefinition": "Medical conditions that affect the mouth, teeth or gums.",
+      "example": {
+        "en": "Poor dental hygiene can lead to serious oral diseases over time.",
+        "tr": "Kötü ağız hijyeni zamanla ciddi ağız hastalıklarına yol açabilir.",
+        "highlight": "oral diseases"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Sağlık temalı sorularda doğru terimi kullanarak konuya ilişkin sözcük bilginizi gösterir.",
+      "ieltsHow": "Reading'de sağlık metinlerinde ve Writing Task 2'de sağlık hizmetleri konulu kompozisyonlarda kullanılabilir.",
+      "usageNote": "Sağlık ve ağız hijyeni konulu resmi metinlerde kullanılan çoğul isim tamlamasıdır: «prevent oral diseases», «oral diseases such as...». Sıfat «oral» ağzın tamamını kapsar; yaygın türleri «tooth decay» ve «gum disease»dır.",
+      "usageExamples": [
+        "prevent oral diseases",
+        "oral diseases such as",
+        "serious oral diseases"
+      ],
+      "synonyms": [
+        {
+          "word": "mouth diseases",
+          "tr": "ağız hastalıkları"
+        },
+        {
+          "word": "dental diseases",
+          "tr": "diş hastalıkları"
+        },
+        {
+          "word": "oral disorders",
+          "tr": "ağız bozuklukları"
+        },
+        {
+          "word": "oral health problems",
+          "tr": "ağız sağlığı sorunları"
+        },
+        {
+          "word": "gum diseases",
+          "tr": "diş eti hastalıkları"
+        }
+      ],
+      "caution": "«Dental diseases» daha çok diş ve diş etiyle sınırlı rahatsızlıkları anlatır; «oral diseases» ise dudak, dil, damak ve ağız boşluğunu da kapsayan daha geniş bir terimdir. «Gum diseases» yalnızca diş eti hastalıklarını belirtir; ağız sağlığıyla ilgili genel akademik ifadede «oral diseases» en kapsayıcı seçimdir.",
+      "ieltsExample": "Regular dental check-ups and a balanced diet can help prevent serious oral diseases."
+    },
+    {
+      "id": "by-no-means",
+      "word": "by no means",
+      "pos": "İFADE",
+      "trMeaning": "Hiçbir şekilde, asla",
+      "trExplanation": "Kesinlikle öyle olmadığını veya olmayacağını güçlü biçimde belirtir.",
+      "enDefinition": "Not at all; used to strongly deny something or stress the opposite.",
+      "example": {
+        "en": "The exam was by no means easy, even for top students.",
+        "tr": "Sınav, en iyi öğrenciler için bile hiçbir şekilde kolay değildi.",
+        "highlight": "by no means"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "SPEAKING PART 3",
+        "READING"
+      ],
+      "ieltsWhy": "Güçlü bir olumsuz vurgu kalıbı olarak yazma ve konuşmada dil bilgisi ve sözcük puanını artırır.",
+      "ieltsHow": "Writing Task 2'de karşıt görüşü çürütürken ve Speaking Part 3'te bir fikri kesin biçimde reddederken kullanılır.",
+      "usageNote": "Cümle içinde «be» fiilinden sonra ya da yardımcı fiilden önce kullanılan güçlü, resmi bir olumsuzluk ifadesidir: «is by no means easy», «by no means the only option». Cümle başında devrik yapıyla «By no means should...» biçiminde de geçer.",
+      "usageExamples": [
+        "by no means easy",
+        "by no means certain",
+        "by no means the only"
+      ],
+      "synonyms": [
+        {
+          "word": "in no way",
+          "tr": "hiçbir biçimde"
+        },
+        {
+          "word": "not at all",
+          "tr": "hiç değil"
+        },
+        {
+          "word": "far from",
+          "tr": "oldukça uzak"
+        },
+        {
+          "word": "under no circumstances",
+          "tr": "hiçbir koşulda"
+        },
+        {
+          "word": "certainly not",
+          "tr": "kesinlikle değil"
+        }
+      ],
+      "caution": "«Not at all» günlük ve nötr bir olumsuzluktur; «by no means» ise resmi bir vurguyla savunulan fikri kesin biçimde reddeder. «Under no circumstances» yasak ve kural bağlamlarında kullanılır ve «asla» anlamına gelir; bir niteliğin yetersizliğini vurgulamak için «by no means» daha doğaldır.",
+      "ieltsExample": "Online learning is by no means a complete substitute for face-to-face classroom interaction."
+    },
+    {
+      "id": "plague",
+      "word": "plague",
+      "pos": "FİİL",
+      "trMeaning": "Musallat olmak, pençesinde kıvrandırmak",
+      "trExplanation": "Bir sorunun birini ya da bir şeyi uzun süre zorlaması veya rahatsız etmesi.",
+      "enDefinition": "To cause continual trouble, pain or difficulty to someone or something over time.",
+      "example": {
+        "en": "Financial problems plagued the family for many years.",
+        "tr": "Maddi sorunlar yıllarca aileyi pençesinde kıvrandırdı.",
+        "highlight": "plagued"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Uzun süre devam eden sorunları anlatan mecazi fiil olarak yazma ve okumada etkili bir anlatım sağlar.",
+      "ieltsHow": "Writing Task 2'de toplumsal sorunları tartışırken ve Reading'de tarih ya da sağlık metinlerinde geçer.",
+      "usageNote": "Geçişli bir fiildir ve genellikle edilgen yapıda «be plagued by/with a problem» biçiminde kullanılır: «the region is plagued by drought». Uzun süreden beri süren ciddi sorunları anlatan mecazi ve güçlü bir fiildir.",
+      "usageExamples": [
+        "plague the economy",
+        "plagued by delays",
+        "plagued with debt"
+      ],
+      "synonyms": [
+        {
+          "word": "afflict",
+          "tr": "uzun süre sarsmak"
+        },
+        {
+          "word": "torment",
+          "tr": "eziyet edip kıvrandırmak"
+        },
+        {
+          "word": "bedevil",
+          "tr": "sürekli musallat olmak"
+        },
+        {
+          "word": "beset",
+          "tr": "dört bir yandan sarmak"
+        },
+        {
+          "word": "hound",
+          "tr": "peşini hiç bırakmamak"
+        }
+      ],
+      "caution": "«Bother» günlük dilde can sıkmayı anlatır ve ciddiyet tonu taşımaz; «plague» ise uzun süreli, yıpratıcı ve çoğu zaman sistem düzeyinde bir sorunu vurgular. «Afflict» daha resmi ve tıbbi ya da edebi bir tondadır; toplumsal ya da ekonomik sorunların kalıcılığını anlatmak için «plague» güçlü ve yaygın bir seçimdir.",
+      "ieltsExample": "The city has long been plagued by traffic congestion and poor air quality."
+    },
+    {
+      "id": "acupuncture",
+      "word": "acupuncture",
+      "pos": "İSİM",
+      "trMeaning": "Akupunktur, iğne tedavisi",
+      "trExplanation": "Özel iğnelerin deride belirli noktalara batırıldığı tedavi yöntemi.",
+      "enDefinition": "A treatment that inserts thin needles into specific points on the body to relieve pain.",
+      "example": {
+        "en": "Acupuncture is increasingly accepted as a treatment for chronic back pain.",
+        "tr": "Akupunktur, kronik sırt ağrısı tedavisi olarak giderek daha fazla kabul görüyor.",
+        "highlight": "Acupuncture"
+      },
+      "ieltsSections": [
+        "READING",
+        "LISTENING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Geleneksel tedavi yöntemlerini anlatan bu terim, sağlık ve kültür konulu sorularda konu bilgisini gösterir.",
+      "ieltsHow": "Reading'de alternatif tıp metinlerinde, Listening'de sağlık derslerinde ve Speaking Part 3'te tartışmalarda kullanılabilir.",
+      "usageNote": "Geleneksel bir tedavi yönteminin adı olduğu için genellikle tanımlıksız tekil kullanılır: «acupuncture treatment», «undergo acupuncture». Sağlık, kültür ve alternatif tıp metinlerinde nötr bir terimdir.",
+      "usageExamples": [
+        "undergo acupuncture",
+        "acupuncture treatment",
+        "traditional acupuncture"
+      ],
+      "synonyms": [
+        {
+          "word": "needle therapy",
+          "tr": "iğne tedavisi"
+        },
+        {
+          "word": "needle treatment",
+          "tr": "iğneyle tedavi"
+        },
+        {
+          "word": "acupoint stimulation",
+          "tr": "akupunktur noktası uyarımı"
+        },
+        {
+          "word": "traditional Chinese medicine",
+          "tr": "geleneksel Çin tıbbı"
+        },
+        {
+          "word": "acupuncture therapy",
+          "tr": "akupunktur uygulaması"
+        }
+      ],
+      "caution": "«Traditional Chinese medicine» akupunkturun yanı sıra bitkisel tedavileri ve masajı da kapsayan daha geniş bir sistemdir; «acupuncture» yalnızca iğne uygulamasına odaklanır. «Dry needling» ise fizyoterapide kas tetik noktalarına uygulanan farklı bir yöntemdir; geleneksel iğne tedavisinden söz ederken «acupuncture» kullanılmalıdır.",
+      "ieltsExample": "Some patients turn to acupuncture when conventional painkillers fail to relieve their symptoms."
+    },
+    {
+      "id": "therapeutic",
+      "word": "therapeutic",
+      "pos": "SIFAT",
+      "trMeaning": "Tedavi edici, iyileştirici",
+      "trExplanation": "İyileştirici bir etkisi olan.",
+      "enDefinition": "Having the power to heal or improve physical or mental health.",
+      "example": {
+        "en": "Doctors found that gentle exercise had a therapeutic effect on the patients.",
+        "tr": "Doktorlar, hafif egzersizin hastalar üzerinde iyileştirici bir etkisi olduğunu buldu.",
+        "highlight": "therapeutic"
+      },
+      "ieltsSections": [
+        "READING",
+        "WRITING TASK 2",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "İyileştirici etkiyi anlatan akademik bir sıfat olarak sağlık temalı yazma ve okuma görevlerinde puan kazandırır.",
+      "ieltsHow": "Reading'de sağlık araştırmalarında ve Writing Task 2'de sağlık ve refah konularında kullanılabilir.",
+      "usageNote": "İlaç, tedavi ya da etkinin iyileştirici gücünü anlatan resmi bir sıfattır: «therapeutic effect», «therapeutic value/benefit». Sağlık, psikoloji ve refah metinlerinde geçer.",
+      "usageExamples": [
+        "therapeutic effect",
+        "therapeutic benefits",
+        "a therapeutic relationship"
+      ],
+      "synonyms": [
+        {
+          "word": "healing",
+          "tr": "iyileştirici etki"
+        },
+        {
+          "word": "curative",
+          "tr": "hastalığı tamamen iyileştiren"
+        },
+        {
+          "word": "remedial",
+          "tr": "düzeltici, onarıcı"
+        },
+        {
+          "word": "restorative",
+          "tr": "sağlığı geri verici"
+        },
+        {
+          "word": "beneficial",
+          "tr": "genel olarak faydalı"
+        }
+      ],
+      "caution": "«Curative» bir hastalığı tamamen iyileştirme gücünü vurgular; «therapeutic» ise iyileşmeye yardımcı olan, semptomları ya da refahı iyileştiren etkiyi anlatır. «Beneficial» çok genel bir sıfattır ve sağlık dışı yararlar için de kullanılır; sağlık bağlamındaki iyileştirici etkiyi belirtmek için «therapeutic» daha isabetlidir.",
+      "ieltsExample": "Many psychologists believe that spending time in nature has a powerful therapeutic effect."
+    },
+    {
+      "id": "undertake",
+      "word": "undertake",
+      "pos": "FİİL",
+      "trMeaning": "Üstlenmek, girişmek",
+      "trExplanation": "Bir işe başlamak veya onu yapmayı kabul etmek.",
+      "enDefinition": "To begin or accept responsibility for a task or project.",
+      "example": {
+        "en": "The university plans to undertake a major study on ancient diets.",
+        "tr": "Üniversite antik beslenme üzerine büyük bir çalışma yürütmeyi planlıyor.",
+        "highlight": "undertake"
+      },
+      "ieltsSections": [
+        "WRITING TASK 2",
+        "READING",
+        "SPEAKING PART 3"
+      ],
+      "ieltsWhy": "Bir işi üstlenmeyi anlatan biçimsel bir fiil olarak yazmada üst düzey sözcük kullanımı sağlar.",
+      "ieltsHow": "Writing Task 2'de önerilen çözümleri anlatırken ve Reading'de araştırma metinlerinde geçer.",
+      "usageNote": "Resmi ve akademik bir geçişli fiildir: «undertake a study/project/reform». Üstlenilen işin ciddiyetini ve sorumluluğunu vurgular; «undertake to do something» biçiminde «söz vermek» anlamı da taşır.",
+      "usageExamples": [
+        "undertake a study",
+        "undertake major reforms",
+        "undertake to complete"
+      ],
+      "synonyms": [
+        {
+          "word": "carry out",
+          "tr": "fiilen yürütmek"
+        },
+        {
+          "word": "conduct",
+          "tr": "araştırma yürütmek"
+        },
+        {
+          "word": "embark on",
+          "tr": "cesaretle girişmek"
+        },
+        {
+          "word": "take on",
+          "tr": "sorumluluk üstlenmek"
+        },
+        {
+          "word": "shoulder",
+          "tr": "yükü omuzlamak"
+        }
+      ],
+      "caution": "«Carry out» ve «conduct» bir işi fiilen yürütmeyi vurgular; «undertake» ise işi üstlenme ve başlama kararını öne çıkarır. «Take on» daha günlük ve konuşma diline yakındır; resmi bir rapor ya da akademik yazıda «undertake a study/review» çok daha biçimsel durur.",
+      "ieltsExample": "The government has promised to undertake a thorough review of the healthcare system."
+    },
+    {
+      "id": "forefront",
+      "word": "forefront",
+      "pos": "İSİM",
+      "trMeaning": "Ön saflar, odak noktası",
+      "trExplanation": "Bir alanda en önde gelen veya en önemli konum.",
+      "enDefinition": "The leading or most important position in a field or activity.",
+      "example": {
+        "en": "Scientists at this laboratory are at the forefront of medical research.",
+        "tr": "Bu laboratuvardaki bilim insanları tıbbi araştırmaların en ön saflarında yer alıyor.",
+        "highlight": "forefront"
+      },
+      "ieltsSections": [
+        "SPEAKING PART 3",
+        "WRITING TASK 2",
+        "READING"
+      ],
+      "ieltsWhy": "Öncü konumu anlatan güçlü bir ifade olarak yazma ve konuşmada etkileyici bir dil sağlar.",
+      "ieltsHow": "Writing Task 2'de teknoloji ve bilim konulu kompozisyonlarda ve Speaking Part 3'te yenilikleri tartışırken kullanılır.",
+      "usageNote": "Genellikle «at/in the forefront of» kalıbıyla kullanılır: «at the forefront of research/technology». Resmi ve akademik metinlerde bir alanda öncü, en önde gelen konumu belirtir.",
+      "usageExamples": [
+        "at the forefront of",
+        "at the forefront of innovation",
+        "bring to the forefront"
+      ],
+      "synonyms": [
+        {
+          "word": "vanguard",
+          "tr": "öncü konumdaki grup"
+        },
+        {
+          "word": "cutting edge",
+          "tr": "teknolojik en ileri nokta"
+        },
+        {
+          "word": "leading edge",
+          "tr": "alanın en önde geleni"
+        },
+        {
+          "word": "front line",
+          "tr": "ön saflar"
+        },
+        {
+          "word": "spearhead",
+          "tr": "öncü önder konum"
+        }
+      ],
+      "caution": "«Cutting edge» genellikle teknolojik yeniliğin en ileri noktasını anlatır ve daha çok sıfat olarak kullanılır; «forefront» ise bir alanda konumlanmayı belirtir ve «at the forefront of» kalıbıyla gelir. «Vanguard» daha edebi ve grup çağrışımı taşır; bireyin ya da kurumun öncülüğünü anlatmak için «forefront» daha doğaldır.",
+      "ieltsExample": "The university has been at the forefront of research into renewable energy for decades."
+    },
+    {
+      "id": "treatise",
+      "word": "treatise",
+      "pos": "İSİM",
+      "trMeaning": "Risale, bilimsel eser",
+      "trExplanation": "Belirli bir konuyu kapsamlı biçimde ele alan resmi yazılı eser.",
+      "enDefinition": "A detailed, formal piece of writing that examines a specific subject.",
+      "example": {
+        "en": "His treatise on ancient medicine is still read by historians today.",
+        "tr": "Antik tıp üzerine yazdığı risale bugün hâlâ tarihçiler tarafından okunuyor.",
+        "highlight": "treatise"
+      },
+      "ieltsSections": [
+        "READING",
+        "SPEAKING PART 2",
+        "WRITING TASK 2"
+      ],
+      "ieltsWhy": "Akademik ve tarihi yazıları tanımlayan bu isim, okuma anlama ve yazmada sözcük çeşitliliği sağlar.",
+      "ieltsHow": "Reading'de bilim tarihi metinlerinde ve Speaking Part 2'de önemli bir kitabı anlatırken kullanılabilir.",
+      "usageNote": "Belirli bir konuyu kapsamlı ve resmi biçimde inceleyen yazılı eser anlamında sayılabilir bir isimdir: «a treatise on something». Akademik, hukuk ve tarih metinlerinde geçer ve çoğunlukla tek bir uzman yazarı çağrıştırır.",
+      "usageExamples": [
+        "a treatise on medicine",
+        "a scholarly treatise",
+        "publish a treatise"
+      ],
+      "synonyms": [
+        {
+          "word": "monograph",
+          "tr": "tek konulu inceleme"
+        },
+        {
+          "word": "dissertation",
+          "tr": "doktora tezi"
+        },
+        {
+          "word": "scholarly work",
+          "tr": "kapsamlı bilimsel eser"
+        },
+        {
+          "word": "exposition",
+          "tr": "sistemli açıklama"
+        },
+        {
+          "word": "essay",
+          "tr": "kısa tartışmacı yazı"
+        }
+      ],
+      "caution": "«Essay» çok daha kısa ve genellikle tartışmacı bir metindir; «treatise» ise kapsamlı, sistemli ve uzun bir incelemedir. «Dissertation» bir akademik derece için yazılan özgün araştırmadır; yayımlanmış klasik bilimsel eser için «treatise» daha uygundur.",
+      "ieltsExample": "His influential treatise on economics is still cited by scholars two centuries later."
+    }
+  ]
+}
