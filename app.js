@@ -8,7 +8,8 @@
     theme: 'dark',
     langMode: 'en-tr', // 'en-tr' | 'en-only'
     accent: 'en-GB',   // 'en-GB' | 'en-US'
-    rate: 0.95,
+    rate: 1,
+    voiceByAccent: { 'en-GB': '', 'en-US': '' },
     currentSetId: FIRSTAPP_SETS[0].id,
     currentWordId: FIRSTAPP_WORDS[0].id,
     learnedIds: [],
@@ -29,17 +30,23 @@
   function loadState() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return { ...DEFAULT_STATE };
+      if (!raw) return { ...DEFAULT_STATE, voiceByAccent: { ...DEFAULT_STATE.voiceByAccent } };
       const parsed = JSON.parse(raw);
       const today = new Date().toISOString().slice(0, 10);
       return {
         ...DEFAULT_STATE,
         ...parsed,
+        rate: normalizeRate(parsed.rate),
+        voiceByAccent: {
+          'en-GB': '',
+          'en-US': '',
+          ...(parsed.voiceByAccent || {})
+        },
         studiedToday: parsed.lastStudyDate === today ? (parsed.studiedToday || 0) : 0,
         lastStudyDate: today
       };
     } catch {
-      return { ...DEFAULT_STATE };
+      return { ...DEFAULT_STATE, voiceByAccent: { ...DEFAULT_STATE.voiceByAccent } };
     }
   }
 
@@ -124,11 +131,162 @@
   // =========================================================================
   // Speech Synthesis (Web Speech API)
   // =========================================================================
+  let speechSession = 0;
+  let speechUtterances = [];
+  let speechKeepAliveTimer = null;
+
   function clearPlayingState() {
     if (activeAudioBtn) {
       activeAudioBtn.classList.remove('is-playing');
       activeAudioBtn = null;
     }
+  }
+
+  function normalizeLang(lang) {
+    return String(lang || '').replace('_', '-').toLowerCase();
+  }
+
+  function normalizeRate(value) {
+    const n = Number(value);
+    if (n === 0.85) return 0.85;
+    if (n === 1) return 1;
+    return n < 0.9 ? 0.85 : 1;
+  }
+
+  function stopSpeech() {
+    speechSession += 1;
+    speechUtterances = [];
+    if (speechKeepAliveTimer) {
+      clearInterval(speechKeepAliveTimer);
+      speechKeepAliveTimer = null;
+    }
+    if ('speechSynthesis' in window) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // ignore
+      }
+    }
+    clearPlayingState();
+  }
+
+  function voiceQualityScore(voice) {
+    const meta = `${voice.name || ''} ${voice.voiceURI || ''}`.toLowerCase();
+    let score = 0;
+    if (meta.includes('premium')) score += 120;
+    if (meta.includes('enhanced')) score += 100;
+    if (meta.includes('natural') || meta.includes('neural')) score += 90;
+    if (meta.includes('siri')) score += 80;
+    if (meta.includes('google')) score += 70;
+    if (meta.includes('compact')) score -= 40;
+    if (meta.includes('eloquence') || meta.includes('espeak')) score -= 60;
+    if (voice.default) score += 5;
+    if (voice.localService) score += 2;
+    return score;
+  }
+
+  function getVoicesForAccent(accent) {
+    if (!('speechSynthesis' in window)) return [];
+    const all = window.speechSynthesis.getVoices() || [];
+    const target = normalizeLang(accent);
+    let matches = all.filter(v => normalizeLang(v.lang).startsWith(target));
+    if (!matches.length) matches = all.filter(v => normalizeLang(v.lang).startsWith('en'));
+    return matches.sort(
+      (a, b) => voiceQualityScore(b) - voiceQualityScore(a) || String(a.name).localeCompare(String(b.name))
+    );
+  }
+
+  function pickVoiceForAccent(accent) {
+    const matches = getVoicesForAccent(accent);
+    const saved = (state.voiceByAccent && state.voiceByAccent[accent]) || '';
+    if (saved) {
+      const exact = matches.find(v => (v.voiceURI || v.name) === saved || v.name === saved);
+      if (exact) return exact;
+    }
+    return matches[0] || null;
+  }
+
+  function syncVoiceSelect(force) {
+    const select = document.getElementById('voiceSelect');
+    if (!select) return;
+    if (!('speechSynthesis' in window)) {
+      select.innerHTML = '<option value="">Desteklenmiyor</option>';
+      select.disabled = true;
+      return;
+    }
+    const voices = getVoicesForAccent(state.accent);
+    const selected = pickVoiceForAccent(state.accent);
+    const signature = state.accent + '|' + voices.map(v => v.voiceURI || v.name).join('|');
+    if (force || select.dataset.signature !== signature) {
+      select.dataset.signature = signature;
+      if (!voices.length) {
+        select.innerHTML = '<option value="">Ses bulunamadı</option>';
+      } else {
+        select.innerHTML = voices.map(v => {
+          const value = v.voiceURI || v.name;
+          return `<option value="${escapeHtml(value)}">${escapeHtml(v.name)}</option>`;
+        }).join('');
+      }
+    }
+    if (selected) select.value = selected.voiceURI || selected.name;
+    select.disabled = voices.length === 0;
+  }
+
+  function refreshVoices() {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.getVoices();
+    syncVoiceSelect(true);
+  }
+
+  function splitTextForSpeech(text, maxLen = 140) {
+    const clean = String(text || '').replace(/\s+/g, ' ').trim();
+    if (!clean) return [];
+    if (clean.length <= maxLen) return [clean];
+
+    const pushWrapped = (piece, out) => {
+      piece = piece.trim();
+      if (!piece) return;
+      if (piece.length <= maxLen) {
+        out.push(piece);
+        return;
+      }
+      const clauses = piece.match(/[^,;:]+[,;:]*/g) || [piece];
+      let current = '';
+      const flush = () => {
+        if (current.trim()) out.push(current.trim());
+        current = '';
+      };
+      clauses.forEach(rawClause => {
+        const clause = rawClause.trim();
+        if (!clause) return;
+        if ((current + ' ' + clause).trim().length <= maxLen) {
+          current = (current + ' ' + clause).trim();
+          return;
+        }
+        flush();
+        if (clause.length <= maxLen) {
+          current = clause;
+          return;
+        }
+        const words = clause.split(' ');
+        let line = '';
+        words.forEach(word => {
+          if ((line + ' ' + word).trim().length <= maxLen) {
+            line = (line + ' ' + word).trim();
+          } else {
+            if (line) out.push(line);
+            line = word;
+          }
+        });
+        if (line) current = line;
+      });
+      flush();
+    };
+
+    const sentences = clean.match(/[^.!?]+[.!?]+["'”’)]*|[^.!?]+$/g) || [clean];
+    const chunks = [];
+    sentences.forEach(sentence => pushWrapped(sentence, chunks));
+    return chunks.filter(Boolean);
   }
 
   function speakText(text, btnEl) {
@@ -137,36 +295,93 @@
       return;
     }
 
-    window.speechSynthesis.cancel();
-    clearPlayingState();
+    stopSpeech();
+    const chunks = splitTextForSpeech(text);
+    if (!chunks.length) return;
 
-    const utter = new SpeechSynthesisUtterance(text);
-    utter.lang = state.accent;
-    utter.rate = Number(state.rate) || 0.95;
-
-    const voices = window.speechSynthesis.getVoices();
-    const preferred =
-      voices.find(v => v.lang === state.accent && /google|serena|daniel|kate|samantha|natural|enhanced/i.test(v.name)) ||
-      voices.find(v => v.lang === state.accent) ||
-      voices.find(v => v.lang.toLowerCase().startsWith(state.accent.toLowerCase().slice(0, 2))) ||
-      voices.find(v => v.lang.toLowerCase().startsWith('en'));
-
-    if (preferred) utter.voice = preferred;
+    const session = speechSession;
+    const voice = pickVoiceForAccent(state.accent);
+    const rate = normalizeRate(state.rate);
+    const utterances = [];
+    speechUtterances = utterances;
+    let idx = 0;
 
     if (btnEl) {
       activeAudioBtn = btnEl;
       btnEl.classList.add('is-playing');
     }
 
-    utter.onend = clearPlayingState;
-    utter.onerror = clearPlayingState;
+    const finish = () => {
+      if (session !== speechSession) return;
+      if (speechKeepAliveTimer) {
+        clearInterval(speechKeepAliveTimer);
+        speechKeepAliveTimer = null;
+      }
+      clearPlayingState();
+    };
 
-    window.speechSynthesis.speak(utter);
+    speechKeepAliveTimer = setInterval(() => {
+      if (session !== speechSession) return;
+      if (window.speechSynthesis.paused && window.speechSynthesis.speaking) {
+        window.speechSynthesis.resume();
+      }
+    }, 4000);
+
+    const playNext = () => {
+      if (session !== speechSession) return;
+      if (idx >= chunks.length) {
+        finish();
+        return;
+      }
+      const utter = new SpeechSynthesisUtterance(chunks[idx++]);
+      utterances.push(utter);
+      utter.lang = state.accent;
+      utter.rate = rate;
+      utter.volume = 1;
+      utter.pitch = 1;
+      if (voice) utter.voice = voice;
+
+      let advanced = false;
+      const advance = () => {
+        if (advanced) return;
+        advanced = true;
+        if (session !== speechSession) return;
+        setTimeout(playNext, 70);
+      };
+
+      utter.onend = advance;
+      utter.onerror = ev => {
+        if (session !== speechSession) return;
+        if (ev && (ev.error === 'canceled' || ev.error === 'interrupted')) {
+          advance();
+          return;
+        }
+        finish();
+        showToast('Ses oynatılamadı. Farklı bir ses seçmeyi deneyebilirsin.');
+      };
+
+      window.speechSynthesis.speak(utter);
+      if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+    };
+
+    // Chrome bazen cancel() hemen ardından gelen ilk speak() çağrısını yutar.
+    setTimeout(() => {
+      if (session !== speechSession) return;
+      playNext();
+    }, 50);
   }
 
   // Warm up voices list on browsers that load lazily
-  if ('speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== undefined) {
-    window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+  function warmUpVoices() {
+    refreshVoices();
+    [250, 800, 1800].forEach(ms => setTimeout(() => {
+      if ('speechSynthesis' in window) refreshVoices();
+    }, ms));
+  }
+
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.onvoiceschanged = refreshVoices;
+    warmUpVoices();
   }
 
   // =========================================================================
@@ -181,6 +396,7 @@
 
   function switchView(viewName) {
     activeView = viewName;
+    if (viewName !== 'cards') stopSpeech();
     document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === `view-${viewName}`));
     document.querySelectorAll('.nav-item, .bottom-nav-item').forEach(btn => {
       btn.classList.toggle('active', btn.dataset.view === viewName);
@@ -343,6 +559,7 @@
     });
     const langLabel = document.getElementById('langModeLabel');
     if (langLabel) langLabel.textContent = state.langMode === 'en-tr' ? 'EN / TR' : 'Sadece EN';
+    syncVoiceSelect(false);
   }
 
   function setFlipped(next) {
@@ -356,8 +573,7 @@
   function selectWord(wordId) {
     const word = FIRSTAPP_WORDS.find(w => w.id === wordId);
     if (!word) return;
-    window.speechSynthesis && window.speechSynthesis.cancel();
-    clearPlayingState();
+    stopSpeech();
     state.currentSetId = word.setId;
     state.currentWordId = word.id;
     trRevealedInEnOnly = false;
@@ -654,9 +870,10 @@
     document.getElementById('prevCardBtn').addEventListener('click', () => stepCard(-1));
     document.getElementById('nextCardBtn').addEventListener('click', () => stepCard(1));
 
-    // Audio Accent & Rate preferences
+    // Audio Accent, Voice & Rate preferences
     document.querySelectorAll('[data-accent]').forEach(btn => {
       btn.addEventListener('click', () => {
+        if (state.accent !== btn.dataset.accent) stopSpeech();
         state.accent = btn.dataset.accent;
         saveState();
         syncAudioPrefButtons();
@@ -664,9 +881,22 @@
       });
     });
 
+    const voiceSelect = document.getElementById('voiceSelect');
+    if (voiceSelect) {
+      voiceSelect.addEventListener('change', () => {
+        if (!state.voiceByAccent) state.voiceByAccent = {};
+        state.voiceByAccent[state.accent] = voiceSelect.value;
+        saveState();
+        const chosen = getVoicesForAccent(state.accent).find(
+          v => (v.voiceURI || v.name) === voiceSelect.value
+        );
+        if (chosen) showToast(`Ses seçildi: ${chosen.name}`);
+      });
+    }
+
     document.querySelectorAll('[data-rate]').forEach(btn => {
       btn.addEventListener('click', () => {
-        state.rate = Number(btn.dataset.rate);
+        state.rate = normalizeRate(btn.dataset.rate);
         saveState();
         syncAudioPrefButtons();
         showToast(state.rate < 0.9 ? 'Yavaş okuma hızı aktif' : 'Normal okuma hızı aktif');
